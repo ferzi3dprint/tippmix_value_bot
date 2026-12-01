@@ -1,59 +1,4 @@
 {
- "id1004025176244858": {
-  "tm": {
-   "id": "320611943730716672",
-   "sport": "Labdarúgás",
-   "name": "Sando - Violette AC",
-   "home": "Sando",
-   "away": "Violette AC",
-   "home_pid": "6850438918045696",
-   "away_pid": "309723193247600640",
-   "tournament": "Karibi Kupa",
-   "category": "Észak- és Közép-Amerika",
-   "tm_sport_id": "1",
-   "start": "2026-12-01T22:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1004025176244858",
-   "startTime": "2026-12-01T22:00:00.000Z",
-   "participant1Name": "Club Sando",
-   "participant2Name": "Violette AC",
-   "tournamentId": 40251,
-   "tournamentName": "CONCACAF Caribbean Cup",
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
- "id1003398075449126": {
-  "tm": {
-   "id": "321326568342364160",
-   "sport": "Labdarúgás",
-   "name": "Real Potosi - Universitario de Vinto",
-   "home": "Real Potosi",
-   "away": "Universitario de Vinto",
-   "home_pid": "7038",
-   "away_pid": "150959453868445696",
-   "tournament": "Bolíviai bajnokság",
-   "category": "Bolívia",
-   "tm_sport_id": "1",
-   "start": "2026-12-01T23:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1003398075449126",
-   "startTime": "2026-12-01T23:30:00.000Z",
-   "participant1Name": "Real Potosi",
-   "participant2Name": "FC Universitario de Vinto",
-   "tournamentId": 33980,
-   "tournamentName": "Division Profesional",
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5602832,
-   "name": "Real Potosi - Universitario de Vinto",
-   "score": 1.0
-  }
- },
  "id1004025176244862": {
   "tm": {
    "id": "321469052002312192",
@@ -1069,36 +1014,6 @@
    "score": 1.0
   }
  },
- "id1000032977107420": {
-  "tm": {
-   "id": "320928265819725824",
-   "sport": "Labdarúgás",
-   "name": "Mirandes - Leganes",
-   "home": "Mirandes",
-   "away": "Leganes",
-   "home_pid": "16553",
-   "away_pid": "404",
-   "tournament": "Spanyol Kupa",
-   "category": "Spanyolország",
-   "tm_sport_id": "1",
-   "start": "2026-12-02T19:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000032977107420",
-   "startTime": "2026-12-02T19:00:00.000Z",
-   "participant1Name": "CD Mirandes",
-   "participant2Name": "CD Leganes",
-   "tournamentId": 329,
-   "tournamentName": "Copa del Rey",
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5685555,
-   "name": "Mirandes - Leganes",
-   "score": 1.0
-  }
- },
  "id1000032977107416": {
   "tm": {
    "id": "320928265903611904",
@@ -1129,33 +1044,33 @@
    "score": 1.0
   }
  },
- "id1000032977107442": {
+ "id1000032977107420": {
   "tm": {
-   "id": "320928265732694016",
+   "id": "320928265819725824",
    "sport": "Labdarúgás",
-   "name": "Eldense - Tenerife",
-   "home": "Eldense",
-   "away": "Tenerife",
-   "home_pid": "67144",
-   "away_pid": "407",
+   "name": "Mirandes - Leganes",
+   "home": "Mirandes",
+   "away": "Leganes",
+   "home_pid": "16553",
+   "away_pid": "404",
    "tournament": "Spanyol Kupa",
    "category": "Spanyolország",
    "tm_sport_id": "1",
    "start": "2026-12-02T19:00:00+00:00"
   },
   "fx": {
-   "fixtureId": "id1000032977107442",
+   "fixtureId": "id1000032977107420",
    "startTime": "2026-12-02T19:00:00.000Z",
-   "participant1Name": "Club Deportivo Eldense",
-   "participant2Name": "Tenerife CD",
+   "participant1Name": "CD Mirandes",
+   "participant2Name": "CD Leganes",
    "tournamentId": 329,
    "tournamentName": "Copa del Rey",
    "sportName": "Soccer"
   },
   "score": 1.0,
   "cl": {
-   "id": 5685551,
-   "name": "Eldense - Tenerife",
+   "id": 5685555,
+   "name": "Mirandes - Leganes",
    "score": 1.0
   }
  },
@@ -1186,6 +1101,36 @@
   "cl": {
    "id": 5685557,
    "name": "Cultural Leonesa - Castellon",
+   "score": 1.0
+  }
+ },
+ "id1000032977107442": {
+  "tm": {
+   "id": "320928265732694016",
+   "sport": "Labdarúgás",
+   "name": "Eldense - Tenerife",
+   "home": "Eldense",
+   "away": "Tenerife",
+   "home_pid": "67144",
+   "away_pid": "407",
+   "tournament": "Spanyol Kupa",
+   "category": "Spanyolország",
+   "tm_sport_id": "1",
+   "start": "2026-12-02T19:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1000032977107442",
+   "startTime": "2026-12-02T19:00:00.000Z",
+   "participant1Name": "Club Deportivo Eldense",
+   "participant2Name": "Tenerife CD",
+   "tournamentId": 329,
+   "tournamentName": "Copa del Rey",
+   "sportName": "Soccer"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5685551,
+   "name": "Eldense - Tenerife",
    "score": 1.0
   }
  },
@@ -1274,36 +1219,6 @@
    "score": 1.0
   }
  },
- "id1000001772221442": {
-  "tm": {
-   "id": "320337809271496704",
-   "sport": "Labdarúgás",
-   "name": "Chelsea - Crystal Palace",
-   "home": "Chelsea",
-   "away": "Crystal Palace",
-   "home_pid": "4",
-   "away_pid": "45",
-   "tournament": "Premier Liga",
-   "category": "Anglia",
-   "tm_sport_id": "1",
-   "start": "2026-12-02T19:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000001772221442",
-   "startTime": "2026-12-02T19:30:00.000Z",
-   "participant1Name": "Chelsea FC",
-   "participant2Name": "Crystal Palace",
-   "tournamentId": 17,
-   "tournamentName": "Premier League",
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5603217,
-   "name": "Chelsea - Crystal Palace",
-   "score": 1.0
-  }
- },
  "id1000001772221450": {
   "tm": {
    "id": "320337809183416320",
@@ -1331,6 +1246,36 @@
   "cl": {
    "id": 5603218,
    "name": "Manchester City - Leeds",
+   "score": 1.0
+  }
+ },
+ "id1000001772221442": {
+  "tm": {
+   "id": "320337809271496704",
+   "sport": "Labdarúgás",
+   "name": "Chelsea - Crystal Palace",
+   "home": "Chelsea",
+   "away": "Crystal Palace",
+   "home_pid": "4",
+   "away_pid": "45",
+   "tournament": "Premier Liga",
+   "category": "Anglia",
+   "tm_sport_id": "1",
+   "start": "2026-12-02T19:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1000001772221442",
+   "startTime": "2026-12-02T19:30:00.000Z",
+   "participant1Name": "Chelsea FC",
+   "participant2Name": "Crystal Palace",
+   "tournamentId": 17,
+   "tournamentName": "Premier League",
+   "sportName": "Soccer"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5603217,
+   "name": "Chelsea - Crystal Palace",
    "score": 1.0
   }
  },
@@ -1539,36 +1484,6 @@
    "score": 1.0
   }
  },
- "id1000003672201746": {
-  "tm": {
-   "id": "320339069992247296",
-   "sport": "Labdarúgás",
-   "name": "Hearts - Aberdeen",
-   "home": "Hearts",
-   "away": "Aberdeen",
-   "home_pid": "115",
-   "away_pid": "111",
-   "tournament": "Skót bajnokság",
-   "category": "Skócia",
-   "tm_sport_id": "1",
-   "start": "2026-12-02T19:45:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000003672201746",
-   "startTime": "2026-12-02T19:45:00.000Z",
-   "participant1Name": "Heart of Midlothian FC",
-   "participant2Name": "Aberdeen FC",
-   "tournamentId": 36,
-   "tournamentName": "Premiership",
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5603225,
-   "name": "Hearts - Aberdeen",
-   "score": 1.0
-  }
- },
  "id1000003672201744": {
   "tm": {
    "id": "320339070221885440",
@@ -1596,6 +1511,36 @@
   "cl": {
    "id": 5603220,
    "name": "Falkirk - Motherwell",
+   "score": 1.0
+  }
+ },
+ "id1000003672201746": {
+  "tm": {
+   "id": "320339069992247296",
+   "sport": "Labdarúgás",
+   "name": "Hearts - Aberdeen",
+   "home": "Hearts",
+   "away": "Aberdeen",
+   "home_pid": "115",
+   "away_pid": "111",
+   "tournament": "Skót bajnokság",
+   "category": "Skócia",
+   "tm_sport_id": "1",
+   "start": "2026-12-02T19:45:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1000003672201746",
+   "startTime": "2026-12-02T19:45:00.000Z",
+   "participant1Name": "Heart of Midlothian FC",
+   "participant2Name": "Aberdeen FC",
+   "tournamentId": 36,
+   "tournamentName": "Premiership",
+   "sportName": "Soccer"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5603225,
+   "name": "Hearts - Aberdeen",
    "score": 1.0
   }
  },
@@ -1779,36 +1724,6 @@
    "score": 1.0
   }
  },
- "id1000001772221452": {
-  "tm": {
-   "id": "320340962130862080",
-   "sport": "Labdarúgás",
-   "name": "Newcastle - Manchester Utd.",
-   "home": "Newcastle",
-   "away": "Manchester Utd.",
-   "home_pid": "13",
-   "away_pid": "11",
-   "tournament": "Premier Liga",
-   "category": "Anglia",
-   "tm_sport_id": "1",
-   "start": "2026-12-02T20:15:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000001772221452",
-   "startTime": "2026-12-02T20:15:00.000Z",
-   "participant1Name": "Newcastle United",
-   "participant2Name": "Manchester United",
-   "tournamentId": 17,
-   "tournamentName": "Premier League",
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5603219,
-   "name": "Newcastle - Manchester Utd.",
-   "score": 1.0
-  }
- },
  "id1000001772221436": {
   "tm": {
    "id": "320340961979867136",
@@ -1836,6 +1751,36 @@
   "cl": {
    "id": 5603213,
    "name": "Brentford - Arsenal",
+   "score": 1.0
+  }
+ },
+ "id1000001772221452": {
+  "tm": {
+   "id": "320340962130862080",
+   "sport": "Labdarúgás",
+   "name": "Newcastle - Manchester Utd.",
+   "home": "Newcastle",
+   "away": "Manchester Utd.",
+   "home_pid": "13",
+   "away_pid": "11",
+   "tournament": "Premier Liga",
+   "category": "Anglia",
+   "tm_sport_id": "1",
+   "start": "2026-12-02T20:15:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1000001772221452",
+   "startTime": "2026-12-02T20:15:00.000Z",
+   "participant1Name": "Newcastle United",
+   "participant2Name": "Manchester United",
+   "tournamentId": 17,
+   "tournamentName": "Premier League",
+   "sportName": "Soccer"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5603219,
+   "name": "Newcastle - Manchester Utd.",
    "score": 1.0
   }
  },
@@ -2369,31 +2314,6 @@
    "score": 1.0
   }
  },
- "id1203808977279350": {
-  "tm": {
-   "id": "321231110685138944",
-   "sport": "Tenisz",
-   "name": "Dickerson R./Saraiva Dos Santos P. A. - Ayeni A./Fancutt T.",
-   "home": "Dickerson R./Saraiva Dos Santos P. A.",
-   "away": "Ayeni A./Fancutt T.",
-   "home_pid": "321229104670121984",
-   "away_pid": "321229052394414080",
-   "tournament": "Temuco, férfi páros",
-   "category": "Challenger",
-   "tm_sport_id": "3",
-   "start": "2026-12-02T15:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1203808977279350",
-   "startTime": "2026-12-02T15:00:00.000Z",
-   "participant1Name": "Dickerson R / Saraiva Dos Santos P A",
-   "participant2Name": "Ayeni A / Fancutt T",
-   "tournamentId": 38089,
-   "tournamentName": "ATP Challenger Temuco, Chile, Men Doubles",
-   "sportName": "Tennis"
-  },
-  "score": 1.0
- },
  "id1205275677276336": {
   "tm": {
    "id": "321414507281850368",
@@ -2418,161 +2338,6 @@
    "sportName": "Tennis"
   },
   "score": 1.0
- },
- "id1204841977284212": {
-  "tm": {
-   "id": "321235593370607616",
-   "sport": "Tenisz",
-   "name": "Chepelev A./Tenti F. - Heredia S./Tobon M.",
-   "home": "Chepelev A./Tenti F.",
-   "away": "Heredia S./Tobon M.",
-   "home_pid": "321235273506693120",
-   "away_pid": "287975827034116096",
-   "tournament": "Bogota, férfi páros",
-   "category": "Challenger",
-   "tm_sport_id": "3",
-   "start": "2026-12-02T15:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1204841977284212",
-   "startTime": "2026-12-02T15:00:00.000Z",
-   "participant1Name": "Chepelev A / Tenti F",
-   "participant2Name": "Heredia S / Tobon M",
-   "tournamentId": 48419,
-   "tournamentName": "ATP Challenger Bogota (Los Lagartos), Colombia Men Doubles",
-   "sportName": "Tennis"
-  },
-  "score": 1.0
- },
- "id1204841977284220": {
-  "tm": {
-   "id": "321235593447153664",
-   "sport": "Tenisz",
-   "name": "Barrientos N./Reyes-Varela M. - Gomez J. S./Urrea A.",
-   "home": "Barrientos N./Reyes-Varela M.",
-   "away": "Gomez J. S./Urrea A.",
-   "home_pid": "321235253350965248",
-   "away_pid": "301166563144536064",
-   "tournament": "Bogota, férfi páros",
-   "category": "Challenger",
-   "tm_sport_id": "3",
-   "start": "2026-12-02T15:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1204841977284220",
-   "startTime": "2026-12-02T15:00:00.000Z",
-   "participant1Name": "Barrientos N / Reyes-Varela M",
-   "participant2Name": "Gomez J S / Urrea A",
-   "tournamentId": 48419,
-   "tournamentName": "ATP Challenger Bogota (Los Lagartos), Colombia Men Doubles",
-   "sportName": "Tennis"
-  },
-  "score": 1.0
- },
- "id1204841977284210": {
-  "tm": {
-   "id": "321235593139920896",
-   "sport": "Tenisz",
-   "name": "Haita S.H./Turcanu R.D. - Aboian V./Dellien M.",
-   "home": "Haita S.H./Turcanu R.D.",
-   "away": "Aboian V./Dellien M.",
-   "home_pid": "304921664874573824",
-   "away_pid": "302302827127279616",
-   "tournament": "Bogota, férfi páros",
-   "category": "Challenger",
-   "tm_sport_id": "3",
-   "start": "2026-12-02T15:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1204841977284210",
-   "startTime": "2026-12-02T15:00:00.000Z",
-   "participant1Name": "Haita S H / Turcanu R D",
-   "participant2Name": "Aboian V / Dellien M",
-   "tournamentId": 48419,
-   "tournamentName": "ATP Challenger Bogota (Los Lagartos), Colombia Men Doubles",
-   "sportName": "Tennis"
-  },
-  "score": 1.0
- },
- "id1204841977284216": {
-  "tm": {
-   "id": "321235593195495424",
-   "sport": "Tenisz",
-   "name": "Nikles J./Sakamoto P. - Agamenone F./Hollender N.",
-   "home": "Nikles J./Sakamoto P.",
-   "away": "Agamenone F./Hollender N.",
-   "home_pid": "321235291845238784",
-   "away_pid": "321235230560165888",
-   "tournament": "Bogota, férfi páros",
-   "category": "Challenger",
-   "tm_sport_id": "3",
-   "start": "2026-12-02T15:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1204841977284216",
-   "startTime": "2026-12-02T15:00:00.000Z",
-   "participant1Name": "Nikles J / Sakamoto P",
-   "participant2Name": "Agamenone F / Hollender N",
-   "tournamentId": 48419,
-   "tournamentName": "ATP Challenger Bogota (Los Lagartos), Colombia Men Doubles",
-   "sportName": "Tennis"
-  },
-  "score": 1.0
- },
- "id1204841977284206": {
-  "tm": {
-   "id": "321235593268895744",
-   "sport": "Tenisz",
-   "name": "Ambrogi L. E./Farjat T. - Oliveira B./Rodrigues N.",
-   "home": "Ambrogi L. E./Farjat T.",
-   "away": "Oliveira B./Rodrigues N.",
-   "home_pid": "321235245705797632",
-   "away_pid": "308010804805595136",
-   "tournament": "Bogota, férfi páros",
-   "category": "Challenger",
-   "tm_sport_id": "3",
-   "start": "2026-12-02T15:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1204841977284206",
-   "startTime": "2026-12-02T15:00:00.000Z",
-   "participant1Name": "Ambrogi L E / Farjat T",
-   "participant2Name": "Oliveira B (2002) / Rodrigues N",
-   "tournamentId": 48419,
-   "tournamentName": "ATP Challenger Bogota (Los Lagartos), Colombia Men Doubles",
-   "sportName": "Tennis"
-  },
-  "score": 1.0
- },
- "id1100064873528464": {
-  "tm": {
-   "id": "321421031605608448",
-   "sport": "Kosárlabda",
-   "name": "Georgia Bulldogs - Boston College Eagles",
-   "home": "Georgia Bulldogs",
-   "away": "Boston College Eagles",
-   "home_pid": "38022",
-   "away_pid": "38023",
-   "tournament": "NCAA",
-   "category": "USA",
-   "tm_sport_id": "8",
-   "start": "2026-12-01T22:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1100064873528464",
-   "startTime": "2026-12-01T22:00:00.000Z",
-   "participant1Name": "Georgia Bulldogs",
-   "participant2Name": "Boston College Eagles",
-   "tournamentId": 648,
-   "tournamentName": "NCAA, Regular Season",
-   "sportName": "Basketball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5602696,
-   "name": "Georgia Bulldogs - Boston College Eagles",
-   "score": 1.0
-  }
  },
  "id1103560576190824": {
   "tm": {
@@ -3079,6 +2844,31 @@
   },
   "score": 1.0
  },
+ "id1101445372467312": {
+  "tm": {
+   "id": "320350973732134912",
+   "sport": "Kosárlabda",
+   "name": "Valur - Grindavik",
+   "home": "Valur",
+   "away": "Grindavik",
+   "home_pid": "182629962931556352",
+   "away_pid": "148289787036487680",
+   "tournament": "Izlandi bajnokság, női",
+   "category": "Izland",
+   "tm_sport_id": "8",
+   "start": "2026-12-02T19:15:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1101445372467312",
+   "startTime": "2026-12-02T19:15:00.000Z",
+   "participant1Name": "Valur Reykjavik",
+   "participant2Name": "UMF Grindavik",
+   "tournamentId": 14453,
+   "tournamentName": "Urvalsdeild, Women",
+   "sportName": "Basketball"
+  },
+  "score": 1.0
+ },
  "id1104437573810248": {
   "tm": {
    "id": "320350962538586112",
@@ -3245,31 +3035,6 @@
    "participant2Name": "Beirut SC",
    "tournamentId": 30580,
    "tournamentName": "First Division",
-   "sportName": "Basketball"
-  },
-  "score": 1.0
- },
- "id1101445372467312": {
-  "tm": {
-   "id": "320350973732134912",
-   "sport": "Kosárlabda",
-   "name": "Valur - Grindavik",
-   "home": "Valur",
-   "away": "Grindavik",
-   "home_pid": "182629962931556352",
-   "away_pid": "148289787036487680",
-   "tournament": "Izlandi bajnokság, női",
-   "category": "Izland",
-   "tm_sport_id": "8",
-   "start": "2026-12-02T19:15:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1101445372467312",
-   "startTime": "2026-12-02T19:15:00.000Z",
-   "participant1Name": "Valur Reykjavik",
-   "participant2Name": "UMF Grindavik",
-   "tournamentId": 14453,
-   "tournamentName": "Urvalsdeild, Women",
    "sportName": "Basketball"
   },
   "score": 1.0
@@ -3824,31 +3589,6 @@
   },
   "score": 1.0
  },
- "id1500082872124148": {
-  "tm": {
-   "id": "320350924151267328",
-   "sport": "Jégkorong",
-   "name": "Grüner - Manglerud Star",
-   "home": "Grüner",
-   "away": "Manglerud Star",
-   "home_pid": "37783",
-   "away_pid": "245097389866217472",
-   "tournament": "Norvég 2.",
-   "category": "Norvégia",
-   "tm_sport_id": "6",
-   "start": "2026-12-02T18:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1500082872124148",
-   "startTime": "2026-12-02T18:00:00.000Z",
-   "participant1Name": "Gruner IL Oslo",
-   "participant2Name": "Manglerud Star Oslo",
-   "tournamentId": 828,
-   "tournamentName": "1st Division",
-   "sportName": "Ice Hockey"
-  },
-  "score": 1.0
- },
  "id1500082872124150": {
   "tm": {
    "id": "320350924235153408",
@@ -3868,6 +3608,31 @@
    "startTime": "2026-12-02T18:00:00.000Z",
    "participant1Name": "Kongsvinger IL",
    "participant2Name": "Ski Ishockey Elite",
+   "tournamentId": 828,
+   "tournamentName": "1st Division",
+   "sportName": "Ice Hockey"
+  },
+  "score": 1.0
+ },
+ "id1500082872124148": {
+  "tm": {
+   "id": "320350924151267328",
+   "sport": "Jégkorong",
+   "name": "Grüner - Manglerud Star",
+   "home": "Grüner",
+   "away": "Manglerud Star",
+   "home_pid": "37783",
+   "away_pid": "245097389866217472",
+   "tournament": "Norvég 2.",
+   "category": "Norvégia",
+   "tm_sport_id": "6",
+   "start": "2026-12-02T18:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1500082872124148",
+   "startTime": "2026-12-02T18:00:00.000Z",
+   "participant1Name": "Gruner IL Oslo",
+   "participant2Name": "Manglerud Star Oslo",
    "tournamentId": 828,
    "tournamentName": "1st Division",
    "sportName": "Ice Hockey"
@@ -4523,6 +4288,81 @@
    "sportName": "Volleyball"
   },
   "score": 0.767
+ },
+ "id2503634977351108": {
+  "tm": {
+   "id": "321422908958253056",
+   "sport": "Asztalitenisz",
+   "name": "Radek Bartunek - Tomas Andrle",
+   "home": "Radek Bartunek",
+   "away": "Tomas Andrle",
+   "home_pid": "110829192985333760",
+   "away_pid": "116988456519913472",
+   "tournament": "Cseh Liga Pro",
+   "category": "Csehország",
+   "tm_sport_id": "63",
+   "start": "2026-12-01T23:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id2503634977351108",
+   "startTime": "2026-12-01T23:00:00.000Z",
+   "participant1Name": "Bartunek, Radek",
+   "participant2Name": "Andrle, Tomas",
+   "tournamentId": 36349,
+   "tournamentName": "Czech Liga Pro",
+   "sportName": "Table Tennis"
+  },
+  "score": 1.0
+ },
+ "id2503634977349600": {
+  "tm": {
+   "id": "321401123081625600",
+   "sport": "Asztalitenisz",
+   "name": "Jakub Vales - Michal Zahradka",
+   "home": "Jakub Vales",
+   "away": "Michal Zahradka",
+   "home_pid": "256725669320712192",
+   "away_pid": "157416179233771520",
+   "tournament": "Cseh Liga Pro",
+   "category": "Csehország",
+   "tm_sport_id": "63",
+   "start": "2026-12-01T23:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id2503634977349600",
+   "startTime": "2026-12-01T23:00:00.000Z",
+   "participant1Name": "Vales, Jakub",
+   "participant2Name": "Zahradka, Michal",
+   "tournamentId": 36349,
+   "tournamentName": "Czech Liga Pro",
+   "sportName": "Table Tennis"
+  },
+  "score": 1.0
+ },
+ "id2503634977351558": {
+  "tm": {
+   "id": "321422906105077760",
+   "sport": "Asztalitenisz",
+   "name": "Matous Klimenta - Martin Skakal",
+   "home": "Matous Klimenta",
+   "away": "Martin Skakal",
+   "home_pid": "106476321974145024",
+   "away_pid": "169265262322831360",
+   "tournament": "Cseh Liga Pro",
+   "category": "Csehország",
+   "tm_sport_id": "63",
+   "start": "2026-12-01T23:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id2503634977351558",
+   "startTime": "2026-12-01T23:00:00.000Z",
+   "participant1Name": "Klimenta, Matous",
+   "participant2Name": "Skakal, Martin",
+   "tournamentId": 36349,
+   "tournamentName": "Czech Liga Pro",
+   "sportName": "Table Tennis"
+  },
+  "score": 1.0
  },
  "id2703874976103496": {
   "tm": {
