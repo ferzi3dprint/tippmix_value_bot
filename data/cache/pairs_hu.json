@@ -1,29 +1,4 @@
 {
- "id1000155476215758": {
-  "tm": {
-   "id": "320960536313405440",
-   "sport": "Labdarúgás",
-   "name": "U20Lecce - U20Cagliari",
-   "home": "U20Lecce",
-   "away": "U20Cagliari",
-   "home_pid": "245634026322915328",
-   "away_pid": "245634391740116992",
-   "tournament": "Olasz Coppa Primavera",
-   "category": "Olaszország",
-   "tm_sport_id": "1",
-   "start": "2026-12-01T09:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000155476215758",
-   "startTime": "2026-12-01T09:30:00.000Z",
-   "participant1Name": "US Lecce",
-   "participant2Name": "Cagliari Calcio",
-   "tournamentId": 1554,
-   "tournamentName": "Coppa Italia Primavera",
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
  "id1000155477364322": {
   "tm": {
    "id": "321467964751683584",
@@ -10324,31 +10299,6 @@
   },
   "score": 1.0
  },
- "id2303732977239386": {
-  "tm": {
-   "id": "321111880279072768",
-   "sport": "Röplabda",
-   "name": "Creamline Cool Smashers - Farm Fresh Foxies",
-   "home": "Creamline Cool Smashers",
-   "away": "Farm Fresh Foxies",
-   "home_pid": "166643692634030080",
-   "away_pid": "207940000568995840",
-   "tournament": "Fülöp-szigeteki PVL, női",
-   "category": "Fülöp-szigetek",
-   "tm_sport_id": "20",
-   "start": "2026-12-01T09:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id2303732977239386",
-   "startTime": "2026-12-01T09:30:00.000Z",
-   "participant1Name": "Cool Smashers",
-   "participant2Name": "Farm Fresh Foxies",
-   "tournamentId": 37329,
-   "tournamentName": "PVL, Women",
-   "sportName": "Volleyball"
-  },
-  "score": 1.0
- },
  "id2300050172524726": {
   "tm": {
    "id": "320894567634247680",
@@ -10458,36 +10408,6 @@
    "sportName": "Volleyball"
   },
   "score": 0.767
- },
- "id2503634977351570": {
-  "tm": {
-   "id": "321422906547576832",
-   "sport": "Asztalitenisz",
-   "name": "Zbynek Zientek - Vojtech Kocian",
-   "home": "Zbynek Zientek",
-   "away": "Vojtech Kocian",
-   "home_pid": "167402899088921088",
-   "away_pid": "277820651583180800",
-   "tournament": "Cseh Liga Pro",
-   "category": "Csehország",
-   "tm_sport_id": "63",
-   "start": "2026-12-01T09:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id2503634977351570",
-   "startTime": "2026-12-01T09:30:00.000Z",
-   "participant1Name": "Zientek, Zbynek",
-   "participant2Name": "Kocian, Vojtech",
-   "tournamentId": 36349,
-   "tournamentName": "Czech Liga Pro",
-   "sportName": "Table Tennis"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5700939,
-   "name": "Z. Zientek - Voj. Kocian",
-   "score": 0.883
-  }
  },
  "id2503212977365874": {
   "tm": {
@@ -10604,36 +10524,6 @@
    "score": 1.0
   }
  },
- "id2501410777244764": {
-  "tm": {
-   "id": "321437751396343808",
-   "sport": "Asztalitenisz",
-   "name": "Cosmo Schmitt - Michael Fuchs",
-   "home": "Cosmo Schmitt",
-   "away": "Michael Fuchs",
-   "home_pid": "280798162497703936",
-   "away_pid": "166274777801084928",
-   "tournament": "Challenger Series",
-   "category": "Németország",
-   "tm_sport_id": "63",
-   "start": "2026-12-01T09:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id2501410777244764",
-   "startTime": "2026-12-01T09:30:00.000Z",
-   "participant1Name": "Schmitt, Cosmo",
-   "participant2Name": "Fuchs, Michael",
-   "tournamentId": 14107,
-   "tournamentName": "Challenger Series",
-   "sportName": "Table Tennis"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5692437,
-   "name": "Cosmo Schmitt - Mic. Fuchs",
-   "score": 0.873
-  }
- },
  "id2503212977365876": {
   "tm": {
    "id": "321428065367433216",
@@ -10658,6 +10548,31 @@
    "sportName": "Table Tennis"
   },
   "score": 1.0
+ },
+ "id2503212977365878": {
+  "tm": {
+   "id": "321427761273053184",
+   "sport": "Asztalitenisz",
+   "name": "Dalibor Velky Jnr. - Radek Sedlacek",
+   "home": "Dalibor Velky Jnr.",
+   "away": "Radek Sedlacek",
+   "home_pid": "167634900287016960",
+   "away_pid": "183333651756404736",
+   "tournament": "TT Cup",
+   "category": "Világ",
+   "tm_sport_id": "63",
+   "start": "2026-12-01T10:40:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id2503212977365878",
+   "startTime": "2026-12-01T10:40:00.000Z",
+   "participant1Name": "Velky Jr, Dalibor",
+   "participant2Name": "Sedlacek, Radek",
+   "tournamentId": 32129,
+   "tournamentName": "TT Cup",
+   "sportName": "Table Tennis"
+  },
+  "score": 0.979
  },
  "id2703874976103494": {
   "tm": {
@@ -10802,36 +10717,6 @@
    "id": 5602825,
    "name": "Ausztrália - Anglia",
    "score": 1.0
-  }
- },
- "id1903399477226668": {
-  "tm": {
-   "id": "321378760484003840",
-   "sport": "Darts",
-   "name": "Gary Mawson - Kevin Edwards",
-   "home": "Gary Mawson",
-   "away": "Kevin Edwards",
-   "home_pid": "261354100942188544",
-   "away_pid": "193542805738647552",
-   "tournament": "Modus Super Series",
-   "category": "Világ",
-   "tm_sport_id": "45",
-   "start": "2026-12-01T09:40:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1903399477226668",
-   "startTime": "2026-12-01T09:40:00.000Z",
-   "participant1Name": "Mawson, Gary",
-   "participant2Name": "Edwards, Kevin",
-   "tournamentId": 33994,
-   "tournamentName": "Modus Super Series",
-   "sportName": "Darts"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5700122,
-   "name": "G. Mawson - Kev. Edwards",
-   "score": 0.942
   }
  },
  "id1903399477226670": {
@@ -11943,27 +11828,6 @@
    "home": "El Gouna",
    "away": "ENPPI",
    "tournament": "Egyiptomi Liga-kupa, C csoport"
-  }
- },
- "id1205274877362990": {
-  "tm": null,
-  "fx": {
-   "fixtureId": "id1205274877362990",
-   "startTime": "2026-12-01T09:50:00.000Z",
-   "participant1Name": "Schoen, Patrick",
-   "participant2Name": "Talan Lopatic, Luka",
-   "tournamentId": 52748,
-   "tournamentName": "ATP Challenger Chisinau Indoors, Moldova Men Singles",
-   "sportName": "Tennis"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5700714,
-   "name": "P. Schön - L. Talan Lopatic",
-   "score": 1.0,
-   "home": "P. Schön",
-   "away": "L. Talan Lopatic",
-   "tournament": "Kisinyov, férfi egyes"
   }
  },
  "id1200385577362658": {
