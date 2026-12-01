@@ -1,59 +1,4 @@
 {
- "id1000074673469110": {
-  "tm": {
-   "id": "321407246458232832",
-   "sport": "Labdarúgás",
-   "name": "U19Skócia - U19Fehéroroszország",
-   "home": "U19Skócia",
-   "away": "U19Fehéroroszország",
-   "home_pid": "167354489010966528",
-   "away_pid": "184302694694965248",
-   "tournament": "U19 Eb-selejtező, női",
-   "category": "Európa",
-   "tm_sport_id": "1",
-   "start": "2026-12-01T14:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000074673469110",
-   "startTime": "2026-12-01T14:30:00.000Z",
-   "participant1Name": "Scotland",
-   "participant2Name": "Belarus",
-   "tournamentId": 746,
-   "tournamentName": "U19 European Championship, Women, Qualification",
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
- "id1000229873206622": {
-  "tm": {
-   "id": "321301295573049344",
-   "sport": "Labdarúgás",
-   "name": "Al-Adalah - Al-Raed",
-   "home": "Al-Adalah",
-   "away": "Al-Raed",
-   "home_pid": "1476461",
-   "away_pid": "121345",
-   "tournament": "Szaúdi 2.",
-   "category": "Szaúd-Arábia",
-   "tm_sport_id": "1",
-   "start": "2026-12-01T14:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000229873206622",
-   "startTime": "2026-12-01T14:30:00.000Z",
-   "participant1Name": "Al-Adalah",
-   "participant2Name": "Al-Raed Club",
-   "tournamentId": 2298,
-   "tournamentName": "Division 1",
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5602647,
-   "name": "Al-Adalh - Al-Raed",
-   "score": 1.0
-  }
- },
  "id1002608072962388": {
   "tm": {
    "id": "321383854697947136",
@@ -9204,35 +9149,80 @@
   },
   "score": 1.0
  },
- "id2703874976103494": {
+ "id2503634977349588": {
   "tm": {
-   "id": "320894488344076288",
-   "sport": "Krikett",
-   "name": "Sharjah - Gulf Giants",
-   "home": "Sharjah",
-   "away": "Gulf Giants",
-   "home_pid": "288445794901856256",
-   "away_pid": "192103571369652224",
-   "tournament": "EAE International League T20",
-   "category": "Egyesült Arab Emirátusok",
-   "tm_sport_id": "26",
-   "start": "2026-12-01T14:30:00+00:00"
+   "id": "321422910923284480",
+   "sport": "Asztalitenisz",
+   "name": "Martin Stefek - Framberk Jan",
+   "home": "Martin Stefek",
+   "away": "Framberk Jan",
+   "home_pid": "197171400897884160",
+   "away_pid": "184523105441468416",
+   "tournament": "Cseh Liga Pro",
+   "category": "Csehország",
+   "tm_sport_id": "63",
+   "start": "2026-12-01T15:30:00+00:00"
   },
   "fx": {
-   "fixtureId": "id2703874976103494",
-   "startTime": "2026-12-01T14:30:00.000Z",
-   "participant1Name": "Sharjah Warriors",
-   "participant2Name": "Gulf Giants",
-   "tournamentId": 38749,
-   "tournamentName": "International League T20",
-   "sportName": "Cricket"
+   "fixtureId": "id2503634977349588",
+   "startTime": "2026-12-01T15:30:00.000Z",
+   "participant1Name": "Stefek, Martin",
+   "participant2Name": "Framberk, Jan",
+   "tournamentId": 36349,
+   "tournamentName": "Czech Liga Pro",
+   "sportName": "Table Tennis"
   },
-  "score": 1.0,
-  "cl": {
-   "id": 5612261,
-   "name": "Sharjah Warriors - Gulf Giants",
-   "score": 1.0
-  }
+  "score": 1.0
+ },
+ "id2503634977351590": {
+  "tm": {
+   "id": "321422909064159232",
+   "sport": "Asztalitenisz",
+   "name": "Jiri Motak - Lukas Martinec",
+   "home": "Jiri Motak",
+   "away": "Lukas Martinec",
+   "home_pid": "166722022717575168",
+   "away_pid": "300549000996884480",
+   "tournament": "Cseh Liga Pro",
+   "category": "Csehország",
+   "tm_sport_id": "63",
+   "start": "2026-12-01T15:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id2503634977351590",
+   "startTime": "2026-12-01T15:30:00.000Z",
+   "participant1Name": "Motak, Jiri",
+   "participant2Name": "Martinec, Lukas",
+   "tournamentId": 36349,
+   "tournamentName": "Czech Liga Pro",
+   "sportName": "Table Tennis"
+  },
+  "score": 1.0
+ },
+ "id2503634977351120": {
+  "tm": {
+   "id": "321402050058461184",
+   "sport": "Asztalitenisz",
+   "name": "Jan Dzida - Jan Szotkowski",
+   "home": "Jan Dzida",
+   "away": "Jan Szotkowski",
+   "home_pid": "169122671260389376",
+   "away_pid": "274533435302875136",
+   "tournament": "Cseh Liga Pro",
+   "category": "Csehország",
+   "tm_sport_id": "63",
+   "start": "2026-12-01T15:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id2503634977351120",
+   "startTime": "2026-12-01T15:30:00.000Z",
+   "participant1Name": "Dzida, Jan",
+   "participant2Name": "Szotkowski, Jan",
+   "tournamentId": 36349,
+   "tournamentName": "Czech Liga Pro",
+   "sportName": "Table Tennis"
+  },
+  "score": 1.0
  },
  "id2702833377225048": {
   "tm": {
