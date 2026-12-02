@@ -1,94 +1,4 @@
 {
- "id1000031477149948": {
-  "tm": {
-   "id": "321483718542827520",
-   "sport": "Labdarúgás",
-   "name": "Cukaricki - Javor Ivanjica",
-   "home": "Cukaricki",
-   "away": "Javor Ivanjica",
-   "home_pid": "80953",
-   "away_pid": "117067",
-   "tournament": "Szerb Kupa",
-   "category": "Szerbia",
-   "tm_sport_id": "1",
-   "start": "2026-12-02T14:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000031477149948",
-   "startTime": "2026-12-02T14:30:00.000Z",
-   "participant1Name": "FK Cukaricki Belgrade",
-   "participant2Name": "FK Javor Ivanjica",
-   "tournamentId": 314,
-   "tournamentName": "Serbian Cup",
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5690592,
-   "name": "Cukaricki - Javor Ivanjica",
-   "score": 1.0
-  }
- },
- "id1000031477149942": {
-  "tm": {
-   "id": "321485204912939008",
-   "sport": "Labdarúgás",
-   "name": "Radnik Surdulica - Graficar Belgrád",
-   "home": "Radnik Surdulica",
-   "away": "Graficar Belgrád",
-   "home_pid": "962872",
-   "away_pid": "1793553412419584",
-   "tournament": "Szerb Kupa",
-   "category": "Szerbia",
-   "tm_sport_id": "1",
-   "start": "2026-12-02T14:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000031477149942",
-   "startTime": "2026-12-02T14:30:00.000Z",
-   "participant1Name": "FK Radnik Surdulica",
-   "participant2Name": "RFK Graficar Beograd",
-   "tournamentId": 314,
-   "tournamentName": "Serbian Cup",
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5690593,
-   "name": "Radnik Surdulica - Graficar Belgrád",
-   "score": 1.0
-  }
- },
- "id1000031477149930": {
-  "tm": {
-   "id": "321483694475911168",
-   "sport": "Labdarúgás",
-   "name": "Macva Sabac - Novi Pazar",
-   "home": "Macva Sabac",
-   "away": "Novi Pazar",
-   "home_pid": "1169639",
-   "away_pid": "434405",
-   "tournament": "Szerb Kupa",
-   "category": "Szerbia",
-   "tm_sport_id": "1",
-   "start": "2026-12-02T14:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000031477149930",
-   "startTime": "2026-12-02T14:30:00.000Z",
-   "participant1Name": "FK Macva Sabac",
-   "participant2Name": "FK Novi Pazar",
-   "tournamentId": 314,
-   "tournamentName": "Serbian Cup",
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5690594,
-   "name": "Macva Sabac - Novi Pazar",
-   "score": 1.0
-  }
- },
  "id1002608072962402": {
   "tm": {
    "id": "321398375601741824",
@@ -9379,30 +9289,35 @@
    "score": 1.0
   }
  },
- "id2503634977390160": {
+ "id2503634977390064": {
   "tm": {
-   "id": "321488889402433536",
+   "id": "321560724507795456",
    "sport": "Asztalitenisz",
-   "name": "Jaroslav Neuwirth Sr - Marek Blejchar",
-   "home": "Jaroslav Neuwirth Sr",
-   "away": "Marek Blejchar",
-   "home_pid": "167130696579600384",
-   "away_pid": "189119526973001728",
+   "name": "Jiri Nesnera - Tomas Postelt",
+   "home": "Jiri Nesnera",
+   "away": "Tomas Postelt",
+   "home_pid": "166994178671169536",
+   "away_pid": "135653744769552384",
    "tournament": "Cseh Liga Pro",
    "category": "Csehország",
    "tm_sport_id": "63",
    "start": "2026-12-02T15:00:00+00:00"
   },
   "fx": {
-   "fixtureId": "id2503634977390160",
+   "fixtureId": "id2503634977390064",
    "startTime": "2026-12-02T15:00:00.000Z",
-   "participant1Name": "Neuwirth SR, Jaroslav",
-   "participant2Name": "Blejchar, Marek",
+   "participant1Name": "Nesnera, Jiri",
+   "participant2Name": "Postelt, Tomas",
    "tournamentId": 36349,
    "tournamentName": "Czech Liga Pro",
    "sportName": "Table Tennis"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5702949,
+   "name": "J. Nesnera - T. Postelt",
+   "score": 1.0
+  }
  },
  "id2503634977389610": {
   "tm": {
@@ -9434,35 +9349,30 @@
    "score": 1.0
   }
  },
- "id2503634977390064": {
+ "id2503634977390160": {
   "tm": {
-   "id": "321560724507795456",
+   "id": "321488889402433536",
    "sport": "Asztalitenisz",
-   "name": "Jiri Nesnera - Tomas Postelt",
-   "home": "Jiri Nesnera",
-   "away": "Tomas Postelt",
-   "home_pid": "166994178671169536",
-   "away_pid": "135653744769552384",
+   "name": "Jaroslav Neuwirth Sr - Marek Blejchar",
+   "home": "Jaroslav Neuwirth Sr",
+   "away": "Marek Blejchar",
+   "home_pid": "167130696579600384",
+   "away_pid": "189119526973001728",
    "tournament": "Cseh Liga Pro",
    "category": "Csehország",
    "tm_sport_id": "63",
    "start": "2026-12-02T15:00:00+00:00"
   },
   "fx": {
-   "fixtureId": "id2503634977390064",
+   "fixtureId": "id2503634977390160",
    "startTime": "2026-12-02T15:00:00.000Z",
-   "participant1Name": "Nesnera, Jiri",
-   "participant2Name": "Postelt, Tomas",
+   "participant1Name": "Neuwirth SR, Jaroslav",
+   "participant2Name": "Blejchar, Marek",
    "tournamentId": 36349,
    "tournamentName": "Czech Liga Pro",
    "sportName": "Table Tennis"
   },
-  "score": 1.0,
-  "cl": {
-   "id": 5702949,
-   "name": "J. Nesnera - T. Postelt",
-   "score": 1.0
-  }
+  "score": 1.0
  },
  "id2503634977390134": {
   "tm": {
@@ -9494,34 +9404,94 @@
    "score": 1.0
   }
  },
- "id2703874976103498": {
+ "id2503634977390100": {
   "tm": {
-   "id": "320985316639973376",
-   "sport": "Krikett",
-   "name": "Dubai Capitals - MI Emirates",
-   "home": "Dubai Capitals",
-   "away": "MI Emirates",
-   "home_pid": "192846032881741824",
-   "away_pid": "192103602643431424",
-   "tournament": "EAE International League T20",
-   "category": "Egyesült Arab Emirátusok",
-   "tm_sport_id": "26",
-   "start": "2026-12-02T14:30:00+00:00"
+   "id": "321488887459422208",
+   "sport": "Asztalitenisz",
+   "name": "Denis Hofman - Mark Robin Wagner",
+   "home": "Denis Hofman",
+   "away": "Mark Robin Wagner",
+   "home_pid": "152335255628468224",
+   "away_pid": "308720887378178048",
+   "tournament": "Cseh Liga Pro",
+   "category": "Csehország",
+   "tm_sport_id": "63",
+   "start": "2026-12-02T15:30:00+00:00"
   },
   "fx": {
-   "fixtureId": "id2703874976103498",
-   "startTime": "2026-12-02T14:30:00.000Z",
-   "participant1Name": "Dubai Capitals",
-   "participant2Name": "Mi Emirates",
-   "tournamentId": 38749,
-   "tournamentName": "International League T20",
-   "sportName": "Cricket"
+   "fixtureId": "id2503634977390100",
+   "startTime": "2026-12-02T15:30:00.000Z",
+   "participant1Name": "Hofman, Denis",
+   "participant2Name": "Wagner, Mark Robin",
+   "tournamentId": 36349,
+   "tournamentName": "Czech Liga Pro",
+   "sportName": "Table Tennis"
   },
   "score": 1.0,
   "cl": {
-   "id": 5612356,
-   "name": "Dubai Capitals - MI Emirates",
+   "id": 5702948,
+   "name": "Denis Hofman - M.R. Wagner",
    "score": 1.0
+  }
+ },
+ "id2503634977390036": {
+  "tm": {
+   "id": "321488884498243584",
+   "sport": "Asztalitenisz",
+   "name": "Richard Skacelik - David Heczko",
+   "home": "Richard Skacelik",
+   "away": "David Heczko",
+   "home_pid": "166635211903258624",
+   "away_pid": "275618793472004096",
+   "tournament": "Cseh Liga Pro",
+   "category": "Csehország",
+   "tm_sport_id": "63",
+   "start": "2026-12-02T15:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id2503634977390036",
+   "startTime": "2026-12-02T15:30:00.000Z",
+   "participant1Name": "Skacelik, Richard",
+   "participant2Name": "Heczko, David",
+   "tournamentId": 36349,
+   "tournamentName": "Czech Liga Pro",
+   "sportName": "Table Tennis"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5702938,
+   "name": "R. Skacelik - David Heczko",
+   "score": 1.0
+  }
+ },
+ "id2503634977389992": {
+  "tm": {
+   "id": "321488883723345920",
+   "sport": "Asztalitenisz",
+   "name": "Koubek Vojtech - Jakub Vales",
+   "home": "Koubek Vojtech",
+   "away": "Jakub Vales",
+   "home_pid": "152799853219467264",
+   "away_pid": "256725669320712192",
+   "tournament": "Cseh Liga Pro",
+   "category": "Csehország",
+   "tm_sport_id": "63",
+   "start": "2026-12-02T15:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id2503634977389992",
+   "startTime": "2026-12-02T15:30:00.000Z",
+   "participant1Name": "Koubek, Vojtech",
+   "participant2Name": "Vales, Jakub",
+   "tournamentId": 36349,
+   "tournamentName": "Czech Liga Pro",
+   "sportName": "Table Tennis"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5702937,
+   "name": "Voj. Koubek - J. Vales",
+   "score": 0.883
   }
  },
  "id2702157076983364": {
@@ -10226,81 +10196,6 @@
    "tournamentId": 400098,
    "tournamentName": "ESL Challenger League Season 52: South America - Cup",
    "sportName": "ESport Counter-Strike"
-  },
-  "score": 1.0
- },
- "od164001853499617": {
-  "tm": {
-   "id": "321472565158682624",
-   "sport": "Dota 2",
-   "name": "GamerLegion - Rise Esports",
-   "home": "GamerLegion",
-   "away": "Rise Esports",
-   "home_pid": "286700238244450304",
-   "away_pid": "321376930920210432",
-   "tournament": "Dota2: DreamLeague",
-   "category": "Világ",
-   "tm_sport_id": "99",
-   "start": "2026-12-02T14:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "od164001853499617",
-   "startTime": "2026-12-02T14:30:00.000Z",
-   "participant1Name": "GamerLegion",
-   "participant2Name": "RISE",
-   "tournamentId": 400185,
-   "tournamentName": "DreamLeague",
-   "sportName": "ESport Dota"
-  },
-  "score": 1.0
- },
- "od164001853499615": {
-  "tm": {
-   "id": "321410103148355584",
-   "sport": "Dota 2",
-   "name": "OG - Team Tidebound",
-   "home": "OG",
-   "away": "Team Tidebound",
-   "home_pid": "3189937321832448",
-   "away_pid": "258829901895163904",
-   "tournament": "Dota2: DreamLeague",
-   "category": "Világ",
-   "tm_sport_id": "99",
-   "start": "2026-12-02T14:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "od164001853499615",
-   "startTime": "2026-12-02T14:30:00.000Z",
-   "participant1Name": "Team OG",
-   "participant2Name": "Team Tidebound",
-   "tournamentId": 400185,
-   "tournamentName": "DreamLeague",
-   "sportName": "ESport Dota"
-  },
-  "score": 1.0
- },
- "od164001853499619": {
-  "tm": {
-   "id": "321410103596097536",
-   "sport": "Dota 2",
-   "name": "1WIN - Froglings",
-   "home": "1WIN",
-   "away": "Froglings",
-   "home_pid": "229296385891405824",
-   "away_pid": "319110309673508864",
-   "tournament": "Dota2: DreamLeague",
-   "category": "Világ",
-   "tm_sport_id": "99",
-   "start": "2026-12-02T14:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "od164001853499619",
-   "startTime": "2026-12-02T14:30:00.000Z",
-   "participant1Name": "1win",
-   "participant2Name": "Froglings",
-   "tournamentId": 400185,
-   "tournamentName": "DreamLeague",
-   "sportName": "ESport Dota"
   },
   "score": 1.0
  },
@@ -11148,27 +11043,6 @@
    "tournament": "BL, női, B csoport"
   }
  },
- "id2503634977390036": {
-  "tm": null,
-  "fx": {
-   "fixtureId": "id2503634977390036",
-   "startTime": "2026-12-02T15:30:00.000Z",
-   "participant1Name": "Skacelik, Richard",
-   "participant2Name": "Heczko, David",
-   "tournamentId": 36349,
-   "tournamentName": "Czech Liga Pro",
-   "sportName": "Table Tennis"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5702938,
-   "name": "R. Skacelik - David Heczko",
-   "score": 1.0,
-   "home": "R. Skacelik",
-   "away": "David Heczko",
-   "tournament": "Cseh Liga Pro"
-  }
- },
  "id2503634977390184": {
   "tm": null,
   "fx": {
@@ -11190,27 +11064,6 @@
    "tournament": "Cseh Liga Pro"
   }
  },
- "id2503634977390100": {
-  "tm": null,
-  "fx": {
-   "fixtureId": "id2503634977390100",
-   "startTime": "2026-12-02T15:30:00.000Z",
-   "participant1Name": "Hofman, Denis",
-   "participant2Name": "Wagner, Mark Robin",
-   "tournamentId": 36349,
-   "tournamentName": "Czech Liga Pro",
-   "sportName": "Table Tennis"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5702948,
-   "name": "Denis Hofman - M.R. Wagner",
-   "score": 1.0,
-   "home": "Denis Hofman",
-   "away": "M.R. Wagner",
-   "tournament": "Cseh Liga Pro"
-  }
- },
  "id2503634977389612": {
   "tm": null,
   "fx": {
@@ -11229,27 +11082,6 @@
    "score": 0.892,
    "home": "M. Sobisek",
    "away": "Vlad. Cermak",
-   "tournament": "Cseh Liga Pro"
-  }
- },
- "id2503634977389992": {
-  "tm": null,
-  "fx": {
-   "fixtureId": "id2503634977389992",
-   "startTime": "2026-12-02T15:30:00.000Z",
-   "participant1Name": "Koubek, Vojtech",
-   "participant2Name": "Vales, Jakub",
-   "tournamentId": 36349,
-   "tournamentName": "Czech Liga Pro",
-   "sportName": "Table Tennis"
-  },
-  "score": 0.883,
-  "cl": {
-   "id": 5702937,
-   "name": "Voj. Koubek - J. Vales",
-   "score": 0.883,
-   "home": "Voj. Koubek",
-   "away": "J. Vales",
    "tournament": "Cseh Liga Pro"
   }
  },
