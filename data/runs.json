@@ -1,29 +1,5 @@
 [
  {
-  "time": "2026-11-30T20:30:13.897084+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
-  "time": "2026-11-30T20:35:13.897375+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
-  "time": "2026-11-30T20:40:13.897101+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
   "time": "2026-11-30T20:45:13.897636+00:00",
   "mode": "hu",
   "settled": 0,
@@ -17448,6 +17424,195 @@
   "placed": 0,
   "not_executable": 0,
   "api_calls": 150,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-02T10:35:38.511372+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "top_ev": [],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 65,
+  "fixtures_both": 0,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 0,
+  "classic_candidates": 0,
+  "top_ev_classic": [],
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 65,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-02T10:41:13.768910+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "top_ev": [],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 41,
+  "fixtures_both": 0,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 0,
+  "classic_candidates": 0,
+  "top_ev_classic": [],
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 42,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-02T10:46:13.769448+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "boosts": 0,
+  "classic": {
+   "events": 530,
+   "paired": 264,
+   "classic_only": 57
+  },
+  "tippmix_matches": 1121,
+  "pinnacle_fixtures": 971,
+  "paired": 499,
+  "by_sport": {
+   "Soccer": [
+    301,
+    205
+   ],
+   "Tennis": [
+    272,
+    31
+   ],
+   "Basketball": [
+    180,
+    74
+   ],
+   "Ice Hockey": [
+    82,
+    69
+   ],
+   "Handball": [
+    37,
+    16
+   ],
+   "Volleyball": [
+    76,
+    27
+   ],
+   "Table Tennis": [
+    26,
+    13
+   ],
+   "Cricket": [
+    24,
+    4
+   ],
+   "Badminton": [
+    4,
+    0
+   ],
+   "Darts": [
+    21,
+    18
+   ],
+   "Futsal": [
+    0,
+    0
+   ],
+   "Waterpolo": [
+    15,
+    10
+   ],
+   "ESport Counter-Strike": [
+    24,
+    14
+   ],
+   "ESport Dota": [
+    12,
+    11
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    43,
+    0
+   ],
+   "eBasketball": [
+    4,
+    0
+   ],
+   "American Football": [
+    0,
+    0
+   ],
+   "Boxing": [
+    0,
+    0
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    6
+   ],
+   "Rugby": [
+    0,
+    0
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    0,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    0,
+    1
+   ]
+  },
+  "top_ev": [],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": false,
+  "fixtures_checked": 150,
+  "fixtures_both": 0,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 0,
+  "classic_candidates": 0,
+  "top_ev_classic": [],
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 151,
   "free_calls": 0
  }
 ]
