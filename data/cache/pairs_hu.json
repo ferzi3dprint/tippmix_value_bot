@@ -1,94 +1,4 @@
 {
- "id1000026672225454": {
-  "tm": {
-   "id": "320334026035503104",
-   "sport": "Labdarúgás",
-   "name": "Maccabi Haifa - Beitar Jerusalem",
-   "home": "Maccabi Haifa",
-   "away": "Beitar Jerusalem",
-   "home_pid": "2009",
-   "away_pid": "1994",
-   "tournament": "Izraeli bajnokság",
-   "category": "Izrael",
-   "tm_sport_id": "1",
-   "start": "2026-12-02T18:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000026672225454",
-   "startTime": "2026-12-02T18:30:00.000Z",
-   "participant1Name": "Maccabi Haifa FC",
-   "participant2Name": "Beitar Jerusalem FC",
-   "tournamentId": 266,
-   "tournamentName": "Premier League",
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5603023,
-   "name": "Maccabi Haifa - Beitar Jerusalem",
-   "score": 1.0
-  }
- },
- "id1000039975763088": {
-  "tm": {
-   "id": "320334026303938560",
-   "sport": "Labdarúgás",
-   "name": "St. Gallen - Lugano",
-   "home": "St. Gallen",
-   "away": "Lugano",
-   "home_pid": "473",
-   "away_pid": "477",
-   "tournament": "Svájci Kupa",
-   "category": "Svájc",
-   "tm_sport_id": "1",
-   "start": "2026-12-02T18:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000039975763088",
-   "startTime": "2026-12-02T18:30:00.000Z",
-   "participant1Name": "FC St. Gallen 1879",
-   "participant2Name": "FC Lugano",
-   "tournamentId": 399,
-   "tournamentName": "Schweizer Cup",
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5603028,
-   "name": "St. Gallen - Lugano",
-   "score": 1.0
-  }
- },
- "id1000039975763090": {
-  "tm": {
-   "id": "320334026155040768",
-   "sport": "Labdarúgás",
-   "name": "Wil - Luzern",
-   "home": "Wil",
-   "away": "Luzern",
-   "home_pid": "938",
-   "away_pid": "474",
-   "tournament": "Svájci Kupa",
-   "category": "Svájc",
-   "tm_sport_id": "1",
-   "start": "2026-12-02T18:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000039975763090",
-   "startTime": "2026-12-02T18:30:00.000Z",
-   "participant1Name": "FC Wil 1900",
-   "participant2Name": "FC Luzern",
-   "tournamentId": 399,
-   "tournamentName": "Schweizer Cup",
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5603026,
-   "name": "Wil - Luzern",
-   "score": 1.0
-  }
- },
  "id1003928575011972": {
   "tm": {
    "id": "321482449589706752",
@@ -114,31 +24,6 @@
   },
   "score": 1.0
  },
- "id1003928573734954": {
-  "tm": {
-   "id": "321483097037152256",
-   "sport": "Labdarúgás",
-   "name": "U21Tottenham - U21Mönchengladbach",
-   "home": "U21Tottenham",
-   "away": "U21Mönchengladbach",
-   "home_pid": "182450736318431232",
-   "away_pid": "248557481797218304",
-   "tournament": "Premier League International Cup",
-   "category": "Világ",
-   "tm_sport_id": "1",
-   "start": "2026-12-02T19:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1003928573734954",
-   "startTime": "2026-12-02T19:00:00.000Z",
-   "participant1Name": "Tottenham Hotspur FC",
-   "participant2Name": "Borussia Monchengladbach",
-   "tournamentId": 39285,
-   "tournamentName": "U21 Premier League International Cup",
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
  "id1003928575011974": {
   "tm": {
    "id": "321492115549921280",
@@ -158,6 +43,31 @@
    "startTime": "2026-12-02T19:00:00.000Z",
    "participant1Name": "Manchester United FC",
    "participant2Name": "Juventus Next Gen",
+   "tournamentId": 39285,
+   "tournamentName": "U21 Premier League International Cup",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "id1003928573734954": {
+  "tm": {
+   "id": "321483097037152256",
+   "sport": "Labdarúgás",
+   "name": "U21Tottenham - U21Mönchengladbach",
+   "home": "U21Tottenham",
+   "away": "U21Mönchengladbach",
+   "home_pid": "182450736318431232",
+   "away_pid": "248557481797218304",
+   "tournament": "Premier League International Cup",
+   "category": "Világ",
+   "tm_sport_id": "1",
+   "start": "2026-12-02T19:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1003928573734954",
+   "startTime": "2026-12-02T19:00:00.000Z",
+   "participant1Name": "Tottenham Hotspur FC",
+   "participant2Name": "Borussia Monchengladbach",
    "tournamentId": 39285,
    "tournamentName": "U21 Premier League International Cup",
    "sportName": "Soccer"
@@ -809,36 +719,6 @@
    "score": 1.0
   }
  },
- "id1000003672201752": {
-  "tm": {
-   "id": "320339070277459968",
-   "sport": "Labdarúgás",
-   "name": "St. Johnstone - St. Mirren",
-   "home": "St. Johnstone",
-   "away": "St. Mirren",
-   "home_pid": "120",
-   "away_pid": "130",
-   "tournament": "Skót bajnokság",
-   "category": "Skócia",
-   "tm_sport_id": "1",
-   "start": "2026-12-02T19:45:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000003672201752",
-   "startTime": "2026-12-02T19:45:00.000Z",
-   "participant1Name": "St. Johnstone FC",
-   "participant2Name": "St Mirren FC",
-   "tournamentId": 36,
-   "tournamentName": "Premiership",
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5603221,
-   "name": "St. Johnstone - St. Mirren",
-   "score": 1.0
-  }
- },
  "id1000003672201748": {
   "tm": {
    "id": "320339070152679424",
@@ -866,6 +746,36 @@
   "cl": {
    "id": 5603224,
    "name": "Kilmarnock - Hibernian",
+   "score": 1.0
+  }
+ },
+ "id1000003672201752": {
+  "tm": {
+   "id": "320339070277459968",
+   "sport": "Labdarúgás",
+   "name": "St. Johnstone - St. Mirren",
+   "home": "St. Johnstone",
+   "away": "St. Mirren",
+   "home_pid": "120",
+   "away_pid": "130",
+   "tournament": "Skót bajnokság",
+   "category": "Skócia",
+   "tm_sport_id": "1",
+   "start": "2026-12-02T19:45:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1000003672201752",
+   "startTime": "2026-12-02T19:45:00.000Z",
+   "participant1Name": "St. Johnstone FC",
+   "participant2Name": "St Mirren FC",
+   "tournamentId": 36,
+   "tournamentName": "Premiership",
+   "sportName": "Soccer"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5603221,
+   "name": "St. Johnstone - St. Mirren",
    "score": 1.0
   }
  },
@@ -3369,61 +3279,6 @@
    "score": 1.0
   }
  },
- "id1000007676455600": {
-  "tm": {
-   "id": "320334026400407552",
-   "sport": "Labdarúgás",
-   "name": "FC Köbenhavn - Midtjylland",
-   "home": "FC Köbenhavn",
-   "away": "Midtjylland",
-   "home_pid": "135",
-   "away_pid": "143",
-   "tournament": "Dán Kupa",
-   "category": "Dánia",
-   "tm_sport_id": "1",
-   "start": "2026-12-02T18:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000007676455600",
-   "startTime": "2026-12-02T18:30:00.000Z",
-   "participant1Name": "FC Copenhagen",
-   "participant2Name": "FC Midtjylland",
-   "tournamentId": 76,
-   "tournamentName": "DBU Pokalen",
-   "sportName": "Soccer"
-  },
-  "score": 0.742,
-  "cl": {
-   "id": 5656037,
-   "name": "FC Köbenhavn - Midtjylland",
-   "score": 1.0
-  }
- },
- "id1203808977279350": {
-  "tm": {
-   "id": "321231110685138944",
-   "sport": "Tenisz",
-   "name": "Dickerson R./Saraiva Dos Santos P. A. - Ayeni A./Fancutt T.",
-   "home": "Dickerson R./Saraiva Dos Santos P. A.",
-   "away": "Ayeni A./Fancutt T.",
-   "home_pid": "321229104670121984",
-   "away_pid": "321229052394414080",
-   "tournament": "Temuco, férfi páros",
-   "category": "Challenger",
-   "tm_sport_id": "3",
-   "start": "2026-12-02T18:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1203808977279350",
-   "startTime": "2026-12-02T18:30:00.000Z",
-   "participant1Name": "Dickerson R / Saraiva Dos Santos P A",
-   "participant2Name": "Ayeni A / Fancutt T",
-   "tournamentId": 38089,
-   "tournamentName": "ATP Challenger Temuco, Chile, Men Doubles",
-   "sportName": "Tennis"
-  },
-  "score": 1.0
- },
  "id1204841977284212": {
   "tm": {
    "id": "321235593370607616",
@@ -3482,126 +3337,6 @@
    "id": 5700351,
    "name": "Barrientos N / Reyes-Varela M - Gomez J S / Urrea A",
    "score": 0.968
-  }
- },
- "id1100116775003904": {
-  "tm": {
-   "id": "320350969858695168",
-   "sport": "Kosárlabda",
-   "name": "Landes - Athinaikosz",
-   "home": "Landes",
-   "away": "Athinaikosz",
-   "home_pid": "184502861143527424",
-   "away_pid": "214521845735641088",
-   "tournament": "Euroliga, női",
-   "category": "Európa",
-   "tm_sport_id": "8",
-   "start": "2026-12-02T18:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1100116775003904",
-   "startTime": "2026-12-02T18:30:00.000Z",
-   "participant1Name": "Basket Landes",
-   "participant2Name": "Athinaikos",
-   "tournamentId": 1167,
-   "tournamentName": "Euroleague Women",
-   "sportName": "Basketball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5603076,
-   "name": "Landes - Athinaikosz",
-   "score": 1.0
-  }
- },
- "id1101503775912864": {
-  "tm": {
-   "id": "320350971593039872",
-   "sport": "Kosárlabda",
-   "name": "Alba Berlin - Sesto San Giovanni",
-   "home": "Alba Berlin",
-   "away": "Sesto San Giovanni",
-   "home_pid": "185566860661542912",
-   "away_pid": "10744045744820224",
-   "tournament": "Európa Kupa, női, C csoport",
-   "category": "Európa",
-   "tm_sport_id": "8",
-   "start": "2026-12-02T18:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1101503775912864",
-   "startTime": "2026-12-02T18:30:00.000Z",
-   "participant1Name": "Alba Berlin",
-   "participant2Name": "Geas San Sesto Giovanni",
-   "tournamentId": 15037,
-   "tournamentName": "Eurocup, Women",
-   "sportName": "Basketball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5603078,
-   "name": "Alba Berlin - Sesto San Giovanni",
-   "score": 1.0
-  }
- },
- "id1101503775214446": {
-  "tm": {
-   "id": "320350971962138624",
-   "sport": "Kosárlabda",
-   "name": "Venezia - TTT Riga",
-   "home": "Venezia",
-   "away": "TTT Riga",
-   "home_pid": "1034487",
-   "away_pid": "1089747",
-   "tournament": "Európa Kupa, női, F csoport",
-   "category": "Európa",
-   "tm_sport_id": "8",
-   "start": "2026-12-02T18:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1101503775214446",
-   "startTime": "2026-12-02T18:30:00.000Z",
-   "participant1Name": "Umana Venezia",
-   "participant2Name": "TTT Riga",
-   "tournamentId": 15037,
-   "tournamentName": "Eurocup, Women",
-   "sportName": "Basketball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5603084,
-   "name": "Venezia - TTT Riga",
-   "score": 1.0
-  }
- },
- "id1100166676505154": {
-  "tm": {
-   "id": "321505318109519872",
-   "sport": "Kosárlabda",
-   "name": "Strasbourg - Pau Orthez",
-   "home": "Strasbourg",
-   "away": "Pau Orthez",
-   "home_pid": "38127",
-   "away_pid": "6382",
-   "tournament": "Francia Kupa",
-   "category": "Franciaország",
-   "tm_sport_id": "8",
-   "start": "2026-12-02T18:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1100166676505154",
-   "startTime": "2026-12-02T18:30:00.000Z",
-   "participant1Name": "SIG Strasbourg",
-   "participant2Name": "Elan Bearnais Pau-Lacq-Orthez",
-   "tournamentId": 1666,
-   "tournamentName": "Coupe de France",
-   "sportName": "Basketball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5656040,
-   "name": "Strasbourg - Pau Orthez",
-   "score": 1.0
   }
  },
  "id1100116775003944": {
@@ -4244,6 +3979,31 @@
   },
   "score": 1.0
  },
+ "id1102645075110032": {
+  "tm": {
+   "id": "320441802516668416",
+   "sport": "Kosárlabda",
+   "name": "Jurbarkas - Omega-Tauras",
+   "home": "Jurbarkas",
+   "away": "Omega-Tauras",
+   "home_pid": "217013288333103104",
+   "away_pid": "249999110177853440",
+   "tournament": "Litván 2.",
+   "category": "Litvánia",
+   "tm_sport_id": "8",
+   "start": "2026-12-03T17:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1102645075110032",
+   "startTime": "2026-12-03T17:00:00.000Z",
+   "participant1Name": "BC Jurbarkas-Karys",
+   "participant2Name": "Omega Tauras LSU",
+   "tournamentId": 26450,
+   "tournamentName": "NKL",
+   "sportName": "Basketball"
+  },
+  "score": 1.0
+ },
  "id1100013873263218": {
   "tm": {
    "id": "320441801745965056",
@@ -4654,31 +4414,6 @@
   },
   "score": 1.0
  },
- "id1102645075110032": {
-  "tm": {
-   "id": "320441802516668416",
-   "sport": "Kosárlabda",
-   "name": "Jurbarkas - Omega-Tauras",
-   "home": "Jurbarkas",
-   "away": "Omega-Tauras",
-   "home_pid": "217013288333103104",
-   "away_pid": "249999110177853440",
-   "tournament": "Litván 2.",
-   "category": "Litvánia",
-   "tm_sport_id": "8",
-   "start": "2026-12-03T17:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1102645075110032",
-   "startTime": "2026-12-03T17:00:00.000Z",
-   "participant1Name": "BC Jurbarkas-Karys",
-   "participant2Name": "Omega Tauras LSU",
-   "tournamentId": 26450,
-   "tournamentName": "NKL",
-   "sportName": "Basketball"
-  },
-  "score": 1.0
- },
  "id1102645075110034": {
   "tm": {
    "id": "320441802618380288",
@@ -4924,36 +4659,6 @@
   },
   "score": 1.0
  },
- "id1500025673238650": {
-  "tm": {
-   "id": "320350921542410240",
-   "sport": "Jégkorong",
-   "name": "Milano - Salzburg",
-   "home": "Milano",
-   "away": "Salzburg",
-   "home_pid": "305746688958230528",
-   "away_pid": "37425",
-   "tournament": "Osztrák bajnokság",
-   "category": "Ausztria",
-   "tm_sport_id": "6",
-   "start": "2026-12-02T18:45:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1500025673238650",
-   "startTime": "2026-12-02T18:45:00.000Z",
-   "participant1Name": "Milano HC",
-   "participant2Name": "Red Bull Salzburg",
-   "tournamentId": 256,
-   "tournamentName": "ICE Hockey League",
-   "sportName": "Ice Hockey"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5603135,
-   "name": "Milano HC - Salzburg",
-   "score": 1.0
-  }
- },
  "id1500022572484180": {
   "tm": {
    "id": "320441584519815168",
@@ -5109,36 +4814,6 @@
   },
   "score": 1.0
  },
- "id1500012872123620": {
-  "tm": {
-   "id": "320350917525315584",
-   "sport": "Jégkorong",
-   "name": "Lausanne - Langnau Tigers",
-   "home": "Lausanne",
-   "away": "Langnau Tigers",
-   "home_pid": "37370",
-   "away_pid": "37368",
-   "tournament": "Svájci bajnokság",
-   "category": "Svájc",
-   "tm_sport_id": "6",
-   "start": "2026-12-02T18:45:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1500012872123620",
-   "startTime": "2026-12-02T18:45:00.000Z",
-   "participant1Name": "HC Lausanne",
-   "participant2Name": "SCL Tigers Langnau",
-   "tournamentId": 128,
-   "tournamentName": "National League",
-   "sportName": "Ice Hockey"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5603145,
-   "name": "Lausanne - Langnau Tigers",
-   "score": 1.0
-  }
- },
  "id1500012872123622": {
   "tm": {
    "id": "320441582921785344",
@@ -5229,36 +4904,6 @@
    "score": 1.0
   }
  },
- "id1500026171696648": {
-  "tm": {
-   "id": "320441584757841920",
-   "sport": "Jégkorong",
-   "name": "Malmö - Brynäs",
-   "home": "Malmö",
-   "away": "Brynäs",
-   "home_pid": "37259",
-   "away_pid": "37255",
-   "tournament": "Svéd bajnokság",
-   "category": "Svédország",
-   "tm_sport_id": "6",
-   "start": "2026-12-03T18:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1500026171696648",
-   "startTime": "2026-12-03T18:00:00.000Z",
-   "participant1Name": "Malmo IF",
-   "participant2Name": "Brynas IF",
-   "tournamentId": 261,
-   "tournamentName": "SHL",
-   "sportName": "Ice Hockey"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5603604,
-   "name": "Malmö - Brynäs",
-   "score": 1.0
-  }
- },
  "id1500026171696652": {
   "tm": {
    "id": "320441584676052992",
@@ -5289,33 +4934,33 @@
    "score": 1.0
   }
  },
- "id1500026171696640": {
+ "id1500026171696648": {
   "tm": {
-   "id": "320441584843825152",
+   "id": "320441584757841920",
    "sport": "Jégkorong",
-   "name": "Rögle - Växjö",
-   "home": "Rögle",
-   "away": "Växjö",
-   "home_pid": "37260",
-   "away_pid": "37264",
+   "name": "Malmö - Brynäs",
+   "home": "Malmö",
+   "away": "Brynäs",
+   "home_pid": "37259",
+   "away_pid": "37255",
    "tournament": "Svéd bajnokság",
    "category": "Svédország",
    "tm_sport_id": "6",
    "start": "2026-12-03T18:00:00+00:00"
   },
   "fx": {
-   "fixtureId": "id1500026171696640",
+   "fixtureId": "id1500026171696648",
    "startTime": "2026-12-03T18:00:00.000Z",
-   "participant1Name": "Rogle BK",
-   "participant2Name": "Vaxjo Lakers",
+   "participant1Name": "Malmo IF",
+   "participant2Name": "Brynas IF",
    "tournamentId": 261,
    "tournamentName": "SHL",
    "sportName": "Ice Hockey"
   },
   "score": 1.0,
   "cl": {
-   "id": 5603602,
-   "name": "Rögle - Växjö",
+   "id": 5603604,
+   "name": "Malmö - Brynäs",
    "score": 1.0
   }
  },
@@ -5346,6 +4991,36 @@
   "cl": {
    "id": 5603598,
    "name": "Björklöven - Djurgarden",
+   "score": 1.0
+  }
+ },
+ "id1500026171696640": {
+  "tm": {
+   "id": "320441584843825152",
+   "sport": "Jégkorong",
+   "name": "Rögle - Växjö",
+   "home": "Rögle",
+   "away": "Växjö",
+   "home_pid": "37260",
+   "away_pid": "37264",
+   "tournament": "Svéd bajnokság",
+   "category": "Svédország",
+   "tm_sport_id": "6",
+   "start": "2026-12-03T18:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1500026171696640",
+   "startTime": "2026-12-03T18:00:00.000Z",
+   "participant1Name": "Rogle BK",
+   "participant2Name": "Vaxjo Lakers",
+   "tournamentId": 261,
+   "tournamentName": "SHL",
+   "sportName": "Ice Hockey"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5603602,
+   "name": "Rögle - Växjö",
    "score": 1.0
   }
  },
@@ -5764,36 +5439,6 @@
    "score": 1.0
   }
  },
- "id2300080276508480": {
-  "tm": {
-   "id": "320985080181891072",
-   "sport": "Röplabda",
-   "name": "Aesch Pfeffingen - Kuusamo",
-   "home": "Aesch Pfeffingen",
-   "away": "Kuusamo",
-   "home_pid": "154801914133037056",
-   "away_pid": "1182369",
-   "tournament": "Challenge Kupa, női",
-   "category": "Európa",
-   "tm_sport_id": "20",
-   "start": "2026-12-02T18:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id2300080276508480",
-   "startTime": "2026-12-02T18:30:00.000Z",
-   "participant1Name": "Aesch Pfeffingen",
-   "participant2Name": "Kuusamo Volley",
-   "tournamentId": 802,
-   "tournamentName": "CEV Challenge Cup, Women",
-   "sportName": "Volleyball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5656045,
-   "name": "Aesch Pfeffingen - Kuusamo",
-   "score": 1.0
-  }
- },
  "id2300083172764990": {
   "tm": {
    "id": "320985082770825216",
@@ -6199,6 +5844,31 @@
   },
   "score": 1.0
  },
+ "od174000983501181": {
+  "tm": {
+   "id": "321496794904207360",
+   "sport": "Counter-Strike",
+   "name": "ShindeN - BORRACHEIROS",
+   "home": "ShindeN",
+   "away": "BORRACHEIROS",
+   "home_pid": "247837031157854208",
+   "away_pid": "307633369356398592",
+   "tournament": "ESL Challenger League Season 52: South America - Cup 4",
+   "category": "Világ",
+   "tm_sport_id": "186",
+   "start": "2026-12-03T22:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "od174000983501181",
+   "startTime": "2026-12-03T22:00:00.000Z",
+   "participant1Name": "ShindeN",
+   "participant2Name": "BORRACHEIROS",
+   "tournamentId": 400098,
+   "tournamentName": "ESL Challenger League Season 52: South America - Cup",
+   "sportName": "ESport Counter-Strike"
+  },
+  "score": 1.0
+ },
  "od174000983501184": {
   "tm": {
    "id": "321496794825564160",
@@ -6249,31 +5919,6 @@
   },
   "score": 1.0
  },
- "od174000983501181": {
-  "tm": {
-   "id": "321496794904207360",
-   "sport": "Counter-Strike",
-   "name": "ShindeN - BORRACHEIROS",
-   "home": "ShindeN",
-   "away": "BORRACHEIROS",
-   "home_pid": "247837031157854208",
-   "away_pid": "307633369356398592",
-   "tournament": "ESL Challenger League Season 52: South America - Cup 4",
-   "category": "Világ",
-   "tm_sport_id": "186",
-   "start": "2026-12-03T22:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "od174000983501181",
-   "startTime": "2026-12-03T22:00:00.000Z",
-   "participant1Name": "ShindeN",
-   "participant2Name": "BORRACHEIROS",
-   "tournamentId": 400098,
-   "tournamentName": "ESL Challenger League Season 52: South America - Cup",
-   "sportName": "ESport Counter-Strike"
-  },
-  "score": 1.0
- },
  "od174000983501185": {
   "tm": {
    "id": "321496794974461952",
@@ -6299,31 +5944,6 @@
   },
   "score": 1.0
  },
- "od174000983501216": {
-  "tm": {
-   "id": "321516900530069504",
-   "sport": "Counter-Strike",
-   "name": "AXORFY - Procyon",
-   "home": "AXORFY",
-   "away": "Procyon",
-   "home_pid": "319745700515618816",
-   "away_pid": "282230071361671168",
-   "tournament": "ESL Challenger League Season 52: South America - Cup 4",
-   "category": "Világ",
-   "tm_sport_id": "186",
-   "start": "2026-12-03T22:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "od174000983501216",
-   "startTime": "2026-12-03T22:00:00.000Z",
-   "participant1Name": "Axorfy Gaming",
-   "participant2Name": "Procyon",
-   "tournamentId": 400098,
-   "tournamentName": "ESL Challenger League Season 52: South America - Cup",
-   "sportName": "ESport Counter-Strike"
-  },
-  "score": 1.0
- },
  "od174000983501221": {
   "tm": {
    "id": "321516822201442304",
@@ -6343,6 +5963,31 @@
    "startTime": "2026-12-03T22:00:00.000Z",
    "participant1Name": "ALKA",
    "participant2Name": "BARCA",
+   "tournamentId": 400098,
+   "tournamentName": "ESL Challenger League Season 52: South America - Cup",
+   "sportName": "ESport Counter-Strike"
+  },
+  "score": 1.0
+ },
+ "od174000983501216": {
+  "tm": {
+   "id": "321516900530069504",
+   "sport": "Counter-Strike",
+   "name": "AXORFY - Procyon",
+   "home": "AXORFY",
+   "away": "Procyon",
+   "home_pid": "319745700515618816",
+   "away_pid": "282230071361671168",
+   "tournament": "ESL Challenger League Season 52: South America - Cup 4",
+   "category": "Világ",
+   "tm_sport_id": "186",
+   "start": "2026-12-03T22:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "od174000983501216",
+   "startTime": "2026-12-03T22:00:00.000Z",
+   "participant1Name": "Axorfy Gaming",
+   "participant2Name": "Procyon",
    "tournamentId": 400098,
    "tournamentName": "ESL Challenger League Season 52: South America - Cup",
    "sportName": "ESport Counter-Strike"
