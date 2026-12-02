@@ -4854,6 +4854,61 @@
   },
   "score": 1.0
  },
+ "id1003619375000210": {
+  "tm": {
+   "id": "320926467184730112",
+   "sport": "Labdarúgás",
+   "name": "El Gouna FC - ENPPI",
+   "home": "El Gouna FC",
+   "away": "ENPPI",
+   "home_pid": "250291",
+   "away_pid": "60255",
+   "tournament": "Egyiptomi Liga-kupa",
+   "category": "Egyiptom",
+   "tm_sport_id": "1",
+   "start": "2026-12-02T15:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1003619375000210",
+   "startTime": "2026-12-02T15:00:00.000Z",
+   "participant1Name": "El Gouna FC",
+   "participant2Name": "Al Sharqiya Enppi",
+   "tournamentId": 36193,
+   "tournamentName": "League Cup",
+   "sportName": "Soccer"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5603015,
+   "name": "El Gouna - ENPPI",
+   "score": 1.0
+  }
+ },
+ "id1000092976638410": {
+  "tm": {
+   "id": "320482919873323008",
+   "sport": "Labdarúgás",
+   "name": "Doqarah FC - Al-Baqaa",
+   "home": "Doqarah FC",
+   "away": "Al-Baqaa",
+   "home_pid": "258157149465993216",
+   "away_pid": "57490",
+   "tournament": "Jordán bajnokság",
+   "category": "Jordánia",
+   "tm_sport_id": "1",
+   "start": "2026-12-02T15:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1000092976638410",
+   "startTime": "2026-12-02T15:00:00.000Z",
+   "participant1Name": "Doqarah FC",
+   "participant2Name": "Al Baqaa",
+   "tournamentId": 929,
+   "tournamentName": "Jordan League",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
  "id1000095576638890": {
   "tm": {
    "id": "320108351811821568",
@@ -6068,61 +6123,6 @@
    "name": "H. Doldan - T. Rossini",
    "score": 1.0
   }
- },
- "id1100013273719826": {
-  "tm": {
-   "id": "320350962132787200",
-   "sport": "Kosárlabda",
-   "name": "Golden State - Utah",
-   "home": "Golden State",
-   "away": "Utah",
-   "home_pid": "2198",
-   "away_pid": "2188",
-   "tournament": "NBA",
-   "category": "USA",
-   "tm_sport_id": "8",
-   "start": "2026-12-02T03:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1100013273719826",
-   "startTime": "2026-12-02T03:00:00.000Z",
-   "participant1Name": "Golden State Warriors",
-   "participant2Name": "Utah Jazz",
-   "tournamentId": 132,
-   "tournamentName": "NBA",
-   "sportName": "Basketball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5602894,
-   "name": "Golden State - Utah",
-   "score": 1.0
-  }
- },
- "id1100064874148284": {
-  "tm": {
-   "id": "321438101920620544",
-   "sport": "Kosárlabda",
-   "name": "Seattle Redhawks - Norfolk State Spartans",
-   "home": "Seattle Redhawks",
-   "away": "Norfolk State Spartans",
-   "home_pid": "129559",
-   "away_pid": "132149",
-   "tournament": "NCAA",
-   "category": "USA",
-   "tm_sport_id": "8",
-   "start": "2026-12-02T03:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1100064874148284",
-   "startTime": "2026-12-02T03:00:00.000Z",
-   "participant1Name": "Seattle Redhawks",
-   "participant2Name": "Norfolk State Spartans",
-   "tournamentId": 648,
-   "tournamentName": "NCAA, Regular Season",
-   "sportName": "Basketball"
-  },
-  "score": 1.0
  },
  "id1100013273719824": {
   "tm": {
@@ -10569,56 +10569,6 @@
   },
   "score": 0.72
  },
- "id2503634977351548": {
-  "tm": {
-   "id": "321401517069377536",
-   "sport": "Asztalitenisz",
-   "name": "Jiri Ruzicka - Martin Skakal",
-   "home": "Jiri Ruzicka",
-   "away": "Martin Skakal",
-   "home_pid": "147893875839651840",
-   "away_pid": "169265262322831360",
-   "tournament": "Cseh Liga Pro",
-   "category": "Csehország",
-   "tm_sport_id": "63",
-   "start": "2026-12-02T03:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id2503634977351548",
-   "startTime": "2026-12-02T03:00:00.000Z",
-   "participant1Name": "Ruzicka, Jiri",
-   "participant2Name": "Skakal, Martin",
-   "tournamentId": 36349,
-   "tournamentName": "Czech Liga Pro",
-   "sportName": "Table Tennis"
-  },
-  "score": 1.0
- },
- "id2503634977349590": {
-  "tm": {
-   "id": "321422906471030784",
-   "sport": "Asztalitenisz",
-   "name": "Zdenek Bilek - Michal Zahradka",
-   "home": "Zdenek Bilek",
-   "away": "Michal Zahradka",
-   "home_pid": "107383063310389248",
-   "away_pid": "157416179233771520",
-   "tournament": "Cseh Liga Pro",
-   "category": "Csehország",
-   "tm_sport_id": "63",
-   "start": "2026-12-02T03:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id2503634977349590",
-   "startTime": "2026-12-02T03:00:00.000Z",
-   "participant1Name": "Bilek, Zdenek",
-   "participant2Name": "Zahradka, Michal",
-   "tournamentId": 36349,
-   "tournamentName": "Czech Liga Pro",
-   "sportName": "Table Tennis"
-  },
-  "score": 1.0
- },
  "id2503634977351148": {
   "tm": {
    "id": "321401125152563200",
@@ -11779,31 +11729,6 @@
   },
   "score": 0.85
  },
- "od174001803471778": {
-  "tm": {
-   "id": "321412712691212288",
-   "sport": "Counter-Strike",
-   "name": "Overtake Sector - Milk Esport",
-   "home": "Overtake Sector",
-   "away": "Milk Esport",
-   "home_pid": "304640997201768448",
-   "away_pid": "318956948072505344",
-   "tournament": "CROSSFIRE Season 7",
-   "category": "Világ",
-   "tm_sport_id": "186",
-   "start": "2026-12-02T03:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "od174001803471778",
-   "startTime": "2026-12-02T03:00:00.000Z",
-   "participant1Name": "Overtake Sector",
-   "participant2Name": "Milk",
-   "tournamentId": 400180,
-   "tournamentName": "CROSSFIRE",
-   "sportName": "ESport Counter-Strike"
-  },
-  "score": 1.0
- },
  "od174000143476337": {
   "tm": {
    "id": "321471170294652928",
@@ -12479,27 +12404,6 @@
   },
   "score": 1.0
  },
- "id1003619375000210": {
-  "tm": null,
-  "fx": {
-   "fixtureId": "id1003619375000210",
-   "startTime": "2026-12-02T15:00:00.000Z",
-   "participant1Name": "El Gouna FC",
-   "participant2Name": "Al Sharqiya Enppi",
-   "tournamentId": 36193,
-   "tournamentName": "League Cup",
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5603015,
-   "name": "El Gouna - ENPPI",
-   "score": 1.0,
-   "home": "El Gouna",
-   "away": "ENPPI",
-   "tournament": "Egyiptomi Liga-kupa, C csoport"
-  }
- },
  "id1000070377360262": {
   "tm": null,
   "fx": {
@@ -13151,27 +13055,6 @@
    "tournament": "Kisinyov, férfi egyes"
   }
  },
- "id1100064874777616": {
-  "tm": null,
-  "fx": {
-   "fixtureId": "id1100064874777616",
-   "startTime": "2026-12-02T03:00:00.000Z",
-   "participant1Name": "UCLA Bruins",
-   "participant2Name": "Oregon Ducks",
-   "tournamentId": 648,
-   "tournamentName": "NCAA, Regular Season",
-   "sportName": "Basketball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5602910,
-   "name": "UCLA Bruins - Oregon Ducks",
-   "score": 1.0,
-   "home": "UCLA Bruins",
-   "away": "Oregon Ducks",
-   "tournament": "NCAA"
-  }
- },
  "id1101503775214902": {
   "tm": null,
   "fx": {
@@ -13191,69 +13074,6 @@
    "home": "Saarlouis",
    "away": "ZKK Student",
    "tournament": "Európa Kupa, női, I csoport"
-  }
- },
- "id1500023472909728": {
-  "tm": null,
-  "fx": {
-   "fixtureId": "id1500023472909728",
-   "startTime": "2026-12-02T03:00:00.000Z",
-   "participant1Name": "Anaheim Ducks",
-   "participant2Name": "Minnesota Wild",
-   "tournamentId": 234,
-   "tournamentName": "NHL",
-   "sportName": "Ice Hockey"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5602992,
-   "name": "Anaheim - Minnesota",
-   "score": 1.0,
-   "home": "Anaheim",
-   "away": "Minnesota",
-   "tournament": "NHL"
-  }
- },
- "id1500084472733806": {
-  "tm": null,
-  "fx": {
-   "fixtureId": "id1500084472733806",
-   "startTime": "2026-12-02T03:00:00.000Z",
-   "participant1Name": "Henderson Silver Knights",
-   "participant2Name": "San Diego Gulls",
-   "tournamentId": 844,
-   "tournamentName": "AHL",
-   "sportName": "Ice Hockey"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5602995,
-   "name": "Henderson - San Diego",
-   "score": 1.0,
-   "home": "Henderson",
-   "away": "San Diego",
-   "tournament": "AHL"
-  }
- },
- "id1500084472733804": {
-  "tm": null,
-  "fx": {
-   "fixtureId": "id1500084472733804",
-   "startTime": "2026-12-02T03:00:00.000Z",
-   "participant1Name": "San Jose Barracuda",
-   "participant2Name": "Bakersfield Condors",
-   "tournamentId": 844,
-   "tournamentName": "AHL",
-   "sportName": "Ice Hockey"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5602996,
-   "name": "San Jose Barracuda - Bakersfield",
-   "score": 1.0,
-   "home": "San Jose Barracuda",
-   "away": "Bakersfield",
-   "tournament": "AHL"
   }
  },
  "id1500073572119130": {
