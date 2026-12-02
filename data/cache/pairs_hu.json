@@ -1,59 +1,4 @@
 {
- "id1002608072962400": {
-  "tm": {
-   "id": "321399498605666304",
-   "sport": "Labdarúgás",
-   "name": "U23UD Leiria - U23FC Felgueiras 1932",
-   "home": "U23UD Leiria",
-   "away": "U23FC Felgueiras 1932",
-   "home_pid": "277818589240758272",
-   "away_pid": "311898681891254272",
-   "tournament": "U23 Portugál bajnokság",
-   "category": "Portugália",
-   "tm_sport_id": "1",
-   "start": "2026-12-02T14:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1002608072962400",
-   "startTime": "2026-12-02T14:00:00.000Z",
-   "participant1Name": "UD Leiria",
-   "participant2Name": "FC Felgueiras 1932",
-   "tournamentId": 26080,
-   "tournamentName": "U23 Liga Next Gen",
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
- "id1000028176224304": {
-  "tm": {
-   "id": "319176614197927936",
-   "sport": "Labdarúgás",
-   "name": "GKS Tychy - Chrobry Glogow",
-   "home": "GKS Tychy",
-   "away": "Chrobry Glogow",
-   "home_pid": "81050",
-   "away_pid": "62134",
-   "tournament": "Lengyel Kupa",
-   "category": "Lengyelország",
-   "tm_sport_id": "1",
-   "start": "2026-12-02T14:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000028176224304",
-   "startTime": "2026-12-02T14:00:00.000Z",
-   "participant1Name": "GKS Tychy",
-   "participant2Name": "Chrobry Glogow",
-   "tournamentId": 281,
-   "tournamentName": "Puchar Polski",
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5621639,
-   "name": "GKS Tychy - Chrobry Glogow",
-   "score": 1.0
-  }
- },
  "id1001922874289558": {
   "tm": {
    "id": "321493857345806336",
@@ -3829,31 +3774,6 @@
    "score": 1.0
   }
  },
- "id1000155476215770": {
-  "tm": {
-   "id": "321487866542759936",
-   "sport": "Labdarúgás",
-   "name": "U20Napoli - U19Bari",
-   "home": "U20Napoli",
-   "away": "U19Bari",
-   "home_pid": "276464760781934592",
-   "away_pid": "182904221061926912",
-   "tournament": "Olasz Coppa Primavera",
-   "category": "Olaszország",
-   "tm_sport_id": "1",
-   "start": "2026-12-02T14:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000155476215770",
-   "startTime": "2026-12-02T14:00:00.000Z",
-   "participant1Name": "SSC Napoli",
-   "participant2Name": "SSC Bari U19",
-   "tournamentId": 1554,
-   "tournamentName": "Coppa Italia Primavera",
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
  "id1000072072814322": {
   "tm": {
    "id": "320324566396248064",
@@ -4217,7 +4137,12 @@
    "tournamentName": "Stars League",
    "sportName": "Soccer"
   },
-  "score": 0.848
+  "score": 0.848,
+  "cl": {
+   "id": 5656059,
+   "name": "Al-Ahli (QAT) - Al-Sadd",
+   "score": 1.0
+  }
  },
  "id1000024775413680": {
   "tm": {
@@ -5292,12 +5217,7 @@
    "tournamentName": "Extraliga",
    "sportName": "Basketball"
   },
-  "score": 1.0,
-  "cl": {
-   "id": 5603071,
-   "name": "Prievidza - Slovan Bratislava",
-   "score": 1.0
-  }
+  "score": 1.0
  },
  "id1100074574267056": {
   "tm": {
@@ -5322,7 +5242,12 @@
    "tournamentName": "1. A SKL",
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5613130,
+   "name": "Sentjur - Krka Novo Mesto",
+   "score": 1.0
+  }
  },
  "id1102669674476652": {
   "tm": {
@@ -7689,36 +7614,6 @@
   },
   "score": 1.0
  },
- "id1503015673810750": {
-  "tm": {
-   "id": "320350917781168128",
-   "sport": "Jégkorong",
-   "name": "Gornyak Rudnyij - Aktobe",
-   "home": "Gornyak Rudnyij",
-   "away": "Aktobe",
-   "home_pid": "1019800",
-   "away_pid": "9982652060930048",
-   "tournament": "Kazah bajnokság",
-   "category": "Kazahsztán",
-   "tm_sport_id": "6",
-   "start": "2026-12-02T14:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1503015673810750",
-   "startTime": "2026-12-02T14:00:00.000Z",
-   "participant1Name": "Gornyak Rudnyi",
-   "participant2Name": "HC Aktobe",
-   "tournamentId": 30156,
-   "tournamentName": "Pro Hockey League",
-   "sportName": "Ice Hockey"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5603151,
-   "name": "Gornyak Rudnyij - Aktobe",
-   "score": 1.0
-  }
- },
  "id1500026072122226": {
   "tm": {
    "id": "320441591056637952",
@@ -9027,7 +8922,12 @@
    "tournamentName": "EHF Champions League",
    "sportName": "Handball"
   },
-  "score": 0.753
+  "score": 0.753,
+  "cl": {
+   "id": 5667750,
+   "name": "Sporting CP - Barcelona",
+   "score": 1.0
+  }
  },
  "id2300080276450846": {
   "tm": {
@@ -9052,7 +8952,12 @@
    "tournamentName": "CEV Challenge Cup, Women",
    "sportName": "Volleyball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5632760,
+   "name": "Zeleznicar Lajkovac - Braga",
+   "score": 1.0
+  }
  },
  "id2300080276508480": {
   "tm": {
@@ -9192,57 +9097,12 @@
    "tournamentName": "Superliga",
    "sportName": "Volleyball"
   },
-  "score": 1.0
- },
- "id2300160676508268": {
-  "tm": {
-   "id": "320985089438720000",
-   "sport": "Röplabda",
-   "name": "OFI - Panathinaikosz",
-   "home": "OFI",
-   "away": "Panathinaikosz",
-   "home_pid": "1557572",
-   "away_pid": "39349",
-   "tournament": "Görög Liga-kupa",
-   "category": "Görögország",
-   "tm_sport_id": "20",
-   "start": "2026-12-02T14:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id2300160676508268",
-   "startTime": "2026-12-02T14:00:00.000Z",
-   "participant1Name": "OFI",
-   "participant2Name": "Panathinaikos",
-   "tournamentId": 1606,
-   "tournamentName": "League Cup",
-   "sportName": "Volleyball"
-  },
-  "score": 1.0
- },
- "id2300205777015880": {
-  "tm": {
-   "id": "321487797227692032",
-   "sport": "Röplabda",
-   "name": "Al-Arabi - Al-Rayyan",
-   "home": "Al-Arabi",
-   "away": "Al-Rayyan",
-   "home_pid": "323971",
-   "away_pid": "765274",
-   "tournament": "Katari bajnokság",
-   "category": "Katar",
-   "tm_sport_id": "20",
-   "start": "2026-12-02T14:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id2300205777015880",
-   "startTime": "2026-12-02T14:00:00.000Z",
-   "participant1Name": "AL Arabi (Qat)",
-   "participant2Name": "Al-Rayyan",
-   "tournamentId": 2057,
-   "tournamentName": "Qatar Volleyball League",
-   "sportName": "Volleyball"
-  },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5603428,
+   "name": "Goiás - Sao Jose dos Campos",
+   "score": 1.0
+  }
  },
  "id2300050172524734": {
   "tm": {
@@ -9332,36 +9192,6 @@
    "id": 5603196,
    "name": "Savo - Hurrikaani Loimaa",
    "score": 1.0
-  }
- },
- "id2302018874602904": {
-  "tm": {
-   "id": "320894567031316480",
-   "sport": "Röplabda",
-   "name": "CSM Bucuresti - Unirea Dej",
-   "home": "CSM Bucuresti",
-   "away": "Unirea Dej",
-   "home_pid": "282967547986612224",
-   "away_pid": "184210701246582784",
-   "tournament": "Román bajnokság",
-   "category": "Románia",
-   "tm_sport_id": "20",
-   "start": "2026-12-02T14:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id2302018874602904",
-   "startTime": "2026-12-02T14:00:00.000Z",
-   "participant1Name": "Csm Bucuresti",
-   "participant2Name": "CS Unirea Dej",
-   "tournamentId": 20188,
-   "tournamentName": "Divizia A1",
-   "sportName": "Volleyball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5602816,
-   "name": "CSM Bukarest - Unirea Dej",
-   "score": 0.86
   }
  },
  "id2302018874603032": {
@@ -9544,33 +9374,148 @@
    "score": 1.0
   }
  },
- "id2302018874602910": {
+ "id2503634977390160": {
   "tm": {
-   "id": "320894566809018368",
-   "sport": "Röplabda",
-   "name": "Stiinta Baia Mare - Univ. Cluj",
-   "home": "Stiinta Baia Mare",
-   "away": "Univ. Cluj",
-   "home_pid": "318657",
-   "away_pid": "288162615618998272",
-   "tournament": "Román bajnokság",
-   "category": "Románia",
-   "tm_sport_id": "20",
-   "start": "2026-12-02T14:00:00+00:00"
+   "id": "321488889402433536",
+   "sport": "Asztalitenisz",
+   "name": "Jaroslav Neuwirth Sr - Marek Blejchar",
+   "home": "Jaroslav Neuwirth Sr",
+   "away": "Marek Blejchar",
+   "home_pid": "167130696579600384",
+   "away_pid": "189119526973001728",
+   "tournament": "Cseh Liga Pro",
+   "category": "Csehország",
+   "tm_sport_id": "63",
+   "start": "2026-12-02T15:00:00+00:00"
   },
   "fx": {
-   "fixtureId": "id2302018874602910",
-   "startTime": "2026-12-02T14:00:00.000Z",
-   "participant1Name": "CS Stiinta Explorari Baia Mare",
-   "participant2Name": "CS Universitatea Cluj",
-   "tournamentId": 20188,
-   "tournamentName": "Divizia A1",
-   "sportName": "Volleyball"
+   "fixtureId": "id2503634977390160",
+   "startTime": "2026-12-02T15:00:00.000Z",
+   "participant1Name": "Neuwirth SR, Jaroslav",
+   "participant2Name": "Blejchar, Marek",
+   "tournamentId": 36349,
+   "tournamentName": "Czech Liga Pro",
+   "sportName": "Table Tennis"
   },
-  "score": 0.72,
+  "score": 1.0
+ },
+ "id2503634977390064": {
+  "tm": {
+   "id": "321560724507795456",
+   "sport": "Asztalitenisz",
+   "name": "Jiri Nesnera - Tomas Postelt",
+   "home": "Jiri Nesnera",
+   "away": "Tomas Postelt",
+   "home_pid": "166994178671169536",
+   "away_pid": "135653744769552384",
+   "tournament": "Cseh Liga Pro",
+   "category": "Csehország",
+   "tm_sport_id": "63",
+   "start": "2026-12-02T15:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id2503634977390064",
+   "startTime": "2026-12-02T15:00:00.000Z",
+   "participant1Name": "Nesnera, Jiri",
+   "participant2Name": "Postelt, Tomas",
+   "tournamentId": 36349,
+   "tournamentName": "Czech Liga Pro",
+   "sportName": "Table Tennis"
+  },
+  "score": 1.0,
   "cl": {
-   "id": 5602815,
-   "name": "Baia Mare - Univ. Cluj",
+   "id": 5702949,
+   "name": "J. Nesnera - T. Postelt",
+   "score": 1.0
+  }
+ },
+ "id2503634977390144": {
+  "tm": {
+   "id": "321488883807232000",
+   "sport": "Asztalitenisz",
+   "name": "Radim Urbaniec - Lukas Kern",
+   "home": "Radim Urbaniec",
+   "away": "Lukas Kern",
+   "home_pid": "167634919836667904",
+   "away_pid": "289236740302213120",
+   "tournament": "Cseh Liga Pro",
+   "category": "Csehország",
+   "tm_sport_id": "63",
+   "start": "2026-12-02T15:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id2503634977390144",
+   "startTime": "2026-12-02T15:00:00.000Z",
+   "participant1Name": "Urbaniec, Radim",
+   "participant2Name": "Kern, Lukas",
+   "tournamentId": 36349,
+   "tournamentName": "Czech Liga Pro",
+   "sportName": "Table Tennis"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5702945,
+   "name": "R. Urbaniec - Lukas Kern",
+   "score": 1.0
+  }
+ },
+ "id2503634977390134": {
+  "tm": {
+   "id": "321511011646513152",
+   "sport": "Asztalitenisz",
+   "name": "Kolar Vlastimil - Ondrej Svacha",
+   "home": "Kolar Vlastimil",
+   "away": "Ondrej Svacha",
+   "home_pid": "141917205550911488",
+   "away_pid": "192184043047120896",
+   "tournament": "Cseh Liga Pro",
+   "category": "Csehország",
+   "tm_sport_id": "63",
+   "start": "2026-12-02T15:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id2503634977390134",
+   "startTime": "2026-12-02T15:00:00.000Z",
+   "participant1Name": "Kolar, Vlastimil",
+   "participant2Name": "Svacha, Ondrej",
+   "tournamentId": 36349,
+   "tournamentName": "Czech Liga Pro",
+   "sportName": "Table Tennis"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5702944,
+   "name": "Vlastimil Kolar - O. Svacha",
+   "score": 1.0
+  }
+ },
+ "id2503634977389610": {
+  "tm": {
+   "id": "321511011544801280",
+   "sport": "Asztalitenisz",
+   "name": "Marek Sedlak - Tomas Kulhanek",
+   "home": "Marek Sedlak",
+   "away": "Tomas Kulhanek",
+   "home_pid": "114904671542366208",
+   "away_pid": "288685077800718336",
+   "tournament": "Cseh Liga Pro",
+   "category": "Csehország",
+   "tm_sport_id": "63",
+   "start": "2026-12-02T15:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id2503634977389610",
+   "startTime": "2026-12-02T15:00:00.000Z",
+   "participant1Name": "Sedlak, Marek",
+   "participant2Name": "Kulhanek, Tomas",
+   "tournamentId": 36349,
+   "tournamentName": "Czech Liga Pro",
+   "sportName": "Table Tennis"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5702941,
+   "name": "Marek Sedlak - Tomas Kulhanek",
    "score": 1.0
   }
  },
@@ -9682,12 +9627,7 @@
    "tournamentName": "WDF World Championship",
    "sportName": "Darts"
   },
-  "score": 1.0,
-  "cl": {
-   "id": 5690454,
-   "name": "Mit. Lawrie - H. Lane",
-   "score": 0.86
-  }
+  "score": 1.0
  },
  "id1903593376631930": {
   "tm": {
@@ -9712,12 +9652,7 @@
    "tournamentName": "WDF World Championship",
    "sportName": "Darts"
   },
-  "score": 1.0,
-  "cl": {
-   "id": 5690471,
-   "name": "Scott Robertson - D. Rogov",
-   "score": 1.0
-  }
+  "score": 1.0
  },
  "id1903593376631958": {
   "tm": {
@@ -9742,12 +9677,7 @@
    "tournamentName": "WDF World Championship",
    "sportName": "Darts"
   },
-  "score": 1.0,
-  "cl": {
-   "id": 5690451,
-   "name": "Ross Montgomery - J. van der Wal",
-   "score": 1.0
-  }
+  "score": 1.0
  },
  "id1903593376664840": {
   "tm": {
@@ -9802,12 +9732,7 @@
    "tournamentName": "WDF World Championship, Women",
    "sportName": "Darts"
   },
-  "score": 1.0,
-  "cl": {
-   "id": 5690440,
-   "name": "Rhian O'Sullivan - E. Dursun",
-   "score": 1.0
-  }
+  "score": 1.0
  },
  "id1903593576632370": {
   "tm": {
@@ -9832,12 +9757,7 @@
    "tournamentName": "WDF World Championship, Women",
    "sportName": "Darts"
   },
-  "score": 1.0,
-  "cl": {
-   "id": 5690443,
-   "name": "P. Steenbergen - Eve Watson",
-   "score": 1.0
-  }
+  "score": 1.0
  },
  "id2804495576999764": {
   "tm": {
@@ -10508,6 +10428,36 @@
    "sportName": "ESport Dota"
   },
   "score": 1.0
+ },
+ "id3300045673061078": {
+  "tm": {
+   "id": "320985083658969088",
+   "sport": "Floorball",
+   "name": "Classic Tampere - EräViikingit",
+   "home": "Classic Tampere",
+   "away": "EräViikingit",
+   "home_pid": "1200940",
+   "away_pid": "185232032151949312",
+   "tournament": "Finn bajnokság, női",
+   "category": "Finnország",
+   "tm_sport_id": "41",
+   "start": "2026-12-02T16:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id3300045673061078",
+   "startTime": "2026-12-02T16:30:00.000Z",
+   "participant1Name": "SC Classic Tampere",
+   "participant2Name": "Eraviikingit",
+   "tournamentId": 456,
+   "tournamentName": "F-Liiga, Women",
+   "sportName": "Floorball"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5603166,
+   "name": "Classic - Eraviikingit",
+   "score": 1.0
+  }
  },
  "id1000070377360262": {
   "tm": null,
@@ -11244,46 +11194,109 @@
    "tournament": "BL, női, B csoport"
   }
  },
- "id1903399477226726": {
+ "id2503634977390036": {
   "tm": null,
   "fx": {
-   "fixtureId": "id1903399477226726",
-   "startTime": "2026-12-02T13:50:00.000Z",
-   "participant1Name": "West, Steve",
-   "participant2Name": "Huntley, Michael",
-   "tournamentId": 33994,
-   "tournamentName": "Modus Super Series",
-   "sportName": "Darts"
+   "fixtureId": "id2503634977390036",
+   "startTime": "2026-12-02T15:30:00.000Z",
+   "participant1Name": "Skacelik, Richard",
+   "participant2Name": "Heczko, David",
+   "tournamentId": 36349,
+   "tournamentName": "Czech Liga Pro",
+   "sportName": "Table Tennis"
   },
   "score": 1.0,
   "cl": {
-   "id": 5700124,
-   "name": "Steve West - M. Huntley",
+   "id": 5702938,
+   "name": "R. Skacelik - David Heczko",
    "score": 1.0,
-   "home": "Steve West",
-   "away": "M. Huntley",
-   "tournament": "ModusSuperS.,Seniors Showdown"
+   "home": "R. Skacelik",
+   "away": "David Heczko",
+   "tournament": "Cseh Liga Pro"
   }
  },
- "id2803029275712478": {
+ "id2503634977390184": {
   "tm": null,
   "fx": {
-   "fixtureId": "id2803029275712478",
-   "startTime": "2026-12-03T15:00:00.000Z",
-   "participant1Name": "CN Posillipo",
-   "participant2Name": "Budapesti Honved",
-   "tournamentId": 30292,
-   "tournamentName": "LEN Euro Cup",
-   "sportName": "Waterpolo"
+   "fixtureId": "id2503634977390184",
+   "startTime": "2026-12-02T15:30:00.000Z",
+   "participant1Name": "Kypr, Tomas",
+   "participant2Name": "Pagac, Zbynek",
+   "tournamentId": 36349,
+   "tournamentName": "Czech Liga Pro",
+   "sportName": "Table Tennis"
   },
-  "score": 0.85,
+  "score": 1.0,
   "cl": {
-   "id": 5603664,
-   "name": "Posillipo Napoli - Honvéd",
-   "score": 0.85,
-   "home": "Posillipo Napoli",
-   "away": "Honvéd",
-   "tournament": "Európa Kupa, A csoport"
+   "id": 5702939,
+   "name": "Tomas Kypr - Z. Pagac",
+   "score": 1.0,
+   "home": "Tomas Kypr",
+   "away": "Z. Pagac",
+   "tournament": "Cseh Liga Pro"
+  }
+ },
+ "id2503634977390100": {
+  "tm": null,
+  "fx": {
+   "fixtureId": "id2503634977390100",
+   "startTime": "2026-12-02T15:30:00.000Z",
+   "participant1Name": "Hofman, Denis",
+   "participant2Name": "Wagner, Mark Robin",
+   "tournamentId": 36349,
+   "tournamentName": "Czech Liga Pro",
+   "sportName": "Table Tennis"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5702948,
+   "name": "Denis Hofman - M.R. Wagner",
+   "score": 1.0,
+   "home": "Denis Hofman",
+   "away": "M.R. Wagner",
+   "tournament": "Cseh Liga Pro"
+  }
+ },
+ "id2503634977389612": {
+  "tm": null,
+  "fx": {
+   "fixtureId": "id2503634977389612",
+   "startTime": "2026-12-02T15:30:00.000Z",
+   "participant1Name": "Sobisek, Martin",
+   "participant2Name": "Cermak, Vladimir",
+   "tournamentId": 36349,
+   "tournamentName": "Czech Liga Pro",
+   "sportName": "Table Tennis"
+  },
+  "score": 0.892,
+  "cl": {
+   "id": 5702950,
+   "name": "M. Sobisek - Vlad. Cermak",
+   "score": 0.892,
+   "home": "M. Sobisek",
+   "away": "Vlad. Cermak",
+   "tournament": "Cseh Liga Pro"
+  }
+ },
+ "id2503634977389992": {
+  "tm": null,
+  "fx": {
+   "fixtureId": "id2503634977389992",
+   "startTime": "2026-12-02T15:30:00.000Z",
+   "participant1Name": "Koubek, Vojtech",
+   "participant2Name": "Vales, Jakub",
+   "tournamentId": 36349,
+   "tournamentName": "Czech Liga Pro",
+   "sportName": "Table Tennis"
+  },
+  "score": 0.883,
+  "cl": {
+   "id": 5702937,
+   "name": "Voj. Koubek - J. Vales",
+   "score": 0.883,
+   "home": "Voj. Koubek",
+   "away": "J. Vales",
+   "tournament": "Cseh Liga Pro"
   }
  },
  "id2400090777318314": {
@@ -11368,27 +11381,6 @@
    "home": "S. Murphy",
    "away": "B. Hawkins",
    "tournament": "UK Championship"
-  }
- },
- "id3300045673061078": {
-  "tm": null,
-  "fx": {
-   "fixtureId": "id3300045673061078",
-   "startTime": "2026-12-02T16:30:00.000Z",
-   "participant1Name": "SC Classic Tampere",
-   "participant2Name": "Eraviikingit",
-   "tournamentId": 456,
-   "tournamentName": "F-Liiga, Women",
-   "sportName": "Floorball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5603166,
-   "name": "Classic - Eraviikingit",
-   "score": 1.0,
-   "home": "Classic",
-   "away": "Eraviikingit",
-   "tournament": "Finn bajnokság, női"
   }
  }
 }
