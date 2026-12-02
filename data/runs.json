@@ -1,21 +1,5 @@
 [
  {
-  "time": "2026-11-30T23:35:13.901471+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 5,
-  "free_calls": 0
- },
- {
-  "time": "2026-11-30T23:40:13.902133+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 3,
-  "free_calls": 0
- },
- {
   "time": "2026-11-30T23:45:13.901563+00:00",
   "mode": "hu",
   "settled": 0,
@@ -19688,6 +19672,173 @@
   "placed": 0,
   "not_executable": 0,
   "api_calls": 150,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-02T15:46:04.844099+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "top_ev": [],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 85,
+  "fixtures_both": 0,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 0,
+  "classic_candidates": 0,
+  "top_ev_classic": [],
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 85,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-02T15:53:22.517667+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "boosts": 0,
+  "classic": {
+   "events": 482,
+   "paired": 217,
+   "classic_only": 38
+  },
+  "tippmix_matches": 1038,
+  "pinnacle_fixtures": 971,
+  "paired": 388,
+  "by_sport": {
+   "Soccer": [
+    234,
+    152
+   ],
+   "Tennis": [
+    214,
+    21
+   ],
+   "Basketball": [
+    194,
+    75
+   ],
+   "Ice Hockey": [
+    82,
+    66
+   ],
+   "Handball": [
+    30,
+    15
+   ],
+   "Volleyball": [
+    92,
+    20
+   ],
+   "Table Tennis": [
+    48,
+    8
+   ],
+   "Cricket": [
+    25,
+    1
+   ],
+   "Badminton": [
+    12,
+    0
+   ],
+   "Darts": [
+    10,
+    2
+   ],
+   "Futsal": [
+    0,
+    0
+   ],
+   "Waterpolo": [
+    14,
+    9
+   ],
+   "ESport Counter-Strike": [
+    29,
+    9
+   ],
+   "ESport Dota": [
+    6,
+    5
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    41,
+    0
+   ],
+   "eBasketball": [
+    6,
+    0
+   ],
+   "American Football": [
+    0,
+    0
+   ],
+   "Boxing": [
+    0,
+    0
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    4
+   ],
+   "Rugby": [
+    0,
+    0
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    0,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    1,
+    1
+   ]
+  },
+  "top_ev": [],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": false,
+  "fixtures_checked": 150,
+  "fixtures_both": 0,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 0,
+  "classic_candidates": 0,
+  "top_ev_classic": [],
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 156,
   "free_calls": 0
  }
 ]
