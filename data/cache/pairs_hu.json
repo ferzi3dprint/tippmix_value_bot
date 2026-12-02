@@ -1,64 +1,4 @@
 {
- "id1000195477253748": {
-  "tm": {
-   "id": "321422558022934528",
-   "sport": "Labdarúgás",
-   "name": "USA - Jamaika",
-   "home": "USA",
-   "away": "Jamaika",
-   "home_pid": "22756",
-   "away_pid": "140088620455350272",
-   "tournament": "CONCACAF Championship, női",
-   "category": "Észak- és Közép-Amerika",
-   "tm_sport_id": "1",
-   "start": "2026-12-02T01:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000195477253748",
-   "startTime": "2026-12-02T01:30:00.000Z",
-   "participant1Name": "USA",
-   "participant2Name": "Jamaica",
-   "tournamentId": 1954,
-   "tournamentName": "CONCACAF Championship, Women",
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5695220,
-   "name": "USA - Jamaika",
-   "score": 1.0
-  }
- },
- "id1002707076990446": {
-  "tm": {
-   "id": "320628537809772544",
-   "sport": "Labdarúgás",
-   "name": "América de Cali - Millonarios",
-   "home": "América de Cali",
-   "away": "Millonarios",
-   "home_pid": "1217",
-   "away_pid": "1223",
-   "tournament": "Kolumbiai bajnokság",
-   "category": "Kolumbia",
-   "tm_sport_id": "1",
-   "start": "2026-12-02T01:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1002707076990446",
-   "startTime": "2026-12-02T01:30:00.000Z",
-   "participant1Name": "America de Cali",
-   "participant2Name": "Millonarios FC",
-   "tournamentId": 27070,
-   "tournamentName": "Liga DIMAYOR",
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5674023,
-   "name": "América de Cali - Millonarios",
-   "score": 1.0
-  }
- },
  "id1000085277361814": {
   "tm": {
    "id": "321401733875048448",
@@ -6099,36 +6039,6 @@
   },
   "score": 1.0
  },
- "id1100013273719820": {
-  "tm": {
-   "id": "320350962054144000",
-   "sport": "Kosárlabda",
-   "name": "Houston - Toronto",
-   "home": "Houston",
-   "away": "Toronto",
-   "home_pid": "2185",
-   "away_pid": "2197",
-   "tournament": "NBA",
-   "category": "USA",
-   "tm_sport_id": "8",
-   "start": "2026-12-02T01:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1100013273719820",
-   "startTime": "2026-12-02T01:30:00.000Z",
-   "participant1Name": "Houston Rockets",
-   "participant2Name": "Toronto Raptors",
-   "tournamentId": 132,
-   "tournamentName": "NBA",
-   "sportName": "Basketball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5602956,
-   "name": "Houston - Toronto",
-   "score": 1.0
-  }
- },
  "id1100013273719822": {
   "tm": {
    "id": "320350962365571072",
@@ -10959,31 +10869,6 @@
   },
   "score": 0.72
  },
- "id2503634977349566": {
-  "tm": {
-   "id": "321422911477981184",
-   "sport": "Asztalitenisz",
-   "name": "Michal Zahradka - Lukas Zeman",
-   "home": "Michal Zahradka",
-   "away": "Lukas Zeman",
-   "home_pid": "157416179233771520",
-   "away_pid": "147621275939950592",
-   "tournament": "Cseh Liga Pro",
-   "category": "Csehország",
-   "tm_sport_id": "63",
-   "start": "2026-12-02T01:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id2503634977349566",
-   "startTime": "2026-12-02T01:30:00.000Z",
-   "participant1Name": "Zahradka, Michal",
-   "participant2Name": "Zeman, Lukas",
-   "tournamentId": 36349,
-   "tournamentName": "Czech Liga Pro",
-   "sportName": "Table Tennis"
-  },
-  "score": 1.0
- },
  "id2503634977349596": {
   "tm": {
    "id": "321422904251195392",
@@ -11033,6 +10918,81 @@
    "sportName": "Table Tennis"
   },
   "score": 1.0
+ },
+ "id2503634977351160": {
+  "tm": {
+   "id": "321422909454229504",
+   "sport": "Asztalitenisz",
+   "name": "Milan Smrcek - Petr Picek",
+   "home": "Milan Smrcek",
+   "away": "Petr Picek",
+   "home_pid": "127592158820618240",
+   "away_pid": "182301067359342592",
+   "tournament": "Cseh Liga Pro",
+   "category": "Csehország",
+   "tm_sport_id": "63",
+   "start": "2026-12-02T02:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id2503634977351160",
+   "startTime": "2026-12-02T02:30:00.000Z",
+   "participant1Name": "Smrcek, Milan",
+   "participant2Name": "Picek, Petr",
+   "tournamentId": 36349,
+   "tournamentName": "Czech Liga Pro",
+   "sportName": "Table Tennis"
+  },
+  "score": 1.0
+ },
+ "id2503634977351604": {
+  "tm": {
+   "id": "321422903193182208",
+   "sport": "Asztalitenisz",
+   "name": "Vojtech Svechota - Martin Huk",
+   "home": "Vojtech Svechota",
+   "away": "Martin Huk",
+   "home_pid": "277347627087040512",
+   "away_pid": "104505550771998720",
+   "tournament": "Cseh Liga Pro",
+   "category": "Csehország",
+   "tm_sport_id": "63",
+   "start": "2026-12-02T02:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id2503634977351604",
+   "startTime": "2026-12-02T02:30:00.000Z",
+   "participant1Name": "Svechota, Vojtech",
+   "participant2Name": "Huk, Martin",
+   "tournamentId": 36349,
+   "tournamentName": "Czech Liga Pro",
+   "sportName": "Table Tennis"
+  },
+  "score": 1.0
+ },
+ "id2503634977349598": {
+  "tm": {
+   "id": "321401124310556672",
+   "sport": "Asztalitenisz",
+   "name": "Lukas Zeman - Eric Maresh",
+   "home": "Lukas Zeman",
+   "away": "Eric Maresh",
+   "home_pid": "147621275939950592",
+   "away_pid": "104575284237455360",
+   "tournament": "Cseh Liga Pro",
+   "category": "Csehország",
+   "tm_sport_id": "63",
+   "start": "2026-12-02T02:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id2503634977349598",
+   "startTime": "2026-12-02T02:30:00.000Z",
+   "participant1Name": "Zeman, Lukas",
+   "participant2Name": "Mares, Erik",
+   "tournamentId": 36349,
+   "tournamentName": "Czech Liga Pro",
+   "sportName": "Table Tennis"
+  },
+  "score": 0.9
  },
  "id2702833377225048": {
   "tm": {
