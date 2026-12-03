@@ -1,29 +1,4 @@
 {
- "id1002741477364220": {
-  "tm": {
-   "id": "321424911809716224",
-   "sport": "Labdarúgás",
-   "name": "Lobos UPNFM - CD Motagua",
-   "home": "Lobos UPNFM",
-   "away": "CD Motagua",
-   "home_pid": "1481694760693760",
-   "away_pid": "74531",
-   "tournament": "Hondurasi bajnokság",
-   "category": "Honduras",
-   "tm_sport_id": "1",
-   "start": "2026-12-03T01:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1002741477364220",
-   "startTime": "2026-12-03T01:00:00.000Z",
-   "participant1Name": "Lobos UPNFM",
-   "participant2Name": "FC Motagua Tegucigalpa",
-   "tournamentId": 27414,
-   "tournamentName": "Liga Nacional",
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
  "id1002739677298150": {
   "tm": {
    "id": "321517796235223040",
@@ -4464,6 +4439,31 @@
   },
   "score": 1.0
  },
+ "id1000092976638412": {
+  "tm": {
+   "id": "320482920037949440",
+   "sport": "Labdarúgás",
+   "name": "Al-Salt - Al-Arabi Irbid",
+   "home": "Al-Salt",
+   "away": "Al-Arabi Irbid",
+   "home_pid": "1044285",
+   "away_pid": "123149364730318848",
+   "tournament": "Jordán bajnokság",
+   "category": "Jordánia",
+   "tm_sport_id": "1",
+   "start": "2026-12-03T13:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1000092976638412",
+   "startTime": "2026-12-03T13:00:00.000Z",
+   "participant1Name": "AL Salt",
+   "participant2Name": "AL Arabi",
+   "tournamentId": 929,
+   "tournamentName": "Jordan League",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
  "id1000095576638890": {
   "tm": {
    "id": "320108351811821568",
@@ -5229,31 +5229,6 @@
   },
   "score": 0.813
  },
- "id1004024976241784": {
-  "tm": {
-   "id": "320705760306733056",
-   "sport": "Labdarúgás",
-   "name": "Cartagines - Dep. Alajuelense",
-   "home": "Cartagines",
-   "away": "Dep. Alajuelense",
-   "home_pid": "57861",
-   "away_pid": "2016",
-   "tournament": "Közép-Amerika Kupa",
-   "category": "Észak- és Közép-Amerika",
-   "tm_sport_id": "1",
-   "start": "2026-12-03T01:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1004024976241784",
-   "startTime": "2026-12-03T01:00:00.000Z",
-   "participant1Name": "CS Cartagines",
-   "participant2Name": "Liga Deportiva Alajuelense",
-   "tournamentId": 40249,
-   "tournamentName": "CONCACAF Central American Cup",
-   "sportName": "Soccer"
-  },
-  "score": 0.812
- },
  "id1000197074401712": {
   "tm": {
    "id": "321536447526019072",
@@ -5718,411 +5693,6 @@
    "sportName": "Tennis"
   },
   "score": 1.0
- },
- "id1100064874523054": {
-  "tm": {
-   "id": "321534523984650240",
-   "sport": "Kosárlabda",
-   "name": "Morehead State Eagles - Bellarmine Knights",
-   "home": "Morehead State Eagles",
-   "away": "Bellarmine Knights",
-   "home_pid": "38257",
-   "away_pid": "123268075160129536",
-   "tournament": "NCAA",
-   "category": "USA",
-   "tm_sport_id": "8",
-   "start": "2026-12-03T00:45:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1100064874523054",
-   "startTime": "2026-12-03T00:45:00.000Z",
-   "participant1Name": "Morehead State Eagles",
-   "participant2Name": "Bellarmine Knights",
-   "tournamentId": 648,
-   "tournamentName": "NCAA, Regular Season",
-   "sportName": "Basketball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5603260,
-   "name": "Morehead State Eagles - Bellarmine Knights",
-   "score": 1.0
-  }
- },
- "id1100013273719852": {
-  "tm": {
-   "id": "320532426071810048",
-   "sport": "Kosárlabda",
-   "name": "San Antonio - Toronto",
-   "home": "San Antonio",
-   "away": "Toronto",
-   "home_pid": "2187",
-   "away_pid": "2197",
-   "tournament": "NBA",
-   "category": "USA",
-   "tm_sport_id": "8",
-   "start": "2026-12-03T01:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1100013273719852",
-   "startTime": "2026-12-03T01:00:00.000Z",
-   "participant1Name": "San Antonio Spurs",
-   "participant2Name": "Toronto Raptors",
-   "tournamentId": 132,
-   "tournamentName": "NBA",
-   "sportName": "Basketball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5612652,
-   "name": "San Antonio - Toronto",
-   "score": 1.0
-  }
- },
- "id1100013273719838": {
-  "tm": {
-   "id": "320441801110528000",
-   "sport": "Kosárlabda",
-   "name": "New Orleans - LA Lakers",
-   "home": "New Orleans",
-   "away": "LA Lakers",
-   "home_pid": "2191",
-   "away_pid": "2200",
-   "tournament": "NBA",
-   "category": "USA",
-   "tm_sport_id": "8",
-   "start": "2026-12-03T01:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1100013273719838",
-   "startTime": "2026-12-03T01:00:00.000Z",
-   "participant1Name": "New Orleans Pelicans",
-   "participant2Name": "Los Angeles Lakers",
-   "tournamentId": 132,
-   "tournamentName": "NBA",
-   "sportName": "Basketball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5603363,
-   "name": "New Orleans - LA Lakers",
-   "score": 1.0
-  }
- },
- "id1100013273719846": {
-  "tm": {
-   "id": "320532426148356096",
-   "sport": "Kosárlabda",
-   "name": "Atlanta - Indiana",
-   "home": "Atlanta",
-   "away": "Indiana",
-   "home_pid": "2190",
-   "away_pid": "2195",
-   "tournament": "NBA",
-   "category": "USA",
-   "tm_sport_id": "8",
-   "start": "2026-12-03T01:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1100013273719846",
-   "startTime": "2026-12-03T01:00:00.000Z",
-   "participant1Name": "Atlanta Hawks",
-   "participant2Name": "Indiana Pacers",
-   "tournamentId": 132,
-   "tournamentName": "NBA",
-   "sportName": "Basketball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5612478,
-   "name": "Atlanta - Indiana",
-   "score": 1.0
-  }
- },
- "id1100013273719836": {
-  "tm": {
-   "id": "320441800932270080",
-   "sport": "Kosárlabda",
-   "name": "Milwaukee - New York",
-   "home": "Milwaukee",
-   "away": "New York",
-   "home_pid": "2196",
-   "away_pid": "2179",
-   "tournament": "NBA",
-   "category": "USA",
-   "tm_sport_id": "8",
-   "start": "2026-12-03T01:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1100013273719836",
-   "startTime": "2026-12-03T01:00:00.000Z",
-   "participant1Name": "Milwaukee Bucks",
-   "participant2Name": "New York Knicks",
-   "tournamentId": 132,
-   "tournamentName": "NBA",
-   "sportName": "Basketball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5603250,
-   "name": "Milwaukee - New York",
-   "score": 1.0
-  }
- },
- "id1100013273719840": {
-  "tm": {
-   "id": "320441800671174656",
-   "sport": "Kosárlabda",
-   "name": "Oklahoma City - Brooklyn",
-   "home": "Oklahoma City",
-   "away": "Brooklyn",
-   "home_pid": "2204",
-   "away_pid": "731740",
-   "tournament": "NBA",
-   "category": "USA",
-   "tm_sport_id": "8",
-   "start": "2026-12-03T01:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1100013273719840",
-   "startTime": "2026-12-03T01:00:00.000Z",
-   "participant1Name": "Oklahoma City Thunder",
-   "participant2Name": "Brooklyn Nets",
-   "tournamentId": 132,
-   "tournamentName": "NBA",
-   "sportName": "Basketball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5603265,
-   "name": "Oklahoma City - Brooklyn",
-   "score": 1.0
-  }
- },
- "id1100013273719834": {
-  "tm": {
-   "id": "320441800577851392",
-   "sport": "Kosárlabda",
-   "name": "Dallas - Orlando",
-   "home": "Dallas",
-   "away": "Orlando",
-   "home_pid": "2555507963883520",
-   "away_pid": "2180",
-   "tournament": "NBA",
-   "category": "USA",
-   "tm_sport_id": "8",
-   "start": "2026-12-03T01:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1100013273719834",
-   "startTime": "2026-12-03T01:00:00.000Z",
-   "participant1Name": "Dallas Mavericks",
-   "participant2Name": "Orlando Magic",
-   "tournamentId": 132,
-   "tournamentName": "NBA",
-   "sportName": "Basketball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5603347,
-   "name": "Dallas - Orlando",
-   "score": 1.0
-  }
- },
- "id1100064874713974": {
-  "tm": {
-   "id": "321517794741002240",
-   "sport": "Kosárlabda",
-   "name": "Texas State Bobcats - Louisiana Tech Bulldogs",
-   "home": "Texas State Bobcats",
-   "away": "Louisiana Tech Bulldogs",
-   "home_pid": "186961982703849472",
-   "away_pid": "187572423661506560",
-   "tournament": "NCAA",
-   "category": "USA",
-   "tm_sport_id": "8",
-   "start": "2026-12-03T01:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1100064874713974",
-   "startTime": "2026-12-03T01:00:00.000Z",
-   "participant1Name": "Texas State Bobcats",
-   "participant2Name": "Louisiana Tech Bulldogs",
-   "tournamentId": 648,
-   "tournamentName": "NCAA, Regular Season",
-   "sportName": "Basketball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5603385,
-   "name": "Texas State Bobcats - Louisiana Tech Bulldogs",
-   "score": 1.0
-  }
- },
- "id1100064874716004": {
-  "tm": {
-   "id": "321517910236405760",
-   "sport": "Kosárlabda",
-   "name": "Eastern Illinois Panthers - Illinois State Redbirds",
-   "home": "Eastern Illinois Panthers",
-   "away": "Illinois State Redbirds",
-   "home_pid": "186960944820178944",
-   "away_pid": "186961321677344768",
-   "tournament": "NCAA",
-   "category": "USA",
-   "tm_sport_id": "8",
-   "start": "2026-12-03T01:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1100064874716004",
-   "startTime": "2026-12-03T01:00:00.000Z",
-   "participant1Name": "Eastern Illinois Panthers",
-   "participant2Name": "Illinois State Redbirds",
-   "tournamentId": 648,
-   "tournamentName": "NCAA, Regular Season",
-   "sportName": "Basketball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5603243,
-   "name": "Eastern Illinois Panthers - Illinois State Redbirds",
-   "score": 1.0
-  }
- },
- "id1100064872755556": {
-  "tm": {
-   "id": "321534403292504064",
-   "sport": "Kosárlabda",
-   "name": "Louisiana-Lafayette Ragin Cajuns - Houston Christian Huskies",
-   "home": "Louisiana-Lafayette Ragin Cajuns",
-   "away": "Houston Christian Huskies",
-   "home_pid": "187320768084889600",
-   "away_pid": "186960992758976512",
-   "tournament": "NCAA",
-   "category": "USA",
-   "tm_sport_id": "8",
-   "start": "2026-12-03T01:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1100064872755556",
-   "startTime": "2026-12-03T01:00:00.000Z",
-   "participant1Name": "Louisiana Ragin Cajuns",
-   "participant2Name": "Houston Christian Huskies",
-   "tournamentId": 648,
-   "tournamentName": "NCAA, Regular Season",
-   "sportName": "Basketball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5603361,
-   "name": "Louisiana Lafayette Ragin Cajuns - Houston Baptist Huskies",
-   "score": 0.854
-  }
- },
- "id1100064873505864": {
-  "tm": {
-   "id": "321534403159334912",
-   "sport": "Kosárlabda",
-   "name": "Saint Louis Billikens - Arkansas Pine Bluff Golden Lions",
-   "home": "Saint Louis Billikens",
-   "away": "Arkansas Pine Bluff Golden Lions",
-   "home_pid": "38109",
-   "away_pid": "186960450750042112",
-   "tournament": "NCAA",
-   "category": "USA",
-   "tm_sport_id": "8",
-   "start": "2026-12-03T01:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1100064873505864",
-   "startTime": "2026-12-03T01:00:00.000Z",
-   "participant1Name": "Saint Louis Billikens",
-   "participant2Name": "Arkansas Pine Bluff Golden Lions",
-   "tournamentId": 648,
-   "tournamentName": "NCAA, Regular Season",
-   "sportName": "Basketball"
-  },
-  "score": 1.0
- },
- "id1100064874803208": {
-  "tm": {
-   "id": "321517910158811136",
-   "sport": "Kosárlabda",
-   "name": "Houston Cougars - Central Arkansas Bears",
-   "home": "Houston Cougars",
-   "away": "Central Arkansas Bears",
-   "home_pid": "38174",
-   "away_pid": "186960561722937344",
-   "tournament": "NCAA",
-   "category": "USA",
-   "tm_sport_id": "8",
-   "start": "2026-12-03T01:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1100064874803208",
-   "startTime": "2026-12-03T01:00:00.000Z",
-   "participant1Name": "Houston Cougars",
-   "participant2Name": "Central Arkansas Bears",
-   "tournamentId": 648,
-   "tournamentName": "NCAA, Regular Season",
-   "sportName": "Basketball"
-  },
-  "score": 1.0
- },
- "id1100064873529628": {
-  "tm": {
-   "id": "321534403063914496",
-   "sport": "Kosárlabda",
-   "name": "Murray State Racers - Chicago State Cougars",
-   "home": "Murray State Racers",
-   "away": "Chicago State Cougars",
-   "home_pid": "186961476581380096",
-   "away_pid": "186960929400868864",
-   "tournament": "NCAA",
-   "category": "USA",
-   "tm_sport_id": "8",
-   "start": "2026-12-03T01:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1100064873529628",
-   "startTime": "2026-12-03T01:00:00.000Z",
-   "participant1Name": "Murray State Racers",
-   "participant2Name": "Chicago State Cougars",
-   "tournamentId": 648,
-   "tournamentName": "NCAA, Regular Season",
-   "sportName": "Basketball"
-  },
-  "score": 1.0
- },
- "id1100064875020844": {
-  "tm": {
-   "id": "321517672405737472",
-   "sport": "Kosárlabda",
-   "name": "Charlotte 49ers - Charleston Cougars",
-   "home": "Charlotte 49ers",
-   "away": "Charleston Cougars",
-   "home_pid": "38508",
-   "away_pid": "186960617198899200",
-   "tournament": "NCAA",
-   "category": "USA",
-   "tm_sport_id": "8",
-   "start": "2026-12-03T01:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1100064875020844",
-   "startTime": "2026-12-03T01:00:00.000Z",
-   "participant1Name": "Charlotte 49ers",
-   "participant2Name": "College of Charleston Cougars",
-   "tournamentId": 648,
-   "tournamentName": "NCAA, Regular Season",
-   "sportName": "Basketball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5603043,
-   "name": "Charlotte 49ers - Charleston Cougars",
-   "score": 1.0
-  }
  },
  "id1100064874777622": {
   "tm": {
@@ -8534,61 +8104,6 @@
    "score": 0.893
   }
  },
- "id1102138473935628": {
-  "tm": {
-   "id": "320441804789981184",
-   "sport": "Kosárlabda",
-   "name": "Minnesota Golden Gophers - Saint Thomas Tommies",
-   "home": "Minnesota Golden Gophers",
-   "away": "Saint Thomas Tommies",
-   "home_pid": "186976642549207040",
-   "away_pid": "187413618634051584",
-   "tournament": "WNCAA",
-   "category": "USA",
-   "tm_sport_id": "8",
-   "start": "2026-12-03T01:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1102138473935628",
-   "startTime": "2026-12-03T01:00:00.000Z",
-   "participant1Name": "Minnesota Golden Gophers",
-   "participant2Name": "St. Thomas (MN) Tommies",
-   "tournamentId": 21384,
-   "tournamentName": "NCAA Women, Regular Season",
-   "sportName": "Basketball"
-  },
-  "score": 0.895
- },
- "id1100064873738894": {
-  "tm": {
-   "id": "321517910377963520",
-   "sport": "Kosárlabda",
-   "name": "Oklahoma State Cowboys - Grand Canyon Antelopes",
-   "home": "Oklahoma State Cowboys",
-   "away": "Grand Canyon Antelopes",
-   "home_pid": "38062",
-   "away_pid": "1024342",
-   "tournament": "NCAA",
-   "category": "USA",
-   "tm_sport_id": "8",
-   "start": "2026-12-03T01:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1100064873738894",
-   "startTime": "2026-12-03T01:00:00.000Z",
-   "participant1Name": "Oklahoma State Cowboys",
-   "participant2Name": "Grand Canyon Lopes",
-   "tournamentId": 648,
-   "tournamentName": "NCAA, Regular Season",
-   "sportName": "Basketball"
-  },
-  "score": 0.883,
-  "cl": {
-   "id": 5603276,
-   "name": "Oklahoma State Cowboys - Grand Canyon Antelopes",
-   "score": 1.0
-  }
- },
  "id1100025072627136": {
   "tm": {
    "id": "320623008727244800",
@@ -8613,36 +8128,6 @@
    "sportName": "Basketball"
   },
   "score": 0.86
- },
- "id1100064874123588": {
-  "tm": {
-   "id": "321534523886084096",
-   "sport": "Kosárlabda",
-   "name": "Lipscomb Bison - North Carolina Asheville Bulldogs",
-   "home": "Lipscomb Bison",
-   "away": "North Carolina Asheville Bulldogs",
-   "home_pid": "69690",
-   "away_pid": "163709361998446592",
-   "tournament": "NCAA",
-   "category": "USA",
-   "tm_sport_id": "8",
-   "start": "2026-12-03T01:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1100064874123588",
-   "startTime": "2026-12-03T01:00:00.000Z",
-   "participant1Name": "Lipscomb Bisons",
-   "participant2Name": "UNC Asheville Bulldogs",
-   "tournamentId": 648,
-   "tournamentName": "NCAA, Regular Season",
-   "sportName": "Basketball"
-  },
-  "score": 0.809,
-  "cl": {
-   "id": 5603349,
-   "name": "Lipscomb Bisons - North Carolina Asheville Bulldogs",
-   "score": 1.0
-  }
  },
  "id1100151473575316": {
   "tm": {
@@ -9755,31 +9240,6 @@
    "participant2Name": "Chamonix Mont-Blanc Pionieers",
    "tournamentId": 599,
    "tournamentName": "Ligue Magnus",
-   "sportName": "Ice Hockey"
-  },
-  "score": 1.0
- },
- "id1501436172712648": {
-  "tm": {
-   "id": "320441590764085248",
-   "sport": "Jégkorong",
-   "name": "Lethbridge Hurricanes - Prince George Cougars",
-   "home": "Lethbridge Hurricanes",
-   "away": "Prince George Cougars",
-   "home_pid": "183869770689466368",
-   "away_pid": "154878521999675392",
-   "tournament": "WHL",
-   "category": "Kanada",
-   "tm_sport_id": "6",
-   "start": "2026-12-03T01:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1501436172712648",
-   "startTime": "2026-12-03T01:00:00.000Z",
-   "participant1Name": "Lethbridge Hurricanes",
-   "participant2Name": "Prince George Cougars",
-   "tournamentId": 14361,
-   "tournamentName": "WHL",
    "sportName": "Ice Hockey"
   },
   "score": 1.0
@@ -12334,56 +11794,6 @@
   },
   "score": 0.835
  },
- "id2503634977389932": {
-  "tm": {
-   "id": "321601993288261632",
-   "sport": "Asztalitenisz",
-   "name": "Karel Schopf - Jan Trefny",
-   "home": "Karel Schopf",
-   "away": "Jan Trefny",
-   "home_pid": "257798482170339328",
-   "away_pid": "183333670491312128",
-   "tournament": "Cseh Liga Pro",
-   "category": "Csehország",
-   "tm_sport_id": "63",
-   "start": "2026-12-03T01:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id2503634977389932",
-   "startTime": "2026-12-03T01:00:00.000Z",
-   "participant1Name": "Schopf, Karel",
-   "participant2Name": "Trefny, Jan",
-   "tournamentId": 36349,
-   "tournamentName": "Czech Liga Pro",
-   "sportName": "Table Tennis"
-  },
-  "score": 1.0
- },
- "id2503634977390082": {
-  "tm": {
-   "id": "321488883984441344",
-   "sport": "Asztalitenisz",
-   "name": "Martin Sychra - Michal Regner",
-   "home": "Martin Sychra",
-   "away": "Michal Regner",
-   "home_pid": "225609756852768768",
-   "away_pid": "112731966551511040",
-   "tournament": "Cseh Liga Pro",
-   "category": "Csehország",
-   "tm_sport_id": "63",
-   "start": "2026-12-03T01:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id2503634977390082",
-   "startTime": "2026-12-03T01:00:00.000Z",
-   "participant1Name": "Sychra, Martin",
-   "participant2Name": "Regner, Michal",
-   "tournamentId": 36349,
-   "tournamentName": "Czech Liga Pro",
-   "sportName": "Table Tennis"
-  },
-  "score": 1.0
- },
  "id2503634977390116": {
   "tm": {
    "id": "321550187476623360",
@@ -12403,6 +11813,31 @@
    "startTime": "2026-12-03T01:30:00.000Z",
    "participant1Name": "Kucera, Tomas",
    "participant2Name": "Mazanek, Stanislav",
+   "tournamentId": 36349,
+   "tournamentName": "Czech Liga Pro",
+   "sportName": "Table Tennis"
+  },
+  "score": 1.0
+ },
+ "id2503634977390050": {
+  "tm": {
+   "id": "321488883886923776",
+   "sport": "Asztalitenisz",
+   "name": "Jiri Zuzanek - Martin Sopko",
+   "home": "Jiri Zuzanek",
+   "away": "Martin Sopko",
+   "home_pid": "189194976074190848",
+   "away_pid": "255234509682106368",
+   "tournament": "Cseh Liga Pro",
+   "category": "Csehország",
+   "tm_sport_id": "63",
+   "start": "2026-12-03T01:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id2503634977390050",
+   "startTime": "2026-12-03T01:30:00.000Z",
+   "participant1Name": "Zuzanek, Jiri",
+   "participant2Name": "Sopko, Martin",
    "tournamentId": 36349,
    "tournamentName": "Czech Liga Pro",
    "sportName": "Table Tennis"
@@ -12434,25 +11869,50 @@
   },
   "score": 1.0
  },
- "id2503634977390050": {
+ "id2503634977390074": {
   "tm": {
-   "id": "321488883886923776",
+   "id": "321488885494390784",
    "sport": "Asztalitenisz",
-   "name": "Jiri Zuzanek - Martin Sopko",
-   "home": "Jiri Zuzanek",
-   "away": "Martin Sopko",
-   "home_pid": "189194976074190848",
-   "away_pid": "255234509682106368",
+   "name": "Jan Trefny - Zmuda Petr",
+   "home": "Jan Trefny",
+   "away": "Zmuda Petr",
+   "home_pid": "183333670491312128",
+   "away_pid": "274261926635245568",
    "tournament": "Cseh Liga Pro",
    "category": "Csehország",
    "tm_sport_id": "63",
-   "start": "2026-12-03T01:30:00+00:00"
+   "start": "2026-12-03T02:00:00+00:00"
   },
   "fx": {
-   "fixtureId": "id2503634977390050",
-   "startTime": "2026-12-03T01:30:00.000Z",
-   "participant1Name": "Zuzanek, Jiri",
-   "participant2Name": "Sopko, Martin",
+   "fixtureId": "id2503634977390074",
+   "startTime": "2026-12-03T02:00:00.000Z",
+   "participant1Name": "Trefny, Jan",
+   "participant2Name": "Zmuda, Petr",
+   "tournamentId": 36349,
+   "tournamentName": "Czech Liga Pro",
+   "sportName": "Table Tennis"
+  },
+  "score": 1.0
+ },
+ "id2503634977390032": {
+  "tm": {
+   "id": "321488885803720704",
+   "sport": "Asztalitenisz",
+   "name": "Michal Regner - Sebastian Kasnik",
+   "home": "Michal Regner",
+   "away": "Sebastian Kasnik",
+   "home_pid": "112731966551511040",
+   "away_pid": "167281173427441664",
+   "tournament": "Cseh Liga Pro",
+   "category": "Csehország",
+   "tm_sport_id": "63",
+   "start": "2026-12-03T02:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id2503634977390032",
+   "startTime": "2026-12-03T02:00:00.000Z",
+   "participant1Name": "Regner, Michal",
+   "participant2Name": "Kasnik, Sebastian",
    "tournamentId": 36349,
    "tournamentName": "Czech Liga Pro",
    "sportName": "Table Tennis"
@@ -14299,31 +13759,6 @@
   },
   "score": 1.0
  },
- "od174001803471786": {
-  "tm": {
-   "id": "321563762729492480",
-   "sport": "Counter-Strike",
-   "name": "Overtake Sector - Elusive",
-   "home": "Overtake Sector",
-   "away": "Elusive",
-   "home_pid": "304640997201768448",
-   "away_pid": "308991946905055232",
-   "tournament": "CROSSFIRE Season 7",
-   "category": "Világ",
-   "tm_sport_id": "186",
-   "start": "2026-12-03T01:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "od174001803471786",
-   "startTime": "2026-12-03T01:00:00.000Z",
-   "participant1Name": "Overtake Sector",
-   "participant2Name": "Elusive",
-   "tournamentId": 400180,
-   "tournamentName": "CROSSFIRE",
-   "sportName": "ESport Counter-Strike"
-  },
-  "score": 1.0
- },
  "od174000143476350": {
   "tm": {
    "id": "321587077131083776",
@@ -15065,27 +14500,6 @@
    "home": "Zabiny Brno",
    "away": "Charnay Bourgogne Sud",
    "tournament": "Európa Kupa, női, A csoport"
-  }
- },
- "id1500023472909734": {
-  "tm": null,
-  "fx": {
-   "fixtureId": "id1500023472909734",
-   "startTime": "2026-12-03T01:00:00.000Z",
-   "participant1Name": "St. Louis Blues",
-   "participant2Name": "Pittsburgh Penguins",
-   "tournamentId": 234,
-   "tournamentName": "NHL",
-   "sportName": "Ice Hockey"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5603415,
-   "name": "St. Louis - Pittsburgh",
-   "score": 1.0,
-   "home": "St. Louis",
-   "away": "Pittsburgh",
-   "tournament": "NHL"
   }
  },
  "id1500023472909736": {
