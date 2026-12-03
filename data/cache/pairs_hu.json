@@ -1,34 +1,4 @@
 {
- "id1000021275929084": {
-  "tm": {
-   "id": "320327089288978432",
-   "sport": "Labdarúgás",
-   "name": "Celje - Radomlje",
-   "home": "Celje",
-   "away": "Radomlje",
-   "home_pid": "6133800970764288",
-   "away_pid": "586815",
-   "tournament": "Szlovén bajnokság",
-   "category": "Szlovénia",
-   "tm_sport_id": "1",
-   "start": "2026-12-03T16:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000021275929084",
-   "startTime": "2026-12-03T16:30:00.000Z",
-   "participant1Name": "NK Celje",
-   "participant2Name": "NK Radomlje",
-   "tournamentId": 212,
-   "tournamentName": "PrvaLiga",
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5603019,
-   "name": "Celje - Kalcer Radomlje",
-   "score": 1.0
-  }
- },
  "id1000017173160502": {
   "tm": {
    "id": "320419826983051264",
@@ -3624,6 +3594,31 @@
   },
   "score": 1.0
  },
+ "id1000070973409360": {
+  "tm": {
+   "id": "320502477464084480",
+   "sport": "Labdarúgás",
+   "name": "Zira - Sabah Masazir",
+   "home": "Zira",
+   "away": "Sabah Masazir",
+   "home_pid": "1177313",
+   "away_pid": "2485560829571072",
+   "tournament": "Azeri bajnokság",
+   "category": "Azerbajdzsán",
+   "tm_sport_id": "1",
+   "start": "2026-12-04T15:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1000070973409360",
+   "startTime": "2026-12-04T15:00:00.000Z",
+   "participant1Name": "Zira FK",
+   "participant2Name": "Sabah Masazir",
+   "tournamentId": 709,
+   "tournamentName": "Premier League",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
  "id1000020272043378": {
   "tm": {
    "id": "320518877543997440",
@@ -3916,36 +3911,6 @@
   "cl": {
    "id": 5613501,
    "name": "Pardubice - Slavia Praha",
-   "score": 1.0
-  }
- },
- "id1000024775413680": {
-  "tm": {
-   "id": "320417286661939200",
-   "sport": "Labdarúgás",
-   "name": "Levszki Szófia - Ludogorec Razgrad",
-   "home": "Levszki Szófia",
-   "away": "Ludogorec Razgrad",
-   "home_pid": "500",
-   "away_pid": "586808",
-   "tournament": "Bolgár bajnokság",
-   "category": "Bulgária",
-   "tm_sport_id": "1",
-   "start": "2026-12-03T16:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000024775413680",
-   "startTime": "2026-12-03T16:30:00.000Z",
-   "participant1Name": "PFC Levski Sofia",
-   "participant2Name": "PFC Ludogorets 1945 Razgrad",
-   "tournamentId": 247,
-   "tournamentName": "Parva Liga",
-   "sportName": "Soccer"
-  },
-  "score": 0.841,
-  "cl": {
-   "id": 5603480,
-   "name": "Levszki Szófia - Ludogorec Razgrad",
    "score": 1.0
   }
  },
@@ -4309,61 +4274,6 @@
   },
   "score": 0.726
  },
- "id1204828377402616": {
-  "tm": {
-   "id": "321518385275936768",
-   "sport": "Tenisz",
-   "name": "McGiffin T./Osborne A. - Pigossi L./Semenistaja D.",
-   "home": "McGiffin T./Osborne A.",
-   "away": "Pigossi L./Semenistaja D.",
-   "home_pid": "318972663560216576",
-   "away_pid": "321516545014571008",
-   "tournament": "Quito, női páros",
-   "category": "WTA-Challenger",
-   "tm_sport_id": "3",
-   "start": "2026-12-03T16:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1204828377402616",
-   "startTime": "2026-12-03T16:30:00.000Z",
-   "participant1Name": "McGiffin T / Osborne A",
-   "participant2Name": "Pigossi L / Semenistaja D",
-   "tournamentId": 48283,
-   "tournamentName": "WTA 125k Quito, Ecuador Women Doubles",
-   "sportName": "Tennis"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5704448,
-   "name": "McGiffin T / Osborne A - Pigossi L / Semenistaja D",
-   "score": 1.0
-  }
- },
- "id1204828377402620": {
-  "tm": {
-   "id": "321518385356677120",
-   "sport": "Tenisz",
-   "name": "Egorova D./Riera J. - Lepchenko V./Zolotareva A.",
-   "home": "Egorova D./Riera J.",
-   "away": "Lepchenko V./Zolotareva A.",
-   "home_pid": "321516535226114048",
-   "away_pid": "320864216112242688",
-   "tournament": "Quito, női páros",
-   "category": "WTA-Challenger",
-   "tm_sport_id": "3",
-   "start": "2026-12-03T16:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1204828377402620",
-   "startTime": "2026-12-03T16:30:00.000Z",
-   "participant1Name": "Egorova D / Riera J",
-   "participant2Name": "Lepchenko V / Zolotareva A",
-   "tournamentId": 48283,
-   "tournamentName": "WTA 125k Quito, Ecuador Women Doubles",
-   "sportName": "Tennis"
-  },
-  "score": 1.0
- },
  "id1204828377402622": {
   "tm": {
    "id": "321518385454194688",
@@ -4392,66 +4302,6 @@
    "id": 5704444,
    "name": "Kulambayeva Z / Strakhova V - Reasco Gonzalez M E / Romero C",
    "score": 0.949
-  }
- },
- "id1101503775211654": {
-  "tm": {
-   "id": "320441808750452736",
-   "sport": "Kosárlabda",
-   "name": "HBA-Marsky - AEL Limasszol",
-   "home": "HBA-Marsky",
-   "away": "AEL Limasszol",
-   "home_pid": "160844493509152768",
-   "away_pid": "157944110900105216",
-   "tournament": "Európa Kupa, női, A csoport",
-   "category": "Európa",
-   "tm_sport_id": "8",
-   "start": "2026-12-03T16:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1101503775211654",
-   "startTime": "2026-12-03T16:30:00.000Z",
-   "participant1Name": "HBA-Marsky",
-   "participant2Name": "AEL",
-   "tournamentId": 15037,
-   "tournamentName": "Eurocup, Women",
-   "sportName": "Basketball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5603548,
-   "name": "HBA-Marsky Helsinki - AEL",
-   "score": 1.0
-  }
- },
- "id1101503775214258": {
-  "tm": {
-   "id": "320441808423297024",
-   "sport": "Kosárlabda",
-   "name": "Panathinaikosz - Castors Braine",
-   "home": "Panathinaikosz",
-   "away": "Castors Braine",
-   "home_pid": "1190138",
-   "away_pid": "183769856672321536",
-   "tournament": "Európa Kupa, női, C csoport",
-   "category": "Európa",
-   "tm_sport_id": "8",
-   "start": "2026-12-03T16:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1101503775214258",
-   "startTime": "2026-12-03T16:30:00.000Z",
-   "participant1Name": "Panathinaikos BC",
-   "participant2Name": "Royal Castors Braine",
-   "tournamentId": 15037,
-   "tournamentName": "Eurocup, Women",
-   "sportName": "Basketball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5603544,
-   "name": "Panathinaikosz - Castors Braine",
-   "score": 1.0
   }
  },
  "id1104111874764838": {
@@ -6294,31 +6144,6 @@
   },
   "score": 1.0
  },
- "id1100148272628610": {
-  "tm": {
-   "id": "320532428298985472",
-   "sport": "Kosárlabda",
-   "name": "CZ.Academy - Litomerice",
-   "home": "CZ.Academy",
-   "away": "Litomerice",
-   "home_pid": "249986073240834048",
-   "away_pid": "148255571995316224",
-   "tournament": "Cseh 2.",
-   "category": "Csehország",
-   "tm_sport_id": "8",
-   "start": "2026-12-04T18:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1100148272628610",
-   "startTime": "2026-12-04T18:30:00.000Z",
-   "participant1Name": "CZ.Academy",
-   "participant2Name": "Slavoj BK Litomerice",
-   "tournamentId": 1482,
-   "tournamentName": "1. Liga",
-   "sportName": "Basketball"
-  },
-  "score": 1.0
- },
  "id1102645075110034": {
   "tm": {
    "id": "320441802618380288",
@@ -7311,36 +7136,6 @@
   "cl": {
    "id": 5613010,
    "name": "Glasgow - Belfast",
-   "score": 1.0
-  }
- },
- "id1500013472116614": {
-  "tm": {
-   "id": "320441584411811840",
-   "sport": "Jégkorong",
-   "name": "Tappara - JYP",
-   "home": "Tappara",
-   "away": "JYP",
-   "home_pid": "37289",
-   "away_pid": "37291",
-   "tournament": "Finn bajnokság",
-   "category": "Finnország",
-   "tm_sport_id": "6",
-   "start": "2026-12-03T16:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1500013472116614",
-   "startTime": "2026-12-03T16:30:00.000Z",
-   "participant1Name": "Tappara Tampere",
-   "participant2Name": "JYP Jyvaskyla",
-   "tournamentId": 134,
-   "tournamentName": "Liiga",
-   "sportName": "Ice Hockey"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5603570,
-   "name": "Tappara - JYP",
    "score": 1.0
   }
  },
@@ -9084,36 +8879,6 @@
    "score": 1.0
   }
  },
- "id1500025972117494": {
-  "tm": {
-   "id": "320441583495356416",
-   "sport": "Jégkorong",
-   "name": "Jokipojat - Imatra Ketterä",
-   "home": "Jokipojat",
-   "away": "Imatra Ketterä",
-   "home_pid": "37736",
-   "away_pid": "1338171",
-   "tournament": "Finn 2.",
-   "category": "Finnország",
-   "tm_sport_id": "6",
-   "start": "2026-12-03T16:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1500025972117494",
-   "startTime": "2026-12-03T16:30:00.000Z",
-   "participant1Name": "Kiekko-Pojat Joensuu",
-   "participant2Name": "Imatran Kettera",
-   "tournamentId": 259,
-   "tournamentName": "Mestis",
-   "sportName": "Ice Hockey"
-  },
-  "score": 0.734,
-  "cl": {
-   "id": 5603571,
-   "name": "Jokipojat - Imatra Ketterä",
-   "score": 1.0
-  }
- },
  "id1500145472181102": {
   "tm": {
    "id": "320532347519836160",
@@ -9138,36 +8903,6 @@
    "sportName": "Ice Hockey"
   },
   "score": 0.72
- },
- "id2200006370920092": {
-  "tm": {
-   "id": "321568625045610496",
-   "sport": "Kézilabda",
-   "name": "Szlovénia - Izland",
-   "home": "Szlovénia",
-   "away": "Izland",
-   "home_pid": "37122",
-   "away_pid": "56779",
-   "tournament": "Eb, női, A csoport",
-   "category": "Európa",
-   "tm_sport_id": "7",
-   "start": "2026-12-03T16:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id2200006370920092",
-   "startTime": "2026-12-03T16:30:00.000Z",
-   "participant1Name": "Slovenia",
-   "participant2Name": "Iceland",
-   "tournamentId": 63,
-   "tournamentName": "European Championship Women",
-   "sportName": "Handball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5603621,
-   "name": "Szlovénia - Izland",
-   "score": 1.0
-  }
  },
  "id2200006370920610": {
   "tm": {
@@ -10244,36 +9979,6 @@
    "score": 1.0
   }
  },
- "id1903593376664840": {
-  "tm": {
-   "id": "321337310134214656",
-   "sport": "Darts",
-   "name": "Terry Jun Hao Tan - Brian Raman",
-   "home": "Terry Jun Hao Tan",
-   "away": "Brian Raman",
-   "home_pid": "319026161319485440",
-   "away_pid": "91354313557803008",
-   "tournament": "WDF vb",
-   "category": "Világ",
-   "tm_sport_id": "45",
-   "start": "2026-12-03T16:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1903593376664840",
-   "startTime": "2026-12-03T16:30:00.000Z",
-   "participant1Name": "Jun Hao Tan, Terry",
-   "participant2Name": "Raman, Brian",
-   "tournamentId": 35933,
-   "tournamentName": "WDF World Championship",
-   "sportName": "Darts"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5690434,
-   "name": "T. Jun Hao Tan - B. Raman",
-   "score": 0.767
-  }
- },
  "id1903593576668604": {
   "tm": {
    "id": "321340474154622976",
@@ -10301,36 +10006,6 @@
   "cl": {
    "id": 5690435,
    "name": "D. Hedman - Irina Armstrong",
-   "score": 1.0
-  }
- },
- "id1903399477432612": {
-  "tm": {
-   "id": "321590008177827840",
-   "sport": "Darts",
-   "name": "Johnny Haines - Richie Howson",
-   "home": "Johnny Haines",
-   "away": "Richie Howson",
-   "home_pid": "147891406587875328",
-   "away_pid": "161669694904913920",
-   "tournament": "Modus Super Series",
-   "category": "Világ",
-   "tm_sport_id": "45",
-   "start": "2026-12-03T16:35:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1903399477432612",
-   "startTime": "2026-12-03T16:25:00.000Z",
-   "participant1Name": "Haines, Johnny",
-   "participant2Name": "Howson, Richie",
-   "tournamentId": 33994,
-   "tournamentName": "Modus Super Series",
-   "sportName": "Darts"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5704842,
-   "name": "J. Haines - R. Howson",
    "score": 1.0
   }
  },

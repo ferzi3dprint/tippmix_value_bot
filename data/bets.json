@@ -1917,7 +1917,7 @@
  {
   "id": "438896ab4c",
   "placed_at": "2026-11-17T06:18:13.028163+00:00",
-  "status": "open",
+  "status": "settled",
   "exec_status": "ok",
   "fixture_id": "id1100150672704684",
   "sport": "Basketball",
@@ -1959,7 +1959,12 @@
   "closing_sharp_odds": 1.621,
   "closing_at": "2026-11-17T06:23:13.028090+00:00",
   "clv": 0.04615,
-  "settle_tried_at": "2026-12-03T15:59:04.456535+00:00"
+  "settle_tried_at": "2026-12-03T15:59:04.456535+00:00",
+  "result": "LOSE",
+  "payout": 0.0,
+  "profit": -1050.0,
+  "settled_at": "2026-12-03T16:38:55.897828+00:00",
+  "settled_by": "tippmix"
  },
  {
   "id": "a08e3ea3c4",
@@ -2548,7 +2553,7 @@
  {
   "id": "8d4ec8bf00",
   "placed_at": "2026-11-19T00:03:46.915571+00:00",
-  "status": "open",
+  "status": "settled",
   "exec_status": "moved",
   "fixture_id": "id1000077268380662",
   "sport": "Soccer",
@@ -2589,7 +2594,12 @@
   "closing_sharp_odds": 2.87,
   "closing_at": "2026-11-19T12:35:02.928650+00:00",
   "clv": -0.08893,
-  "settle_tried_at": "2026-12-03T15:59:04.456535+00:00"
+  "settle_tried_at": "2026-12-03T15:59:04.456535+00:00",
+  "result": "LOSE",
+  "payout": 0.0,
+  "profit": -1750.0,
+  "settled_at": "2026-12-03T16:38:55.897828+00:00",
+  "settled_by": "tippmix"
  },
  {
   "id": "907add1f16",
@@ -2634,7 +2644,7 @@
  {
   "id": "cc2e526b43",
   "placed_at": "2026-11-19T04:28:00.417253+00:00",
-  "status": "open",
+  "status": "settled",
   "exec_status": "ok",
   "fixture_id": "id1500026171696590",
   "sport": "Ice Hockey",
@@ -2675,12 +2685,17 @@
   "closing_sharp_odds": 1.694,
   "closing_at": "2026-11-19T17:25:50.035991+00:00",
   "clv": 0.24716,
-  "settle_tried_at": "2026-12-03T15:59:04.456535+00:00"
+  "settle_tried_at": "2026-12-03T15:59:04.456535+00:00",
+  "result": "WIN",
+  "payout": 6496.0,
+  "profit": 3596.0,
+  "settled_at": "2026-12-03T16:38:55.897828+00:00",
+  "settled_by": "tippmix"
  },
  {
   "id": "8d266417d5",
   "placed_at": "2026-11-19T04:28:00.417253+00:00",
-  "status": "open",
+  "status": "settled",
   "exec_status": "ok",
   "fixture_id": "id1500026171696590",
   "sport": "Ice Hockey",
@@ -2722,7 +2737,12 @@
   "closing_sharp_odds": 1.694,
   "closing_at": "2026-11-19T17:25:50.035991+00:00",
   "clv": 0.20262,
-  "settle_tried_at": "2026-12-03T15:59:04.456535+00:00"
+  "settle_tried_at": "2026-12-03T15:59:04.456535+00:00",
+  "result": "WIN",
+  "payout": 6048.0,
+  "profit": 3248.0,
+  "settled_at": "2026-12-03T16:38:55.897828+00:00",
+  "settled_by": "tippmix"
  },
  {
   "id": "79bc9743d0",
@@ -2971,7 +2991,7 @@
  {
   "id": "2a01f1b8a8",
   "placed_at": "2026-11-20T03:32:41.628915+00:00",
-  "status": "open",
+  "status": "settled",
   "exec_status": "ok",
   "fixture_id": "id1000021872410042",
   "sport": "Soccer",
@@ -3012,12 +3032,17 @@
   "closing_sharp_odds": 1.181,
   "closing_at": "2026-11-20T11:04:18.915919+00:00",
   "clv": 0.02755,
-  "settle_tried_at": "2026-12-03T14:59:04.454772+00:00"
+  "settle_tried_at": "2026-12-03T14:59:04.454772+00:00",
+  "result": "LOSE",
+  "payout": 0.0,
+  "profit": -2650.0,
+  "settled_at": "2026-12-03T16:38:55.897828+00:00",
+  "settled_by": "tippmix"
  },
  {
   "id": "b145a078c9",
   "placed_at": "2026-11-20T09:48:35.844084+00:00",
-  "status": "open",
+  "status": "settled",
   "exec_status": "ok",
   "fixture_id": "id1000190075110512",
   "sport": "Soccer",
@@ -3058,7 +3083,12 @@
   "closing_sharp_odds": 1.704,
   "closing_at": "2026-11-20T11:30:10.466661+00:00",
   "clv": 0.03357,
-  "settle_tried_at": "2026-12-03T15:59:04.456535+00:00"
+  "settle_tried_at": "2026-12-03T15:59:04.456535+00:00",
+  "result": "WIN",
+  "payout": 1719.5,
+  "profit": 769.5,
+  "settled_at": "2026-12-03T16:38:55.897828+00:00",
+  "settled_by": "tippmix"
  },
  {
   "id": "75913542f3",
@@ -3105,7 +3135,7 @@
  {
   "id": "0202b0ad50",
   "placed_at": "2026-12-03T11:31:05+00:00",
-  "status": "open",
+  "status": "settled",
   "exec_status": "ok",
   "fixture_id": "id1000238675019744",
   "sport": "Soccer",
@@ -3148,6 +3178,11 @@
   "closing_sharp_odds": 1.507,
   "closing_at": "2026-12-03T12:44:59+00:00",
   "clv": 0.03232,
-  "settle_tried_at": "2026-12-03T16:19:04.456959+00:00"
+  "settle_tried_at": "2026-12-03T16:19:04.456959+00:00",
+  "result": "LOSE",
+  "payout": 0.0,
+  "profit": -1400.0,
+  "settled_at": "2026-12-03T16:38:55.897828+00:00",
+  "settled_by": "tippmix"
  }
 ]
