@@ -3658,7 +3658,7 @@
  {
   "id": "0ed5d0beee",
   "placed_at": "2026-12-03T10:56:05+00:00",
-  "status": "open",
+  "status": "settled",
   "exec_status": "ok",
   "fixture_id": "id2200003076225258",
   "sport": "Handball",
@@ -3700,6 +3700,11 @@
   "closing_fair_odds": 1.907,
   "closing_sharp_odds": 1.826,
   "closing_at": "2026-12-03T19:44:59+00:00",
-  "clv": -0.00369
+  "clv": -0.00369,
+  "result": "WIN",
+  "payout": 1710.0,
+  "profit": 810.0,
+  "settled_at": "2026-12-03T23:23:17.057033+00:00",
+  "settled_by": "tippmix"
  }
 ]
