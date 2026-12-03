@@ -33,6 +33,23 @@ def find_event(event_id, start, name=None, pages=4):
     return None
 
 
+def find_by_name(home, away, start):
+    """Esemény-azonosító nélkül (régi Tippmixpro-fogadások): névkeresés + azonos kezdési idő."""
+    import matcher
+    j = cf._post("/v2/tippmix/results?compatibility=v1", {"search": home, "pageSize": 50, "page": 1})
+    best, score = None, 0.0
+    for e in j.get("events") or []:
+        if abs(parse_time(e["date"]) - start) > dt.timedelta(minutes=10):
+            continue
+        parts = [p.get("name") for p in e.get("participants") or []]
+        if len(parts) != 2:
+            continue
+        s = min(matcher.team_sim(home, parts[0]), matcher.team_sim(away, parts[1]))
+        if s > score:
+            best, score = e, s
+    return best if score >= 0.6 else None
+
+
 def _half(x):
     return "WIN" if x > 1e-9 else "LOSE" if x < -1e-9 else "PUSH"
 
@@ -95,10 +112,13 @@ def settle_free(bets, cfg, now, settle_fn, after_hours=3):
             continue
         eid = b.get("tm_id") if b.get("channel") == "classic" else b.get("cl_id")
         if not eid:
-            continue
+            if b.get("sport") != "Soccer":
+                continue                   # névből csak focit számolunk (végeredményből)
+            eid = f"név:{b['home']}|{b['away']}|{b['start']}"
         if eid not in cache:
             try:
-                cache[eid] = find_event(eid, parse_time(b["start"]), b.get("home"))
+                cache[eid] = (find_by_name(b["home"], b["away"], parse_time(b["start"])) if str(eid).startswith("név:")
+                              else find_event(eid, parse_time(b["start"]), b.get("home")))
             except Exception as ex:
                 print(f"[eredmény] {eid}: {ex.__class__.__name__}: {str(ex)[:120]}")
                 cache[eid] = None
