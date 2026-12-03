@@ -816,7 +816,7 @@
   "closing_sharp_odds": 1.526,
   "closing_at": "2026-11-14T03:32:43.323904+00:00",
   "clv": 0.12803,
-  "settle_tried_at": "2026-12-03T13:58:24.803947+00:00"
+  "settle_tried_at": "2026-12-03T15:59:04.456535+00:00"
  },
  {
   "id": "c906acbfca",
@@ -1959,7 +1959,7 @@
   "closing_sharp_odds": 1.621,
   "closing_at": "2026-11-17T06:23:13.028090+00:00",
   "clv": 0.04615,
-  "settle_tried_at": "2026-12-03T13:58:24.803947+00:00"
+  "settle_tried_at": "2026-12-03T15:59:04.456535+00:00"
  },
  {
   "id": "a08e3ea3c4",
@@ -2589,7 +2589,7 @@
   "closing_sharp_odds": 2.87,
   "closing_at": "2026-11-19T12:35:02.928650+00:00",
   "clv": -0.08893,
-  "settle_tried_at": "2026-12-03T13:58:24.803947+00:00"
+  "settle_tried_at": "2026-12-03T15:59:04.456535+00:00"
  },
  {
   "id": "907add1f16",
@@ -2675,7 +2675,7 @@
   "closing_sharp_odds": 1.694,
   "closing_at": "2026-11-19T17:25:50.035991+00:00",
   "clv": 0.24716,
-  "settle_tried_at": "2026-12-03T13:58:24.803947+00:00"
+  "settle_tried_at": "2026-12-03T15:59:04.456535+00:00"
  },
  {
   "id": "8d266417d5",
@@ -2722,7 +2722,7 @@
   "closing_sharp_odds": 1.694,
   "closing_at": "2026-11-19T17:25:50.035991+00:00",
   "clv": 0.20262,
-  "settle_tried_at": "2026-12-03T13:58:24.803947+00:00"
+  "settle_tried_at": "2026-12-03T15:59:04.456535+00:00"
  },
  {
   "id": "79bc9743d0",
@@ -3058,7 +3058,7 @@
   "closing_sharp_odds": 1.704,
   "closing_at": "2026-11-20T11:30:10.466661+00:00",
   "clv": 0.03357,
-  "settle_tried_at": "2026-12-03T13:58:24.803947+00:00"
+  "settle_tried_at": "2026-12-03T15:59:04.456535+00:00"
  },
  {
   "id": "75913542f3",
@@ -3101,5 +3101,52 @@
   "delayed": true,
   "exec_checked_at": "2026-12-03T11:49:05+00:00",
   "exec_odds": 1.51
+ },
+ {
+  "id": "0202b0ad50",
+  "placed_at": "2026-12-03T11:31:05+00:00",
+  "status": "open",
+  "exec_status": "ok",
+  "fixture_id": "id1000238675019744",
+  "sport": "Soccer",
+  "tournament": "Libanoni bajnokság",
+  "home": "Al-Ansar",
+  "away": "Jwaya",
+  "start": "2026-12-03T12:45:00.000Z",
+  "label": "Gólszám 2: Több",
+  "band": "1.50–1.80",
+  "stake": 1400,
+  "signal_odds": 1.64,
+  "signal_ev": 0.03785,
+  "link": "https://www.tippmixpro.hu/hu/fogadas/i/esemenyek/1/labdarugas/libanon/libanoni-bajnoksag/al-ansar-jwaya/321539835916525568/nepszeru",
+  "tm_id": "321539835916525568",
+  "tm_url": "https://www.tippmixpro.hu/hu/fogadas/i/esemenyek/1/labdarugas/libanon/libanoni-bajnoksag/al-ansar-jwaya/321539835916525568/nepszeru",
+  "cl_id": null,
+  "market_id": 10168,
+  "market": "Over Under Full Time 2",
+  "outcome_id": 10168,
+  "outcome": "Over",
+  "odds": 1.64,
+  "sharp_odds": 1.5,
+  "fair_prob": 0.63283,
+  "fair_odds": 1.58,
+  "ev": 0.03785,
+  "sharp_overround": 1.0782,
+  "line": 2.0,
+  "mtype": "totals",
+  "ref": "Pinnacle",
+  "steam": 0.0602,
+  "trigger": "steam",
+  "tm_tip": "Gólszám 2 - Rendes játékidő → Több, mint 2",
+  "min_odds": 1.6,
+  "expected_profit": 52.99,
+  "delayed": true,
+  "exec_checked_at": "2026-12-03T11:34:05+00:00",
+  "exec_odds": 1.64,
+  "closing_fair_prob": 0.62946,
+  "closing_fair_odds": 1.589,
+  "closing_sharp_odds": 1.507,
+  "closing_at": "2026-12-03T12:44:59+00:00",
+  "clv": 0.03232
  }
 ]
