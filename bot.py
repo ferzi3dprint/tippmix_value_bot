@@ -595,6 +595,8 @@ def scan_hu_pairs(client, bets, cfg, now, stats, signals, meta, pairs, fast=Fals
         try:
             fx, so, ho, steam_fn = fetch_hu(client, cfg, pairs[fid], now, meta)
         except Exception as e:
+            if e.__class__.__name__ == "QuotaExceeded":
+                raise                      # lezárt végpont / elfogyott keret: ne égessük a kvótát a többi meccsel
             print(f"[hu] {fid}: {e.__class__.__name__}: {str(e)[:150]}")
             continue
         checked[fid] = now.isoformat()
@@ -887,6 +889,13 @@ def run(cfg):
     url = (cfg.get("dashboard") or {}).get("url") if (cfg.get("dashboard") or {}).get("enabled") else None
     new, gone = [], []
     MOVED.clear()
+    block = load_json("api_block.json", {})
+    if block.get("until") and now < parse_time(block["until"]) and os.getenv("MOCK_API") != "1":
+        print(f"[api] szünetel eddig: {block['until']} ({block.get('why')})")
+        stats["error"] = f"odds-API szünetel: {block.get('why')}"
+        runs = load_json("runs.json", [])
+        save_json("runs.json", (runs + [stats])[-300:])
+        return stats
     try:
         last_full = load_json("cache/last_full.json", {}).get("time")
         quick = cfg["api"].get("mode") == "hu" and bool(last_full) and \
@@ -952,6 +961,8 @@ def run(cfg):
                 notify.send(f"⚠️ A bot most nem tud tippet keresni: az odds-API-nál {why}. "
                             "Amíg ez így van, nem jön ajánlás. A nyitott tippek a dashboardon maradnak.")
                 save_json("sent.json", {**sent, "api_alert": today})
+            # 12 órás szünet: ne fogyjon a havi keret hiába
+            save_json("api_block.json", {"until": (now + dt.timedelta(hours=12)).isoformat(), "why": str(e)[:160]})
     finally:
         close_tm()
         ledger.save(bets)
