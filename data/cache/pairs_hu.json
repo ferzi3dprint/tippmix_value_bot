@@ -1,34 +1,4 @@
 {
- "id1000018372524048": {
-  "tm": {
-   "id": "320429306965729280",
-   "sport": "Labdarúgás",
-   "name": "Caen - AS Cannes",
-   "home": "Caen",
-   "away": "AS Cannes",
-   "home_pid": "529",
-   "away_pid": "196931025017925632",
-   "tournament": "Francia 3.",
-   "category": "Franciaország",
-   "tm_sport_id": "1",
-   "start": "2026-12-03T19:45:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000018372524048",
-   "startTime": "2026-12-03T19:45:00.000Z",
-   "participant1Name": "SM Caen",
-   "participant2Name": "AS Cannes",
-   "tournamentId": 183,
-   "tournamentName": "Ligue 3",
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5603484,
-   "name": "Caen - Cannes",
-   "score": 1.0
-  }
- },
  "id1000001772221454": {
   "tm": {
    "id": "320430567807066112",
@@ -3614,61 +3584,6 @@
   },
   "score": 0.726
  },
- "id1100013873263226": {
-  "tm": {
-   "id": "320441801669419008",
-   "sport": "Kosárlabda",
-   "name": "Real Madrid - Barcelona",
-   "home": "Real Madrid",
-   "away": "Barcelona",
-   "home_pid": "6384",
-   "away_pid": "6371",
-   "tournament": "Euroliga",
-   "category": "Európa",
-   "tm_sport_id": "8",
-   "start": "2026-12-03T19:45:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1100013873263226",
-   "startTime": "2026-12-03T19:45:00.000Z",
-   "participant1Name": "Real Madrid",
-   "participant2Name": "FC Barcelona",
-   "tournamentId": 138,
-   "tournamentName": "Euroleague",
-   "sportName": "Basketball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5603550,
-   "name": "Real Madrid - Barcelona",
-   "score": 1.0
-  }
- },
- "id1104111874765640": {
-  "tm": {
-   "id": "320441812287299584",
-   "sport": "Kosárlabda",
-   "name": "Bristol - Kapfenberg",
-   "home": "Bristol",
-   "away": "Kapfenberg",
-   "home_pid": "182853112923475968",
-   "away_pid": "36784",
-   "tournament": "ENBL",
-   "category": "Európa",
-   "tm_sport_id": "8",
-   "start": "2026-12-03T19:45:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1104111874765640",
-   "startTime": "2026-12-03T19:45:00.000Z",
-   "participant1Name": "Bristol Flyers",
-   "participant2Name": "Kapfenberg Bulls",
-   "tournamentId": 41118,
-   "tournamentName": "European North Basketball League",
-   "sportName": "Basketball"
-  },
-  "score": 1.0
- },
  "id1100013873263236": {
   "tm": {
    "id": "320441801551978496",
@@ -5108,6 +5023,31 @@
    "sportName": "Basketball"
   },
   "score": 0.745
+ },
+ "id1103564374581806": {
+  "tm": {
+   "id": "320532424750604288",
+   "sport": "Kosárlabda",
+   "name": "Gallardo - Fenerbahce 2",
+   "home": "Gallardo",
+   "away": "Fenerbahce 2",
+   "home_pid": "316425514427424768",
+   "away_pid": "156312637243707392",
+   "tournament": "Török 2., női",
+   "category": "Törökország",
+   "tm_sport_id": "8",
+   "start": "2026-12-04T15:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1103564374581806",
+   "startTime": "2026-12-04T15:00:00.000Z",
+   "participant1Name": "Gallardo",
+   "participant2Name": "Fenerbahce Gelisim",
+   "tournamentId": 35643,
+   "tournamentName": "TKBL, Women",
+   "sportName": "Basketball"
+  },
+  "score": 0.724
  },
  "id1501433573737428": {
   "tm": {
@@ -7628,66 +7568,6 @@
    "sportName": "Handball"
   },
   "score": 1.0
- },
- "id2200003076225258": {
-  "tm": {
-   "id": "321075712736960512",
-   "sport": "Kézilabda",
-   "name": "Sporting CP - Barcelona",
-   "home": "Sporting CP",
-   "away": "Barcelona",
-   "home_pid": "54921",
-   "away_pid": "115445758292971520",
-   "tournament": "BL, B csoport",
-   "category": "Európa",
-   "tm_sport_id": "7",
-   "start": "2026-12-03T19:45:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id2200003076225258",
-   "startTime": "2026-12-03T19:45:00.000Z",
-   "participant1Name": "Sporting Clube Portugal",
-   "participant2Name": "FC Barcelona",
-   "tournamentId": 30,
-   "tournamentName": "EHF Champions League",
-   "sportName": "Handball"
-  },
-  "score": 0.753,
-  "cl": {
-   "id": 5667750,
-   "name": "Sporting CP - Barcelona",
-   "score": 1.0
-  }
- },
- "id2300051774019334": {
-  "tm": {
-   "id": "321075979908882432",
-   "sport": "Röplabda",
-   "name": "Piacenza - Monza",
-   "home": "Piacenza",
-   "away": "Monza",
-   "home_pid": "6326393160089600",
-   "away_pid": "151357372490792960",
-   "tournament": "Olasz bajnokság",
-   "category": "Olaszország",
-   "tm_sport_id": "20",
-   "start": "2026-12-03T19:45:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id2300051774019334",
-   "startTime": "2026-12-03T19:45:00.000Z",
-   "participant1Name": "Gas Sales Piacenza",
-   "participant2Name": "VV Monza",
-   "tournamentId": 517,
-   "tournamentName": "SuperLega",
-   "sportName": "Volleyball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5603429,
-   "name": "Piacenza - Monza",
-   "score": 1.0
-  }
  },
  "id2300145275360686": {
   "tm": {
