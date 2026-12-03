@@ -13,17 +13,23 @@ from common import parse_time
 MAP = {"winner": "WIN", "loser": "LOSE", "void": "PUSH"}
 
 
-def find_event(event_id, start, pages=6):
-    """Az esemény eredménye a kezdés időpontja körüli találatok közül."""
-    lo, hi = start - dt.timedelta(minutes=1), start + dt.timedelta(minutes=1)
-    for page in range(1, pages + 1):
-        j = cf._post("/v2/tippmix/results?compatibility=v1",
-                     {"minDate": lo.isoformat(), "maxDate": hi.isoformat(), "pageSize": 100, "page": page})
-        for e in j.get("events") or []:
-            if e.get("id") == event_id:
-                return e
-        if page >= ((j.get("_meta") or {}).get("pageCount") or 1):
-            break
+def find_event(event_id, start, name=None, pages=4):
+    """Az esemény eredménye: névkeresés (gyors), különben a kezdés napjának találatai között."""
+    tries = []
+    if name:
+        tries.append({"search": name, "pageSize": 50})
+    loc = start.astimezone(dt.timezone(dt.timedelta(hours=1)))
+    tries.append({"minDate": loc.replace(hour=0, minute=0, second=0, microsecond=0).isoformat(),
+                  "maxDate": (loc + dt.timedelta(days=1)).replace(hour=0, minute=0, second=0, microsecond=0).isoformat(),
+                  "pageSize": 100})
+    for body in tries:
+        for page in range(1, pages + 1):
+            j = cf._post("/v2/tippmix/results?compatibility=v1", {**body, "page": page})
+            for e in j.get("events") or []:
+                if e.get("id") == event_id:
+                    return e
+            if page >= ((j.get("_meta") or {}).get("pageCount") or 1):
+                break
     return None
 
 
@@ -92,7 +98,7 @@ def settle_free(bets, cfg, now, settle_fn, after_hours=3):
             continue
         if eid not in cache:
             try:
-                cache[eid] = find_event(eid, parse_time(b["start"]))
+                cache[eid] = find_event(eid, parse_time(b["start"]), b.get("home"))
             except Exception as ex:
                 print(f"[eredmény] {eid}: {ex.__class__.__name__}: {str(ex)[:120]}")
                 cache[eid] = None

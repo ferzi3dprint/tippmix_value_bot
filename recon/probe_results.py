@@ -8,7 +8,7 @@ ok = bad = none = 0
 for b in bets:
     if b["status"] != "settled" or b.get("channel") != "classic":
         continue
-    e = results.find_event(b["tm_id"], parse_time(b["start"]))
+    e = results.find_event(b["tm_id"], parse_time(b["start"]), b["home"])
     if not e:
         print("NINCS", b["home"], b["away"]); none += 1; continue
     r1 = results.by_code(b, e)
