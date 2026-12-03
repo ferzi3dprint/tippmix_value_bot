@@ -4514,6 +4514,36 @@
   },
   "score": 1.0
  },
+ "id1000009676446722": {
+  "tm": {
+   "id": "320234330328735744",
+   "sport": "Labdarúgás",
+   "name": "Eyüpspor - Musspor",
+   "home": "Eyüpspor",
+   "away": "Musspor",
+   "home_pid": "57734",
+   "away_pid": "179050336206508032",
+   "tournament": "Török Kupa",
+   "category": "Törökország",
+   "tm_sport_id": "1",
+   "start": "2026-12-03T12:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1000009676446722",
+   "startTime": "2026-12-03T12:30:00.000Z",
+   "participant1Name": "Eyupspor",
+   "participant2Name": "Mus 1984 Musspor",
+   "tournamentId": 96,
+   "tournamentName": "Turkiye Kupasi",
+   "sportName": "Soccer"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5632716,
+   "name": "Eyüpspor - Mus 1984 Musspor",
+   "score": 1.0
+  }
+ },
  "id1002604675024622": {
   "tm": {
    "id": "321546494124564480",
@@ -11529,56 +11559,6 @@
   },
   "score": 0.835
  },
- "id2503634977424816": {
-  "tm": {
-   "id": "321582762403373056",
-   "sport": "Asztalitenisz",
-   "name": "Jakub Pilch - Pavel Wawrosz",
-   "home": "Jakub Pilch",
-   "away": "Pavel Wawrosz",
-   "home_pid": "274550304688705536",
-   "away_pid": "185657629937291264",
-   "tournament": "Cseh Liga Pro",
-   "category": "Csehország",
-   "tm_sport_id": "63",
-   "start": "2026-12-03T07:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id2503634977424816",
-   "startTime": "2026-12-03T07:30:00.000Z",
-   "participant1Name": "Pilch, Jakub",
-   "participant2Name": "Wawrosz, Pavel",
-   "tournamentId": 36349,
-   "tournamentName": "Czech Liga Pro",
-   "sportName": "Table Tennis"
-  },
-  "score": 1.0
- },
- "id2503634977424456": {
-  "tm": {
-   "id": "321582759252402176",
-   "sport": "Asztalitenisz",
-   "name": "Martin Stefek - Milan Smrcek",
-   "home": "Martin Stefek",
-   "away": "Milan Smrcek",
-   "home_pid": "197171400897884160",
-   "away_pid": "127592158820618240",
-   "tournament": "Cseh Liga Pro",
-   "category": "Csehország",
-   "tm_sport_id": "63",
-   "start": "2026-12-03T07:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id2503634977424456",
-   "startTime": "2026-12-03T07:30:00.000Z",
-   "participant1Name": "Stefek, Martin",
-   "participant2Name": "Smrcek, Milan",
-   "tournamentId": 36349,
-   "tournamentName": "Czech Liga Pro",
-   "sportName": "Table Tennis"
-  },
-  "score": 1.0
- },
  "id2503634977424632": {
   "tm": {
    "id": "321582762023788544",
@@ -11598,31 +11578,6 @@
    "startTime": "2026-12-03T08:00:00.000Z",
    "participant1Name": "Machander, Dalimil",
    "participant2Name": "Danko, Petr",
-   "tournamentId": 36349,
-   "tournamentName": "Czech Liga Pro",
-   "sportName": "Table Tennis"
-  },
-  "score": 1.0
- },
- "id2503634977424450": {
-  "tm": {
-   "id": "321582710138150912",
-   "sport": "Asztalitenisz",
-   "name": "Vaclav Dolezal - Martin Stefek",
-   "home": "Vaclav Dolezal",
-   "away": "Martin Stefek",
-   "home_pid": "138097995919970304",
-   "away_pid": "197171400897884160",
-   "tournament": "Cseh Liga Pro",
-   "category": "Csehország",
-   "tm_sport_id": "63",
-   "start": "2026-12-03T08:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id2503634977424450",
-   "startTime": "2026-12-03T08:00:00.000Z",
-   "participant1Name": "Dolezal, Vaclav",
-   "participant2Name": "Stefek, Martin",
    "tournamentId": 36349,
    "tournamentName": "Czech Liga Pro",
    "sportName": "Table Tennis"
@@ -11654,6 +11609,31 @@
   },
   "score": 1.0
  },
+ "id2503634977424450": {
+  "tm": {
+   "id": "321582710138150912",
+   "sport": "Asztalitenisz",
+   "name": "Vaclav Dolezal - Martin Stefek",
+   "home": "Vaclav Dolezal",
+   "away": "Martin Stefek",
+   "home_pid": "138097995919970304",
+   "away_pid": "197171400897884160",
+   "tournament": "Cseh Liga Pro",
+   "category": "Csehország",
+   "tm_sport_id": "63",
+   "start": "2026-12-03T08:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id2503634977424450",
+   "startTime": "2026-12-03T08:00:00.000Z",
+   "participant1Name": "Dolezal, Vaclav",
+   "participant2Name": "Stefek, Martin",
+   "tournamentId": 36349,
+   "tournamentName": "Czech Liga Pro",
+   "sportName": "Table Tennis"
+  },
+  "score": 1.0
+ },
  "id2503634977424656": {
   "tm": {
    "id": "321582711512834048",
@@ -11673,6 +11653,81 @@
    "startTime": "2026-12-03T08:00:00.000Z",
    "participant1Name": "Bresky, Jaroslav",
    "participant2Name": "Plachy, Jiri",
+   "tournamentId": 36349,
+   "tournamentName": "Czech Liga Pro",
+   "sportName": "Table Tennis"
+  },
+  "score": 1.0
+ },
+ "id2503634977424474": {
+  "tm": {
+   "id": "321582707519856640",
+   "sport": "Asztalitenisz",
+   "name": "Milan Smrcek - Tomas Andrle",
+   "home": "Milan Smrcek",
+   "away": "Tomas Andrle",
+   "home_pid": "127592158820618240",
+   "away_pid": "116988456519913472",
+   "tournament": "Cseh Liga Pro",
+   "category": "Csehország",
+   "tm_sport_id": "63",
+   "start": "2026-12-03T08:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id2503634977424474",
+   "startTime": "2026-12-03T08:30:00.000Z",
+   "participant1Name": "Smrcek, Milan",
+   "participant2Name": "Andrle, Tomas",
+   "tournamentId": 36349,
+   "tournamentName": "Czech Liga Pro",
+   "sportName": "Table Tennis"
+  },
+  "score": 1.0
+ },
+ "id2503634977424804": {
+  "tm": {
+   "id": "321582760338726912",
+   "sport": "Asztalitenisz",
+   "name": "Marek Blejchar - Josef Cabak",
+   "home": "Marek Blejchar",
+   "away": "Josef Cabak",
+   "home_pid": "189119526973001728",
+   "away_pid": "277794947489468416",
+   "tournament": "Cseh Liga Pro",
+   "category": "Csehország",
+   "tm_sport_id": "63",
+   "start": "2026-12-03T08:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id2503634977424804",
+   "startTime": "2026-12-03T08:30:00.000Z",
+   "participant1Name": "Blejchar, Marek",
+   "participant2Name": "Cabak, Josef",
+   "tournamentId": 36349,
+   "tournamentName": "Czech Liga Pro",
+   "sportName": "Table Tennis"
+  },
+  "score": 1.0
+ },
+ "id2503634977424704": {
+  "tm": {
+   "id": "321582760687902720",
+   "sport": "Asztalitenisz",
+   "name": "Pavel Wawrosz - Radovan Polasek",
+   "home": "Pavel Wawrosz",
+   "away": "Radovan Polasek",
+   "home_pid": "185657629937291264",
+   "away_pid": "173804475687948288",
+   "tournament": "Cseh Liga Pro",
+   "category": "Csehország",
+   "tm_sport_id": "63",
+   "start": "2026-12-03T08:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id2503634977424704",
+   "startTime": "2026-12-03T08:30:00.000Z",
+   "participant1Name": "Wawrosz, Pavel",
+   "participant2Name": "Polasek, Radovan",
    "tournamentId": 36349,
    "tournamentName": "Czech Liga Pro",
    "sportName": "Table Tennis"
@@ -13443,27 +13498,6 @@
    "sportName": "ESport Dota"
   },
   "score": 1.0
- },
- "id1000009676446722": {
-  "tm": null,
-  "fx": {
-   "fixtureId": "id1000009676446722",
-   "startTime": "2026-12-03T12:30:00.000Z",
-   "participant1Name": "Eyupspor",
-   "participant2Name": "Mus 1984 Musspor",
-   "tournamentId": 96,
-   "tournamentName": "Turkiye Kupasi",
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5632716,
-   "name": "Eyüpspor - Mus 1984 Musspor",
-   "score": 1.0,
-   "home": "Eyüpspor",
-   "away": "Mus 1984 Musspor",
-   "tournament": "Török Kupa"
-  }
  },
  "id1000035573932828": {
   "tm": null,
