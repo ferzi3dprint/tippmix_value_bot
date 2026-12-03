@@ -3236,7 +3236,7 @@
  {
   "id": "49bdfdd782",
   "placed_at": "2026-12-03T14:59:04+00:00",
-  "status": "open",
+  "status": "settled",
   "exec_status": "ok",
   "fixture_id": "id2300058775554684",
   "sport": "Volleyball",
@@ -3279,6 +3279,11 @@
   "closing_fair_odds": 1.209,
   "closing_sharp_odds": 1.177,
   "closing_at": "2026-12-03T16:59:59+00:00",
-  "clv": 0.03422
+  "clv": 0.03422,
+  "result": "WIN",
+  "payout": 2500.0,
+  "profit": 500.0,
+  "settled_at": "2026-12-03T20:39:33.586557+00:00",
+  "settled_by": "tippmix"
  }
 ]
