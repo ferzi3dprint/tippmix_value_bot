@@ -67,6 +67,20 @@ def gone_message(gone):
     return "\n".join(L)
 
 
+def replay_message(past, bets, cfg):
+    """Utólagos szimuláció: a lejátszott meccseken mit tett volna a bot (nem megtehető ajánlás, csak napló)."""
+    ok = [b for b in past if b["status"] != "skipped"]
+    L = [f"🕰️ Utólagos szimuláció: {len(ok)} fogadás lett volna a most lezárult meccseken"
+         + (f" ({len(past) - len(ok)} az ellenőrzésnél kiesett)" if len(past) > len(ok) else "")]
+    for b in ok[:12]:
+        clv = f" · CLV {b['clv'] * 100:+.1f}%" if b.get("clv") is not None else ""
+        L.append(f"• {'🎰 ' if b.get('channel') == 'classic' else ''}{_match(b)} · {b.get('tm_tip') or b['label']} "
+                 f"@{o2(b['odds'])} · EV {b['ev'] * 100:+.1f}%{clv}")
+    if len(ok) > 12:
+        L.append(f"… és még {len(ok) - 12}")
+    return "\n".join(L)
+
+
 def moved_message(moved, cfg):
     L = ["🔄 Módosult ajánlás – a Tippmix lejjebb vitte az oddsot, de a friss piaci ár alapján még megéri:"]
     for b in moved:

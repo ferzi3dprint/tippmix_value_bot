@@ -17,6 +17,7 @@ import report
 from common import load_config, load_json, save_json, now_utc, parse_time, sleep_minutes, to_local
 import tippmixfeed
 import classicfeed
+import replay
 from freefeed import snapshot, steam_from_history
 from matcher import match_fixtures, odds_consistent
 from valuefinder import devig, find_values, kelly_stake, market_prices, odds_band, outcome_label
@@ -105,6 +106,8 @@ def paid_calls_left(client, cfg):
     """Ennyi fizetős kérés használható még a hónapban (a tartalék felett). A /v4/account hívás ingyenes."""
     try:
         acc = client.account()
+        if "request_limit" not in acc:               # új fiók-szerkezet: a keret az előfizetésben van
+            acc = next((x for x in acc.get("subscriptions") or [] if x.get("is_active")), {})
         left = acc["request_limit"] - acc["request_count"] - cfg["api"]["quota_reserve"]
         save_json("quota.json", {**load_json("quota.json", {}), "limit": acc["request_limit"],
                                  "remaining": acc["request_limit"] - acc["request_count"]})
@@ -243,7 +246,7 @@ def place(cands, bets, cfg, now, tours, channel="pro"):
     all_bets, bets = bets, ledger.channel(bets, channel)
     br = ledger.bankroll(bets, cfg)
     pending = "pending" if (cfg.get("execution") or {}).get("enabled") else "ok"
-    cap = daily_bet_cap(cfg, now) if cfg["api"].get("mode") in ("free", "hu") else None
+    cap = daily_bet_cap(cfg, now) if cfg["api"].get("mode") in ("free", "hu") and not delayed(cfg) else None
     tz = ZoneInfo(cfg["timezone"])
     today = to_local(now, cfg).date()
     for fx, so, c in sorted(cands, key=lambda x: -x[2]["ev"]):
@@ -382,13 +385,13 @@ def ref_books(cfg):
     return [cfg["api"]["sharp_book"]] + list((cfg.get("hu") or {}).get("consensus_books") or [])[:2]
 
 
-def reference_book(books, meta, cfg):
+def reference_book(books, meta, cfg, at=None):
     """A fair ár forrása piaconként: ha a Pinnacle árazza, a Pinnacle; különben a többi iroda árrés-mentes átlaga
     (legalább consensus_min_books irodából). A konszenzusos piacokat megjelöli (szigorúbb EV-küszöb)."""
-    pin = snapshot(books.get(cfg["api"]["sharp_book"])) or {"bookmakerIsActive": True, "markets": {}}
+    pin = snapshot(books.get(cfg["api"]["sharp_book"]), at) or {"bookmakerIsActive": True, "markets": {}}
     out = {"bookmakerIsActive": True, "suspended": False, "markets": dict(pin.get("markets") or {})}
     hu = cfg.get("hu") or {}
-    others = [snapshot(books.get(b)) for b in hu.get("consensus_books") or [] if books.get(b)]
+    others = [snapshot(books.get(b), at) for b in hu.get("consensus_books") or [] if books.get(b)]
     others = [o for o in others if o]
     if not others:
         return out
@@ -413,6 +416,12 @@ def reference_book(books, meta, cfg):
     return out
 
 
+def delayed(cfg):
+    """Utólagos mód: a Pinnacle-előzmény csak lejátszott meccsre érhető el, így a Tippmix-oddsokat most jegyezzük fel,
+    és a meccs után játsszuk vissza."""
+    return bool((cfg.get("hu") or {}).get("delayed"))
+
+
 def fetch_hu(client, cfg, pair, now, meta):
     """Egy párosított meccs: (fixture a bothoz, Tippmix-könyv, Pinnacle-könyv, steam_fn)."""
     sess = tm_session()
@@ -425,12 +434,15 @@ def fetch_hu(client, cfg, pair, now, meta):
     else:       # csak a klasszikus Tippmixen van fent
         so = {"bookmakerIsActive": True, "markets": {}}
         m = {"id": None, **(pair.get("cl") or {})}
-    try:
-        h = client.historical_odds(fx["fixtureId"], ",".join(ref_books(cfg))) or {}
-    except RuntimeError as e:
-        if "HTTP 400" not in str(e):
-            raise
-        h = client.historical_odds(fx["fixtureId"], cfg["api"]["sharp_book"]) or {}
+    if delayed(cfg):
+        h = {}
+    else:
+        try:
+            h = client.historical_odds(fx["fixtureId"], ",".join(ref_books(cfg))) or {}
+        except RuntimeError as e:
+            if "HTTP 400" not in str(e):
+                raise
+            h = client.historical_odds(fx["fixtureId"], cfg["api"]["sharp_book"]) or {}
     books = h.get("bookmakers") or {}
     sh = books.get(cfg["api"]["sharp_book"])
     ho = reference_book(books, meta, cfg)
@@ -585,7 +597,7 @@ def scan_hu_pairs(client, bets, cfg, now, stats, signals, meta, pairs, fast=Fals
         elif not last or now - parse_time(last) >= dt.timedelta(minutes=fr["far_recheck_minutes"]):
             far.append((mins, fid))
     order = [f for _, f in sorted(near)] + [f for _, f in sorted(far)]
-    order = order[: fr["max_fixtures_per_run"]]
+    order = order[: (cfg["hu"].get("delayed_max_fixtures", 400) if delayed(cfg) else fr["max_fixtures_per_run"])]
 
     cands, hot, sharp_now, both, rejected, near_miss, rej_ex, no_main = [], [], {}, 0, 0, [], [], 0
     cl_cands, cl_miss, cl_checked = [], [], 0
@@ -600,6 +612,9 @@ def scan_hu_pairs(client, bets, cfg, now, stats, signals, meta, pairs, fast=Fals
             print(f"[hu] {fid}: {e.__class__.__name__}: {str(e)[:150]}")
             continue
         checked[fid] = now.isoformat()
+        if delayed(cfg):
+            replay.record(SNAPS, fx, so, fx.get("cl_book"), now)
+            continue
         if ho:
             sharp_now[fid] = ho
         cb = fx.get("cl_book")
@@ -778,6 +793,113 @@ def scan(client, bets, cfg, now, stats, hist, signals):
 
 # --- végrehajthatóság és gyors újraellenőrzés -------------------------------
 
+SNAPS = {}   # utólagos mód: a Tippmix-odds feljegyzések (run() tölti be és menti)
+
+
+def _hist_finished(client, cfg, fid):
+    """Pinnacle-előzmény egy lejátszott meccsre (ingyenes). None, ha még nem számít befejezettnek."""
+    try:
+        try:
+            return client.historical_odds(fid, ",".join(ref_books(cfg))) or {}
+        except RuntimeError as e:
+            if "HTTP 400" not in str(e):
+                raise
+            return client.historical_odds(fid, cfg["api"]["sharp_book"]) or {}
+    except Exception as e:
+        if "finished" in str(e) or "RESTRICTED" in str(e):
+            return None                       # még nem lejátszott – később újra
+        raise
+
+
+def _exec_replay(b, s, ch, books, meta, cfg, t):
+    """A 3 perces végrehajthatóság utólag: a Tippmix-ár az első feljegyzésnél a jelzés + 3 perc után."""
+    ex = cfg.get("execution") or {}
+    at = t + dt.timedelta(minutes=ex.get("confirm_after_minutes", 3))
+    key = f"{b['market_id']}:{b['outcome_id']}"
+    p2 = replay.price_after(s, ch, key, at)
+    b["exec_checked_at"] = at.isoformat()
+    if p2 == "unknown":                     # nincs feljegyzés a közelben: változatlannak vesszük
+        b["exec_status"], b["exec_odds"] = "ok", b["odds"]
+        return
+    b["exec_odds"] = p2
+    m = meta.get(b["market_id"])
+    oids = [o["outcomeId"] for o in m["outcomes"]] if m else []
+    hp = market_prices(reference_book(books, meta, cfg, at), b["market_id"], oids) if m else None
+    p_now = devig(hp, cfg["scan"].get("devig_method", "power"))[oids.index(b["outcome_id"])] if hp else b["fair_prob"]
+    if p2 is not None and p2 >= b["signal_odds"]:
+        b["exec_status"] = "ok"
+    elif p2 is not None and p2 * p_now - 1 >= ex.get("min_ev_after_move", 0.0):
+        b.update({"exec_status": "moved", "odds": p2, "fair_prob": round(p_now, 5), "fair_odds": round(1 / p_now, 3),
+                  "min_odds": round((1 + ex.get("min_ev_after_move", 0.01)) / p_now, 2), "ev": round(p2 * p_now - 1, 5),
+                  "band": odds_band(p2)})
+        b["expected_profit"] = round(b["stake"] * b["ev"], 2)
+    else:
+        b["exec_status"], b["status"] = "gone", "skipped"
+
+
+def replay_finished(client, bets, signals, cfg, now, meta, stats):
+    """Utólagos szimuláció a lejátszott meccsekre (lásd replay.py)."""
+    hu = cfg["hu"]
+    wait = dt.timedelta(hours=hu.get("replay_after_hours", 3))
+    retry = dt.timedelta(hours=2)
+    due = sorted((fid for fid, s in SNAPS.items() if not s.get("done")
+                  and now >= parse_time(s["fx"]["startTime"]) + wait
+                  and (not s.get("tried") or now - parse_time(s["tried"]) >= retry)),
+                 key=lambda f: SNAPS[f]["fx"]["startTime"])[: hu.get("replay_per_run", 40)]
+    new, done, sharp = [], 0, cfg["api"]["sharp_book"]
+    gap = dt.timedelta(minutes=cfg["scan"]["min_minutes_before_start"])
+    for fid in due:
+        s = SNAPS[fid]
+        s["tried"] = now.isoformat()
+        try:
+            h = _hist_finished(client, cfg, fid)
+        except Exception as e:
+            if "LIMIT" in str(e):
+                raise
+            print(f"[utólag] {fid}: {e.__class__.__name__}: {str(e)[:150]}")
+            continue
+        if h is None:
+            continue
+        books = h.get("bookmakers") or {}
+        sh = books.get(sharp)
+        fx = s["fx"]
+        start = parse_time(fx["startTime"])
+        placed = set()
+        for t in replay.times(s, start - gap):
+            ho = reference_book(books, meta, cfg, t)
+            if not ho.get("markets"):
+                continue
+            steam_fn = (lambda mid, oids, _t=t: steam_from_history(sh, mid, oids, _t, cfg))
+            for ch, channel in (("pro", "pro"), ("cl", "classic")):
+                if channel in placed:
+                    continue
+                so = replay.book_at(s, ch, t)
+                if not so["markets"] or main_consistent(so, ho, meta, cfg) is False:
+                    continue
+                fxx = fx if ch == "pro" else {**fx, "tm_url": classicfeed.HOME, "tm_id": fx.get("cl_id")}
+                cs, _ = evaluate(fxx, so, ho, meta, None, t, cfg, steam_fn)
+                if not cs:
+                    continue
+                rows = [(fxx, so, c) for c in cs]
+                if ch == "pro":
+                    record_signals(signals, rows, ledger.channel(bets, "pro"), t)
+                got = place(rows, bets, cfg, t, {}, channel=channel)
+                for b in got:
+                    b["delayed"] = True
+                    _exec_replay(b, s, ch, books, meta, cfg, t)
+                if got:
+                    placed.add(channel)
+                    new += got
+        close = {fid: reference_book(books, meta, cfg, start)}
+        before = start - dt.timedelta(seconds=1)
+        update_closing([b for b in bets if b["fixture_id"] == fid], close, meta, before, cfg)
+        update_closing([x for x in signals if x["fixture_id"] == fid], close, meta, before, cfg)
+        s["done"] = True
+        done += 1
+    stats.update({"replayed": done, "replay_due": len(due), "replay_bets": len([b for b in new if b["status"] != "skipped"])})
+    return new
+
+
 MOVED = []   # a 3 perces ellenőrzésnél módosult (de még megérő) ajánlások – Telegram-frissítéshez
 
 
@@ -904,7 +1026,7 @@ def run(cfg):
         if not quick and os.getenv("MOCK_API") != "1":
             paid_calls_left(client, cfg)         # kvóta-állapot frissítése (ingyenes hívás) a napi plafonhoz
         stats["settled"] = len(settled)
-        if (cfg.get("execution") or {}).get("enabled"):
+        if (cfg.get("execution") or {}).get("enabled") and not delayed(cfg):
             _, g = recheck(client, bets, cfg, now, [], hist, stats)       # előző futásból maradt függő fogadások
             gone += g
         if cfg["api"].get("mode") == "hu" and not quick and (cfg.get("hu") or {}).get("watch_boosts", True) \
@@ -917,9 +1039,20 @@ def run(cfg):
             last_full = load_json("cache/last_full.json", {}).get("time")
             fast = bool(last_full) and now - parse_time(last_full) < dt.timedelta(minutes=cfg["hu"].get("full_every_minutes", 20) - 1) \
                 and os.getenv("FORCE_FULL") != "1"
+            if delayed(cfg):
+                SNAPS.clear()
+                SNAPS.update(replay.load())
             new, hot = scan_hu(client, bets, cfg, now, stats, signals, fast=fast)
             if not fast:
                 save_json("cache/last_full.json", {"time": now.isoformat()})
+            if delayed(cfg):
+                past = [] if fast else replay_finished(client, bets, signals, cfg, now, markets_meta(client, now), stats)
+                replay.prune(SNAPS, now)
+                replay.save(SNAPS)
+                stats["snapshots"] = len(SNAPS)
+                if past and cfg["notify"]["each_run_new_bets"]:
+                    notify.send(report.replay_message(past, bets, cfg))
+                new, hot = [], []
         elif cfg["api"].get("mode") == "free":
             new, hot = scan_free(client, bets, cfg, now, stats, signals)
         else:

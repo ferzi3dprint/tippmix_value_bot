@@ -26,6 +26,12 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
+      - name: Tippmix-odds feljegyzések visszatöltése (utólagos szimulációhoz)
+        uses: actions/cache/restore@v4
+        with:
+          path: snaps
+          key: snaps-${{ github.run_id }}
+          restore-keys: snaps-
       - name: Bot 5 percenként gyors kör, 20 percenként teljes kör (kb. 5,5 óra)
         run: python loop.py
         env:
@@ -37,6 +43,12 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           DASHBOARD_TOKEN: ${{ secrets.DASHBOARD_TOKEN }}
           DASHBOARD_PASSWORD: ${{ secrets.DASHBOARD_PASSWORD }}
+      - name: Tippmix-odds feljegyzések mentése
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: snaps
+          key: snaps-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Következő kör indítása
         if: always()
         run: |

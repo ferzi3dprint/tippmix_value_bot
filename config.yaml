@@ -22,6 +22,11 @@ api:
 classic:                       # klasszikus (lottózós) Tippmix: külön tőke, külön kimutatás; ugyanazok a szűrők
   enabled: true
 hu:                            # csak mode: hu esetén
+  delayed: true                # utólagos mód: a Pinnacle-előzmény csak lejátszott meccsre érhető el ingyen -> a Tippmix-oddsokat
+                               # most jegyezzük fel, a meccs után visszajátsszuk (replay.py)
+  delayed_max_fixtures: 400    # körönként ennyi meccs Tippmix-oddsát jegyzi fel
+  replay_after_hours: 3        # a kezdés után ennyivel kéri le a Pinnacle-előzményt
+  replay_per_run: 40           # teljes körönként ennyi meccset játszik vissza (5 mp/kérés)
   match_threshold: 0.72        # Tippmix ↔ Pinnacle névegyezés küszöbe (0–1)
   max_prob_diff: 0.15          # ha a két iroda fő piaca ennél jobban eltér, a párosítás valószínűleg téves -> kihagyja
   fast_minutes: 5              # gyors kör: a hamarosan kezdődő meccsek ilyen gyakran (a teljes kör marad 20 percenként)

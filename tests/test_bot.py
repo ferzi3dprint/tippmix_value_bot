@@ -414,3 +414,17 @@ def test_all_sports_generic_markets():
                   "outcomes": [{"outcomeId": 223, "outcomeName": "1"}, {"outcomeId": 224, "outcomeName": "X"}, {"outcomeId": 225, "outcomeName": "2"}]}}
     idx = tf.op_index(meta)
     assert idx[("Darts", "main", 0.0)][0] == 191 and idx[("Kézilabda", "1x2reg", 0.0)][1]["draw"] == 224
+
+
+def test_delayed_replay_mode(tmp_path, monkeypatch):
+    """Utólagos mód: a Tippmix-oddsok feljegyzése menet közben, a fogadás a lejátszott meccs visszajátszásából."""
+    monkeypatch.setenv("DATA_DIR", str(tmp_path))
+    import json
+    import demo
+    demo.main(3)
+    bets = ledger.load()
+    assert bets and all(b.get("delayed") for b in bets)
+    assert all(b.get("exec_status") in ("ok", "moved", "gone") for b in bets)
+    assert any(b.get("clv") is not None for b in bets)
+    runs = json.load(open(tmp_path / "runs.json"))
+    assert any(r.get("replayed") for r in runs) and not any(r.get("error") for r in runs)

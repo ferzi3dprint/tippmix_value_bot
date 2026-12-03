@@ -61,7 +61,7 @@ def steam_from_history(sharp_hist, market_id, outcome_ids, now, cfg):
     if now - base_t < dt.timedelta(minutes=sc["min_age_minutes"]):
         return {}
     old = market_prices(snapshot(sharp_hist, base_t), market_id, outcome_ids)
-    cur = market_prices(snapshot(sharp_hist), market_id, outcome_ids)
+    cur = market_prices(snapshot(sharp_hist, now), market_id, outcome_ids)   # „most” (utólagos szimulációnál a múltbeli időpont)
     if not old or not cur:
         return {}
     lim = cfg["scan"]["max_sharp_overround"]
