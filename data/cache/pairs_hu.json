@@ -1,64 +1,4 @@
 {
- "id1000096576998838": {
-  "tm": {
-   "id": "320665755440979968",
-   "sport": "Labdarúgás",
-   "name": "Fanja - Al-Seeb",
-   "home": "Fanja",
-   "away": "Al-Seeb",
-   "home_pid": "182242599907676160",
-   "away_pid": "183135555399241728",
-   "tournament": "Ománi bajnokság",
-   "category": "Omán",
-   "tm_sport_id": "1",
-   "start": "2026-12-03T15:20:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000096576998838",
-   "startTime": "2026-12-03T15:20:00.000Z",
-   "participant1Name": "Fanja",
-   "participant2Name": "Al-Seeb",
-   "tournamentId": 965,
-   "tournamentName": "Omani League",
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5674050,
-   "name": "Fanja - Al-Seeb",
-   "score": 1.0
-  }
- },
- "id1002697475949166": {
-  "tm": {
-   "id": "320409690636886016",
-   "sport": "Labdarúgás",
-   "name": "Mosul FC - Al-Minaa",
-   "home": "Mosul FC",
-   "away": "Al-Minaa",
-   "home_pid": "254824222730608640",
-   "away_pid": "219574388548325376",
-   "tournament": "Iraki bajnokság",
-   "category": "Irak",
-   "tm_sport_id": "1",
-   "start": "2026-12-03T15:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1002697475949166",
-   "startTime": "2026-12-03T15:30:00.000Z",
-   "participant1Name": "AL Mosul SC",
-   "participant2Name": "AL Minaa",
-   "tournamentId": 26974,
-   "tournamentName": "Stars League",
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5603479,
-   "name": "Al-Mosul - Al-Minaa",
-   "score": 1.0
-  }
- },
  "id1000084676937374": {
   "tm": {
    "id": "321041755027873792",
@@ -3904,36 +3844,6 @@
    "score": 0.846
   }
  },
- "id1000097175174754": {
-  "tm": {
-   "id": "320412853557338112",
-   "sport": "Labdarúgás",
-   "name": "Al-Jazeera (UAE) - Al-Ain (UAE)",
-   "home": "Al-Jazeera (UAE)",
-   "away": "Al-Ain (UAE)",
-   "home_pid": "59038",
-   "away_pid": "11950",
-   "tournament": "Egyesült Arab Emirátusok bajnokság",
-   "category": "Egyesült Arab Emirátusok",
-   "tm_sport_id": "1",
-   "start": "2026-12-03T15:25:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000097175174754",
-   "startTime": "2026-12-03T15:25:00.000Z",
-   "participant1Name": "Al Jazira (UAE)",
-   "participant2Name": "Al Ain FC",
-   "tournamentId": 971,
-   "tournamentName": "Arabian Gulf League",
-   "sportName": "Soccer"
-  },
-  "score": 0.922,
-  "cl": {
-   "id": 5603489,
-   "name": "Al-Jazeera (UAE) - Al-Ain (UAE)",
-   "score": 1.0
-  }
- },
  "id1000003572513346": {
   "tm": {
    "id": "320518877625786368",
@@ -4166,36 +4076,6 @@
   "cl": {
    "id": 5613501,
    "name": "Pardubice - Slavia Praha",
-   "score": 1.0
-  }
- },
- "id1000082576805476": {
-  "tm": {
-   "id": "320413483159068672",
-   "sport": "Labdarúgás",
-   "name": "Al-Ahli (QAT) - Al-Sadd",
-   "home": "Al-Ahli (QAT)",
-   "away": "Al-Sadd",
-   "home_pid": "295473",
-   "away_pid": "11951",
-   "tournament": "Katari bajnokság",
-   "category": "Katar",
-   "tm_sport_id": "1",
-   "start": "2026-12-03T15:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000082576805476",
-   "startTime": "2026-12-03T15:30:00.000Z",
-   "participant1Name": "Al Ahli Doha SC",
-   "participant2Name": "Al Sadd SC",
-   "tournamentId": 825,
-   "tournamentName": "Stars League",
-   "sportName": "Soccer"
-  },
-  "score": 0.848,
-  "cl": {
-   "id": 5656059,
-   "name": "Al-Ahli (QAT) - Al-Sadd",
    "score": 1.0
   }
  },
@@ -4557,12 +4437,7 @@
    "tournamentName": "Eerste Divisie",
    "sportName": "Soccer"
   },
-  "score": 0.767,
-  "cl": {
-   "id": 5612967,
-   "name": "Helmond - Utrecht 2",
-   "score": 1.0
-  }
+  "score": 0.767
  },
  "id1000013172044878": {
   "tm": {
@@ -5807,7 +5682,12 @@
    "tournamentName": "PBA, Governors Cup",
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5656092,
+   "name": "Converge Fiberxers - NLEX Road Warriors",
+   "score": 1.0
+  }
  },
  "id1104494774975492": {
   "tm": {
@@ -9382,7 +9262,12 @@
    "tournamentName": "Pro Hockey League",
    "sportName": "Ice Hockey"
   },
-  "score": 0.794
+  "score": 0.794,
+  "cl": {
+   "id": 5612856,
+   "name": "Bejbarisz Atirau - Nomad",
+   "score": 1.0
+  }
  },
  "id1500026772677672": {
   "tm": {
@@ -10269,36 +10154,6 @@
   },
   "score": 1.0
  },
- "id2200006370920608": {
-  "tm": {
-   "id": "321568548800503808",
-   "sport": "Kézilabda",
-   "name": "Törökország - Görögország",
-   "home": "Törökország",
-   "away": "Görögország",
-   "home_pid": "48713",
-   "away_pid": "1524960",
-   "tournament": "Eb, női, C csoport",
-   "category": "Európa",
-   "tm_sport_id": "7",
-   "start": "2026-12-03T15:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id2200006370920608",
-   "startTime": "2026-12-03T15:30:00.000Z",
-   "participant1Name": "Turkiye",
-   "participant2Name": "Greece",
-   "tournamentId": 63,
-   "tournamentName": "European Championship Women",
-   "sportName": "Handball"
-  },
-  "score": 0.838,
-  "cl": {
-   "id": 5603623,
-   "name": "Törökország - Görögország",
-   "score": 1.0
-  }
- },
  "id2200003076225258": {
   "tm": {
    "id": "321075712736960512",
@@ -10442,7 +10297,12 @@
    "tournamentName": "Superliga",
    "sportName": "Volleyball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5603651,
+   "name": "Montes Claros - Guarulhos",
+   "score": 1.0
+  }
  },
  "id2300146875360824": {
   "tm": {
@@ -10718,31 +10578,6 @@
    "name": "D. Hedman - Irina Armstrong",
    "score": 1.0
   }
- },
- "id1903399477432604": {
-  "tm": {
-   "id": "321590008489254912",
-   "sport": "Darts",
-   "name": "Jim McEwan - Johnny Haines",
-   "home": "Jim McEwan",
-   "away": "Johnny Haines",
-   "home_pid": "185672653176098816",
-   "away_pid": "147891406587875328",
-   "tournament": "Modus Super Series",
-   "category": "Világ",
-   "tm_sport_id": "45",
-   "start": "2026-12-03T15:25:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1903399477432604",
-   "startTime": "2026-12-03T15:15:00.000Z",
-   "participant1Name": "McEwan, Jim",
-   "participant2Name": "Haines, Johnny",
-   "tournamentId": 33994,
-   "tournamentName": "Modus Super Series",
-   "sportName": "Darts"
-  },
-  "score": 1.0
  },
  "id1903399477432608": {
   "tm": {
@@ -11187,7 +11022,12 @@
    "tournamentName": "UEFA Futsal Champ. League",
    "sportName": "Futsal"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5632772,
+   "name": "Stalitsza Minszk - Minerva Bern",
+   "score": 0.731
+  }
  },
  "id2900077076437422": {
   "tm": {
@@ -11262,7 +11102,12 @@
    "tournamentName": "UEFA Futsal Champ. League",
    "sportName": "Futsal"
   },
-  "score": 0.892
+  "score": 0.892,
+  "cl": {
+   "id": 5632770,
+   "name": "Kajrat Almati - Piast Gliwice",
+   "score": 1.0
+  }
  },
  "id2902644473322090": {
   "tm": {
@@ -11709,6 +11554,27 @@
   },
   "score": 1.0
  },
+ "id1000035573932828": {
+  "tm": null,
+  "fx": {
+   "fixtureId": "id1000035573932828",
+   "startTime": "2026-12-03T18:00:00.000Z",
+   "participant1Name": "ACS FC Bacau",
+   "participant2Name": "SC FC Voluntari",
+   "tournamentId": 355,
+   "tournamentName": "Romania Cup",
+   "sportName": "Soccer"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5602862,
+   "name": "FC Bacau - Voluntari",
+   "score": 1.0,
+   "home": "FC Bacau",
+   "away": "Voluntari",
+   "tournament": "Román Kupa, 4. csoport"
+  }
+ },
  "id1000111576163438": {
   "tm": null,
   "fx": {
@@ -11835,27 +11701,6 @@
    "tournament": "Angers, női egyes"
   }
  },
- "id1205274877168496": {
-  "tm": null,
-  "fx": {
-   "fixtureId": "id1205274877168496",
-   "startTime": "2026-12-04T08:30:00.000Z",
-   "participant1Name": "Talan Lopatic, Luka",
-   "participant2Name": "Loge, Jack",
-   "tournamentId": 52748,
-   "tournamentName": "ATP Challenger Chisinau Indoors, Moldova Men Singles",
-   "sportName": "Tennis"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5696847,
-   "name": "L. Talan Lopatic - Jack Loge",
-   "score": 1.0,
-   "home": "L. Talan Lopatic",
-   "away": "Jack Loge",
-   "tournament": "Kisinyov, férfi egyes"
-  }
- },
  "id1200385577169070": {
   "tm": null,
   "fx": {
@@ -11917,48 +11762,6 @@
    "home": "Gon. Villanueva",
    "away": "P.A. Saraiva dos Santos",
    "tournament": "Temuco, férfi egyes"
-  }
- },
- "id1203809177167532": {
-  "tm": null,
-  "fx": {
-   "fixtureId": "id1203809177167532",
-   "startTime": "2026-12-03T18:30:00.000Z",
-   "participant1Name": "Nefve, Axel",
-   "participant2Name": "Soto, Matias",
-   "tournamentId": 38091,
-   "tournamentName": "ATP Challenger Temuco, Chile, Men Singles",
-   "sportName": "Tennis"
-  },
-  "score": 0.889,
-  "cl": {
-   "id": 5697040,
-   "name": "A. Nefve - Mat. Soto",
-   "score": 0.889,
-   "home": "A. Nefve",
-   "away": "Mat. Soto",
-   "tournament": "Temuco, férfi egyes"
-  }
- },
- "id1205274877168498": {
-  "tm": null,
-  "fx": {
-   "fixtureId": "id1205274877168498",
-   "startTime": "2026-12-04T08:30:00.000Z",
-   "participant1Name": "Monday, Johannus",
-   "participant2Name": "Faurel, Thomas",
-   "tournamentId": 52748,
-   "tournamentName": "ATP Challenger Chisinau Indoors, Moldova Men Singles",
-   "sportName": "Tennis"
-  },
-  "score": 0.86,
-  "cl": {
-   "id": 5696820,
-   "name": "Joh. Monday - T. Faurel",
-   "score": 0.86,
-   "home": "Joh. Monday",
-   "away": "T. Faurel",
-   "tournament": "Kisinyov, férfi egyes"
   }
  },
  "id1203809177167530": {
@@ -12318,69 +12121,6 @@
    "tournament": "BL, női, E csoport"
   }
  },
- "id1903399477432606": {
-  "tm": null,
-  "fx": {
-   "fixtureId": "id1903399477432606",
-   "startTime": "2026-12-03T15:30:00.000Z",
-   "participant1Name": "Howson, Richie",
-   "participant2Name": "Mawson, Gary",
-   "tournamentId": 33994,
-   "tournamentName": "Modus Super Series",
-   "sportName": "Darts"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5704831,
-   "name": "R. Howson - G. Mawson",
-   "score": 1.0,
-   "home": "R. Howson",
-   "away": "G. Mawson",
-   "tournament": "ModusSuperS.,Seniors Showdown"
-  }
- },
- "id1903399477432610": {
-  "tm": null,
-  "fx": {
-   "fixtureId": "id1903399477432610",
-   "startTime": "2026-12-03T16:05:00.000Z",
-   "participant1Name": "Mawson, Gary",
-   "participant2Name": "Thornton, Robert",
-   "tournamentId": 33994,
-   "tournamentName": "Modus Super Series",
-   "sportName": "Darts"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5704839,
-   "name": "G. Mawson - R. Thornton",
-   "score": 1.0,
-   "home": "G. Mawson",
-   "away": "R. Thornton",
-   "tournament": "ModusSuperS.,Seniors Showdown"
-  }
- },
- "id1903399477432614": {
-  "tm": null,
-  "fx": {
-   "fixtureId": "id1903399477432614",
-   "startTime": "2026-12-03T16:40:00.000Z",
-   "participant1Name": "Mawson, Gary",
-   "participant2Name": "Huntley, Michael",
-   "tournamentId": 33994,
-   "tournamentName": "Modus Super Series",
-   "sportName": "Darts"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5704846,
-   "name": "G. Mawson - M. Huntley",
-   "score": 1.0,
-   "home": "G. Mawson",
-   "away": "M. Huntley",
-   "tournament": "ModusSuperS.,Seniors Showdown"
-  }
- },
  "id2803029275712792": {
   "tm": null,
   "fx": {
@@ -12525,6 +12265,48 @@
    "score": 0.883,
    "home": "V. Sirenko",
    "away": "Cha. Martin",
+   "tournament": "Profi mérkőzés"
+  }
+ },
+ "id2102432776425650": {
+  "tm": null,
+  "fx": {
+   "fixtureId": "id2102432776425650",
+   "startTime": "2026-12-04T21:00:00.000Z",
+   "participant1Name": "Hennessy, Francesca",
+   "participant2Name": "Wonyou, Johanna",
+   "tournamentId": 24327,
+   "tournamentName": "International Matchups",
+   "sportName": "Boxing"
+  },
+  "score": 0.86,
+  "cl": {
+   "id": 5632774,
+   "name": "Fra. Hennessy - J. Wonyou",
+   "score": 0.86,
+   "home": "Fra. Hennessy",
+   "away": "J. Wonyou",
+   "tournament": "Profi mérkőzés"
+  }
+ },
+ "id2102432776941188": {
+  "tm": null,
+  "fx": {
+   "fixtureId": "id2102432776941188",
+   "startTime": "2026-12-04T20:30:00.000Z",
+   "participant1Name": "Whale, Elliot",
+   "participant2Name": "Bobby, Faulker,",
+   "tournamentId": 24327,
+   "tournamentName": "International Matchups",
+   "sportName": "Boxing"
+  },
+  "score": 0.731,
+  "cl": {
+   "id": 5674062,
+   "name": "E. Whale - B. Faulkner",
+   "score": 0.731,
+   "home": "E. Whale",
+   "away": "B. Faulkner",
    "tournament": "Profi mérkőzés"
   }
  },
