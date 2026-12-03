@@ -1,34 +1,4 @@
 {
- "id1000024277285580": {
-  "tm": {
-   "id": "321255765852626944",
-   "sport": "Labdarúgás",
-   "name": "San Jose - Houston",
-   "home": "San Jose",
-   "away": "Houston",
-   "home_pid": "1523",
-   "away_pid": "61721",
-   "tournament": "MLS",
-   "category": "USA",
-   "tm_sport_id": "1",
-   "start": "2026-12-03T03:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000024277285580",
-   "startTime": "2026-12-03T03:00:00.000Z",
-   "participant1Name": "San Jose Earthquakes",
-   "participant2Name": "Houston Dynamo",
-   "tournamentId": 242,
-   "tournamentName": "MLS",
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5695584,
-   "name": "San Jose - Houston",
-   "score": 1.0
-  }
- },
  "id1000074675824898": {
   "tm": {
    "id": "321574334961360896",
@@ -4439,6 +4409,61 @@
   },
   "score": 1.0
  },
+ "id1002604675024612": {
+  "tm": {
+   "id": "321542098918645760",
+   "sport": "Labdarúgás",
+   "name": "Club Deportivo Huarte - Izarra",
+   "home": "Club Deportivo Huarte",
+   "away": "Izarra",
+   "home_pid": "3042244572246016",
+   "away_pid": "77272",
+   "tournament": "Spanyol 5., 15. csoport",
+   "category": "Spanyolország",
+   "tm_sport_id": "1",
+   "start": "2026-12-03T15:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1002604675024612",
+   "startTime": "2026-12-03T15:00:00.000Z",
+   "participant1Name": "CD Huarte",
+   "participant2Name": "CD Izarra",
+   "tournamentId": 26046,
+   "tournamentName": "Tercera Federacion, Group 15",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "id1003619373658476": {
+  "tm": {
+   "id": "320926344111267840",
+   "sport": "Labdarúgás",
+   "name": "Asyut Petroleum - Al-Mokawloon Arab",
+   "home": "Asyut Petroleum",
+   "away": "Al-Mokawloon Arab",
+   "home_pid": "2701150046941184",
+   "away_pid": "127258",
+   "tournament": "Egyiptomi Liga-kupa",
+   "category": "Egyiptom",
+   "tm_sport_id": "1",
+   "start": "2026-12-03T15:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1003619373658476",
+   "startTime": "2026-12-03T15:00:00.000Z",
+   "participant1Name": "Asyut Petroleum",
+   "participant2Name": "Al Mokawloon Al Arab",
+   "tournamentId": 36193,
+   "tournamentName": "League Cup",
+   "sportName": "Soccer"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5603444,
+   "name": "Asyut Petroleum - Al-Mokawloon Arab",
+   "score": 1.0
+  }
+ },
  "id1000095576638890": {
   "tm": {
    "id": "320108351811821568",
@@ -5603,96 +5628,6 @@
    "sportName": "Tennis"
   },
   "score": 1.0
- },
- "id1100064873743026": {
-  "tm": {
-   "id": "321517910479675392",
-   "sport": "Kosárlabda",
-   "name": "Nevada Wolf Pack - Pacific Tigers",
-   "home": "Nevada Wolf Pack",
-   "away": "Pacific Tigers",
-   "home_pid": "38119",
-   "away_pid": "186959743731945472",
-   "tournament": "NCAA",
-   "category": "USA",
-   "tm_sport_id": "8",
-   "start": "2026-12-03T03:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1100064873743026",
-   "startTime": "2026-12-03T03:00:00.000Z",
-   "participant1Name": "Nevada Wolf Pack",
-   "participant2Name": "Pacific Tigers",
-   "tournamentId": 648,
-   "tournamentName": "NCAA, Regular Season",
-   "sportName": "Basketball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5603511,
-   "name": "Nevada Wolf Pack - Pacific Tigers",
-   "score": 1.0
-  }
- },
- "id1100064873936276": {
-  "tm": {
-   "id": "321517910063390720",
-   "sport": "Kosárlabda",
-   "name": "Santa Clara Broncos - Fresno State Bulldogs",
-   "home": "Santa Clara Broncos",
-   "away": "Fresno State Bulldogs",
-   "home_pid": "186961818971852800",
-   "away_pid": "187320716208689152",
-   "tournament": "NCAA",
-   "category": "USA",
-   "tm_sport_id": "8",
-   "start": "2026-12-03T03:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1100064873936276",
-   "startTime": "2026-12-03T03:00:00.000Z",
-   "participant1Name": "Santa Clara Broncos",
-   "participant2Name": "Fresno State Bulldogs",
-   "tournamentId": 648,
-   "tournamentName": "NCAA, Regular Season",
-   "sportName": "Basketball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5603514,
-   "name": "Santa Clara Broncos - Fresno State Bulldogs",
-   "score": 1.0
-  }
- },
- "id1100064874525084": {
-  "tm": {
-   "id": "321518089476841472",
-   "sport": "Kosárlabda",
-   "name": "San Francisco Dons - Nevada Las Vegas Rebels (UNLV)",
-   "home": "San Francisco Dons",
-   "away": "Nevada Las Vegas Rebels (UNLV)",
-   "home_pid": "38230",
-   "away_pid": "38246",
-   "tournament": "NCAA",
-   "category": "USA",
-   "tm_sport_id": "8",
-   "start": "2026-12-03T03:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1100064874525084",
-   "startTime": "2026-12-03T03:00:00.000Z",
-   "participant1Name": "San Francisco Dons",
-   "participant2Name": "UNLV Rebels",
-   "tournamentId": 648,
-   "tournamentName": "NCAA, Regular Season",
-   "sportName": "Basketball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5603498,
-   "name": "San Francisco Dons - UNLV Runnin Rebels",
-   "score": 0.767
-  }
  },
  "id1100013273719844": {
   "tm": {
@@ -7015,31 +6950,6 @@
    "participant2Name": "Valmiera Glass Via",
    "tournamentId": 26696,
    "tournamentName": "Estonian-Latvian League",
-   "sportName": "Basketball"
-  },
-  "score": 1.0
- },
- "id1102138474324326": {
-  "tm": {
-   "id": "320441806388011008",
-   "sport": "Kosárlabda",
-   "name": "Oregon Ducks - Southern University Jaguars",
-   "home": "Oregon Ducks",
-   "away": "Southern University Jaguars",
-   "home_pid": "186976715660120064",
-   "away_pid": "187599784776880128",
-   "tournament": "WNCAA",
-   "category": "USA",
-   "tm_sport_id": "8",
-   "start": "2026-12-03T03:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1102138474324326",
-   "startTime": "2026-12-03T03:00:00.000Z",
-   "participant1Name": "Oregon Ducks",
-   "participant2Name": "Southern University Jaguars",
-   "tournamentId": 21384,
-   "tournamentName": "NCAA Women, Regular Season",
    "sportName": "Basketball"
   },
   "score": 1.0
@@ -8855,31 +8765,6 @@
    "participant2Name": "Chamonix Mont-Blanc Pionieers",
    "tournamentId": 599,
    "tournamentName": "Ligue Magnus",
-   "sportName": "Ice Hockey"
-  },
-  "score": 1.0
- },
- "id1501436172712650": {
-  "tm": {
-   "id": "320441590661324800",
-   "sport": "Jégkorong",
-   "name": "Everett Silvertips - Spokane Chiefs",
-   "home": "Everett Silvertips",
-   "away": "Spokane Chiefs",
-   "home_pid": "184072122159648768",
-   "away_pid": "184072139439132672",
-   "tournament": "WHL",
-   "category": "Kanada",
-   "tm_sport_id": "6",
-   "start": "2026-12-03T03:05:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1501436172712650",
-   "startTime": "2026-12-03T03:05:00.000Z",
-   "participant1Name": "Everett Silvertips",
-   "participant2Name": "Spokane Chiefs",
-   "tournamentId": 14361,
-   "tournamentName": "WHL",
    "sportName": "Ice Hockey"
   },
   "score": 1.0
@@ -11459,56 +11344,6 @@
   },
   "score": 0.835
  },
- "id2503634977390002": {
-  "tm": {
-   "id": "321488889885827072",
-   "sport": "Asztalitenisz",
-   "name": "Michal Regner - Jiri Zuzanek",
-   "home": "Michal Regner",
-   "away": "Jiri Zuzanek",
-   "home_pid": "112731966551511040",
-   "away_pid": "189194976074190848",
-   "tournament": "Cseh Liga Pro",
-   "category": "Csehország",
-   "tm_sport_id": "63",
-   "start": "2026-12-03T03:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id2503634977390002",
-   "startTime": "2026-12-03T03:00:00.000Z",
-   "participant1Name": "Regner, Michal",
-   "participant2Name": "Zuzanek, Jiri",
-   "tournamentId": 36349,
-   "tournamentName": "Czech Liga Pro",
-   "sportName": "Table Tennis"
-  },
-  "score": 1.0
- },
- "id2503634977390118": {
-  "tm": {
-   "id": "321488889308061696",
-   "sport": "Asztalitenisz",
-   "name": "Jan Trefny - Alesh Bayer",
-   "home": "Jan Trefny",
-   "away": "Alesh Bayer",
-   "home_pid": "183333670491312128",
-   "away_pid": "105042522788745216",
-   "tournament": "Cseh Liga Pro",
-   "category": "Csehország",
-   "tm_sport_id": "63",
-   "start": "2026-12-03T03:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id2503634977390118",
-   "startTime": "2026-12-03T03:00:00.000Z",
-   "participant1Name": "Trefny, Jan",
-   "participant2Name": "Bayer, Ales",
-   "tournamentId": 36349,
-   "tournamentName": "Czech Liga Pro",
-   "sportName": "Table Tennis"
-  },
-  "score": 1.0
- },
  "id2503634977389942": {
   "tm": {
    "id": "321488887391264768",
@@ -13470,27 +13305,6 @@
    "tournament": "Török Kupa"
   }
  },
- "id1003619373658476": {
-  "tm": null,
-  "fx": {
-   "fixtureId": "id1003619373658476",
-   "startTime": "2026-12-03T15:00:00.000Z",
-   "participant1Name": "Asyut Petroleum",
-   "participant2Name": "Al Mokawloon Al Arab",
-   "tournamentId": 36193,
-   "tournamentName": "League Cup",
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5603444,
-   "name": "Asyut Petroleum - Al-Mokawloon Arab",
-   "score": 1.0,
-   "home": "Asyut Petroleum",
-   "away": "Al-Mokawloon Arab",
-   "tournament": "Egyiptomi Liga-kupa, C csoport"
-  }
- },
  "id1000021672176668": {
   "tm": null,
   "fx": {
@@ -14098,48 +13912,6 @@
    "home": "Zabiny Brno",
    "away": "Charnay Bourgogne Sud",
    "tournament": "Európa Kupa, női, A csoport"
-  }
- },
- "id1500084472733810": {
-  "tm": null,
-  "fx": {
-   "fixtureId": "id1500084472733810",
-   "startTime": "2026-12-03T03:00:00.000Z",
-   "participant1Name": "Coachella Valley Firebirds",
-   "participant2Name": "Tucson Roadrunners",
-   "tournamentId": 844,
-   "tournamentName": "AHL",
-   "sportName": "Ice Hockey"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5603612,
-   "name": "Coachella Valley - Tucson",
-   "score": 1.0,
-   "home": "Coachella Valley",
-   "away": "Tucson",
-   "tournament": "AHL"
-  }
- },
- "id1500084472733808": {
-  "tm": null,
-  "fx": {
-   "fixtureId": "id1500084472733808",
-   "startTime": "2026-12-03T03:00:00.000Z",
-   "participant1Name": "Ontario Reign",
-   "participant2Name": "Calgary Wranglers",
-   "tournamentId": 844,
-   "tournamentName": "AHL",
-   "sportName": "Ice Hockey"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5603613,
-   "name": "Ontario Reign - Calgary Wranglers",
-   "score": 1.0,
-   "home": "Ontario Reign",
-   "away": "Calgary Wranglers",
-   "tournament": "AHL"
   }
  },
  "id1500023472909742": {
