@@ -2868,7 +2868,7 @@
  {
   "id": "6fde867677",
   "placed_at": "2026-11-19T19:53:43.132316+00:00",
-  "status": "open",
+  "status": "settled",
   "exec_status": "ok",
   "fixture_id": "id1000189473928184",
   "sport": "Soccer",
@@ -2910,7 +2910,12 @@
   "closing_sharp_odds": 2.14,
   "closing_at": "2026-11-20T05:23:22.277133+00:00",
   "clv": -0.2669,
-  "settle_tried_at": "2026-12-03T09:41:33.540420+00:00"
+  "settle_tried_at": "2026-12-03T09:41:33.540420+00:00",
+  "result": "WIN",
+  "payout": 2145.0,
+  "profit": 845.0,
+  "settled_at": "2026-12-03T10:56:05.313793+00:00",
+  "settled_by": "tippmix"
  },
  {
   "id": "b103359faa",
@@ -3007,7 +3012,7 @@
   "closing_sharp_odds": 1.181,
   "closing_at": "2026-11-20T11:04:18.915919+00:00",
   "clv": 0.02755,
-  "settle_tried_at": "2026-12-03T08:54:49.520125+00:00"
+  "settle_tried_at": "2026-12-03T10:56:05.313793+00:00"
  },
  {
   "id": "b145a078c9",

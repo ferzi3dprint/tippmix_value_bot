@@ -1,150 +1,5 @@
 [
  {
-  "time": "2026-12-01T17:41:37.094578+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "boosts": 0,
-  "classic": {
-   "events": 411,
-   "paired": 213,
-   "classic_only": 35
-  },
-  "tippmix_matches": 805,
-  "pinnacle_fixtures": 945,
-  "paired": 335,
-  "by_sport": {
-   "Soccer": [
-    230,
-    160
-   ],
-   "Tennis": [
-    164,
-    22
-   ],
-   "Basketball": [
-    122,
-    34
-   ],
-   "Ice Hockey": [
-    69,
-    68
-   ],
-   "Handball": [
-    26,
-    18
-   ],
-   "Volleyball": [
-    41,
-    4
-   ],
-   "Table Tennis": [
-    21,
-    0
-   ],
-   "Cricket": [
-    14,
-    3
-   ],
-   "Badminton": [
-    0,
-    0
-   ],
-   "Darts": [
-    26,
-    9
-   ],
-   "Futsal": [
-    3,
-    0
-   ],
-   "Waterpolo": [
-    8,
-    5
-   ],
-   "ESport Counter-Strike": [
-    18,
-    5
-   ],
-   "ESport Dota": [
-    11,
-    0
-   ],
-   "ESport League of Legends": [
-    0,
-    0
-   ],
-   "eSoccer": [
-    43,
-    0
-   ],
-   "eBasketball": [
-    9,
-    0
-   ],
-   "American Football": [
-    0,
-    0
-   ],
-   "Boxing": [
-    0,
-    0
-   ],
-   "MMA": [
-    0,
-    0
-   ],
-   "Snooker": [
-    0,
-    6
-   ],
-   "Rugby": [
-    0,
-    0
-   ],
-   "Aussie Rules": [
-    0,
-    0
-   ],
-   "Squash": [
-    0,
-    0
-   ],
-   "Baseball": [
-    0,
-    0
-   ],
-   "Beach Volley": [
-    0,
-    0
-   ],
-   "Bandy": [
-    0,
-    1
-   ],
-   "Floorball": [
-    0,
-    0
-   ]
-  },
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": false,
-  "fixtures_checked": 150,
-  "fixtures_both": 0,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 156,
-  "free_calls": 0
- },
- {
   "time": "2026-12-01T17:55:50.027763+00:00",
   "mode": "hu",
   "settled": 0,
@@ -20153,5 +20008,153 @@
   "time": "2026-12-03T10:55:42.611704+00:00",
   "mode": "hu",
   "error": "odds-API szünetel: {\"error\":{\"message\":\"Restricted access to historical odds.\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Historical odds are only available for finished fixtures on th"
+ },
+ {
+  "time": "2026-12-03T10:56:05.313793+00:00",
+  "mode": "hu",
+  "settled": 1,
+  "boosts": 0,
+  "classic": {
+   "events": 478,
+   "paired": 285,
+   "classic_only": 53
+  },
+  "tippmix_matches": 1000,
+  "pinnacle_fixtures": 1022,
+  "paired": 538,
+  "by_sport": {
+   "Soccer": [
+    273,
+    205
+   ],
+   "Tennis": [
+    222,
+    19
+   ],
+   "Basketball": [
+    145,
+    83
+   ],
+   "Ice Hockey": [
+    110,
+    101
+   ],
+   "Handball": [
+    35,
+    30
+   ],
+   "Volleyball": [
+    39,
+    15
+   ],
+   "Table Tennis": [
+    23,
+    7
+   ],
+   "Cricket": [
+    21,
+    5
+   ],
+   "Badminton": [
+    0,
+    0
+   ],
+   "Darts": [
+    33,
+    31
+   ],
+   "Futsal": [
+    7,
+    5
+   ],
+   "Waterpolo": [
+    8,
+    5
+   ],
+   "ESport Counter-Strike": [
+    23,
+    19
+   ],
+   "ESport Dota": [
+    13,
+    1
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    44,
+    0
+   ],
+   "eBasketball": [
+    4,
+    0
+   ],
+   "American Football": [
+    0,
+    1
+   ],
+   "Boxing": [
+    0,
+    4
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    4
+   ],
+   "Rugby": [
+    0,
+    0
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    2
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    0,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    0,
+    1
+   ]
+  },
+  "top_ev": [],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": false,
+  "fixtures_checked": 400,
+  "fixtures_both": 0,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 0,
+  "classic_candidates": 0,
+  "top_ev_classic": [],
+  "replayed": 0,
+  "replay_due": 0,
+  "replay_bets": 0,
+  "snapshots": 400,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 1,
+  "free_calls": 0
  }
 ]
