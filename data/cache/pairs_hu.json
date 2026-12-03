@@ -1,54 +1,4 @@
 {
- "id1002604675024622": {
-  "tm": {
-   "id": "321546494124564480",
-   "sport": "Labdarúgás",
-   "name": "Cirbonero - San Juan Pamplona",
-   "home": "Cirbonero",
-   "away": "San Juan Pamplona",
-   "home_pid": "77289",
-   "away_pid": "84898",
-   "tournament": "Spanyol 5., 15. csoport",
-   "category": "Spanyolország",
-   "tm_sport_id": "1",
-   "start": "2026-12-03T18:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1002604675024622",
-   "startTime": "2026-12-03T18:30:00.000Z",
-   "participant1Name": "CA Cirbonero",
-   "participant2Name": "AD San Juan Pamplona",
-   "tournamentId": 26046,
-   "tournamentName": "Tercera Federacion, Group 15",
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
- "id1002604675024614": {
-  "tm": {
-   "id": "321542098994143232",
-   "sport": "Labdarúgás",
-   "name": "Gazte Berriak - CD Cortes",
-   "home": "Gazte Berriak",
-   "away": "CD Cortes",
-   "home_pid": "303455674046312448",
-   "away_pid": "151262994331025408",
-   "tournament": "Spanyol 5., 15. csoport",
-   "category": "Spanyolország",
-   "tm_sport_id": "1",
-   "start": "2026-12-03T18:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1002604675024614",
-   "startTime": "2026-12-03T18:30:00.000Z",
-   "participant1Name": "CF Gazte Berriak",
-   "participant2Name": "CD Cortes Navarre",
-   "tournamentId": 26046,
-   "tournamentName": "Tercera Federacion, Group 15",
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
  "id1002603873584762": {
   "tm": {
    "id": "321569198269603840",
@@ -3772,7 +3722,12 @@
    "tournamentName": "Eerste Divisie",
    "sportName": "Soccer"
   },
-  "score": 0.767
+  "score": 0.767,
+  "cl": {
+   "id": 5612967,
+   "name": "Helmond - Utrecht 2",
+   "score": 1.0
+  }
  },
  "id1000013172044878": {
   "tm": {
@@ -6018,36 +5973,6 @@
    "sportName": "Ice Hockey"
   },
   "score": 1.0
- },
- "id1500022572484180": {
-  "tm": {
-   "id": "320441584519815168",
-   "sport": "Jégkorong",
-   "name": "Straubing - Augsburg",
-   "home": "Straubing",
-   "away": "Augsburg",
-   "home_pid": "37310",
-   "away_pid": "37303",
-   "tournament": "Német bajnokság",
-   "category": "Németország",
-   "tm_sport_id": "6",
-   "start": "2026-12-03T18:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1500022572484180",
-   "startTime": "2026-12-03T18:30:00.000Z",
-   "participant1Name": "Straubing Tigers",
-   "participant2Name": "Augsburger Panther",
-   "tournamentId": 225,
-   "tournamentName": "DEL",
-   "sportName": "Ice Hockey"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5603572,
-   "name": "Straubing - Augsburg",
-   "score": 1.0
-  }
  },
  "id1500022572484190": {
   "tm": {
@@ -9558,27 +9483,6 @@
    "tournament": "Angers, női egyes"
   }
  },
- "id1200385577169070": {
-  "tm": null,
-  "fx": {
-   "fixtureId": "id1200385577169070",
-   "startTime": "2026-12-04T10:00:00.000Z",
-   "participant1Name": "Ivanov, Ivan",
-   "participant2Name": "Wiskandt, Max",
-   "tournamentId": 3855,
-   "tournamentName": "ATP Challenger Trnava, Slovakia Men Singles",
-   "sportName": "Tennis"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5696826,
-   "name": "Ivan Ivanov - M. Wiskandt",
-   "score": 1.0,
-   "home": "Ivan Ivanov",
-   "away": "M. Wiskandt",
-   "tournament": "Nagyszombat, férfi egyes"
-  }
- },
  "id1200385577169074": {
   "tm": null,
   "fx": {
@@ -9892,27 +9796,6 @@
    "home": "Paris Mariannes",
    "away": "Fenerbahce",
    "tournament": "BL, női, C csoport"
-  }
- },
- "id1903593576668604": {
-  "tm": null,
-  "fx": {
-   "fixtureId": "id1903593576668604",
-   "startTime": "2026-12-04T13:00:00.000Z",
-   "participant1Name": "Hedman, Deta",
-   "participant2Name": "Armstrong, Irina",
-   "tournamentId": 35935,
-   "tournamentName": "WDF World Championship, Women",
-   "sportName": "Darts"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5690435,
-   "name": "D. Hedman - Irina Armstrong",
-   "score": 1.0,
-   "home": "D. Hedman",
-   "away": "Irina Armstrong",
-   "tournament": "WDF vb, női"
   }
  },
  "id2803029275712792": {
