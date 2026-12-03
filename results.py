@@ -16,8 +16,9 @@ MAP = {"winner": "WIN", "loser": "LOSE", "void": "PUSH"}
 def find_event(event_id, start, name=None, pages=4):
     """Az esemény eredménye: névkeresés (gyors), különben a kezdés napjának találatai között."""
     tries = []
-    if name:
-        tries.append({"search": name, "pageSize": 50})
+    for n in dict.fromkeys([name, (name or "").split(" ")[0]]):
+        if n and len(n) >= 3:
+            tries.append({"search": n, "pageSize": 50})
     loc = start.astimezone(dt.timezone(dt.timedelta(hours=1)))
     tries.append({"minDate": loc.replace(hour=0, minute=0, second=0, microsecond=0).isoformat(),
                   "maxDate": (loc + dt.timedelta(days=1)).replace(hour=0, minute=0, second=0, microsecond=0).isoformat(),
@@ -67,6 +68,11 @@ def _asian(x, line):
     return _half(x)
 
 
+def regular_time(b):
+    """A végeredményből (rendes játékidő) számolható-e: foci, vagy kifejezetten rendes játékidős piac."""
+    return b.get("sport") == "Soccer" or "rendes játékidő" in (b.get("label") or "")
+
+
 def by_score(b, h, a):
     """Foci, rendes játékidő: a fogadás eredménye a végeredményből (vagy None)."""
     mt, o, line = b.get("mtype"), str(b.get("outcome")), float(b.get("line") or 0)
@@ -112,8 +118,8 @@ def settle_free(bets, cfg, now, settle_fn, after_hours=3):
             continue
         eid = b.get("tm_id") if b.get("channel") == "classic" else b.get("cl_id")
         if not eid:
-            if b.get("sport") != "Soccer":
-                continue                   # névből csak focit számolunk (végeredményből)
+            if not regular_time(b):
+                continue                   # név alapján csak a végeredményből számolható piacokat
             eid = f"név:{b['home']}|{b['away']}|{b['start']}"
         if eid not in cache:
             try:
@@ -127,7 +133,7 @@ def settle_free(bets, cfg, now, settle_fn, after_hours=3):
             continue
         res = by_code(b, e) if b.get("channel") == "classic" else None
         sc = e.get("fulltimeScore") or {}
-        if res is None and b.get("sport") == "Soccer" and sc.get("participant1Score") is not None:
+        if res is None and regular_time(b) and sc.get("participant1Score") is not None:
             res = by_score(b, int(sc["participant1Score"]), int(sc["participant2Score"]))
         if res:
             settle_fn(b, res, now)
