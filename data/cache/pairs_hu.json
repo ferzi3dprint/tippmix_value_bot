@@ -4514,6 +4514,56 @@
   },
   "score": 1.0
  },
+ "id1002604675024622": {
+  "tm": {
+   "id": "321546494124564480",
+   "sport": "Labdarúgás",
+   "name": "Cirbonero - San Juan Pamplona",
+   "home": "Cirbonero",
+   "away": "San Juan Pamplona",
+   "home_pid": "77289",
+   "away_pid": "84898",
+   "tournament": "Spanyol 5., 15. csoport",
+   "category": "Spanyolország",
+   "tm_sport_id": "1",
+   "start": "2026-12-03T18:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1002604675024622",
+   "startTime": "2026-12-03T18:30:00.000Z",
+   "participant1Name": "CA Cirbonero",
+   "participant2Name": "AD San Juan Pamplona",
+   "tournamentId": 26046,
+   "tournamentName": "Tercera Federacion, Group 15",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "id1002604675024614": {
+  "tm": {
+   "id": "321542098994143232",
+   "sport": "Labdarúgás",
+   "name": "Gazte Berriak - CD Cortes",
+   "home": "Gazte Berriak",
+   "away": "CD Cortes",
+   "home_pid": "303455674046312448",
+   "away_pid": "151262994331025408",
+   "tournament": "Spanyol 5., 15. csoport",
+   "category": "Spanyolország",
+   "tm_sport_id": "1",
+   "start": "2026-12-03T18:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1002604675024614",
+   "startTime": "2026-12-03T18:30:00.000Z",
+   "participant1Name": "CF Gazte Berriak",
+   "participant2Name": "CD Cortes Navarre",
+   "tournamentId": 26046,
+   "tournamentName": "Tercera Federacion, Group 15",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
  "id1000095576638890": {
   "tm": {
    "id": "320108351811821568",
@@ -11404,31 +11454,6 @@
   },
   "score": 0.835
  },
- "id2503634977424486": {
-  "tm": {
-   "id": "321582758127280128",
-   "sport": "Asztalitenisz",
-   "name": "Tomas Andrle - Vaclav Dolezal",
-   "home": "Tomas Andrle",
-   "away": "Vaclav Dolezal",
-   "home_pid": "116988456519913472",
-   "away_pid": "138097995919970304",
-   "tournament": "Cseh Liga Pro",
-   "category": "Csehország",
-   "tm_sport_id": "63",
-   "start": "2026-12-03T07:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id2503634977424486",
-   "startTime": "2026-12-03T07:00:00.000Z",
-   "participant1Name": "Andrle, Tomas",
-   "participant2Name": "Dolezal, Vaclav",
-   "tournamentId": 36349,
-   "tournamentName": "Czech Liga Pro",
-   "sportName": "Table Tennis"
-  },
-  "score": 1.0
- },
  "id2503634977424752": {
   "tm": {
    "id": "321582708860985344",
@@ -11448,6 +11473,56 @@
    "startTime": "2026-12-03T07:00:00.000Z",
    "participant1Name": "Polasek, Radovan",
    "participant2Name": "Revay, Radomir",
+   "tournamentId": 36349,
+   "tournamentName": "Czech Liga Pro",
+   "sportName": "Table Tennis"
+  },
+  "score": 1.0
+ },
+ "id2503634977424606": {
+  "tm": {
+   "id": "321582708067213312",
+   "sport": "Asztalitenisz",
+   "name": "Tomas Kulhanek - Jaroslav Bresky",
+   "home": "Tomas Kulhanek",
+   "away": "Jaroslav Bresky",
+   "home_pid": "288685077800718336",
+   "away_pid": "210979448730832896",
+   "tournament": "Cseh Liga Pro",
+   "category": "Csehország",
+   "tm_sport_id": "63",
+   "start": "2026-12-03T07:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id2503634977424606",
+   "startTime": "2026-12-03T07:00:00.000Z",
+   "participant1Name": "Kulhanek, Tomas",
+   "participant2Name": "Bresky, Jaroslav",
+   "tournamentId": 36349,
+   "tournamentName": "Czech Liga Pro",
+   "sportName": "Table Tennis"
+  },
+  "score": 1.0
+ },
+ "id2503634977424486": {
+  "tm": {
+   "id": "321582758127280128",
+   "sport": "Asztalitenisz",
+   "name": "Tomas Andrle - Vaclav Dolezal",
+   "home": "Tomas Andrle",
+   "away": "Vaclav Dolezal",
+   "home_pid": "116988456519913472",
+   "away_pid": "138097995919970304",
+   "tournament": "Cseh Liga Pro",
+   "category": "Csehország",
+   "tm_sport_id": "63",
+   "start": "2026-12-03T07:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id2503634977424486",
+   "startTime": "2026-12-03T07:00:00.000Z",
+   "participant1Name": "Andrle, Tomas",
+   "participant2Name": "Dolezal, Vaclav",
    "tournamentId": 36349,
    "tournamentName": "Czech Liga Pro",
    "sportName": "Table Tennis"
@@ -11479,25 +11554,75 @@
   },
   "score": 1.0
  },
- "id2503634977424606": {
+ "id2503634977424456": {
   "tm": {
-   "id": "321582708067213312",
+   "id": "321582759252402176",
    "sport": "Asztalitenisz",
-   "name": "Tomas Kulhanek - Jaroslav Bresky",
-   "home": "Tomas Kulhanek",
-   "away": "Jaroslav Bresky",
-   "home_pid": "288685077800718336",
-   "away_pid": "210979448730832896",
+   "name": "Martin Stefek - Milan Smrcek",
+   "home": "Martin Stefek",
+   "away": "Milan Smrcek",
+   "home_pid": "197171400897884160",
+   "away_pid": "127592158820618240",
    "tournament": "Cseh Liga Pro",
    "category": "Csehország",
    "tm_sport_id": "63",
-   "start": "2026-12-03T07:00:00+00:00"
+   "start": "2026-12-03T07:30:00+00:00"
   },
   "fx": {
-   "fixtureId": "id2503634977424606",
-   "startTime": "2026-12-03T07:00:00.000Z",
-   "participant1Name": "Kulhanek, Tomas",
-   "participant2Name": "Bresky, Jaroslav",
+   "fixtureId": "id2503634977424456",
+   "startTime": "2026-12-03T07:30:00.000Z",
+   "participant1Name": "Stefek, Martin",
+   "participant2Name": "Smrcek, Milan",
+   "tournamentId": 36349,
+   "tournamentName": "Czech Liga Pro",
+   "sportName": "Table Tennis"
+  },
+  "score": 1.0
+ },
+ "id2503634977424816": {
+  "tm": {
+   "id": "321582762403373056",
+   "sport": "Asztalitenisz",
+   "name": "Jakub Pilch - Pavel Wawrosz",
+   "home": "Jakub Pilch",
+   "away": "Pavel Wawrosz",
+   "home_pid": "274550304688705536",
+   "away_pid": "185657629937291264",
+   "tournament": "Cseh Liga Pro",
+   "category": "Csehország",
+   "tm_sport_id": "63",
+   "start": "2026-12-03T07:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id2503634977424816",
+   "startTime": "2026-12-03T07:30:00.000Z",
+   "participant1Name": "Pilch, Jakub",
+   "participant2Name": "Wawrosz, Pavel",
+   "tournamentId": 36349,
+   "tournamentName": "Czech Liga Pro",
+   "sportName": "Table Tennis"
+  },
+  "score": 1.0
+ },
+ "id2503634977424668": {
+  "tm": {
+   "id": "321582713606840320",
+   "sport": "Asztalitenisz",
+   "name": "Petr Danko - Marek Blejchar",
+   "home": "Petr Danko",
+   "away": "Marek Blejchar",
+   "home_pid": "283683791166541824",
+   "away_pid": "189119526973001728",
+   "tournament": "Cseh Liga Pro",
+   "category": "Csehország",
+   "tm_sport_id": "63",
+   "start": "2026-12-03T07:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id2503634977424668",
+   "startTime": "2026-12-03T07:30:00.000Z",
+   "participant1Name": "Danko, Petr",
+   "participant2Name": "Blejchar, Marek",
    "tournamentId": 36349,
    "tournamentName": "Czech Liga Pro",
    "sportName": "Table Tennis"
@@ -12744,31 +12869,6 @@
    "score": 1.0
   }
  },
- "od174000143476352": {
-  "tm": {
-   "id": "321586287429623808",
-   "sport": "Counter-Strike",
-   "name": "FUT - G2",
-   "home": "FUT",
-   "away": "G2",
-   "home_pid": "271484579239563264",
-   "away_pid": "226901511377145856",
-   "tournament": "PGL Major Singapore Stage 3",
-   "category": "Világ",
-   "tm_sport_id": "186",
-   "start": "2026-12-03T06:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "od174000143476352",
-   "startTime": "2026-12-03T06:30:00.000Z",
-   "participant1Name": "FUT Esports",
-   "participant2Name": "G2 Esports",
-   "tournamentId": 400014,
-   "tournamentName": "PGL Major Singapore",
-   "sportName": "ESport Counter-Strike"
-  },
-  "score": 1.0
- },
  "od174000143476356": {
   "tm": {
    "id": "321577015874494464",
@@ -13268,31 +13368,6 @@
    "sportName": "ESport Counter-Strike"
   },
   "score": 1.0
- },
- "od174000143476350": {
-  "tm": {
-   "id": "321587077131083776",
-   "sport": "Counter-Strike",
-   "name": "BB Team - Legacy",
-   "home": "BB Team",
-   "away": "Legacy",
-   "home_pid": "230600838304141312",
-   "away_pid": "230073556561989632",
-   "tournament": "PGL Major Singapore Stage 3",
-   "category": "Világ",
-   "tm_sport_id": "186",
-   "start": "2026-12-03T06:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "od174000143476350",
-   "startTime": "2026-12-03T06:30:00.000Z",
-   "participant1Name": "BetBoom Team",
-   "participant2Name": "Legacy",
-   "tournamentId": 400014,
-   "tournamentName": "PGL Major Singapore",
-   "sportName": "ESport Counter-Strike"
-  },
-  "score": 0.816
  },
  "od164000453457021": {
   "tm": {
