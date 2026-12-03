@@ -1013,7 +1013,7 @@ def run(cfg):
     new, gone = [], []
     MOVED.clear()
     block = load_json("api_block.json", {})
-    if block.get("until") and now < parse_time(block["until"]) and os.getenv("MOCK_API") != "1":
+    if block.get("until") and now < parse_time(block["until"]) and os.getenv("MOCK_API") != "1" and not delayed(cfg):
         print(f"[api] szünetel eddig: {block['until']} ({block.get('why')})")
         stats["error"] = f"odds-API szünetel: {block.get('why')}"
         runs = load_json("runs.json", [])
