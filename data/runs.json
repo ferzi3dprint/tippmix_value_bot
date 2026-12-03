@@ -1,27 +1,5 @@
 [
  {
-  "time": "2026-12-01T16:52:43.771282+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 50,
-  "fixtures_both": 0,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 51,
-  "free_calls": 0
- },
- {
   "time": "2026-12-01T16:57:43.771456+00:00",
   "mode": "hu",
   "settled": 0,
@@ -20374,5 +20352,137 @@
   "not_executable": 0,
   "api_calls": 149,
   "free_calls": 1
+ },
+ {
+  "time": "2026-12-03T10:30:42.610816+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "boosts": 0,
+  "classic": {
+   "events": 483,
+   "paired": 288,
+   "classic_only": 50
+  },
+  "tippmix_matches": 999,
+  "pinnacle_fixtures": 1022,
+  "paired": 536,
+  "by_sport": {
+   "Soccer": [
+    273,
+    205
+   ],
+   "Tennis": [
+    225,
+    19
+   ],
+   "Basketball": [
+    146,
+    83
+   ],
+   "Ice Hockey": [
+    110,
+    101
+   ],
+   "Handball": [
+    35,
+    30
+   ],
+   "Volleyball": [
+    39,
+    15
+   ],
+   "Table Tennis": [
+    21,
+    5
+   ],
+   "Cricket": [
+    21,
+    5
+   ],
+   "Badminton": [
+    0,
+    0
+   ],
+   "Darts": [
+    33,
+    31
+   ],
+   "Futsal": [
+    7,
+    5
+   ],
+   "Waterpolo": [
+    8,
+    5
+   ],
+   "ESport Counter-Strike": [
+    23,
+    19
+   ],
+   "ESport Dota": [
+    13,
+    1
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    40,
+    0
+   ],
+   "eBasketball": [
+    5,
+    0
+   ],
+   "American Football": [
+    0,
+    1
+   ],
+   "Boxing": [
+    0,
+    4
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    4
+   ],
+   "Rugby": [
+    0,
+    0
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    2
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    0,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    0,
+    1
+   ]
+  },
+  "error": "QuotaExceeded: {\"error\":{\"message\":\"Restricted access to historical odds.\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Historical odds are only available for finished fixtures on the free plan. Please upgrade your subscri",
+  "api_calls": 1,
+  "free_calls": 0
  }
 ]
