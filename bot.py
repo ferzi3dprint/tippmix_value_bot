@@ -267,7 +267,7 @@ def place(cands, bets, cfg, now, tours, channel="pro"):
              "tournament": fx.get("tournamentName") or str(fx.get("tournamentId")),
              "home": fx.get("participant1Name"), "away": fx.get("participant2Name"), "start": fx["startTime"],
              "label": outcome_label(fx, c), "band": odds_band(c["odds"]), "stake": stake,
-             "signal_odds": c["odds"], "signal_ev": c["ev"], "link": fx.get("tm_url") or so.get("fixturePath"), "tm_id": fx.get("tm_id"), "tm_url": fx.get("tm_url"), **c}
+             "signal_odds": c["odds"], "signal_ev": c["ev"], "link": fx.get("tm_url") or so.get("fixturePath"), "tm_id": fx.get("tm_id"), "tm_url": fx.get("tm_url"), "cl_id": fx.get("cl_id"), **c}
         b["trigger"] = "steam" if c.get("steam") else "normál"
         b["tm_tip"] = ((((so.get("markets") or {}).get(str(c["market_id"])) or {}).get("outcomes") or {})
                        .get(str(c["outcome_id"])) or {}).get("tm")
