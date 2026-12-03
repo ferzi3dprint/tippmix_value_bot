@@ -428,3 +428,14 @@ def test_delayed_replay_mode(tmp_path, monkeypatch):
     assert any(b.get("clv") is not None for b in bets)
     runs = json.load(open(tmp_path / "runs.json"))
     assert any(r.get("replayed") for r in runs) and not any(r.get("error") for r in runs)
+
+
+def test_free_settlement_by_score():
+    import results
+    assert results.by_score({"mtype": "1x2", "outcome": "X"}, 1, 1) == "WIN"
+    assert results.by_score({"mtype": "totals", "outcome": "Under", "line": 2.75}, 1, 2) == "HALFLOSS"
+    assert results.by_score({"mtype": "spreads", "outcome": "2", "line": -1.0}, 2, 1) == "PUSH"
+    assert results.by_score({"mtype": "spreads", "outcome": "1", "line": -0.25}, 2, 1) == "WIN"
+    assert results.by_score({"mtype": "bothteamsscore", "outcome": "No"}, 0, 3) == "WIN"
+    e = {"markets": [{"realNo": "32453", "outcomes": [{"no": 1, "result": "winner"}, {"no": 2, "result": "loser"}]}]}
+    assert results.by_code({"tm_tip": "Ázsiai gólszám 2 → Kevesebb (esemény-kód 32453, tipp 1)"}, e) == "WIN"

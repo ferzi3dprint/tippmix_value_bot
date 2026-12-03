@@ -18,6 +18,7 @@ from common import load_config, load_json, save_json, now_utc, parse_time, sleep
 import tippmixfeed
 import classicfeed
 import replay
+import results
 from freefeed import snapshot, steam_from_history
 from matcher import match_fixtures, odds_consistent
 from valuefinder import devig, find_values, kelly_stake, market_prices, odds_band, outcome_label
@@ -1022,7 +1023,13 @@ def run(cfg):
         last_full = load_json("cache/last_full.json", {}).get("time")
         quick = cfg["api"].get("mode") == "hu" and bool(last_full) and \
             now - parse_time(last_full) < dt.timedelta(minutes=cfg["hu"].get("full_every_minutes", 20) - 1)
-        settled = [] if quick else settle_due(client, bets, cfg, now)
+        settled = []
+        if not quick and cfg["api"].get("mode") == "hu" and os.getenv("MOCK_API") != "1":
+            try:      # ingyenes elszámolás a Tippmix eredményeiből; ami így nem megy, az OddsPapi-ra marad
+                settled = results.settle_free(bets, cfg, now, ledger.settle, cfg["settlement"]["settle_after_hours"])
+            except Exception as e:
+                print(f"[eredmény] {e.__class__.__name__}: {str(e)[:150]}")
+        settled += [] if quick else settle_due(client, bets, cfg, now)
         if not quick and os.getenv("MOCK_API") != "1":
             paid_calls_left(client, cfg)         # kvóta-állapot frissítése (ingyenes hívás) a napi plafonhoz
         stats["settled"] = len(settled)
