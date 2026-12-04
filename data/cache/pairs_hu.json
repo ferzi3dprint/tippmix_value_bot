@@ -1,34 +1,4 @@
 {
- "id1002746477357948": {
-  "tm": {
-   "id": "321390283807858688",
-   "sport": "Labdarúgás",
-   "name": "Monterrey - Chivas Guadalajara",
-   "home": "Monterrey",
-   "away": "Chivas Guadalajara",
-   "home_pid": "1004",
-   "away_pid": "1012",
-   "tournament": "Mexikói bajnokság, rájátszás",
-   "category": "Mexikó",
-   "tm_sport_id": "1",
-   "start": "2026-12-04T03:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1002746477357948",
-   "startTime": "2026-12-04T03:00:00.000Z",
-   "participant1Name": "CF Monterrey",
-   "participant2Name": "CD Guadalajara",
-   "tournamentId": 27464,
-   "tournamentName": "Liga MX",
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5700659,
-   "name": "Monterrey - Chivas Guadalajara",
-   "score": 1.0
-  }
- },
  "id1000085276915652": {
   "tm": {
    "id": "321029120948510720",
@@ -11149,6 +11119,56 @@
   },
   "score": 1.0
  },
+ "id1000211274886222": {
+  "tm": {
+   "id": "320683512190541824",
+   "sport": "Labdarúgás",
+   "name": "Kun Khalifat FC - Nasarawa Utd.",
+   "home": "Kun Khalifat FC",
+   "away": "Nasarawa Utd.",
+   "home_pid": "263715472272273408",
+   "away_pid": "879885",
+   "tournament": "Nigériai bajnokság",
+   "category": "Nigéria",
+   "tm_sport_id": "1",
+   "start": "2026-12-04T15:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1000211274886222",
+   "startTime": "2026-12-04T15:00:00.000Z",
+   "participant1Name": "Kun Khalifat FC",
+   "participant2Name": "Nasarawa United",
+   "tournamentId": 2112,
+   "tournamentName": "Premier League",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "id1004834372885918": {
+  "tm": {
+   "id": "321660922482466816",
+   "sport": "Labdarúgás",
+   "name": "U19Torrent CF - U19Villarreal",
+   "home": "U19Torrent CF",
+   "away": "U19Villarreal",
+   "home_pid": "313501286133297152",
+   "away_pid": "1340158",
+   "tournament": "U19 Spanyol bajnokság",
+   "category": "Spanyolország",
+   "tm_sport_id": "1",
+   "start": "2026-12-04T19:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1004834372885918",
+   "startTime": "2026-12-04T19:00:00.000Z",
+   "participant1Name": "Torrent CF U19",
+   "participant2Name": "Villarreal CF",
+   "tournamentId": 48343,
+   "tournamentName": "U19 Division de Honor Juvenil",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
  "id1004343977317860": {
   "tm": {
    "id": "321674994466758656",
@@ -11424,31 +11444,6 @@
   },
   "score": 1.0
  },
- "id1000017472758402": {
-  "tm": {
-   "id": "320592625639956480",
-   "sport": "Labdarúgás",
-   "name": "Horsham - Weston Super Mare",
-   "home": "Horsham",
-   "away": "Weston Super Mare",
-   "home_pid": "1339133",
-   "away_pid": "9119",
-   "tournament": "Angol Nemzeti Liga 2., Dél",
-   "category": "Anglia",
-   "tm_sport_id": "1",
-   "start": "2026-12-05T15:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000017472758402",
-   "startTime": "2026-12-05T15:00:00.000Z",
-   "participant1Name": "Horsham FC",
-   "participant2Name": "Weston-super-Mare",
-   "tournamentId": 174,
-   "tournamentName": "National League South",
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
  "id1000017472758388": {
   "tm": {
    "id": "320592626287976448",
@@ -11468,6 +11463,31 @@
    "startTime": "2026-12-05T15:00:00.000Z",
    "participant1Name": "Chelmsford City",
    "participant2Name": "Slough Town",
+   "tournamentId": 174,
+   "tournamentName": "National League South",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "id1000017472758402": {
+  "tm": {
+   "id": "320592625639956480",
+   "sport": "Labdarúgás",
+   "name": "Horsham - Weston Super Mare",
+   "home": "Horsham",
+   "away": "Weston Super Mare",
+   "home_pid": "1339133",
+   "away_pid": "9119",
+   "tournament": "Angol Nemzeti Liga 2., Dél",
+   "category": "Anglia",
+   "tm_sport_id": "1",
+   "start": "2026-12-05T15:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1000017472758402",
+   "startTime": "2026-12-05T15:00:00.000Z",
+   "participant1Name": "Horsham FC",
+   "participant2Name": "Weston-super-Mare",
    "tournamentId": 174,
    "tournamentName": "National League South",
    "sportName": "Soccer"
@@ -11624,31 +11644,6 @@
   },
   "score": 1.0
  },
- "id1000017672759562": {
-  "tm": {
-   "id": "320592628984913920",
-   "sport": "Labdarúgás",
-   "name": "Worksop Town - Radcliffe Bor",
-   "home": "Worksop Town",
-   "away": "Radcliffe Bor",
-   "home_pid": "3498",
-   "away_pid": "9092",
-   "tournament": "Angol Nemzeti Liga 2., Észak",
-   "category": "Anglia",
-   "tm_sport_id": "1",
-   "start": "2026-12-05T15:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000017672759562",
-   "startTime": "2026-12-05T15:00:00.000Z",
-   "participant1Name": "Worksop Town",
-   "participant2Name": "Radcliffe FC",
-   "tournamentId": 176,
-   "tournamentName": "National League North",
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
  "id1000017672759548": {
   "tm": {
    "id": "320592628880056320",
@@ -11668,6 +11663,31 @@
    "startTime": "2026-12-05T15:00:00.000Z",
    "participant1Name": "Hednesford Town",
    "participant2Name": "Darlington FC",
+   "tournamentId": 176,
+   "tournamentName": "National League North",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "id1000017672759562": {
+  "tm": {
+   "id": "320592628984913920",
+   "sport": "Labdarúgás",
+   "name": "Worksop Town - Radcliffe Bor",
+   "home": "Worksop Town",
+   "away": "Radcliffe Bor",
+   "home_pid": "3498",
+   "away_pid": "9092",
+   "tournament": "Angol Nemzeti Liga 2., Észak",
+   "category": "Anglia",
+   "tm_sport_id": "1",
+   "start": "2026-12-05T15:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1000017672759562",
+   "startTime": "2026-12-05T15:00:00.000Z",
+   "participant1Name": "Worksop Town",
+   "participant2Name": "Radcliffe FC",
    "tournamentId": 176,
    "tournamentName": "National League North",
    "sportName": "Soccer"
@@ -11749,31 +11769,6 @@
   },
   "score": 1.0
  },
- "id1000017672759542": {
-  "tm": {
-   "id": "320592628696555520",
-   "sport": "Labdarúgás",
-   "name": "Brackley Town - Marine",
-   "home": "Brackley Town",
-   "away": "Marine",
-   "home_pid": "23263",
-   "away_pid": "3506",
-   "tournament": "Angol Nemzeti Liga 2., Észak",
-   "category": "Anglia",
-   "tm_sport_id": "1",
-   "start": "2026-12-05T15:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000017672759542",
-   "startTime": "2026-12-05T15:00:00.000Z",
-   "participant1Name": "Brackley Town FC",
-   "participant2Name": "Marine FC",
-   "tournamentId": 176,
-   "tournamentName": "National League North",
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
  "id1000017672759554": {
   "tm": {
    "id": "320592628798267392",
@@ -11818,6 +11813,31 @@
    "startTime": "2026-12-05T15:00:00.000Z",
    "participant1Name": "Bedford Town Football Club",
    "participant2Name": "Morecambe FC",
+   "tournamentId": 176,
+   "tournamentName": "National League North",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "id1000017672759542": {
+  "tm": {
+   "id": "320592628696555520",
+   "sport": "Labdarúgás",
+   "name": "Brackley Town - Marine",
+   "home": "Brackley Town",
+   "away": "Marine",
+   "home_pid": "23263",
+   "away_pid": "3506",
+   "tournament": "Angol Nemzeti Liga 2., Észak",
+   "category": "Anglia",
+   "tm_sport_id": "1",
+   "start": "2026-12-05T15:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1000017672759542",
+   "startTime": "2026-12-05T15:00:00.000Z",
+   "participant1Name": "Brackley Town FC",
+   "participant2Name": "Marine FC",
    "tournamentId": 176,
    "tournamentName": "National League North",
    "sportName": "Soccer"
@@ -14041,66 +14061,6 @@
   "cl": {
    "id": 5702185,
    "name": "Raquillet L / Sakellaridis D - Chatziavraam N / Kypriotis E",
-   "score": 1.0
-  }
- },
- "id1100013273719854": {
-  "tm": {
-   "id": "320532426325565440",
-   "sport": "Kosárlabda",
-   "name": "Portland - Utah",
-   "home": "Portland",
-   "away": "Utah",
-   "home_pid": "2202",
-   "away_pid": "2188",
-   "tournament": "NBA",
-   "category": "USA",
-   "tm_sport_id": "8",
-   "start": "2026-12-04T03:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1100013273719854",
-   "startTime": "2026-12-04T03:00:00.000Z",
-   "participant1Name": "Portland Trail Blazers",
-   "participant2Name": "Utah Jazz",
-   "tournamentId": 132,
-   "tournamentName": "NBA",
-   "sportName": "Basketball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5612606,
-   "name": "Portland - Utah",
-   "score": 1.0
-  }
- },
- "id1100064874322076": {
-  "tm": {
-   "id": "321607605630869504",
-   "sport": "Kosárlabda",
-   "name": "Long Beach State 49Er - Utah Valley Wolverines",
-   "home": "Long Beach State 49Er",
-   "away": "Utah Valley Wolverines",
-   "home_pid": "219948546148945920",
-   "away_pid": "186962056336953344",
-   "tournament": "NCAA",
-   "category": "USA",
-   "tm_sport_id": "8",
-   "start": "2026-12-04T03:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1100064874322076",
-   "startTime": "2026-12-04T03:00:00.000Z",
-   "participant1Name": "Long Beach State",
-   "participant2Name": "Utah Valley Wolverines",
-   "tournamentId": 648,
-   "tournamentName": "NCAA, Regular Season",
-   "sportName": "Basketball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5612619,
-   "name": "Long Beach State 49Ers - Utah Valley Wolverines",
    "score": 1.0
   }
  },
@@ -16629,36 +16589,6 @@
    "score": 1.0
   }
  },
- "id1100064873871444": {
-  "tm": {
-   "id": "321607557681586176",
-   "sport": "Kosárlabda",
-   "name": "Portland State Vikings - Eastern Washington Eagles",
-   "home": "Portland State Vikings",
-   "away": "Eastern Washington Eagles",
-   "home_pid": "38238",
-   "away_pid": "186960950519189504",
-   "tournament": "NCAA",
-   "category": "USA",
-   "tm_sport_id": "8",
-   "start": "2026-12-04T03:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1100064873871444",
-   "startTime": "2026-12-04T03:00:00.000Z",
-   "participant1Name": "Portland State Vikings",
-   "participant2Name": "Eastern Washington Eagles",
-   "tournamentId": 648,
-   "tournamentName": "NCAA, Regular Season",
-   "sportName": "Basketball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5612643,
-   "name": "Portland State Vikings - Eastern Washington Eagles",
-   "score": 1.0
-  }
- },
  "id1102013274236968": {
   "tm": {
    "id": "320623012461223936",
@@ -18289,36 +18219,6 @@
   },
   "score": 0.932
  },
- "id1100064874322074": {
-  "tm": {
-   "id": "321605899773878272",
-   "sport": "Kosárlabda",
-   "name": "California State Fullerton Titans - Sacramento State Hornets",
-   "home": "California State Fullerton Titans",
-   "away": "Sacramento State Hornets",
-   "home_pid": "186960548941844480",
-   "away_pid": "186961749940948992",
-   "tournament": "NCAA",
-   "category": "USA",
-   "tm_sport_id": "8",
-   "start": "2026-12-04T03:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1100064874322074",
-   "startTime": "2026-12-04T03:00:00.000Z",
-   "participant1Name": "Cal State Fullerton Titans",
-   "participant2Name": "Sacramento State Hornets",
-   "tournamentId": 648,
-   "tournamentName": "NCAA, Regular Season",
-   "sportName": "Basketball"
-  },
-  "score": 0.917,
-  "cl": {
-   "id": 5612674,
-   "name": "California State Fullerton Titans - Sacramento State Hornets",
-   "score": 1.0
-  }
- },
  "id1100015674295778": {
   "tm": {
    "id": "320622996057300992",
@@ -18423,36 +18323,6 @@
    "sportName": "Basketball"
   },
   "score": 0.828
- },
- "id1100064874322078": {
-  "tm": {
-   "id": "321609792558800896",
-   "sport": "Kosárlabda",
-   "name": "UC Irvine - California Riverside Highlanders",
-   "home": "UC Irvine",
-   "away": "California Riverside Highlanders",
-   "home_pid": "187330351358595072",
-   "away_pid": "186960540990492672",
-   "tournament": "NCAA",
-   "category": "USA",
-   "tm_sport_id": "8",
-   "start": "2026-12-04T03:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1100064874322078",
-   "startTime": "2026-12-04T03:00:00.000Z",
-   "participant1Name": "UC Irvine Anteaters",
-   "participant2Name": "UC Riverside Highlanders",
-   "tournamentId": 648,
-   "tournamentName": "NCAA, Regular Season",
-   "sportName": "Basketball"
-  },
-  "score": 0.825,
-  "cl": {
-   "id": 5612582,
-   "name": "UC Irvine Anteaters - California Riverside Highlanders",
-   "score": 0.914
-  }
  },
  "id1100064874322072": {
   "tm": {
@@ -18872,36 +18742,6 @@
    "id": 5612564,
    "name": "NZ Breakers - Melbourne Utd.",
    "score": 1.0
-  }
- },
- "id1100064874322070": {
-  "tm": {
-   "id": "321607093402542080",
-   "sport": "Kosárlabda",
-   "name": "California State Northridge Matadors - California Polytech Mustangs",
-   "home": "California State Northridge Matadors",
-   "away": "California Polytech Mustangs",
-   "home_pid": "187407994715164672",
-   "away_pid": "187224019247878144",
-   "tournament": "NCAA",
-   "category": "USA",
-   "tm_sport_id": "8",
-   "start": "2026-12-04T03:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1100064874322070",
-   "startTime": "2026-12-04T03:00:00.000Z",
-   "participant1Name": "Cal State Northridge Matadors",
-   "participant2Name": "Cal Poly Mustangs",
-   "tournamentId": 648,
-   "tournamentName": "NCAA, Regular Season",
-   "sportName": "Basketball"
-  },
-  "score": 0.797,
-  "cl": {
-   "id": 5612586,
-   "name": "California Northridge Matadors - California Poly Mustangs",
-   "score": 0.851
   }
  },
  "id1100075475047988": {
@@ -23794,56 +23634,6 @@
   },
   "score": 0.765
  },
- "id2503634977424790": {
-  "tm": {
-   "id": "321586499002900480",
-   "sport": "Asztalitenisz",
-   "name": "Milan Smrcek - Tomas Andrle",
-   "home": "Milan Smrcek",
-   "away": "Tomas Andrle",
-   "home_pid": "127592158820618240",
-   "away_pid": "116988456519913472",
-   "tournament": "Cseh Liga Pro",
-   "category": "Csehország",
-   "tm_sport_id": "63",
-   "start": "2026-12-04T03:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id2503634977424790",
-   "startTime": "2026-12-04T03:00:00.000Z",
-   "participant1Name": "Smrcek, Milan",
-   "participant2Name": "Andrle, Tomas",
-   "tournamentId": 36349,
-   "tournamentName": "Czech Liga Pro",
-   "sportName": "Table Tennis"
-  },
-  "score": 1.0
- },
- "id2503634977424800": {
-  "tm": {
-   "id": "321586548306944000",
-   "sport": "Asztalitenisz",
-   "name": "Martin Skakal - Jiri Ruzicka",
-   "home": "Martin Skakal",
-   "away": "Jiri Ruzicka",
-   "home_pid": "169265262322831360",
-   "away_pid": "147893875839651840",
-   "tournament": "Cseh Liga Pro",
-   "category": "Csehország",
-   "tm_sport_id": "63",
-   "start": "2026-12-04T03:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id2503634977424800",
-   "startTime": "2026-12-04T03:00:00.000Z",
-   "participant1Name": "Skakal, Martin",
-   "participant2Name": "Ruzicka, Jiri",
-   "tournamentId": 36349,
-   "tournamentName": "Czech Liga Pro",
-   "sportName": "Table Tennis"
-  },
-  "score": 1.0
- },
  "id2503634977424636": {
   "tm": {
    "id": "321586546266415104",
@@ -25800,48 +25590,6 @@
    "home": "Ciclista Olimpico",
    "away": "San Lorenzo",
    "tournament": "Argentin bajnokság"
-  }
- },
- "id1500023472909756": {
-  "tm": null,
-  "fx": {
-   "fixtureId": "id1500023472909756",
-   "startTime": "2026-12-04T03:00:00.000Z",
-   "participant1Name": "Seattle Kraken",
-   "participant2Name": "Dallas Stars",
-   "tournamentId": 234,
-   "tournamentName": "NHL",
-   "sportName": "Ice Hockey"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5612702,
-   "name": "Seattle - Dallas",
-   "score": 1.0,
-   "home": "Seattle",
-   "away": "Dallas",
-   "tournament": "NHL"
-  }
- },
- "id1500023472909760": {
-  "tm": null,
-  "fx": {
-   "fixtureId": "id1500023472909760",
-   "startTime": "2026-12-04T03:00:00.000Z",
-   "participant1Name": "Los Angeles Kings",
-   "participant2Name": "Minnesota Wild",
-   "tournamentId": 234,
-   "tournamentName": "NHL",
-   "sportName": "Ice Hockey"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5612706,
-   "name": "Los Angeles - Minnesota",
-   "score": 1.0,
-   "home": "Los Angeles",
-   "away": "Minnesota",
-   "tournament": "NHL"
   }
  },
  "id1500041672005296": {
