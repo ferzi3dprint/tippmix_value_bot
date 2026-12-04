@@ -4279,7 +4279,7 @@
  {
   "id": "01547f0ff9",
   "placed_at": "2026-12-04T14:34:38+00:00",
-  "status": "open",
+  "status": "settled",
   "exec_status": "ok",
   "fixture_id": "id1100022672686188",
   "sport": "Basketball",
@@ -4322,12 +4322,17 @@
   "closing_fair_odds": 1.968,
   "closing_sharp_odds": 1.877,
   "closing_at": "2026-12-04T16:29:59+00:00",
-  "clv": -0.07028
+  "clv": -0.07028,
+  "result": "WIN",
+  "payout": 1921.5,
+  "profit": 871.5,
+  "settled_at": "2026-12-04T19:50:37.760011+00:00",
+  "settled_by": "tippmix"
  },
  {
   "id": "f9733c66a1",
   "placed_at": "2026-12-04T15:24:10+00:00",
-  "status": "open",
+  "status": "settled",
   "exec_status": "moved",
   "fixture_id": "id1500013472116624",
   "sport": "Ice Hockey",
@@ -4369,6 +4374,11 @@
   "closing_fair_odds": 1.533,
   "closing_sharp_odds": 1.469,
   "closing_at": "2026-12-04T16:29:59+00:00",
-  "clv": 0.01126
+  "clv": 0.01126,
+  "result": "WIN",
+  "payout": 2712.5,
+  "profit": 962.5,
+  "settled_at": "2026-12-04T19:50:37.760011+00:00",
+  "settled_by": "tippmix"
  }
 ]
