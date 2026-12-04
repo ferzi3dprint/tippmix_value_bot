@@ -4930,7 +4930,7 @@
   "ev": 0.21013,
   "band": "2.50–5.00",
   "trigger": "normál",
-  "bet": false,
+  "bet": true,
   "closing_fair_prob": 0.59045,
   "closing_fair_odds": 1.694,
   "closing_sharp_odds": 1.584,
@@ -4958,5 +4958,27 @@
   "closing_sharp_odds": 1.471,
   "closing_at": "2026-12-04T08:59:59+00:00",
   "clv": 0.64684
+ },
+ {
+  "fixture_id": "id1000070467912906",
+  "market_id": 10174,
+  "outcome_id": 10174,
+  "first_at": "2026-12-03T22:42:13+00:00",
+  "start": "2026-12-04T09:30:00.000Z",
+  "home": "Dila Gori",
+  "away": "Spaeri",
+  "tournament": "Georgiai bajnokság",
+  "label": "Gólszám 3: Több",
+  "odds": 2.19,
+  "fair_prob": 0.4814,
+  "ev": 0.05428,
+  "band": "2.10–2.50",
+  "trigger": "normál",
+  "bet": false,
+  "closing_fair_prob": 0.51387,
+  "closing_fair_odds": 1.946,
+  "closing_sharp_odds": 1.862,
+  "closing_at": "2026-12-04T09:29:59+00:00",
+  "clv": 0.12537
  }
 ]
