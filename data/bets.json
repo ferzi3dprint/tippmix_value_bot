@@ -3805,7 +3805,7 @@
   "closing_sharp_odds": 2.18,
   "closing_at": "2026-12-04T08:59:59+00:00",
   "clv": -0.11279,
-  "settle_tried_at": "2026-12-04T18:49:20.933240+00:00"
+  "settle_tried_at": "2026-12-04T20:53:41.360799+00:00"
  },
  {
   "id": "43e3da56ab",
@@ -4905,12 +4905,13 @@
   "closing_fair_odds": 1.683,
   "closing_sharp_odds": 1.621,
   "closing_at": "2026-12-04T17:29:59+00:00",
-  "clv": 0.01025
+  "clv": 0.01025,
+  "settle_tried_at": "2026-12-04T20:53:41.360799+00:00"
  },
  {
   "id": "c5e927cf07",
   "placed_at": "2026-12-04T08:51:16+00:00",
-  "status": "open",
+  "status": "settled",
   "exec_status": "ok",
   "fixture_id": "id1203532677155360",
   "sport": "Tennis",
@@ -4953,6 +4954,11 @@
   "closing_fair_odds": 1.809,
   "closing_sharp_odds": 1.74,
   "closing_at": "2026-12-04T17:29:59+00:00",
-  "clv": 0.01139
+  "clv": 0.01139,
+  "result": "WIN",
+  "payout": 1830.0,
+  "profit": 830.0,
+  "settled_at": "2026-12-04T20:53:41.360799+00:00",
+  "settled_by": "tippmix"
  }
 ]
