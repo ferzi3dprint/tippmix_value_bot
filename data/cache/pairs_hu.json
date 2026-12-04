@@ -1,29 +1,4 @@
 {
- "id1000190674058174": {
-  "tm": {
-   "id": "321379805932101632",
-   "sport": "Labdarúgás",
-   "name": "Lerumo Lions - Gomora United",
-   "home": "Lerumo Lions",
-   "away": "Gomora United",
-   "home_pid": "260179757200957440",
-   "away_pid": "253551665658322944",
-   "tournament": "Dél-afrikai 2.",
-   "category": "Dél-Afrika",
-   "tm_sport_id": "1",
-   "start": "2026-12-04T13:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000190674058174",
-   "startTime": "2026-12-04T13:30:00.000Z",
-   "participant1Name": "Lerumo Lions FC",
-   "participant2Name": "Gomora United",
-   "tournamentId": 1906,
-   "tournamentName": "Championship",
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
  "id1000074673469112": {
   "tm": {
    "id": "321570144594763776",
@@ -17389,31 +17364,6 @@
   },
   "score": 1.0
  },
- "id1103540672904710": {
-  "tm": {
-   "id": "320622993515552768",
-   "sport": "Kosárlabda",
-   "name": "Tampere Pyrinto - Kouvottaret",
-   "home": "Tampere Pyrinto",
-   "away": "Kouvottaret",
-   "home_pid": "118275267453046784",
-   "away_pid": "6472196649009152",
-   "tournament": "Finn bajnokság, női",
-   "category": "Finnország",
-   "tm_sport_id": "8",
-   "start": "2026-12-05T13:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1103540672904710",
-   "startTime": "2026-12-05T13:00:00.000Z",
-   "participant1Name": "Pyrinto",
-   "participant2Name": "Kouvottaret",
-   "tournamentId": 35406,
-   "tournamentName": "Korisliiga, Women",
-   "sportName": "Basketball"
-  },
-  "score": 1.0
- },
  "id1103540672904714": {
   "tm": {
    "id": "320622993678082048",
@@ -17433,6 +17383,31 @@
    "startTime": "2026-12-05T13:00:00.000Z",
    "participant1Name": "Torpan Pojat",
    "participant2Name": "Vimpelin Veto",
+   "tournamentId": 35406,
+   "tournamentName": "Korisliiga, Women",
+   "sportName": "Basketball"
+  },
+  "score": 1.0
+ },
+ "id1103540672904710": {
+  "tm": {
+   "id": "320622993515552768",
+   "sport": "Kosárlabda",
+   "name": "Tampere Pyrinto - Kouvottaret",
+   "home": "Tampere Pyrinto",
+   "away": "Kouvottaret",
+   "home_pid": "118275267453046784",
+   "away_pid": "6472196649009152",
+   "tournament": "Finn bajnokság, női",
+   "category": "Finnország",
+   "tm_sport_id": "8",
+   "start": "2026-12-05T13:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1103540672904710",
+   "startTime": "2026-12-05T13:00:00.000Z",
+   "participant1Name": "Pyrinto",
+   "participant2Name": "Kouvottaret",
    "tournamentId": 35406,
    "tournamentName": "Korisliiga, Women",
    "sportName": "Basketball"
@@ -23829,31 +23804,6 @@
    "score": 1.0
   }
  },
- "id2503212977468682": {
-  "tm": {
-   "id": "321701059340869632",
-   "sport": "Asztalitenisz",
-   "name": "Joel Mathias Hlavenka - Lukas Dominik Rek",
-   "home": "Joel Mathias Hlavenka",
-   "away": "Lukas Dominik Rek",
-   "home_pid": "321565827753123840",
-   "away_pid": "289895117441241088",
-   "tournament": "TT Cup",
-   "category": "Világ",
-   "tm_sport_id": "63",
-   "start": "2026-12-04T13:25:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id2503212977468682",
-   "startTime": "2026-12-04T13:25:00.000Z",
-   "participant1Name": "Hlavenka, Joel Mathias",
-   "participant2Name": "Rek, Lukas Dominik",
-   "tournamentId": 32129,
-   "tournamentName": "TT Cup",
-   "sportName": "Table Tennis"
-  },
-  "score": 1.0
- },
  "id2503212977468684": {
   "tm": {
    "id": "321701604287913984",
@@ -23988,36 +23938,6 @@
    "sportName": "Cricket"
   },
   "score": 0.825
- },
- "id1903399477432650": {
-  "tm": {
-   "id": "321589699387924480",
-   "sport": "Darts",
-   "name": "Jim McEwan - Richie Howson",
-   "home": "Jim McEwan",
-   "away": "Richie Howson",
-   "home_pid": "185672653176098816",
-   "away_pid": "161669694904913920",
-   "tournament": "Modus Super Series",
-   "category": "Világ",
-   "tm_sport_id": "45",
-   "start": "2026-12-04T13:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1903399477432650",
-   "startTime": "2026-12-04T13:30:00.000Z",
-   "participant1Name": "McEwan, Jim",
-   "participant2Name": "Howson, Richie",
-   "tournamentId": 33994,
-   "tournamentName": "Modus Super Series",
-   "sportName": "Darts"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5705671,
-   "name": "J. McEwan - R. Howson",
-   "score": 1.0
-  }
  },
  "id1903399477432652": {
   "tm": {
@@ -24402,36 +24322,6 @@
    "id": 5705776,
    "name": "R. Thornton - R. Howson",
    "score": 1.0
-  }
- },
- "id2900077076437416": {
-  "tm": {
-   "id": "320927913745653760",
-   "sport": "Futsal",
-   "name": "Stalitsa Minsk - Futsal Minerva",
-   "home": "Stalitsa Minsk",
-   "away": "Futsal Minerva",
-   "home_pid": "185937413607051264",
-   "away_pid": "245935823225745408",
-   "tournament": "BL",
-   "category": "Európa",
-   "tm_sport_id": "49",
-   "start": "2026-12-04T13:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id2900077076437416",
-   "startTime": "2026-12-04T13:30:00.000Z",
-   "participant1Name": "FC Stalitsa Minsk",
-   "participant2Name": "Futsal Minerva",
-   "tournamentId": 770,
-   "tournamentName": "UEFA Futsal Champ. League",
-   "sportName": "Futsal"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5632772,
-   "name": "Stalitsza Minszk - Minerva Bern",
-   "score": 0.731
   }
  },
  "id2900077076437420": {
@@ -25579,27 +25469,6 @@
    "home": "NY Islanders",
    "away": "San Jose",
    "tournament": "NHL"
-  }
- },
- "id2102432776940802": {
-  "tm": null,
-  "fx": {
-   "fixtureId": "id2102432776940802",
-   "startTime": "2026-12-04T13:20:00.000Z",
-   "participant1Name": "Massey, Jack",
-   "participant2Name": "Tabiti, Andrew",
-   "tournamentId": 24327,
-   "tournamentName": "International Matchups",
-   "sportName": "Boxing"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5674064,
-   "name": "Jack Massey - A. Tabiti",
-   "score": 1.0,
-   "home": "Jack Massey",
-   "away": "A. Tabiti",
-   "tournament": "Profi mérkőzés"
   }
  },
  "id2102432776192926": {
