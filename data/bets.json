@@ -4170,7 +4170,7 @@
   "closing_sharp_odds": 1.448,
   "closing_at": "2026-12-04T12:59:59+00:00",
   "clv": 0.05249,
-  "settle_tried_at": "2026-12-04T20:33:21.210255+00:00"
+  "settle_tried_at": "2026-12-04T22:39:46.928174+00:00"
  },
  {
   "id": "dc662a6d28",
@@ -4858,7 +4858,7 @@
   "closing_sharp_odds": 1.826,
   "closing_at": "2026-12-04T16:59:59+00:00",
   "clv": 0.15277,
-  "settle_tried_at": "2026-12-04T20:33:21.210255+00:00"
+  "settle_tried_at": "2026-12-04T22:39:46.928174+00:00"
  },
  {
   "id": "27f3b4f031",
@@ -5012,7 +5012,7 @@
  {
   "id": "fc027cefbe",
   "placed_at": "2026-12-04T18:08:54+00:00",
-  "status": "open",
+  "status": "settled",
   "exec_status": "ok",
   "fixture_id": "id1500026772677670",
   "sport": "Ice Hockey",
@@ -5055,12 +5055,17 @@
   "closing_fair_odds": 2.046,
   "closing_sharp_odds": 1.909,
   "closing_at": "2026-12-04T18:59:59+00:00",
-  "clv": -0.01271
+  "clv": -0.01271,
+  "result": "WIN",
+  "payout": 3030.0,
+  "profit": 1530.0,
+  "settled_at": "2026-12-04T22:39:46.928174+00:00",
+  "settled_by": "tippmix"
  },
  {
   "id": "a3b4f82105",
   "placed_at": "2026-12-04T18:34:20+00:00",
-  "status": "open",
+  "status": "settled",
   "exec_status": "moved",
   "fixture_id": "id1500059972178224",
   "sport": "Ice Hockey",
@@ -5102,6 +5107,53 @@
   "closing_fair_odds": 1.58,
   "closing_sharp_odds": 1.502,
   "closing_at": "2026-12-04T18:59:59+00:00",
-  "clv": 0.10784
+  "clv": 0.10784,
+  "result": "WIN",
+  "payout": 2800.0,
+  "profit": 1200.0,
+  "settled_at": "2026-12-04T22:39:46.928174+00:00",
+  "settled_by": "tippmix"
+ },
+ {
+  "id": "fcdebcc6fb",
+  "placed_at": "2026-12-04T18:59:20+00:00",
+  "status": "skipped",
+  "exec_status": "gone",
+  "fixture_id": "id1500059972178216",
+  "sport": "Ice Hockey",
+  "tournament": "Francia bajnokság",
+  "home": "Cergy-Pontoise",
+  "away": "Bordeaux",
+  "start": "2026-12-04T19:30:00.000Z",
+  "label": "Gólszám 6: Több",
+  "band": "1.80–2.10",
+  "stake": 1400,
+  "signal_odds": 1.99,
+  "signal_ev": 0.05709,
+  "link": "https://www.tippmixpro.hu/hu/fogadas/i/esemenyek/6/jegkorong/franciaorszag/francia-bajnoksag/cergy-pontoise-bordeaux/320532350203142144/nepszeru",
+  "tm_id": "320532350203142144",
+  "tm_url": "https://www.tippmixpro.hu/hu/fogadas/i/esemenyek/6/jegkorong/franciaorszag/francia-bajnoksag/cergy-pontoise-bordeaux/320532350203142144/nepszeru",
+  "cl_id": 5613038,
+  "market_id": 1528,
+  "market": "Total 6",
+  "outcome_id": 1528,
+  "outcome": "Over",
+  "odds": 1.99,
+  "sharp_odds": 1.769,
+  "fair_prob": 0.5312,
+  "fair_odds": 1.883,
+  "ev": 0.05709,
+  "sharp_overround": 1.0703,
+  "line": 6.0,
+  "mtype": "totals",
+  "ref": "Pinnacle",
+  "steam": 0.17,
+  "trigger": "steam",
+  "tm_tip": "Gólszám 6 - Rendes játékidő → Több, mint 6",
+  "min_odds": 1.9,
+  "expected_profit": 79.93,
+  "delayed": true,
+  "exec_checked_at": "2026-12-04T19:02:20+00:00",
+  "exec_odds": 1.85
  }
 ]
