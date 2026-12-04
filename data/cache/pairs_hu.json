@@ -12944,6 +12944,31 @@
   },
   "score": 1.0
  },
+ "id1002604873563084": {
+  "tm": {
+   "id": "321663485458063360",
+   "sport": "Labdarúgás",
+   "name": "Oyonesa - Agoncillo",
+   "home": "Oyonesa",
+   "away": "Agoncillo",
+   "home_pid": "77311",
+   "away_pid": "247536945887571968",
+   "tournament": "Spanyol 5., 16. csoport",
+   "category": "Spanyolország",
+   "tm_sport_id": "1",
+   "start": "2026-12-04T19:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1002604873563084",
+   "startTime": "2026-12-04T19:30:00.000Z",
+   "participant1Name": "SD Oyonesa",
+   "participant2Name": "CD Agoncillo",
+   "tournamentId": 26048,
+   "tournamentName": "Tercera Federacion, Group 16",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
  "id1000078075811932": {
   "tm": {
    "id": "321640172059959296",
@@ -19374,31 +19399,6 @@
   },
   "score": 1.0
  },
- "id1104853973456720": {
-  "tm": {
-   "id": "320532426795327488",
-   "sport": "Kosárlabda",
-   "name": "Orchies - Saint-Vallier",
-   "home": "Orchies",
-   "away": "Saint-Vallier",
-   "home_pid": "182686593045286912",
-   "away_pid": "182527119497154560",
-   "tournament": "Francia 3.",
-   "category": "Franciaország",
-   "tm_sport_id": "8",
-   "start": "2026-12-04T19:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1104853973456720",
-   "startTime": "2026-12-04T19:00:00.000Z",
-   "participant1Name": "BC Orchies",
-   "participant2Name": "Saint Vallier",
-   "tournamentId": 48539,
-   "tournamentName": "Nationale 1",
-   "sportName": "Basketball"
-  },
-  "score": 1.0
- },
  "id1104853973457072": {
   "tm": {
    "id": "320532427105705984",
@@ -19418,6 +19418,31 @@
    "startTime": "2026-12-04T19:00:00.000Z",
    "participant1Name": "JSA Bordeaux",
    "participant2Name": "Union Tarbes Lourdes Pyrenees Basket",
+   "tournamentId": 48539,
+   "tournamentName": "Nationale 1",
+   "sportName": "Basketball"
+  },
+  "score": 1.0
+ },
+ "id1104853973456720": {
+  "tm": {
+   "id": "320532426795327488",
+   "sport": "Kosárlabda",
+   "name": "Orchies - Saint-Vallier",
+   "home": "Orchies",
+   "away": "Saint-Vallier",
+   "home_pid": "182686593045286912",
+   "away_pid": "182527119497154560",
+   "tournament": "Francia 3.",
+   "category": "Franciaország",
+   "tm_sport_id": "8",
+   "start": "2026-12-04T19:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1104853973456720",
+   "startTime": "2026-12-04T19:00:00.000Z",
+   "participant1Name": "BC Orchies",
+   "participant2Name": "Saint Vallier",
    "tournamentId": 48539,
    "tournamentName": "Nationale 1",
    "sportName": "Basketball"
@@ -19470,6 +19495,56 @@
    "participant2Name": "BK Napos Vysoka Nad Labem",
    "tournamentId": 1482,
    "tournamentName": "1. Liga",
+   "sportName": "Basketball"
+  },
+  "score": 1.0
+ },
+ "id1104853973457074": {
+  "tm": {
+   "id": "320532426968342528",
+   "sport": "Kosárlabda",
+   "name": "Chartres - Les Sables D'Olonne",
+   "home": "Chartres",
+   "away": "Les Sables D'Olonne",
+   "home_pid": "1379533",
+   "away_pid": "281520718445940736",
+   "tournament": "Francia 3.",
+   "category": "Franciaország",
+   "tm_sport_id": "8",
+   "start": "2026-12-04T19:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1104853973457074",
+   "startTime": "2026-12-04T19:30:00.000Z",
+   "participant1Name": "C Chartres BM",
+   "participant2Name": "Les Sables D Olonne",
+   "tournamentId": 48539,
+   "tournamentName": "Nationale 1",
+   "sportName": "Basketball"
+  },
+  "score": 1.0
+ },
+ "id1104853973457080": {
+  "tm": {
+   "id": "320532426697809920",
+   "sport": "Kosárlabda",
+   "name": "Aurore de Vitre - Rennes",
+   "home": "Aurore de Vitre",
+   "away": "Rennes",
+   "home_pid": "183258613334200320",
+   "away_pid": "116678174805381120",
+   "tournament": "Francia 3.",
+   "category": "Franciaország",
+   "tm_sport_id": "8",
+   "start": "2026-12-04T19:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1104853973457080",
+   "startTime": "2026-12-04T19:30:00.000Z",
+   "participant1Name": "Aurore Vitre Basketball",
+   "participant2Name": "Union Rennes Basket 35",
+   "tournamentId": 48539,
+   "tournamentName": "Nationale 1",
    "sportName": "Basketball"
   },
   "score": 1.0
@@ -26014,56 +26089,6 @@
   },
   "score": 0.765
  },
- "id2503634977456788": {
-  "tm": {
-   "id": "321672514093785088",
-   "sport": "Asztalitenisz",
-   "name": "Jan Svoboda - Sebastian Kasnik",
-   "home": "Jan Svoboda",
-   "away": "Sebastian Kasnik",
-   "home_pid": "105751364499558400",
-   "away_pid": "167281173427441664",
-   "tournament": "Cseh Liga Pro",
-   "category": "Csehország",
-   "tm_sport_id": "63",
-   "start": "2026-12-04T07:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id2503634977456788",
-   "startTime": "2026-12-04T07:30:00.000Z",
-   "participant1Name": "Svoboda, Jan",
-   "participant2Name": "Kasnik, Sebastian",
-   "tournamentId": 36349,
-   "tournamentName": "Czech Liga Pro",
-   "sportName": "Table Tennis"
-  },
-  "score": 1.0
- },
- "id2503634977456762": {
-  "tm": {
-   "id": "321672513714200576",
-   "sport": "Asztalitenisz",
-   "name": "Tomas Milota - Miroslav Kowolowski",
-   "home": "Tomas Milota",
-   "away": "Miroslav Kowolowski",
-   "home_pid": "275575292543766528",
-   "away_pid": "296193761273483264",
-   "tournament": "Cseh Liga Pro",
-   "category": "Csehország",
-   "tm_sport_id": "63",
-   "start": "2026-12-04T07:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id2503634977456762",
-   "startTime": "2026-12-04T07:30:00.000Z",
-   "participant1Name": "Milota, Tomas",
-   "participant2Name": "Kowolowski, Miroslav",
-   "tournamentId": 36349,
-   "tournamentName": "Czech Liga Pro",
-   "sportName": "Table Tennis"
-  },
-  "score": 1.0
- },
  "id2503634977456772": {
   "tm": {
    "id": "321672662812270592",
@@ -26108,6 +26133,56 @@
    "startTime": "2026-12-04T08:00:00.000Z",
    "participant1Name": "Smetka, Pavel",
    "participant2Name": "Milota, Tomas",
+   "tournamentId": 36349,
+   "tournamentName": "Czech Liga Pro",
+   "sportName": "Table Tennis"
+  },
+  "score": 1.0
+ },
+ "id2503634977456830": {
+  "tm": {
+   "id": "321672513627168768",
+   "sport": "Asztalitenisz",
+   "name": "Miroslav Kowolowski - Ivo Taichman",
+   "home": "Miroslav Kowolowski",
+   "away": "Ivo Taichman",
+   "home_pid": "296193761273483264",
+   "away_pid": "283955591792332800",
+   "tournament": "Cseh Liga Pro",
+   "category": "Csehország",
+   "tm_sport_id": "63",
+   "start": "2026-12-04T08:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id2503634977456830",
+   "startTime": "2026-12-04T08:30:00.000Z",
+   "participant1Name": "Kowolowski, Miroslav",
+   "participant2Name": "Taichman, Ivo",
+   "tournamentId": 36349,
+   "tournamentName": "Czech Liga Pro",
+   "sportName": "Table Tennis"
+  },
+  "score": 1.0
+ },
+ "id2503634977456852": {
+  "tm": {
+   "id": "321672513934401536",
+   "sport": "Asztalitenisz",
+   "name": "Radomir Revay - Jakub Pilch",
+   "home": "Radomir Revay",
+   "away": "Jakub Pilch",
+   "home_pid": "166722222185041920",
+   "away_pid": "274550304688705536",
+   "tournament": "Cseh Liga Pro",
+   "category": "Csehország",
+   "tm_sport_id": "63",
+   "start": "2026-12-04T08:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id2503634977456852",
+   "startTime": "2026-12-04T08:30:00.000Z",
+   "participant1Name": "Revay, Radomir",
+   "participant2Name": "Pilch, Jakub",
    "tournamentId": 36349,
    "tournamentName": "Czech Liga Pro",
    "sportName": "Table Tennis"
