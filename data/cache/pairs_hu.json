@@ -1,34 +1,4 @@
 {
- "id1000096576998844": {
-  "tm": {
-   "id": "320748134135308288",
-   "sport": "Labdarúgás",
-   "name": "Sohar - Al-Nahda",
-   "home": "Sohar",
-   "away": "Al-Nahda",
-   "home_pid": "183608210716938240",
-   "away_pid": "183607941376561152",
-   "tournament": "Ománi bajnokság",
-   "category": "Omán",
-   "tm_sport_id": "1",
-   "start": "2026-12-04T15:10:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000096576998844",
-   "startTime": "2026-12-04T15:10:00.000Z",
-   "participant1Name": "Sohar",
-   "participant2Name": "Al Nahda",
-   "tournamentId": 965,
-   "tournamentName": "Omani League",
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5674069,
-   "name": "Sohar - Al-Nahda",
-   "score": 1.0
-  }
- },
  "id1000082576805480": {
   "tm": {
    "id": "320504372163321856",
@@ -11554,36 +11524,6 @@
    "score": 1.0
   }
  },
- "id1000095576638872": {
-  "tm": {
-   "id": "320108410642178048",
-   "sport": "Labdarúgás",
-   "name": "Al-Ahli (KSA) - Al-Faisaly (KSA)",
-   "home": "Al-Ahli (KSA)",
-   "away": "Al-Faisaly (KSA)",
-   "home_pid": "53565",
-   "away_pid": "1344270929522688",
-   "tournament": "Szaúdi bajnokság",
-   "category": "Szaúd-Arábia",
-   "tm_sport_id": "1",
-   "start": "2026-12-04T15:15:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000095576638872",
-   "startTime": "2026-12-04T15:15:00.000Z",
-   "participant1Name": "Al Ahli Saudi FC",
-   "participant2Name": "Al-Faisaly FC",
-   "tournamentId": 955,
-   "tournamentName": "Saudi Pro League",
-   "sportName": "Soccer"
-  },
-  "score": 0.883,
-  "cl": {
-   "id": 5656093,
-   "name": "Al-Ahli (KSA) - Al-Faisaly (KSA)",
-   "score": 1.0
-  }
- },
  "id1000032675797292": {
   "tm": {
    "id": "320518877789364224",
@@ -16964,6 +16904,31 @@
   },
   "score": 1.0
  },
+ "id1104743776907056": {
+  "tm": {
+   "id": "320623025168916480",
+   "sport": "Kosárlabda",
+   "name": "Hefei Kuangfeng - Zhangjiakou",
+   "home": "Hefei Kuangfeng",
+   "away": "Zhangjiakou",
+   "home_pid": "209413564170129408",
+   "away_pid": "290137417118420992",
+   "tournament": "Kínai 2.",
+   "category": "Kína",
+   "tm_sport_id": "8",
+   "start": "2026-12-05T11:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1104743776907056",
+   "startTime": "2026-12-05T11:30:00.000Z",
+   "participant1Name": "Hefei Kuangfeng",
+   "participant2Name": "Zhangjiakou",
+   "tournamentId": 47437,
+   "tournamentName": "NBL",
+   "sportName": "Basketball"
+  },
+  "score": 1.0
+ },
  "id1103540672904712": {
   "tm": {
    "id": "320622993607827456",
@@ -16989,31 +16954,6 @@
   },
   "score": 1.0
  },
- "id1103043872399466": {
-  "tm": {
-   "id": "320623008036233216",
-   "sport": "Kosárlabda",
-   "name": "Pirates BK - Lulea",
-   "home": "Pirates BK",
-   "away": "Lulea",
-   "home_pid": "307786931152580608",
-   "away_pid": "1340186",
-   "tournament": "Svéd bajnokság, női",
-   "category": "Svédország",
-   "tm_sport_id": "8",
-   "start": "2026-12-05T15:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1103043872399466",
-   "startTime": "2026-12-05T15:00:00.000Z",
-   "participant1Name": "Pirates BK",
-   "participant2Name": "Lulea BBK",
-   "tournamentId": 30438,
-   "tournamentName": "SBL, Women",
-   "sportName": "Basketball"
-  },
-  "score": 1.0
- },
  "id1103043872399468": {
   "tm": {
    "id": "320623008195616768",
@@ -17033,6 +16973,31 @@
    "startTime": "2026-12-05T15:00:00.000Z",
    "participant1Name": "Visby Ladies",
    "participant2Name": "AIK Basket",
+   "tournamentId": 30438,
+   "tournamentName": "SBL, Women",
+   "sportName": "Basketball"
+  },
+  "score": 1.0
+ },
+ "id1103043872399466": {
+  "tm": {
+   "id": "320623008036233216",
+   "sport": "Kosárlabda",
+   "name": "Pirates BK - Lulea",
+   "home": "Pirates BK",
+   "away": "Lulea",
+   "home_pid": "307786931152580608",
+   "away_pid": "1340186",
+   "tournament": "Svéd bajnokság, női",
+   "category": "Svédország",
+   "tm_sport_id": "8",
+   "start": "2026-12-05T15:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1103043872399466",
+   "startTime": "2026-12-05T15:00:00.000Z",
+   "participant1Name": "Pirates BK",
+   "participant2Name": "Lulea BBK",
    "tournamentId": 30438,
    "tournamentName": "SBL, Women",
    "sportName": "Basketball"
@@ -23338,36 +23303,6 @@
    "sportName": "Cricket"
   },
   "score": 0.825
- },
- "id1903399477432662": {
-  "tm": {
-   "id": "321589700561281024",
-   "sport": "Darts",
-   "name": "Johnny Haines - Jim McEwan",
-   "home": "Johnny Haines",
-   "away": "Jim McEwan",
-   "home_pid": "147891406587875328",
-   "away_pid": "185672653176098816",
-   "tournament": "Modus Super Series",
-   "category": "Világ",
-   "tm_sport_id": "45",
-   "start": "2026-12-04T15:15:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1903399477432662",
-   "startTime": "2026-12-04T15:15:00.000Z",
-   "participant1Name": "Haines, Johnny",
-   "participant2Name": "McEwan, Jim",
-   "tournamentId": 33994,
-   "tournamentName": "Modus Super Series",
-   "sportName": "Darts"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5705741,
-   "name": "J. Haines - J. McEwan",
-   "score": 1.0
-  }
  },
  "id1903399477432664": {
   "tm": {
