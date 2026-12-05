@@ -1,29 +1,4 @@
 {
- "id1002710277363154": {
-  "tm": {
-   "id": "321453982341996544",
-   "sport": "Labdarúgás",
-   "name": "CD Plaza Amador - CD Arabe Unido",
-   "home": "CD Plaza Amador",
-   "away": "CD Arabe Unido",
-   "home_pid": "422924",
-   "away_pid": "494950",
-   "tournament": "Panamai bajnokság",
-   "category": "Panama",
-   "tm_sport_id": "1",
-   "start": "2026-12-05T23:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1002710277363154",
-   "startTime": "2026-12-05T23:00:00.000Z",
-   "participant1Name": "CD Plaza Amador Panama City",
-   "participant2Name": "CD Arabe Unido",
-   "tournamentId": 27102,
-   "tournamentName": "Liga Panamena",
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
  "id1000195477407190": {
   "tm": {
    "id": "321764182150160384",
@@ -474,36 +449,6 @@
    "score": 1.0
   }
  },
- "id1000040272151438": {
-  "tm": {
-   "id": "320646038706790400",
-   "sport": "Labdarúgás",
-   "name": "Kataller Toyama - Omiya Ardija",
-   "home": "Kataller Toyama",
-   "away": "Omiya Ardija",
-   "home_pid": "167656",
-   "away_pid": "2058",
-   "tournament": "Japán 2.",
-   "category": "Japán",
-   "tm_sport_id": "1",
-   "start": "2026-12-06T05:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000040272151438",
-   "startTime": "2026-12-06T05:00:00.000Z",
-   "participant1Name": "Kataller Toyama",
-   "participant2Name": "RB Omiya Ardija",
-   "tournamentId": 402,
-   "tournamentName": "J2 League",
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5615012,
-   "name": "Kataller Toyama - Omiya Ardija",
-   "score": 1.0
-  }
- },
  "id1000040272151428": {
   "tm": {
    "id": "320646038786482176",
@@ -531,6 +476,36 @@
   "cl": {
    "id": 5615024,
    "name": "Vegalta Sendai - Shonan Bellmare",
+   "score": 1.0
+  }
+ },
+ "id1000040272151438": {
+  "tm": {
+   "id": "320646038706790400",
+   "sport": "Labdarúgás",
+   "name": "Kataller Toyama - Omiya Ardija",
+   "home": "Kataller Toyama",
+   "away": "Omiya Ardija",
+   "home_pid": "167656",
+   "away_pid": "2058",
+   "tournament": "Japán 2.",
+   "category": "Japán",
+   "tm_sport_id": "1",
+   "start": "2026-12-06T05:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1000040272151438",
+   "startTime": "2026-12-06T05:00:00.000Z",
+   "participant1Name": "Kataller Toyama",
+   "participant2Name": "RB Omiya Ardija",
+   "tournamentId": 402,
+   "tournamentName": "J2 League",
+   "sportName": "Soccer"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5615012,
+   "name": "Kataller Toyama - Omiya Ardija",
    "score": 1.0
   }
  },
@@ -1029,6 +1004,81 @@
   },
   "score": 1.0
  },
+ "id1000054472507634": {
+  "tm": {
+   "id": "321535670822707200",
+   "sport": "Labdarúgás",
+   "name": "UCAM Murcia - Poblense",
+   "home": "UCAM Murcia",
+   "away": "Poblense",
+   "home_pid": "592785",
+   "away_pid": "77089",
+   "tournament": "Spanyol 4., 3. csoport",
+   "category": "Spanyolország",
+   "tm_sport_id": "1",
+   "start": "2026-12-06T10:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1000054472507634",
+   "startTime": "2026-12-06T10:30:00.000Z",
+   "participant1Name": "UCAM Murcia",
+   "participant2Name": "UD Poblense",
+   "tournamentId": 544,
+   "tournamentName": "Segunda Federacion",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "id1000054473492988": {
+  "tm": {
+   "id": "321494979573784576",
+   "sport": "Labdarúgás",
+   "name": "Getafe 2 - Real Madrid 3",
+   "home": "Getafe 2",
+   "away": "Real Madrid 3",
+   "home_pid": "77285",
+   "away_pid": "211852502257258496",
+   "tournament": "Spanyol 4., 5. csoport",
+   "category": "Spanyolország",
+   "tm_sport_id": "1",
+   "start": "2026-12-06T10:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1000054473492988",
+   "startTime": "2026-12-06T10:30:00.000Z",
+   "participant1Name": "Getafe CF B",
+   "participant2Name": "Real Madrid C",
+   "tournamentId": 544,
+   "tournamentName": "Segunda Federacion",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "id1002603073581412": {
+  "tm": {
+   "id": "321663678564868096",
+   "sport": "Labdarúgás",
+   "name": "Rayo Ciudad Alcobendas - Fuenlabrada",
+   "home": "Rayo Ciudad Alcobendas",
+   "away": "Fuenlabrada",
+   "home_pid": "313609722367995904",
+   "away_pid": "36480",
+   "tournament": "Spanyol 5., 7. csoport",
+   "category": "Spanyolország",
+   "tm_sport_id": "1",
+   "start": "2026-12-06T10:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1002603073581412",
+   "startTime": "2026-12-06T10:30:00.000Z",
+   "participant1Name": "Rayo Ciudad Alcobendas",
+   "participant2Name": "CF Fuenlabrada",
+   "tournamentId": 26030,
+   "tournamentName": "Tercera Federacion, Group 7",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
  "id1000005272723374": {
   "tm": {
    "id": "320667034856792064",
@@ -1203,6 +1253,231 @@
    "name": "Arenas de Getxo - Lugo",
    "score": 1.0
   }
+ },
+ "id1000054472505336": {
+  "tm": {
+   "id": "321505023036039168",
+   "sport": "Labdarúgás",
+   "name": "Alavés 2 - Bergantinos",
+   "home": "Alavés 2",
+   "away": "Bergantinos",
+   "home_pid": "77170",
+   "away_pid": "329610",
+   "tournament": "Spanyol 4., 1. csoport",
+   "category": "Spanyolország",
+   "tm_sport_id": "1",
+   "start": "2026-12-06T11:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1000054472505336",
+   "startTime": "2026-12-06T11:00:00.000Z",
+   "participant1Name": "Deportivo Alaves B",
+   "participant2Name": "Bergantinos FC",
+   "tournamentId": 544,
+   "tournamentName": "Segunda Federacion",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "id1000054472505350": {
+  "tm": {
+   "id": "321504963147669504",
+   "sport": "Labdarúgás",
+   "name": "Rayo Cantabria - Arosa SC",
+   "home": "Rayo Cantabria",
+   "away": "Arosa SC",
+   "home_pid": "10197431799255040",
+   "away_pid": "979856",
+   "tournament": "Spanyol 4., 1. csoport",
+   "category": "Spanyolország",
+   "tm_sport_id": "1",
+   "start": "2026-12-06T11:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1000054472505350",
+   "startTime": "2026-12-06T11:00:00.000Z",
+   "participant1Name": "Rayo Cantabria",
+   "participant2Name": "Arosa SC",
+   "tournamentId": 544,
+   "tournamentName": "Segunda Federacion",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "id1000054472505340": {
+  "tm": {
+   "id": "321504969495748608",
+   "sport": "Labdarúgás",
+   "name": "Gernika - Portugalete",
+   "home": "Gernika",
+   "away": "Portugalete",
+   "home_pid": "77172",
+   "away_pid": "77163",
+   "tournament": "Spanyol 4., 1. csoport",
+   "category": "Spanyolország",
+   "tm_sport_id": "1",
+   "start": "2026-12-06T11:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1000054472505340",
+   "startTime": "2026-12-06T11:00:00.000Z",
+   "participant1Name": "SD Gernika Club",
+   "participant2Name": "Club Portugalete",
+   "tournamentId": 544,
+   "tournamentName": "Segunda Federacion",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "id1000054472507632": {
+  "tm": {
+   "id": "321535777159847936",
+   "sport": "Labdarúgás",
+   "name": "Pena Deportiva - La Nucia",
+   "home": "Pena Deportiva",
+   "away": "La Nucia",
+   "home_pid": "118000775497568256",
+   "away_pid": "84596",
+   "tournament": "Spanyol 4., 3. csoport",
+   "category": "Spanyolország",
+   "tm_sport_id": "1",
+   "start": "2026-12-06T11:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1000054472507632",
+   "startTime": "2026-12-06T11:00:00.000Z",
+   "participant1Name": "SCR Pena Deportiva",
+   "participant2Name": "CF La Nucia",
+   "tournamentId": 544,
+   "tournamentName": "Segunda Federacion",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "id1000054472507628": {
+  "tm": {
+   "id": "321534925614424064",
+   "sport": "Labdarúgás",
+   "name": "Mallorca 2 - CF Intercity",
+   "home": "Mallorca 2",
+   "away": "CF Intercity",
+   "home_pid": "77102",
+   "away_pid": "9837844070535168",
+   "tournament": "Spanyol 4., 3. csoport",
+   "category": "Spanyolország",
+   "tm_sport_id": "1",
+   "start": "2026-12-06T11:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1000054472507628",
+   "startTime": "2026-12-06T11:00:00.000Z",
+   "participant1Name": "RCD Mallorca B",
+   "participant2Name": "CF Intercity",
+   "tournamentId": 544,
+   "tournamentName": "Segunda Federacion",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "id1000054472509524": {
+  "tm": {
+   "id": "321494984825053184",
+   "sport": "Labdarúgás",
+   "name": "Navalcarnero - Calvo Sotelo Puertollano",
+   "home": "Navalcarnero",
+   "away": "Calvo Sotelo Puertollano",
+   "home_pid": "1172272",
+   "away_pid": "6157326831599616",
+   "tournament": "Spanyol 4., 5. csoport",
+   "category": "Spanyolország",
+   "tm_sport_id": "1",
+   "start": "2026-12-06T11:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1000054472509524",
+   "startTime": "2026-12-06T11:00:00.000Z",
+   "participant1Name": "CDA Navalcarnero",
+   "participant2Name": "Calvo Sotelo Puertollano",
+   "tournamentId": 544,
+   "tournamentName": "Segunda Federacion",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "id1002601873553876": {
+  "tm": {
+   "id": "321676393862733824",
+   "sport": "Labdarúgás",
+   "name": "Atletico Arteixo - Silva SD",
+   "home": "Atletico Arteixo",
+   "away": "Silva SD",
+   "home_pid": "181588887808823296",
+   "away_pid": "1169686",
+   "tournament": "Spanyol 5., 1. csoport",
+   "category": "Spanyolország",
+   "tm_sport_id": "1",
+   "start": "2026-12-06T11:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1002601873553876",
+   "startTime": "2026-12-06T11:00:00.000Z",
+   "participant1Name": "CA Arteixo",
+   "participant2Name": "Silva SD",
+   "tournamentId": 26018,
+   "tournamentName": "Tercera Federacion, Group 1",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "id1002601873553878": {
+  "tm": {
+   "id": "321759733549703168",
+   "sport": "Labdarúgás",
+   "name": "Atletico Coruna Montaneros CF - Sarriana",
+   "home": "Atletico Coruna Montaneros CF",
+   "away": "Sarriana",
+   "home_pid": "280460454695931904",
+   "away_pid": "214525136485896192",
+   "tournament": "Spanyol 5., 1. csoport",
+   "category": "Spanyolország",
+   "tm_sport_id": "1",
+   "start": "2026-12-06T11:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1002601873553878",
+   "startTime": "2026-12-06T11:00:00.000Z",
+   "participant1Name": "Atletico Coruna Montaneros CF",
+   "participant2Name": "SD Sarriana",
+   "tournamentId": 26018,
+   "tournamentName": "Tercera Federacion, Group 1",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "id1002602673577798": {
+  "tm": {
+   "id": "321663767415955456",
+   "sport": "Labdarúgás",
+   "name": "CF Montanesa - L'Hospitalet",
+   "home": "CF Montanesa",
+   "away": "L'Hospitalet",
+   "home_pid": "115124520717701120",
+   "away_pid": "6361",
+   "tournament": "Spanyol 5., 5. csoport",
+   "category": "Spanyolország",
+   "tm_sport_id": "1",
+   "start": "2026-12-06T11:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1002602673577798",
+   "startTime": "2026-12-06T11:00:00.000Z",
+   "participant1Name": "CF Montanesa",
+   "participant2Name": "CE L'Hospitalet",
+   "tournamentId": 26026,
+   "tournamentName": "Tercera Federacion, Group 5",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
  },
  "id1000023972531710": {
   "tm": {
@@ -2769,6 +3044,531 @@
    "score": 1.0
   }
  },
+ "id1000137473627224": {
+  "tm": {
+   "id": "321651050175078400",
+   "sport": "Labdarúgás",
+   "name": "Asti - AC Saluzzo Calcio",
+   "home": "Asti",
+   "away": "AC Saluzzo Calcio",
+   "home_pid": "196916204123877376",
+   "away_pid": "245453435909566464",
+   "tournament": "Olasz D, A csoport",
+   "category": "Olaszország",
+   "tm_sport_id": "1",
+   "start": "2026-12-06T13:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1000137473627224",
+   "startTime": "2026-12-06T13:30:00.000Z",
+   "participant1Name": "ACD Asti Calcio",
+   "participant2Name": "AC Saluzzo Calcio",
+   "tournamentId": 1374,
+   "tournamentName": "Serie D, Group A",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "id1000137673628828": {
+  "tm": {
+   "id": "320677796522303488",
+   "sport": "Labdarúgás",
+   "name": "Piacenza - Pavonese",
+   "home": "Piacenza",
+   "away": "Pavonese",
+   "home_pid": "983438",
+   "away_pid": "310776461631582208",
+   "tournament": "Olasz D, B csoport",
+   "category": "Olaszország",
+   "tm_sport_id": "1",
+   "start": "2026-12-06T13:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1000137673628828",
+   "startTime": "2026-12-06T13:30:00.000Z",
+   "participant1Name": "Piacenza Calcio 1919",
+   "participant2Name": "Calcio Pavonese",
+   "tournamentId": 1376,
+   "tournamentName": "Serie D, Group B",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "id1000137673628834": {
+  "tm": {
+   "id": "320677796735164416",
+   "sport": "Labdarúgás",
+   "name": "Villa Valle - Rovato Vertovese SSD",
+   "home": "Villa Valle",
+   "away": "Rovato Vertovese SSD",
+   "home_pid": "6234616017731584",
+   "away_pid": "280074314701737984",
+   "tournament": "Olasz D, B csoport",
+   "category": "Olaszország",
+   "tm_sport_id": "1",
+   "start": "2026-12-06T13:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1000137673628834",
+   "startTime": "2026-12-06T13:30:00.000Z",
+   "participant1Name": "Villa d'Alme Valle Brembana",
+   "participant2Name": "Rovato Vertovese",
+   "tournamentId": 1376,
+   "tournamentName": "Serie D, Group B",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "id1000137873628168": {
+  "tm": {
+   "id": "320677797936832512",
+   "sport": "Labdarúgás",
+   "name": "Legnago - AC Virtus Bolzano",
+   "home": "Legnago",
+   "away": "AC Virtus Bolzano",
+   "home_pid": "983435",
+   "away_pid": "278365301940293632",
+   "tournament": "Olasz D, C csoport",
+   "category": "Olaszország",
+   "tm_sport_id": "1",
+   "start": "2026-12-06T13:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1000137873628168",
+   "startTime": "2026-12-06T13:30:00.000Z",
+   "participant1Name": "Legnago Salus",
+   "participant2Name": "AC Virtus Bolzano",
+   "tournamentId": 1378,
+   "tournamentName": "Serie D, Group C",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "id1000137873628164": {
+  "tm": {
+   "id": "320677798103556096",
+   "sport": "Labdarúgás",
+   "name": "Fcd Conegliano 1907 - Luparense",
+   "home": "Fcd Conegliano 1907",
+   "away": "Luparense",
+   "home_pid": "280549052571062272",
+   "away_pid": "10040202017509376",
+   "tournament": "Olasz D, C csoport",
+   "category": "Olaszország",
+   "tm_sport_id": "1",
+   "start": "2026-12-06T13:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1000137873628164",
+   "startTime": "2026-12-06T13:30:00.000Z",
+   "participant1Name": "Fcd Conegliano 1907",
+   "participant2Name": "Luparense FC",
+   "tournamentId": 1378,
+   "tournamentName": "Serie D, Group C",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "id1000138073629470": {
+  "tm": {
+   "id": "320677795325878272",
+   "sport": "Labdarúgás",
+   "name": "Pontedera - SSD Correggese Calcio 1948",
+   "home": "Pontedera",
+   "away": "SSD Correggese Calcio 1948",
+   "home_pid": "130802",
+   "away_pid": "280548998477123584",
+   "tournament": "Olasz D, D csoport",
+   "category": "Olaszország",
+   "tm_sport_id": "1",
+   "start": "2026-12-06T13:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1000138073629470",
+   "startTime": "2026-12-06T13:30:00.000Z",
+   "participant1Name": "US Citta Di Pontedera",
+   "participant2Name": "Correggese Calcio 1948",
+   "tournamentId": 1380,
+   "tournamentName": "Serie D, Group D",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "id1000138073629472": {
+  "tm": {
+   "id": "320677795070025728",
+   "sport": "Labdarúgás",
+   "name": "Cittadella Vis Modena - Castellanzese",
+   "home": "Cittadella Vis Modena",
+   "away": "Castellanzese",
+   "home_pid": "245454490200305664",
+   "away_pid": "9916629126483968",
+   "tournament": "Olasz D, D csoport",
+   "category": "Olaszország",
+   "tm_sport_id": "1",
+   "start": "2026-12-06T13:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1000138073629472",
+   "startTime": "2026-12-06T13:30:00.000Z",
+   "participant1Name": "Cittadella Vis Modena",
+   "participant2Name": "USD Castellanzese 1921",
+   "tournamentId": 1380,
+   "tournamentName": "Serie D, Group D",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "id1000138073629482": {
+  "tm": {
+   "id": "320677794723995648",
+   "sport": "Labdarúgás",
+   "name": "Solbiatese Calcio 1911 - GS Arconatese 1926",
+   "home": "Solbiatese Calcio 1911",
+   "away": "GS Arconatese 1926",
+   "home_pid": "286081528728162304",
+   "away_pid": "1806935787466752",
+   "tournament": "Olasz D, D csoport",
+   "category": "Olaszország",
+   "tm_sport_id": "1",
+   "start": "2026-12-06T13:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1000138073629482",
+   "startTime": "2026-12-06T13:30:00.000Z",
+   "participant1Name": "Asd Solbiatese Calcio 1911",
+   "participant2Name": "GS Arconatese 1926",
+   "tournamentId": 1380,
+   "tournamentName": "Serie D, Group D",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "id1000138073629476": {
+  "tm": {
+   "id": "320677794993479680",
+   "sport": "Labdarúgás",
+   "name": "Lentigione - Casatese",
+   "home": "Lentigione",
+   "away": "Casatese",
+   "home_pid": "1338741",
+   "away_pid": "119640259789115392",
+   "tournament": "Olasz D, D csoport",
+   "category": "Olaszország",
+   "tm_sport_id": "1",
+   "start": "2026-12-06T13:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1000138073629476",
+   "startTime": "2026-12-06T13:30:00.000Z",
+   "participant1Name": "Lentigione Calcio",
+   "participant2Name": "USD Casatese Merate",
+   "tournamentId": 1380,
+   "tournamentName": "Serie D, Group D",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "id1000138073629486": {
+  "tm": {
+   "id": "320677794808930304",
+   "sport": "Labdarúgás",
+   "name": "Citta di Varese - Pistoiese",
+   "home": "Citta di Varese",
+   "away": "Pistoiese",
+   "home_pid": "121541492638535680",
+   "away_pid": "983478",
+   "tournament": "Olasz D, D csoport",
+   "category": "Olaszország",
+   "tm_sport_id": "1",
+   "start": "2026-12-06T13:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1000138073629486",
+   "startTime": "2026-12-06T13:30:00.000Z",
+   "participant1Name": "Varese FC",
+   "participant2Name": "Pistoiese FC",
+   "tournamentId": 1380,
+   "tournamentName": "Serie D, Group D",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "id1000138073629484": {
+  "tm": {
+   "id": "320677795246186496",
+   "sport": "Labdarúgás",
+   "name": "Tropical Coriano - FC Pavia 1911",
+   "home": "Tropical Coriano",
+   "away": "FC Pavia 1911",
+   "home_pid": "279352381761785856",
+   "away_pid": "277888083713724416",
+   "tournament": "Olasz D, D csoport",
+   "category": "Olaszország",
+   "tm_sport_id": "1",
+   "start": "2026-12-06T13:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1000138073629484",
+   "startTime": "2026-12-06T13:30:00.000Z",
+   "participant1Name": "Tropical Coriano",
+   "participant2Name": "Pavia Calcio 1911",
+   "tournamentId": 1380,
+   "tournamentName": "Serie D, Group D",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "id1000138073629474": {
+  "tm": {
+   "id": "320677795159154688",
+   "sport": "Labdarúgás",
+   "name": "Crema - Sant'Angelo",
+   "home": "Crema",
+   "away": "Sant'Angelo",
+   "home_pid": "1806939666673664",
+   "away_pid": "181226872145760256",
+   "tournament": "Olasz D, D csoport",
+   "category": "Olaszország",
+   "tm_sport_id": "1",
+   "start": "2026-12-06T13:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1000138073629474",
+   "startTime": "2026-12-06T13:30:00.000Z",
+   "participant1Name": "AC Crema 1908",
+   "participant2Name": "ASD Sant'Angelo",
+   "tournamentId": 1380,
+   "tournamentName": "Serie D, Group D",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "id1000138073629480": {
+  "tm": {
+   "id": "320677794532106240",
+   "sport": "Labdarúgás",
+   "name": "Pro Sesto - Pro Patria",
+   "home": "Pro Sesto",
+   "away": "Pro Patria",
+   "home_pid": "983427",
+   "away_pid": "904",
+   "tournament": "Olasz D, D csoport",
+   "category": "Olaszország",
+   "tm_sport_id": "1",
+   "start": "2026-12-06T13:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1000138073629480",
+   "startTime": "2026-12-06T13:30:00.000Z",
+   "participant1Name": "Pro Sesto",
+   "participant2Name": "Pro Patria Busto Arsizio",
+   "tournamentId": 1380,
+   "tournamentName": "Serie D, Group D",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "id1000138273630092": {
+  "tm": {
+   "id": "320677796066172928",
+   "sport": "Labdarúgás",
+   "name": "Rondinella Marzocco - San Donato Tavarnelle",
+   "home": "Rondinella Marzocco",
+   "away": "San Donato Tavarnelle",
+   "home_pid": "310994016514240512",
+   "away_pid": "1172607",
+   "tournament": "Olasz D, E csoport",
+   "category": "Olaszország",
+   "tm_sport_id": "1",
+   "start": "2026-12-06T13:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1000138273630092",
+   "startTime": "2026-12-06T13:30:00.000Z",
+   "participant1Name": "Rondinella Marzocco Ssd",
+   "participant2Name": "ASD San Donato Tavarnelle",
+   "tournamentId": 1382,
+   "tournamentName": "Serie D, Group E",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "id1000138273630086": {
+  "tm": {
+   "id": "320677795808223232",
+   "sport": "Labdarúgás",
+   "name": "Lucchese - Prato",
+   "home": "Lucchese",
+   "away": "Prato",
+   "home_pid": "983468",
+   "away_pid": "290959",
+   "tournament": "Olasz D, E csoport",
+   "category": "Olaszország",
+   "tm_sport_id": "1",
+   "start": "2026-12-06T13:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1000138273630086",
+   "startTime": "2026-12-06T13:30:00.000Z",
+   "participant1Name": "Lucchese Calcio",
+   "participant2Name": "AC Prato 1908",
+   "tournamentId": 1382,
+   "tournamentName": "Serie D, Group E",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "id1000138273630094": {
+  "tm": {
+   "id": "320677796160544768",
+   "sport": "Labdarúgás",
+   "name": "Seravezza Pozzi - ACV Scandicci ASD",
+   "home": "Seravezza Pozzi",
+   "away": "ACV Scandicci ASD",
+   "home_pid": "1479729773178880",
+   "away_pid": "280549222196056064",
+   "tournament": "Olasz D, E csoport",
+   "category": "Olaszország",
+   "tm_sport_id": "1",
+   "start": "2026-12-06T13:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1000138273630094",
+   "startTime": "2026-12-06T13:30:00.000Z",
+   "participant1Name": "ASD Seravezza Pozzi Calcio",
+   "participant2Name": "Scandicci",
+   "tournamentId": 1382,
+   "tournamentName": "Serie D, Group E",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "id1000138273630096": {
+  "tm": {
+   "id": "320677795431784448",
+   "sport": "Labdarúgás",
+   "name": "Siena FC SSD - Terranuova Traiana",
+   "home": "Siena FC SSD",
+   "away": "Terranuova Traiana",
+   "home_pid": "118369857020416000",
+   "away_pid": "245454657074884608",
+   "tournament": "Olasz D, E csoport",
+   "category": "Olaszország",
+   "tm_sport_id": "1",
+   "start": "2026-12-06T13:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1000138273630096",
+   "startTime": "2026-12-06T13:30:00.000Z",
+   "participant1Name": "Siena 1904",
+   "participant2Name": "ASD Terranuova Traiana",
+   "tournamentId": 1382,
+   "tournamentName": "Serie D, Group E",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "id1000138273630088": {
+  "tm": {
+   "id": "320677795546079232",
+   "sport": "Labdarúgás",
+   "name": "Ternana - Sasso Marconi",
+   "home": "Ternana",
+   "away": "Sasso Marconi",
+   "home_pid": "193",
+   "away_pid": "245454496039825408",
+   "tournament": "Olasz D, E csoport",
+   "category": "Olaszország",
+   "tm_sport_id": "1",
+   "start": "2026-12-06T13:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1000138273630088",
+   "startTime": "2026-12-06T13:30:00.000Z",
+   "participant1Name": "SSD Nuova Ternana 1925",
+   "participant2Name": "ASD Sasso Marconi 1924",
+   "tournamentId": 1382,
+   "tournamentName": "Serie D, Group E",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "id1000138273630098": {
+  "tm": {
+   "id": "320677795722240000",
+   "sport": "Labdarúgás",
+   "name": "Tau Altopascio - Mezzolara Calcio",
+   "home": "Tau Altopascio",
+   "away": "Mezzolara Calcio",
+   "home_pid": "181226947514257408",
+   "away_pid": "312327630292152320",
+   "tournament": "Olasz D, E csoport",
+   "category": "Olaszország",
+   "tm_sport_id": "1",
+   "start": "2026-12-06T13:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1000138273630098",
+   "startTime": "2026-12-06T13:30:00.000Z",
+   "participant1Name": "Tau Calcio Altopascio",
+   "participant2Name": "Mezzolara Calcio",
+   "tournamentId": 1382,
+   "tournamentName": "Serie D, Group E",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "id1000138673631366": {
+  "tm": {
+   "id": "320677792784130048",
+   "sport": "Labdarúgás",
+   "name": "Sassari Latte Dolce - Sarnese 1926",
+   "home": "Sassari Latte Dolce",
+   "away": "Sarnese 1926",
+   "home_pid": "214666961395798016",
+   "away_pid": "245454972987764736",
+   "tournament": "Olasz D, G csoport",
+   "category": "Olaszország",
+   "tm_sport_id": "1",
+   "start": "2026-12-06T13:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1000138673631366",
+   "startTime": "2026-12-06T13:30:00.000Z",
+   "participant1Name": "Sassari Calcio Latte Dolce",
+   "participant2Name": "ASD Sarnese 1926",
+   "tournamentId": 1386,
+   "tournamentName": "Serie D, Group G",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "id1000138673631364": {
+  "tm": {
+   "id": "320677793104994304",
+   "sport": "Labdarúgás",
+   "name": "ASD Monastir 1983 - Paganese",
+   "home": "ASD Monastir 1983",
+   "away": "Paganese",
+   "home_pid": "280549118912368640",
+   "away_pid": "66960",
+   "tournament": "Olasz D, G csoport",
+   "category": "Olaszország",
+   "tm_sport_id": "1",
+   "start": "2026-12-06T13:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1000138673631364",
+   "startTime": "2026-12-06T13:30:00.000Z",
+   "participant1Name": "Monastir",
+   "participant2Name": "Paganese Calcio",
+   "tournamentId": 1386,
+   "tournamentName": "Serie D, Group G",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
  "id1004337372595250": {
   "tm": {
    "id": "320677794415714304",
@@ -3184,6 +3984,36 @@
    "score": 1.0
   }
  },
+ "id1000005373093180": {
+  "tm": {
+   "id": "320679699601760256",
+   "sport": "Labdarúgás",
+   "name": "Avellino - Südtirol",
+   "home": "Avellino",
+   "away": "Südtirol",
+   "home_pid": "854",
+   "away_pid": "3467",
+   "tournament": "Olasz B",
+   "category": "Olaszország",
+   "tm_sport_id": "1",
+   "start": "2026-12-06T14:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1000005373093180",
+   "startTime": "2026-12-06T14:00:00.000Z",
+   "participant1Name": "US Avellino",
+   "participant2Name": "FC Sudtirol Bolzano",
+   "tournamentId": 53,
+   "tournamentName": "Serie B",
+   "sportName": "Soccer"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5615359,
+   "name": "Avellino - Südtirol",
+   "score": 1.0
+  }
+ },
  "id1000005373093184": {
   "tm": {
    "id": "320679699509485568",
@@ -3214,35 +4044,155 @@
    "score": 1.0
   }
  },
- "id1000005373093180": {
+ "id1000137473627228": {
   "tm": {
-   "id": "320679699601760256",
+   "id": "321501771773059072",
    "sport": "Labdarúgás",
-   "name": "Avellino - Südtirol",
-   "home": "Avellino",
-   "away": "Südtirol",
-   "home_pid": "854",
-   "away_pid": "3467",
-   "tournament": "Olasz B",
+   "name": "Borgosesia - Sanremese",
+   "home": "Borgosesia",
+   "away": "Sanremese",
+   "home_pid": "312327500782530560",
+   "away_pid": "1391758",
+   "tournament": "Olasz D, A csoport",
    "category": "Olaszország",
    "tm_sport_id": "1",
    "start": "2026-12-06T14:00:00+00:00"
   },
   "fx": {
-   "fixtureId": "id1000005373093180",
+   "fixtureId": "id1000137473627228",
    "startTime": "2026-12-06T14:00:00.000Z",
-   "participant1Name": "US Avellino",
-   "participant2Name": "FC Sudtirol Bolzano",
-   "tournamentId": 53,
-   "tournamentName": "Serie B",
+   "participant1Name": "Borgosesia Calcio",
+   "participant2Name": "SSD Sanremese Calcio",
+   "tournamentId": 1374,
+   "tournamentName": "Serie D, Group A",
    "sportName": "Soccer"
   },
-  "score": 1.0,
-  "cl": {
-   "id": 5615359,
-   "name": "Avellino - Südtirol",
-   "score": 1.0
-  }
+  "score": 1.0
+ },
+ "id1000138673631368": {
+  "tm": {
+   "id": "320677792379379712",
+   "sport": "Labdarúgás",
+   "name": "ASD Trastevere - Budoni",
+   "home": "ASD Trastevere",
+   "away": "Budoni",
+   "home_pid": "1318677",
+   "away_pid": "278008736761647104",
+   "tournament": "Olasz D, G csoport",
+   "category": "Olaszország",
+   "tm_sport_id": "1",
+   "start": "2026-12-06T14:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1000138673631368",
+   "startTime": "2026-12-06T14:00:00.000Z",
+   "participant1Name": "ASD Trastevere Calcio",
+   "participant2Name": "Budoni Calcio",
+   "tournamentId": 1386,
+   "tournamentName": "Serie D, Group G",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "id1000138873632904": {
+  "tm": {
+   "id": "320677792132964352",
+   "sport": "Labdarúgás",
+   "name": "Nardo - FC Francavilla 1931",
+   "home": "Nardo",
+   "away": "FC Francavilla 1931",
+   "home_pid": "1491705",
+   "away_pid": "251730389122453504",
+   "tournament": "Olasz D, H csoport",
+   "category": "Olaszország",
+   "tm_sport_id": "1",
+   "start": "2026-12-06T14:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1000138873632904",
+   "startTime": "2026-12-06T14:00:00.000Z",
+   "participant1Name": "AC Nardo",
+   "participant2Name": "FC Francavilla 1931",
+   "tournamentId": 1388,
+   "tournamentName": "Serie D, Group H",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "id1000139073632280": {
+  "tm": {
+   "id": "320677790225604608",
+   "sport": "Labdarúgás",
+   "name": "SSD Citta di Gela - Nissa",
+   "home": "SSD Citta di Gela",
+   "away": "Nissa",
+   "home_pid": "280549068785192960",
+   "away_pid": "245458067338686464",
+   "tournament": "Olasz D, I csoport",
+   "category": "Olaszország",
+   "tm_sport_id": "1",
+   "start": "2026-12-06T14:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1000139073632280",
+   "startTime": "2026-12-06T14:00:00.000Z",
+   "participant1Name": "Gela",
+   "participant2Name": "SSD Nissa FC",
+   "tournamentId": 1390,
+   "tournamentName": "Serie D, Group I",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "id1000139073632288": {
+  "tm": {
+   "id": "320677790137524224",
+   "sport": "Labdarúgás",
+   "name": "ASD Licata - Calcio Avola 1949",
+   "home": "ASD Licata",
+   "away": "Calcio Avola 1949",
+   "home_pid": "10040396938612736",
+   "away_pid": "293929919765057536",
+   "tournament": "Olasz D, I csoport",
+   "category": "Olaszország",
+   "tm_sport_id": "1",
+   "start": "2026-12-06T14:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1000139073632288",
+   "startTime": "2026-12-06T14:00:00.000Z",
+   "participant1Name": "Licata Calcio",
+   "participant2Name": "Calcio Avola 1949",
+   "tournamentId": 1390,
+   "tournamentName": "Serie D, Group I",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "id1000139073632296": {
+  "tm": {
+   "id": "320677789992820736",
+   "sport": "Labdarúgás",
+   "name": "Vigor Lamezia - Vibonese",
+   "home": "Vigor Lamezia",
+   "away": "Vibonese",
+   "home_pid": "279986179257012224",
+   "away_pid": "983508",
+   "tournament": "Olasz D, I csoport",
+   "category": "Olaszország",
+   "tm_sport_id": "1",
+   "start": "2026-12-06T14:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1000139073632296",
+   "startTime": "2026-12-06T14:00:00.000Z",
+   "participant1Name": "Vigor Lamezia",
+   "participant2Name": "US Vibonese Calcio",
+   "tournamentId": 1390,
+   "tournamentName": "Serie D, Group I",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
  },
  "id1000003472036344": {
   "tm": {
@@ -3829,6 +4779,31 @@
    "score": 1.0
   }
  },
+ "id1000138873632894": {
+  "tm": {
+   "id": "320677791630696448",
+   "sport": "Labdarúgás",
+   "name": "Brindisi - Manfredonia",
+   "home": "Brindisi",
+   "away": "Manfredonia",
+   "home_pid": "10220537538154496",
+   "away_pid": "162766621933486080",
+   "tournament": "Olasz D, H csoport",
+   "category": "Olaszország",
+   "tm_sport_id": "1",
+   "start": "2026-12-06T14:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1000138873632894",
+   "startTime": "2026-12-06T14:30:00.000Z",
+   "participant1Name": "Brindisi FC",
+   "participant2Name": "SS Manfredonia Calcio",
+   "tournamentId": 1388,
+   "tournamentName": "Serie D, Group H",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
  "id1003490072939082": {
   "tm": {
    "id": "321663212116320256",
@@ -4169,31 +5144,6 @@
   },
   "score": 1.0
  },
- "id1001475873207490": {
-  "tm": {
-   "id": "321674526760968192",
-   "sport": "Labdarúgás",
-   "name": "Alpendorada - Beira Mar",
-   "home": "Alpendorada",
-   "away": "Beira Mar",
-   "home_pid": "245824049954549760",
-   "away_pid": "1494775",
-   "tournament": "Portugál 4., B csoport",
-   "category": "Portugália",
-   "tm_sport_id": "1",
-   "start": "2026-12-06T15:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1001475873207490",
-   "startTime": "2026-12-06T15:00:00.000Z",
-   "participant1Name": "FC Alpendorada",
-   "participant2Name": "SC Beira Mar",
-   "tournamentId": 14758,
-   "tournamentName": "Campeonato de Portugal",
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
  "id1001475873207494": {
   "tm": {
    "id": "321674526585856000",
@@ -4213,6 +5163,31 @@
    "startTime": "2026-12-06T15:00:00.000Z",
    "participant1Name": "SC Salgueiros",
    "participant2Name": "CF Uniao de Lamas",
+   "tournamentId": 14758,
+   "tournamentName": "Campeonato de Portugal",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "id1001475873207490": {
+  "tm": {
+   "id": "321674526760968192",
+   "sport": "Labdarúgás",
+   "name": "Alpendorada - Beira Mar",
+   "home": "Alpendorada",
+   "away": "Beira Mar",
+   "home_pid": "245824049954549760",
+   "away_pid": "1494775",
+   "tournament": "Portugál 4., B csoport",
+   "category": "Portugália",
+   "tm_sport_id": "1",
+   "start": "2026-12-06T15:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1001475873207490",
+   "startTime": "2026-12-06T15:00:00.000Z",
+   "participant1Name": "FC Alpendorada",
+   "participant2Name": "SC Beira Mar",
    "tournamentId": 14758,
    "tournamentName": "Campeonato de Portugal",
    "sportName": "Soccer"
@@ -6844,31 +7819,6 @@
   },
   "score": 1.0
  },
- "id1003398077225180": {
-  "tm": {
-   "id": "321326568093851648",
-   "sport": "Labdarúgás",
-   "name": "Bolivar La Paz - Aurora Cochabamba",
-   "home": "Bolivar La Paz",
-   "away": "Aurora Cochabamba",
-   "home_pid": "1386",
-   "away_pid": "22860",
-   "tournament": "Bolíviai bajnokság",
-   "category": "Bolívia",
-   "tm_sport_id": "1",
-   "start": "2026-12-06T20:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1003398077225180",
-   "startTime": "2026-12-06T20:00:00.000Z",
-   "participant1Name": "Club Bolivar",
-   "participant2Name": "Club Aurora",
-   "tournamentId": 33980,
-   "tournamentName": "Division Profesional",
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
  "id1003398077225182": {
   "tm": {
    "id": "321326567719510016",
@@ -6888,6 +7838,31 @@
    "startTime": "2026-12-06T20:00:00.000Z",
    "participant1Name": "Guabira Montero",
    "participant2Name": "Academia del Balompie Boliviano",
+   "tournamentId": 33980,
+   "tournamentName": "Division Profesional",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "id1003398077225180": {
+  "tm": {
+   "id": "321326568093851648",
+   "sport": "Labdarúgás",
+   "name": "Bolivar La Paz - Aurora Cochabamba",
+   "home": "Bolivar La Paz",
+   "away": "Aurora Cochabamba",
+   "home_pid": "1386",
+   "away_pid": "22860",
+   "tournament": "Bolíviai bajnokság",
+   "category": "Bolívia",
+   "tm_sport_id": "1",
+   "start": "2026-12-06T20:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1003398077225180",
+   "startTime": "2026-12-06T20:00:00.000Z",
+   "participant1Name": "Club Bolivar",
+   "participant2Name": "Club Aurora",
    "tournamentId": 33980,
    "tournamentName": "Division Profesional",
    "sportName": "Soccer"
@@ -7119,31 +8094,6 @@
    "score": 1.0
   }
  },
- "id1002355377367188": {
-  "tm": {
-   "id": "321796791532068864",
-   "sport": "Labdarúgás",
-   "name": "Green City - Greenbay Hoppers",
-   "home": "Green City",
-   "away": "Greenbay Hoppers",
-   "home_pid": "222464529576120320",
-   "away_pid": "316751291399348224",
-   "tournament": "Antigua és Barbuda-i bajnokság",
-   "category": "Antigua és Barbuda",
-   "tm_sport_id": "1",
-   "start": "2026-12-05T23:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1002355377367188",
-   "startTime": "2026-12-05T23:00:00.000Z",
-   "participant1Name": "Green City",
-   "participant2Name": "Greenbay Hoppers FC",
-   "tournamentId": 23553,
-   "tournamentName": "Premier Division",
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
  "id1005377477375716": {
   "tm": {
    "id": "321846380533456896",
@@ -7369,781 +8319,6 @@
   },
   "score": 1.0
  },
- "id1000054472507634": {
-  "tm": {
-   "id": "321535670822707200",
-   "sport": "Labdarúgás",
-   "name": "UCAM Murcia - Poblense",
-   "home": "UCAM Murcia",
-   "away": "Poblense",
-   "home_pid": "592785",
-   "away_pid": "77089",
-   "tournament": "Spanyol 4., 3. csoport",
-   "category": "Spanyolország",
-   "tm_sport_id": "1",
-   "start": "2026-12-06T10:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000054472507634",
-   "startTime": "2026-12-06T10:30:00.000Z",
-   "participant1Name": "UCAM Murcia",
-   "participant2Name": "UD Poblense",
-   "tournamentId": 544,
-   "tournamentName": "Segunda Federacion",
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
- "id1000054473492988": {
-  "tm": {
-   "id": "321494979573784576",
-   "sport": "Labdarúgás",
-   "name": "Getafe 2 - Real Madrid 3",
-   "home": "Getafe 2",
-   "away": "Real Madrid 3",
-   "home_pid": "77285",
-   "away_pid": "211852502257258496",
-   "tournament": "Spanyol 4., 5. csoport",
-   "category": "Spanyolország",
-   "tm_sport_id": "1",
-   "start": "2026-12-06T10:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000054473492988",
-   "startTime": "2026-12-06T10:30:00.000Z",
-   "participant1Name": "Getafe CF B",
-   "participant2Name": "Real Madrid C",
-   "tournamentId": 544,
-   "tournamentName": "Segunda Federacion",
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
- "id1002603073581412": {
-  "tm": {
-   "id": "321663678564868096",
-   "sport": "Labdarúgás",
-   "name": "Rayo Ciudad Alcobendas - Fuenlabrada",
-   "home": "Rayo Ciudad Alcobendas",
-   "away": "Fuenlabrada",
-   "home_pid": "313609722367995904",
-   "away_pid": "36480",
-   "tournament": "Spanyol 5., 7. csoport",
-   "category": "Spanyolország",
-   "tm_sport_id": "1",
-   "start": "2026-12-06T10:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1002603073581412",
-   "startTime": "2026-12-06T10:30:00.000Z",
-   "participant1Name": "Rayo Ciudad Alcobendas",
-   "participant2Name": "CF Fuenlabrada",
-   "tournamentId": 26030,
-   "tournamentName": "Tercera Federacion, Group 7",
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
- "id1000137473627224": {
-  "tm": {
-   "id": "321651050175078400",
-   "sport": "Labdarúgás",
-   "name": "Asti - AC Saluzzo Calcio",
-   "home": "Asti",
-   "away": "AC Saluzzo Calcio",
-   "home_pid": "196916204123877376",
-   "away_pid": "245453435909566464",
-   "tournament": "Olasz D, A csoport",
-   "category": "Olaszország",
-   "tm_sport_id": "1",
-   "start": "2026-12-06T13:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000137473627224",
-   "startTime": "2026-12-06T13:30:00.000Z",
-   "participant1Name": "ACD Asti Calcio",
-   "participant2Name": "AC Saluzzo Calcio",
-   "tournamentId": 1374,
-   "tournamentName": "Serie D, Group A",
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
- "id1000137673628828": {
-  "tm": {
-   "id": "320677796522303488",
-   "sport": "Labdarúgás",
-   "name": "Piacenza - Pavonese",
-   "home": "Piacenza",
-   "away": "Pavonese",
-   "home_pid": "983438",
-   "away_pid": "310776461631582208",
-   "tournament": "Olasz D, B csoport",
-   "category": "Olaszország",
-   "tm_sport_id": "1",
-   "start": "2026-12-06T13:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000137673628828",
-   "startTime": "2026-12-06T13:30:00.000Z",
-   "participant1Name": "Piacenza Calcio 1919",
-   "participant2Name": "Calcio Pavonese",
-   "tournamentId": 1376,
-   "tournamentName": "Serie D, Group B",
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
- "id1000137673628834": {
-  "tm": {
-   "id": "320677796735164416",
-   "sport": "Labdarúgás",
-   "name": "Villa Valle - Rovato Vertovese SSD",
-   "home": "Villa Valle",
-   "away": "Rovato Vertovese SSD",
-   "home_pid": "6234616017731584",
-   "away_pid": "280074314701737984",
-   "tournament": "Olasz D, B csoport",
-   "category": "Olaszország",
-   "tm_sport_id": "1",
-   "start": "2026-12-06T13:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000137673628834",
-   "startTime": "2026-12-06T13:30:00.000Z",
-   "participant1Name": "Villa d'Alme Valle Brembana",
-   "participant2Name": "Rovato Vertovese",
-   "tournamentId": 1376,
-   "tournamentName": "Serie D, Group B",
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
- "id1000137873628168": {
-  "tm": {
-   "id": "320677797936832512",
-   "sport": "Labdarúgás",
-   "name": "Legnago - AC Virtus Bolzano",
-   "home": "Legnago",
-   "away": "AC Virtus Bolzano",
-   "home_pid": "983435",
-   "away_pid": "278365301940293632",
-   "tournament": "Olasz D, C csoport",
-   "category": "Olaszország",
-   "tm_sport_id": "1",
-   "start": "2026-12-06T13:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000137873628168",
-   "startTime": "2026-12-06T13:30:00.000Z",
-   "participant1Name": "Legnago Salus",
-   "participant2Name": "AC Virtus Bolzano",
-   "tournamentId": 1378,
-   "tournamentName": "Serie D, Group C",
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
- "id1000137873628164": {
-  "tm": {
-   "id": "320677798103556096",
-   "sport": "Labdarúgás",
-   "name": "Fcd Conegliano 1907 - Luparense",
-   "home": "Fcd Conegliano 1907",
-   "away": "Luparense",
-   "home_pid": "280549052571062272",
-   "away_pid": "10040202017509376",
-   "tournament": "Olasz D, C csoport",
-   "category": "Olaszország",
-   "tm_sport_id": "1",
-   "start": "2026-12-06T13:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000137873628164",
-   "startTime": "2026-12-06T13:30:00.000Z",
-   "participant1Name": "Fcd Conegliano 1907",
-   "participant2Name": "Luparense FC",
-   "tournamentId": 1378,
-   "tournamentName": "Serie D, Group C",
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
- "id1000138073629470": {
-  "tm": {
-   "id": "320677795325878272",
-   "sport": "Labdarúgás",
-   "name": "Pontedera - SSD Correggese Calcio 1948",
-   "home": "Pontedera",
-   "away": "SSD Correggese Calcio 1948",
-   "home_pid": "130802",
-   "away_pid": "280548998477123584",
-   "tournament": "Olasz D, D csoport",
-   "category": "Olaszország",
-   "tm_sport_id": "1",
-   "start": "2026-12-06T13:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000138073629470",
-   "startTime": "2026-12-06T13:30:00.000Z",
-   "participant1Name": "US Citta Di Pontedera",
-   "participant2Name": "Correggese Calcio 1948",
-   "tournamentId": 1380,
-   "tournamentName": "Serie D, Group D",
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
- "id1000138073629472": {
-  "tm": {
-   "id": "320677795070025728",
-   "sport": "Labdarúgás",
-   "name": "Cittadella Vis Modena - Castellanzese",
-   "home": "Cittadella Vis Modena",
-   "away": "Castellanzese",
-   "home_pid": "245454490200305664",
-   "away_pid": "9916629126483968",
-   "tournament": "Olasz D, D csoport",
-   "category": "Olaszország",
-   "tm_sport_id": "1",
-   "start": "2026-12-06T13:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000138073629472",
-   "startTime": "2026-12-06T13:30:00.000Z",
-   "participant1Name": "Cittadella Vis Modena",
-   "participant2Name": "USD Castellanzese 1921",
-   "tournamentId": 1380,
-   "tournamentName": "Serie D, Group D",
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
- "id1000138073629482": {
-  "tm": {
-   "id": "320677794723995648",
-   "sport": "Labdarúgás",
-   "name": "Solbiatese Calcio 1911 - GS Arconatese 1926",
-   "home": "Solbiatese Calcio 1911",
-   "away": "GS Arconatese 1926",
-   "home_pid": "286081528728162304",
-   "away_pid": "1806935787466752",
-   "tournament": "Olasz D, D csoport",
-   "category": "Olaszország",
-   "tm_sport_id": "1",
-   "start": "2026-12-06T13:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000138073629482",
-   "startTime": "2026-12-06T13:30:00.000Z",
-   "participant1Name": "Asd Solbiatese Calcio 1911",
-   "participant2Name": "GS Arconatese 1926",
-   "tournamentId": 1380,
-   "tournamentName": "Serie D, Group D",
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
- "id1000138073629476": {
-  "tm": {
-   "id": "320677794993479680",
-   "sport": "Labdarúgás",
-   "name": "Lentigione - Casatese",
-   "home": "Lentigione",
-   "away": "Casatese",
-   "home_pid": "1338741",
-   "away_pid": "119640259789115392",
-   "tournament": "Olasz D, D csoport",
-   "category": "Olaszország",
-   "tm_sport_id": "1",
-   "start": "2026-12-06T13:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000138073629476",
-   "startTime": "2026-12-06T13:30:00.000Z",
-   "participant1Name": "Lentigione Calcio",
-   "participant2Name": "USD Casatese Merate",
-   "tournamentId": 1380,
-   "tournamentName": "Serie D, Group D",
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
- "id1000138073629486": {
-  "tm": {
-   "id": "320677794808930304",
-   "sport": "Labdarúgás",
-   "name": "Citta di Varese - Pistoiese",
-   "home": "Citta di Varese",
-   "away": "Pistoiese",
-   "home_pid": "121541492638535680",
-   "away_pid": "983478",
-   "tournament": "Olasz D, D csoport",
-   "category": "Olaszország",
-   "tm_sport_id": "1",
-   "start": "2026-12-06T13:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000138073629486",
-   "startTime": "2026-12-06T13:30:00.000Z",
-   "participant1Name": "Varese FC",
-   "participant2Name": "Pistoiese FC",
-   "tournamentId": 1380,
-   "tournamentName": "Serie D, Group D",
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
- "id1000138073629484": {
-  "tm": {
-   "id": "320677795246186496",
-   "sport": "Labdarúgás",
-   "name": "Tropical Coriano - FC Pavia 1911",
-   "home": "Tropical Coriano",
-   "away": "FC Pavia 1911",
-   "home_pid": "279352381761785856",
-   "away_pid": "277888083713724416",
-   "tournament": "Olasz D, D csoport",
-   "category": "Olaszország",
-   "tm_sport_id": "1",
-   "start": "2026-12-06T13:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000138073629484",
-   "startTime": "2026-12-06T13:30:00.000Z",
-   "participant1Name": "Tropical Coriano",
-   "participant2Name": "Pavia Calcio 1911",
-   "tournamentId": 1380,
-   "tournamentName": "Serie D, Group D",
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
- "id1000138073629474": {
-  "tm": {
-   "id": "320677795159154688",
-   "sport": "Labdarúgás",
-   "name": "Crema - Sant'Angelo",
-   "home": "Crema",
-   "away": "Sant'Angelo",
-   "home_pid": "1806939666673664",
-   "away_pid": "181226872145760256",
-   "tournament": "Olasz D, D csoport",
-   "category": "Olaszország",
-   "tm_sport_id": "1",
-   "start": "2026-12-06T13:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000138073629474",
-   "startTime": "2026-12-06T13:30:00.000Z",
-   "participant1Name": "AC Crema 1908",
-   "participant2Name": "ASD Sant'Angelo",
-   "tournamentId": 1380,
-   "tournamentName": "Serie D, Group D",
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
- "id1000138073629480": {
-  "tm": {
-   "id": "320677794532106240",
-   "sport": "Labdarúgás",
-   "name": "Pro Sesto - Pro Patria",
-   "home": "Pro Sesto",
-   "away": "Pro Patria",
-   "home_pid": "983427",
-   "away_pid": "904",
-   "tournament": "Olasz D, D csoport",
-   "category": "Olaszország",
-   "tm_sport_id": "1",
-   "start": "2026-12-06T13:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000138073629480",
-   "startTime": "2026-12-06T13:30:00.000Z",
-   "participant1Name": "Pro Sesto",
-   "participant2Name": "Pro Patria Busto Arsizio",
-   "tournamentId": 1380,
-   "tournamentName": "Serie D, Group D",
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
- "id1000138273630092": {
-  "tm": {
-   "id": "320677796066172928",
-   "sport": "Labdarúgás",
-   "name": "Rondinella Marzocco - San Donato Tavarnelle",
-   "home": "Rondinella Marzocco",
-   "away": "San Donato Tavarnelle",
-   "home_pid": "310994016514240512",
-   "away_pid": "1172607",
-   "tournament": "Olasz D, E csoport",
-   "category": "Olaszország",
-   "tm_sport_id": "1",
-   "start": "2026-12-06T13:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000138273630092",
-   "startTime": "2026-12-06T13:30:00.000Z",
-   "participant1Name": "Rondinella Marzocco Ssd",
-   "participant2Name": "ASD San Donato Tavarnelle",
-   "tournamentId": 1382,
-   "tournamentName": "Serie D, Group E",
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
- "id1000138273630086": {
-  "tm": {
-   "id": "320677795808223232",
-   "sport": "Labdarúgás",
-   "name": "Lucchese - Prato",
-   "home": "Lucchese",
-   "away": "Prato",
-   "home_pid": "983468",
-   "away_pid": "290959",
-   "tournament": "Olasz D, E csoport",
-   "category": "Olaszország",
-   "tm_sport_id": "1",
-   "start": "2026-12-06T13:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000138273630086",
-   "startTime": "2026-12-06T13:30:00.000Z",
-   "participant1Name": "Lucchese Calcio",
-   "participant2Name": "AC Prato 1908",
-   "tournamentId": 1382,
-   "tournamentName": "Serie D, Group E",
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
- "id1000138273630094": {
-  "tm": {
-   "id": "320677796160544768",
-   "sport": "Labdarúgás",
-   "name": "Seravezza Pozzi - ACV Scandicci ASD",
-   "home": "Seravezza Pozzi",
-   "away": "ACV Scandicci ASD",
-   "home_pid": "1479729773178880",
-   "away_pid": "280549222196056064",
-   "tournament": "Olasz D, E csoport",
-   "category": "Olaszország",
-   "tm_sport_id": "1",
-   "start": "2026-12-06T13:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000138273630094",
-   "startTime": "2026-12-06T13:30:00.000Z",
-   "participant1Name": "ASD Seravezza Pozzi Calcio",
-   "participant2Name": "Scandicci",
-   "tournamentId": 1382,
-   "tournamentName": "Serie D, Group E",
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
- "id1000138273630096": {
-  "tm": {
-   "id": "320677795431784448",
-   "sport": "Labdarúgás",
-   "name": "Siena FC SSD - Terranuova Traiana",
-   "home": "Siena FC SSD",
-   "away": "Terranuova Traiana",
-   "home_pid": "118369857020416000",
-   "away_pid": "245454657074884608",
-   "tournament": "Olasz D, E csoport",
-   "category": "Olaszország",
-   "tm_sport_id": "1",
-   "start": "2026-12-06T13:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000138273630096",
-   "startTime": "2026-12-06T13:30:00.000Z",
-   "participant1Name": "Siena 1904",
-   "participant2Name": "ASD Terranuova Traiana",
-   "tournamentId": 1382,
-   "tournamentName": "Serie D, Group E",
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
- "id1000138273630088": {
-  "tm": {
-   "id": "320677795546079232",
-   "sport": "Labdarúgás",
-   "name": "Ternana - Sasso Marconi",
-   "home": "Ternana",
-   "away": "Sasso Marconi",
-   "home_pid": "193",
-   "away_pid": "245454496039825408",
-   "tournament": "Olasz D, E csoport",
-   "category": "Olaszország",
-   "tm_sport_id": "1",
-   "start": "2026-12-06T13:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000138273630088",
-   "startTime": "2026-12-06T13:30:00.000Z",
-   "participant1Name": "SSD Nuova Ternana 1925",
-   "participant2Name": "ASD Sasso Marconi 1924",
-   "tournamentId": 1382,
-   "tournamentName": "Serie D, Group E",
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
- "id1000138273630098": {
-  "tm": {
-   "id": "320677795722240000",
-   "sport": "Labdarúgás",
-   "name": "Tau Altopascio - Mezzolara Calcio",
-   "home": "Tau Altopascio",
-   "away": "Mezzolara Calcio",
-   "home_pid": "181226947514257408",
-   "away_pid": "312327630292152320",
-   "tournament": "Olasz D, E csoport",
-   "category": "Olaszország",
-   "tm_sport_id": "1",
-   "start": "2026-12-06T13:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000138273630098",
-   "startTime": "2026-12-06T13:30:00.000Z",
-   "participant1Name": "Tau Calcio Altopascio",
-   "participant2Name": "Mezzolara Calcio",
-   "tournamentId": 1382,
-   "tournamentName": "Serie D, Group E",
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
- "id1000138673631366": {
-  "tm": {
-   "id": "320677792784130048",
-   "sport": "Labdarúgás",
-   "name": "Sassari Latte Dolce - Sarnese 1926",
-   "home": "Sassari Latte Dolce",
-   "away": "Sarnese 1926",
-   "home_pid": "214666961395798016",
-   "away_pid": "245454972987764736",
-   "tournament": "Olasz D, G csoport",
-   "category": "Olaszország",
-   "tm_sport_id": "1",
-   "start": "2026-12-06T13:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000138673631366",
-   "startTime": "2026-12-06T13:30:00.000Z",
-   "participant1Name": "Sassari Calcio Latte Dolce",
-   "participant2Name": "ASD Sarnese 1926",
-   "tournamentId": 1386,
-   "tournamentName": "Serie D, Group G",
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
- "id1000138673631364": {
-  "tm": {
-   "id": "320677793104994304",
-   "sport": "Labdarúgás",
-   "name": "ASD Monastir 1983 - Paganese",
-   "home": "ASD Monastir 1983",
-   "away": "Paganese",
-   "home_pid": "280549118912368640",
-   "away_pid": "66960",
-   "tournament": "Olasz D, G csoport",
-   "category": "Olaszország",
-   "tm_sport_id": "1",
-   "start": "2026-12-06T13:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000138673631364",
-   "startTime": "2026-12-06T13:30:00.000Z",
-   "participant1Name": "Monastir",
-   "participant2Name": "Paganese Calcio",
-   "tournamentId": 1386,
-   "tournamentName": "Serie D, Group G",
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
- "id1000137473627228": {
-  "tm": {
-   "id": "321501771773059072",
-   "sport": "Labdarúgás",
-   "name": "Borgosesia - Sanremese",
-   "home": "Borgosesia",
-   "away": "Sanremese",
-   "home_pid": "312327500782530560",
-   "away_pid": "1391758",
-   "tournament": "Olasz D, A csoport",
-   "category": "Olaszország",
-   "tm_sport_id": "1",
-   "start": "2026-12-06T14:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000137473627228",
-   "startTime": "2026-12-06T14:00:00.000Z",
-   "participant1Name": "Borgosesia Calcio",
-   "participant2Name": "SSD Sanremese Calcio",
-   "tournamentId": 1374,
-   "tournamentName": "Serie D, Group A",
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
- "id1000138673631368": {
-  "tm": {
-   "id": "320677792379379712",
-   "sport": "Labdarúgás",
-   "name": "ASD Trastevere - Budoni",
-   "home": "ASD Trastevere",
-   "away": "Budoni",
-   "home_pid": "1318677",
-   "away_pid": "278008736761647104",
-   "tournament": "Olasz D, G csoport",
-   "category": "Olaszország",
-   "tm_sport_id": "1",
-   "start": "2026-12-06T14:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000138673631368",
-   "startTime": "2026-12-06T14:00:00.000Z",
-   "participant1Name": "ASD Trastevere Calcio",
-   "participant2Name": "Budoni Calcio",
-   "tournamentId": 1386,
-   "tournamentName": "Serie D, Group G",
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
- "id1000138873632904": {
-  "tm": {
-   "id": "320677792132964352",
-   "sport": "Labdarúgás",
-   "name": "Nardo - FC Francavilla 1931",
-   "home": "Nardo",
-   "away": "FC Francavilla 1931",
-   "home_pid": "1491705",
-   "away_pid": "251730389122453504",
-   "tournament": "Olasz D, H csoport",
-   "category": "Olaszország",
-   "tm_sport_id": "1",
-   "start": "2026-12-06T14:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000138873632904",
-   "startTime": "2026-12-06T14:00:00.000Z",
-   "participant1Name": "AC Nardo",
-   "participant2Name": "FC Francavilla 1931",
-   "tournamentId": 1388,
-   "tournamentName": "Serie D, Group H",
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
- "id1000139073632280": {
-  "tm": {
-   "id": "320677790225604608",
-   "sport": "Labdarúgás",
-   "name": "SSD Citta di Gela - Nissa",
-   "home": "SSD Citta di Gela",
-   "away": "Nissa",
-   "home_pid": "280549068785192960",
-   "away_pid": "245458067338686464",
-   "tournament": "Olasz D, I csoport",
-   "category": "Olaszország",
-   "tm_sport_id": "1",
-   "start": "2026-12-06T14:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000139073632280",
-   "startTime": "2026-12-06T14:00:00.000Z",
-   "participant1Name": "Gela",
-   "participant2Name": "SSD Nissa FC",
-   "tournamentId": 1390,
-   "tournamentName": "Serie D, Group I",
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
- "id1000139073632288": {
-  "tm": {
-   "id": "320677790137524224",
-   "sport": "Labdarúgás",
-   "name": "ASD Licata - Calcio Avola 1949",
-   "home": "ASD Licata",
-   "away": "Calcio Avola 1949",
-   "home_pid": "10040396938612736",
-   "away_pid": "293929919765057536",
-   "tournament": "Olasz D, I csoport",
-   "category": "Olaszország",
-   "tm_sport_id": "1",
-   "start": "2026-12-06T14:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000139073632288",
-   "startTime": "2026-12-06T14:00:00.000Z",
-   "participant1Name": "Licata Calcio",
-   "participant2Name": "Calcio Avola 1949",
-   "tournamentId": 1390,
-   "tournamentName": "Serie D, Group I",
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
- "id1000139073632296": {
-  "tm": {
-   "id": "320677789992820736",
-   "sport": "Labdarúgás",
-   "name": "Vigor Lamezia - Vibonese",
-   "home": "Vigor Lamezia",
-   "away": "Vibonese",
-   "home_pid": "279986179257012224",
-   "away_pid": "983508",
-   "tournament": "Olasz D, I csoport",
-   "category": "Olaszország",
-   "tm_sport_id": "1",
-   "start": "2026-12-06T14:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000139073632296",
-   "startTime": "2026-12-06T14:00:00.000Z",
-   "participant1Name": "Vigor Lamezia",
-   "participant2Name": "US Vibonese Calcio",
-   "tournamentId": 1390,
-   "tournamentName": "Serie D, Group I",
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
- "id1000138873632894": {
-  "tm": {
-   "id": "320677791630696448",
-   "sport": "Labdarúgás",
-   "name": "Brindisi - Manfredonia",
-   "home": "Brindisi",
-   "away": "Manfredonia",
-   "home_pid": "10220537538154496",
-   "away_pid": "162766621933486080",
-   "tournament": "Olasz D, H csoport",
-   "category": "Olaszország",
-   "tm_sport_id": "1",
-   "start": "2026-12-06T14:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000138873632894",
-   "startTime": "2026-12-06T14:30:00.000Z",
-   "participant1Name": "Brindisi FC",
-   "participant2Name": "SS Manfredonia Calcio",
-   "tournamentId": 1388,
-   "tournamentName": "Serie D, Group H",
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
  "id1000002067015498": {
   "tm": {
    "id": "320695573706514432",
@@ -8229,6 +8404,56 @@
    "score": 1.0
   }
  },
+ "id1002601873553884": {
+  "tm": {
+   "id": "321762279110549504",
+   "sport": "Labdarúgás",
+   "name": "RC Villalbes - Lalin",
+   "home": "RC Villalbes",
+   "away": "Lalin",
+   "home_pid": "329611",
+   "away_pid": "271185809781166080",
+   "tournament": "Spanyol 5., 1. csoport",
+   "category": "Spanyolország",
+   "tm_sport_id": "1",
+   "start": "2026-12-06T11:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1002601873553884",
+   "startTime": "2026-12-06T11:00:00.000Z",
+   "participant1Name": "Racing Club Villalbes",
+   "participant2Name": "CD Lalin",
+   "tournamentId": 26018,
+   "tournamentName": "Tercera Federacion, Group 1",
+   "sportName": "Soccer"
+  },
+  "score": 0.9
+ },
+ "id1000054472508640": {
+  "tm": {
+   "id": "321538199958659072",
+   "sport": "Labdarúgás",
+   "name": "Tenerife 2 - Atl. Sanluqueno",
+   "home": "Tenerife 2",
+   "away": "Atl. Sanluqueno",
+   "home_pid": "77156",
+   "away_pid": "77073",
+   "tournament": "Spanyol 4., 4. csoport",
+   "category": "Spanyolország",
+   "tm_sport_id": "1",
+   "start": "2026-12-06T11:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1000054472508640",
+   "startTime": "2026-12-06T11:00:00.000Z",
+   "participant1Name": "CD Tenerife B",
+   "participant2Name": "Atletico Sanluqueno",
+   "tournamentId": 544,
+   "tournamentName": "Segunda Federacion",
+   "sportName": "Soccer"
+  },
+  "score": 0.894
+ },
  "id1000024276760654": {
   "tm": {
    "id": "321633807801327616",
@@ -8283,6 +8508,31 @@
    "sportName": "Soccer"
   },
   "score": 0.887
+ },
+ "id1000054473760504": {
+  "tm": {
+   "id": "321495019607367680",
+   "sport": "Labdarúgás",
+   "name": "Atletico Paso - Gimn. Segoviana",
+   "home": "Atletico Paso",
+   "away": "Gimn. Segoviana",
+   "home_pid": "87925876494172160",
+   "away_pid": "77293",
+   "tournament": "Spanyol 4., 5. csoport",
+   "category": "Spanyolország",
+   "tm_sport_id": "1",
+   "start": "2026-12-06T11:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1000054473760504",
+   "startTime": "2026-12-06T11:00:00.000Z",
+   "participant1Name": "CD Atletico Paso",
+   "participant2Name": "Gimnastica Segoviana CF",
+   "tournamentId": 544,
+   "tournamentName": "Segunda Federacion",
+   "sportName": "Soccer"
+  },
+  "score": 0.876
  },
  "id1000000872478748": {
   "tm": {
@@ -8754,6 +9004,31 @@
    "score": 0.926
   }
  },
+ "id1000054472509520": {
+  "tm": {
+   "id": "321494815425503232",
+   "sport": "Labdarúgás",
+   "name": "Atletico Madrid C - Valladolid 2",
+   "home": "Atletico Madrid C",
+   "away": "Valladolid 2",
+   "home_pid": "280461318899765248",
+   "away_pid": "53489",
+   "tournament": "Spanyol 4., 5. csoport",
+   "category": "Spanyolország",
+   "tm_sport_id": "1",
+   "start": "2026-12-06T11:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1000054472509520",
+   "startTime": "2026-12-06T11:00:00.000Z",
+   "participant1Name": "Atletico Madrid C",
+   "participant2Name": "Real Valladolid Promesas",
+   "tournamentId": 544,
+   "tournamentName": "Segunda Federacion",
+   "sportName": "Soccer"
+  },
+  "score": 0.767
+ },
  "id1002655473293412": {
   "tm": {
    "id": "321478051809533952",
@@ -8843,6 +9118,31 @@
    "name": "Grosseto - Atalanta 2",
    "score": 1.0
   }
+ },
+ "id1000054472507636": {
+  "tm": {
+   "id": "321535345637269504",
+   "sport": "Labdarúgás",
+   "name": "Valencia 2 - Atl. Baleares",
+   "home": "Valencia 2",
+   "away": "Atl. Baleares",
+   "home_pid": "67147",
+   "away_pid": "77091",
+   "tournament": "Spanyol 4., 3. csoport",
+   "category": "Spanyolország",
+   "tm_sport_id": "1",
+   "start": "2026-12-06T11:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1000054472507636",
+   "startTime": "2026-12-06T11:00:00.000Z",
+   "participant1Name": "Valencia CF Mestalla",
+   "participant2Name": "CD Atletico Baleares",
+   "tournamentId": 544,
+   "tournamentName": "Segunda Federacion",
+   "sportName": "Soccer"
+  },
+  "score": 0.762
  },
  "id1003490072939262": {
   "tm": {
@@ -9008,31 +9308,6 @@
    "name": "Barcelona Guayaquil - Macara Ambato",
    "score": 1.0
   }
- },
- "id1103560575880126": {
-  "tm": {
-   "id": "320622994026209280",
-   "sport": "Kosárlabda",
-   "name": "Penarol De Mar Del Plata - Independiente de Neuquen",
-   "home": "Penarol De Mar Del Plata",
-   "away": "Independiente de Neuquen",
-   "home_pid": "315945886271217664",
-   "away_pid": "145483297734053888",
-   "tournament": "Argentin bajnokság, női",
-   "category": "Argentína",
-   "tm_sport_id": "8",
-   "start": "2026-12-05T23:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1103560575880126",
-   "startTime": "2026-12-05T23:00:00.000Z",
-   "participant1Name": "Penarol de Mar Del Plata",
-   "participant2Name": "Independiente de Neuquen",
-   "tournamentId": 35605,
-   "tournamentName": "Liga Femenina, Women",
-   "sportName": "Basketball"
-  },
-  "score": 1.0
  },
  "id1100168075910046": {
   "tm": {
@@ -9288,6 +9563,31 @@
    "name": "NLEX Road Warriors - Converge Fiberxers",
    "score": 1.0
   }
+ },
+ "id1100148475039542": {
+  "tm": {
+   "id": "320713435509760000",
+   "sport": "Kosárlabda",
+   "name": "SBS Ostrava - Basket Ostrava",
+   "home": "SBS Ostrava",
+   "away": "Basket Ostrava",
+   "home_pid": "1183840",
+   "away_pid": "282518482130702336",
+   "tournament": "Cseh bajnokság, női",
+   "category": "Csehország",
+   "tm_sport_id": "8",
+   "start": "2026-12-06T09:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1100148475039542",
+   "startTime": "2026-12-06T09:30:00.000Z",
+   "participant1Name": "SBS Ostrava",
+   "participant2Name": "Basket Ostrava",
+   "tournamentId": 1484,
+   "tournamentName": "ZBL",
+   "sportName": "Basketball"
+  },
+  "score": 1.0
  },
  "id1101455473113826": {
   "tm": {
@@ -11330,31 +11630,6 @@
    "participant2Name": "Nautica El Bigua",
    "tournamentId": 35605,
    "tournamentName": "Liga Femenina, Women",
-   "sportName": "Basketball"
-  },
-  "score": 1.0
- },
- "id1100148475039542": {
-  "tm": {
-   "id": "320713435509760000",
-   "sport": "Kosárlabda",
-   "name": "SBS Ostrava - Basket Ostrava",
-   "home": "SBS Ostrava",
-   "away": "Basket Ostrava",
-   "home_pid": "1183840",
-   "away_pid": "282518482130702336",
-   "tournament": "Cseh bajnokság, női",
-   "category": "Csehország",
-   "tm_sport_id": "8",
-   "start": "2026-12-06T09:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1100148475039542",
-   "startTime": "2026-12-06T09:30:00.000Z",
-   "participant1Name": "SBS Ostrava",
-   "participant2Name": "Basket Ostrava",
-   "tournamentId": 1484,
-   "tournamentName": "ZBL",
    "sportName": "Basketball"
   },
   "score": 1.0
