@@ -1992,12 +1992,7 @@
    "tournamentName": "Superliga",
    "sportName": "Soccer"
   },
-  "score": 1.0,
-  "cl": {
-   "id": 5615484,
-   "name": "Radnicki 1923 - Partizan Belgrád",
-   "score": 1.0
-  }
+  "score": 1.0
  },
  "id1000103272942600": {
   "tm": {
@@ -5192,7 +5187,12 @@
    "tournamentName": "Eerste Divisie",
    "sportName": "Soccer"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5615510,
+   "name": "NAC Breda - Volendam",
+   "score": 1.0
+  }
  },
  "id1000024771998298": {
   "tm": {
@@ -7404,31 +7404,6 @@
   },
   "score": 1.0
  },
- "id1002056073929152": {
-  "tm": {
-   "id": "321470399560884224",
-   "sport": "Labdarúgás",
-   "name": "PSMS Medan - Adhyaksa Bekasi",
-   "home": "PSMS Medan",
-   "away": "Adhyaksa Bekasi",
-   "home_pid": "157408398406635520",
-   "away_pid": "180582885793779712",
-   "tournament": "Indonéz 2.",
-   "category": "Indonézia",
-   "tm_sport_id": "1",
-   "start": "2026-12-06T08:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1002056073929152",
-   "startTime": "2026-12-06T08:30:00.000Z",
-   "participant1Name": "PSMS Medan",
-   "participant2Name": "FC Adhyaksa Bekasi",
-   "tournamentId": 20560,
-   "tournamentName": "Championship",
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
  "id1002056073929154": {
   "tm": {
    "id": "321470959164923904",
@@ -7448,6 +7423,31 @@
    "startTime": "2026-12-06T08:30:00.000Z",
    "participant1Name": "Semen Padang FC",
    "participant2Name": "Persikad Depok",
+   "tournamentId": 20560,
+   "tournamentName": "Championship",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "id1002056073929152": {
+  "tm": {
+   "id": "321470399560884224",
+   "sport": "Labdarúgás",
+   "name": "PSMS Medan - Adhyaksa Bekasi",
+   "home": "PSMS Medan",
+   "away": "Adhyaksa Bekasi",
+   "home_pid": "157408398406635520",
+   "away_pid": "180582885793779712",
+   "tournament": "Indonéz 2.",
+   "category": "Indonézia",
+   "tm_sport_id": "1",
+   "start": "2026-12-06T08:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1002056073929152",
+   "startTime": "2026-12-06T08:30:00.000Z",
+   "participant1Name": "PSMS Medan",
+   "participant2Name": "FC Adhyaksa Bekasi",
    "tournamentId": 20560,
    "tournamentName": "Championship",
    "sportName": "Soccer"
@@ -7604,31 +7604,6 @@
   },
   "score": 1.0
  },
- "id1000189277436084": {
-  "tm": {
-   "id": "321713093431336960",
-   "sport": "Labdarúgás",
-   "name": "Montego Bay United - Treasure Beach FC",
-   "home": "Montego Bay United",
-   "away": "Treasure Beach FC",
-   "home_pid": "160113576416169984",
-   "away_pid": "279458136538091520",
-   "tournament": "Jamaikai bajnokság",
-   "category": "Jamaika",
-   "tm_sport_id": "1",
-   "start": "2026-12-06T20:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000189277436084",
-   "startTime": "2026-12-06T20:00:00.000Z",
-   "participant1Name": "Montego Bay United",
-   "participant2Name": "Treasure Beach FC",
-   "tournamentId": 1892,
-   "tournamentName": "Premier League",
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
  "id1000189277436086": {
   "tm": {
    "id": "321711761736671232",
@@ -7648,6 +7623,31 @@
    "startTime": "2026-12-06T20:00:00.000Z",
    "participant1Name": "Tivoli Gardens",
    "participant2Name": "Waterhouse FC",
+   "tournamentId": 1892,
+   "tournamentName": "Premier League",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "id1000189277436084": {
+  "tm": {
+   "id": "321713093431336960",
+   "sport": "Labdarúgás",
+   "name": "Montego Bay United - Treasure Beach FC",
+   "home": "Montego Bay United",
+   "away": "Treasure Beach FC",
+   "home_pid": "160113576416169984",
+   "away_pid": "279458136538091520",
+   "tournament": "Jamaikai bajnokság",
+   "category": "Jamaika",
+   "tm_sport_id": "1",
+   "start": "2026-12-06T20:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1000189277436084",
+   "startTime": "2026-12-06T20:00:00.000Z",
+   "participant1Name": "Montego Bay United",
+   "participant2Name": "Treasure Beach FC",
    "tournamentId": 1892,
    "tournamentName": "Premier League",
    "sportName": "Soccer"
@@ -12882,7 +12882,12 @@
    "tournamentName": "SDHL",
    "sportName": "Ice Hockey"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5615286,
+   "name": "HV 71 - MODO",
+   "score": 1.0
+  }
  },
  "id1500188072119584": {
   "tm": {
@@ -12907,7 +12912,12 @@
    "tournamentName": "SDHL",
    "sportName": "Ice Hockey"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5615288,
+   "name": "Färjestad - Brynäs",
+   "score": 1.0
+  }
  },
  "id1500023672709984": {
   "tm": {
