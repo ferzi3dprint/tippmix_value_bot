@@ -1,27 +1,5 @@
 [
  {
-  "time": "2026-12-04T12:30:35.033551+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 56,
-  "fixtures_both": 0,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "snapshots": 1123,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 0,
-  "free_calls": 0
- },
- {
   "time": "2026-12-04T12:35:35.033918+00:00",
   "mode": "hu",
   "settled": 0,
@@ -17056,5 +17034,153 @@
   "not_executable": 0,
   "api_calls": 7,
   "free_calls": 33
+ },
+ {
+  "time": "2026-12-05T18:30:09.137419+00:00",
+  "mode": "hu",
+  "settled": 1,
+  "boosts": 0,
+  "classic": {
+   "events": 735,
+   "paired": 342,
+   "classic_only": 54
+  },
+  "tippmix_matches": 1427,
+  "pinnacle_fixtures": 2366,
+  "paired": 629,
+  "by_sport": {
+   "Soccer": [
+    533,
+    331
+   ],
+   "Tennis": [
+    51,
+    0
+   ],
+   "Basketball": [
+    360,
+    154
+   ],
+   "Ice Hockey": [
+    139,
+    81
+   ],
+   "Handball": [
+    53,
+    19
+   ],
+   "Volleyball": [
+    104,
+    10
+   ],
+   "Table Tennis": [
+    39,
+    0
+   ],
+   "Cricket": [
+    33,
+    5
+   ],
+   "Badminton": [
+    5,
+    0
+   ],
+   "Darts": [
+    7,
+    0
+   ],
+   "Futsal": [
+    3,
+    0
+   ],
+   "Waterpolo": [
+    1,
+    0
+   ],
+   "ESport Counter-Strike": [
+    22,
+    6
+   ],
+   "ESport Dota": [
+    0,
+    0
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    67,
+    0
+   ],
+   "eBasketball": [
+    5,
+    0
+   ],
+   "American Football": [
+    0,
+    11
+   ],
+   "Boxing": [
+    1,
+    5
+   ],
+   "MMA": [
+    0,
+    4
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    3
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    0,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    4,
+    0
+   ]
+  },
+  "top_ev": [],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": false,
+  "fixtures_checked": 386,
+  "fixtures_both": 0,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 0,
+  "classic_candidates": 0,
+  "top_ev_classic": [],
+  "replayed": 35,
+  "replay_due": 40,
+  "replay_bets": 0,
+  "snapshots": 1181,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 5,
+  "free_calls": 35
  }
 ]
