@@ -1,49 +1,5 @@
 [
  {
-  "time": "2026-12-04T12:00:33.518319+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 62,
-  "fixtures_both": 0,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "snapshots": 1138,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 0,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-04T12:05:33.518421+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 63,
-  "fixtures_both": 0,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "snapshots": 1138,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 0,
-  "free_calls": 0
- },
- {
   "time": "2026-12-04T12:10:33.518413+00:00",
   "mode": "hu",
   "settled": 0,
@@ -16930,5 +16886,175 @@
   "not_executable": 0,
   "api_calls": 0,
   "free_calls": 0
+ },
+ {
+  "time": "2026-12-05T17:37:18.647213+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "top_ev": [],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 140,
+  "fixtures_both": 0,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 0,
+  "classic_candidates": 0,
+  "top_ev_classic": [],
+  "snapshots": 1275,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 0,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-05T17:42:18.646332+00:00",
+  "mode": "hu",
+  "settled": 1,
+  "boosts": 0,
+  "classic": {
+   "events": 818,
+   "paired": 381,
+   "classic_only": 58
+  },
+  "tippmix_matches": 1428,
+  "pinnacle_fixtures": 2366,
+  "paired": 708,
+  "by_sport": {
+   "Soccer": [
+    528,
+    353
+   ],
+   "Tennis": [
+    24,
+    0
+   ],
+   "Basketball": [
+    407,
+    195
+   ],
+   "Ice Hockey": [
+    137,
+    84
+   ],
+   "Handball": [
+    71,
+    25
+   ],
+   "Volleyball": [
+    112,
+    12
+   ],
+   "Table Tennis": [
+    24,
+    0
+   ],
+   "Cricket": [
+    29,
+    5
+   ],
+   "Badminton": [
+    5,
+    0
+   ],
+   "Darts": [
+    2,
+    0
+   ],
+   "Futsal": [
+    5,
+    0
+   ],
+   "Waterpolo": [
+    2,
+    0
+   ],
+   "ESport Counter-Strike": [
+    27,
+    7
+   ],
+   "ESport Dota": [
+    4,
+    2
+   ],
+   "ESport League of Legends": [
+    1,
+    0
+   ],
+   "eSoccer": [
+    41,
+    0
+   ],
+   "eBasketball": [
+    4,
+    0
+   ],
+   "American Football": [
+    0,
+    11
+   ],
+   "Boxing": [
+    1,
+    5
+   ],
+   "MMA": [
+    0,
+    6
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    3
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    0,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    4,
+    0
+   ]
+  },
+  "top_ev": [],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": false,
+  "fixtures_checked": 194,
+  "fixtures_both": 0,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 0,
+  "classic_candidates": 0,
+  "top_ev_classic": [],
+  "replayed": 32,
+  "replay_due": 40,
+  "replay_bets": 1,
+  "snapshots": 1244,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 8,
+  "free_calls": 32
  }
 ]
