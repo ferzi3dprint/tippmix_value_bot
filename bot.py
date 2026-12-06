@@ -20,6 +20,7 @@ import classicfeed
 import replay
 import results
 import pinnfeed
+import kitfeed
 from freefeed import snapshot, steam_from_history
 from matcher import match_fixtures, odds_consistent
 from valuefinder import devig, find_values, kelly_stake, market_prices, odds_band, outcome_label
@@ -813,12 +814,29 @@ LIVE = {}    # élő Pinnacle-könyvek a PinnFeedből: {fixtureId: könyv} (kör
 
 
 def refresh_live(pairs, meta, now, cfg, stats=None):
-    """Élő Pinnacle-árak (PinnFeed) a párokhoz; utólagos módban ezekre a meccsekre azonnali ajánlás megy."""
-    if not delayed(cfg) or not pinnfeed.key() or os.getenv("MOCK_API") == "1":
+    """Élő Pinnacle-árak a párokhoz: PinnFeed (foci + tenisz, fő vonalak, 5 percenként) és a kit/v1 források
+    (pinnapi, PinnOdds: minden sportág, minden vonal, sportáganként forgatva). Ezekre a meccsekre azonnali ajánlás megy."""
+    if not delayed(cfg) or os.getenv("MOCK_API") == "1" or not (pinnfeed.key() or kitfeed.available()):
         return
-    books, st = pinnfeed.live_books(pairs, meta, now, cfg)
+    st = {}
+    state = load_json("cache/kit_state.json", {})
+    try:
+        st["kit"] = kitfeed.refresh(state, pairs, now, cfg)
+    except Exception as e:
+        print(f"[kit] {e.__class__.__name__}: {str(e)[:150]}")
+    save_json("cache/kit_state.json", state)
+    merged = kitfeed.current(state)
+    pf, st["pinnfeed"] = pinnfeed.live_books(pairs, meta, now, cfg) if pinnfeed.key() else ({}, {})
+    for fid, mk in pf.items():                 # a PinnFeed frissebb: felülírja az azonos piacokat
+        merged.setdefault(fid, {}).update(mk)
+    idx = tippmixfeed.op_index(meta)
     LIVE.clear()
-    LIVE.update(books)
+    for fid, mk in merged.items():
+        p = pairs.get(fid)
+        if p:
+            sp = tippmixfeed.SPORT_HU.get(p["fx"]["sportName"], p["fx"]["sportName"])
+            LIVE[fid] = tippmixfeed.to_op_book(mk, sp, idx, {})
+    st["live_fixtures"] = len(LIVE)
     if stats is not None:
         stats["live_ref"] = st
 

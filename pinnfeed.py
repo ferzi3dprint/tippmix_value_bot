@@ -75,7 +75,7 @@ def _markets(evs):
 
 
 def live_books(pairs, meta, now, cfg):
-    """{fixtureId: Pinnacle-könyv} a PinnFeed élő áraiból, a párokhoz illesztve. Hiba esetén üres."""
+    """{fixtureId: {(fajta, vonal): árak}} a PinnFeed élő áraiból, a párokhoz illesztve. Hiba esetén üres."""
     if not key():
         return {}, {}
     stats = {}
@@ -94,10 +94,8 @@ def live_books(pairs, meta, now, cfg):
     except Exception as e:
         print(f"[pinnfeed] {e.__class__.__name__}: {str(e)[:150]}")
         return {}, {"error": str(e)[:120]}
-    idx = tippmixfeed.op_index(meta)
     books, n = {}, 0
     for en, by in groups.items():
-        hu = tippmixfeed.SPORT_HU.get(en, en)
         fx = [p["fx"] for p in pairs.values() if p["fx"].get("sportName") == en]
         tms = []
         for gid, evs in by.items():
@@ -109,7 +107,7 @@ def live_books(pairs, meta, now, cfg):
         for gid, (f, score) in match_fixtures(tms, fx, threshold=cfg["hu"]["match_threshold"]).items():
             mk = _markets(by[gid])
             if mk:
-                books[f["fixtureId"]] = tippmixfeed.to_op_book(mk, hu, idx, {})
+                books[f["fixtureId"]] = mk
                 n += 1
     stats["paired"] = n
     return books, stats

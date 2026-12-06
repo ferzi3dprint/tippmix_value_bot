@@ -459,3 +459,20 @@ def test_pinnfeed_markets():
              {"name": "over", "decimal": 1.92}, {"name": "under", "decimal": 1.89}]}]}]
     mk = pinnfeed._markets(t)
     assert mk[("main", 0.0)] == {"home": 1.5, "away": 2.6} and mk[("ou", 22.0)] == {"over": 1.92, "under": 1.89}
+
+
+def test_kitfeed_markets():
+    import kitfeed
+    hockey = {"home": "A", "periods": {
+        "num_0": {"money_line": {"home": 1.45, "away": 2.58, "draw": None}, "totals": {"5.5": {"points": 5.5, "over": 1.7, "under": 2.1}}},
+        "num_6": {"money_line": {"home": 1.714, "away": 3.36, "draw": 4.45},
+                  "totals": {"5.5": {"points": 5.5, "over": 1.9, "under": 1.9}},
+                  "spreads": {"-1.5": {"hdp": -1.5, "home": 2.6, "away": 1.5}}}}}
+    mk = kitfeed.markets([hockey], "Ice Hockey")
+    assert mk[("main", 0.0)] == {"home": 1.45, "away": 2.58}
+    assert mk[("1x2reg", 0.0)]["draw"] == 4.45 and mk[("ou", 5.5)]["over"] == 1.9 and mk[("ah", -1.5)]["home"] == 2.6
+    soccer = {"home": "B", "periods": {"num_0": {"money_line": {"home": 2.09, "away": 3.39, "draw": 3.65},
+                                                 "spreads": {"-0.25": {"hdp": -0.25, "home": 1.819, "away": 2.04}},
+                                                 "totals": {"2.5": {"points": 2.5, "over": 2.0, "under": 1.85}}}}}
+    mk = kitfeed.markets([soccer], "Soccer")
+    assert mk[("main", 0.0)]["draw"] == 3.65 and mk[("ah", -0.25)]["away"] == 2.04 and ("ou", 2.5) in mk

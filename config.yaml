@@ -19,6 +19,11 @@ api:
   tournaments_refresh_hours: 6 # ilyen gyakran keresi újra, mely bajnokságokban van Tippmix + Pinnacle odds
   tournaments_per_call: 10     # odds-by-tournaments: ennyi bajnokság egy kérésben
 
+kit:                           # élő Pinnacle-ár: pinnapi / PinnOdds (kit/v1) – sportáganként forgatva
+  daily_budget: {pinnapi: 95, pinnodds: 95}   # napi kérés-keret forrásonként (ingyenes: 100)
+  per_run: 1                   # körönként ennyi lekérés forrásonként (a keret egyenletesen oszlik el)
+  max_age_minutes: 40          # ennél régebbi ár nem számít élőnek
+  lookahead_hours: 6           # csak olyan sportág, ahol ennyi órán belül kezdődik párosított meccs
 classic:                       # klasszikus (lottózós) Tippmix: külön tőke, külön kimutatás; ugyanazok a szűrők
   enabled: true
 hu:                            # csak mode: hu esetén
