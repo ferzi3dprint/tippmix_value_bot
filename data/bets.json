@@ -7238,7 +7238,7 @@
  {
   "id": "cebe607a11",
   "placed_at": "2026-12-06T09:01:40+00:00",
-  "status": "open",
+  "status": "settled",
   "exec_status": "ok",
   "fixture_id": "id1000009772837384",
   "sport": "Soccer",
@@ -7280,7 +7280,12 @@
   "closing_fair_odds": 1.811,
   "closing_sharp_odds": 1.719,
   "closing_at": "2026-12-06T09:59:59+00:00",
-  "clv": 0.07654
+  "clv": 0.07654,
+  "result": "WIN",
+  "payout": 4777.5,
+  "profit": 2327.5,
+  "settled_at": "2026-12-06T13:31:56.106479+00:00",
+  "settled_by": "tippmix"
  },
  {
   "id": "5c6dd199d8",
