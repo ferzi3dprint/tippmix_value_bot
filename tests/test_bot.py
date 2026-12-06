@@ -219,7 +219,7 @@ def test_free_mode_daily_cap_and_signals(tmp_path, monkeypatch):
             per_day[ledger.placed_day(b, tz)] = per_day.get(ledger.placed_day(b, tz), 0) + 1
     assert per_day      # a napi plafon a (demóban korlátlan) havi keretből számol – külön teszt ellenőrzi
     sig = json.load(open(tmp_path / "signals.json"))
-    assert len(sig) > len(bets) and any(x.get("clv") is not None for x in sig)
+    assert len(sig) >= len(bets) and any(x.get("clv") is not None for x in sig)   # utólagos módban nincs napi korlát, így egyenlő is lehet
     runs = json.load(open(tmp_path / "runs.json"))
     paid = sum(r["api_calls"] for r in runs)
     # a demó sok tippet zár le (1 kérés / meccs)
