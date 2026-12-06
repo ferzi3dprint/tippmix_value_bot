@@ -7385,7 +7385,7 @@
  {
   "id": "9f4c86a028",
   "placed_at": "2026-12-06T10:53:54+00:00",
-  "status": "open",
+  "status": "settled",
   "exec_status": "ok",
   "fixture_id": "id1500188072119584",
   "sport": "Ice Hockey",
@@ -7428,7 +7428,12 @@
   "closing_fair_odds": 2.079,
   "closing_sharp_odds": 1.934,
   "closing_at": "2026-12-06T11:59:59+00:00",
-  "clv": 0.02456
+  "clv": 0.02456,
+  "result": "LOSE",
+  "payout": 0.0,
+  "profit": -2250.0,
+  "settled_at": "2026-12-06T15:39:09.684187+00:00",
+  "settled_by": "tippmix"
  },
  {
   "id": "e4e2e22c66",
