@@ -83,6 +83,26 @@ def _clean(n):
     return str(n or "").replace(" (Games)", "").strip()
 
 
+def events_and_books(evs, sport, now):
+    """A lekért események meccslistaként (fixtureId = "pin:<Pinnacle-azonosító>") és a piacaik."""
+    by = {}
+    for ev in evs:
+        by.setdefault(ev.get("parent_id") or ev["event_id"], []).append(ev)
+    fixtures, books = [], {}
+    for gid, group in by.items():
+        main = next((e for e in group if "(Games)" not in str(e.get("home"))), None)
+        if not main or parse_time(main["starts"]) <= now:
+            continue
+        fid = f"pin:{gid}"
+        fixtures.append({"fixtureId": fid, "startTime": main["starts"], "participant1Name": _clean(main["home"]),
+                         "participant2Name": _clean(main["away"]), "tournamentName": main.get("league_name"),
+                         "tournamentId": main.get("league_id"), "sportName": sport})
+        mk = markets(group, sport)
+        if mk:
+            books[fid] = mk
+    return fixtures, books
+
+
 def pair(evs, sport, pairs, now, cfg):
     """{fixtureId: piacok} – a lekért események illesztése a meglévő párokhoz."""
     by = {}
@@ -94,7 +114,7 @@ def pair(evs, sport, pairs, now, cfg):
         st = parse_time(main["starts"])
         if st > now:
             tms.append({"id": gid, "home": _clean(main["home"]), "away": _clean(main["away"]), "start": st})
-    fx = [p["fx"] for p in pairs.values() if p["fx"].get("sportName") == sport]
+    fx = [p["fx"] for p in pairs.values() if p["fx"].get("sportName") == sport and not str(p["fx"]["fixtureId"]).startswith("pin:")]
     out = {}
     for gid, (f, score) in match_fixtures(tms, fx, threshold=cfg["hu"]["match_threshold"]).items():
         mk = markets(by[gid], sport)
@@ -116,21 +136,24 @@ def refresh(state, pairs, now, cfg):
         mins = (parse_time(p["fx"]["startTime"]) - now).total_seconds() / 60
         if 0 < mins <= kc.get("lookahead_hours", 6) * 60:
             soon[p["fx"]["sportName"]] = min(soon.get(p["fx"]["sportName"], 1e9), mins)
-    want = [sid for sid, sp in SPORTS.items() if sp in soon]
+    evs_age = {k: v.get("t") for k, v in (state.get("events") or {}).items()}
+    urgent = [sid for sid, sp in SPORTS.items()
+              if not evs_age.get(sp) or now - parse_time(evs_age[sp]) > dt.timedelta(hours=kc.get("list_refresh_hours", 12))]
+    want = list(dict.fromkeys(urgent + [sid for sid, sp in SPORTS.items() if sp in soon]))
     # a legrégebben frissített (és a leghamarabb kezdődő) sportág előre
-    want.sort(key=lambda s: (state.setdefault("last", {}).get(str(s), ""), soon.get(SPORTS[s], 1e9)))
+    want.sort(key=lambda s: (s not in urgent, state.setdefault("last", {}).get(str(s), ""), soon.get(SPORTS[s], 1e9)))
     stats = {}
     for name, base, key in srcs:
         u = state.setdefault("usage", {}).setdefault(name, {"day": day, "n": 0})
         if u["day"] != day:
             u.update(day=day, n=0)
         budget = (kc.get("daily_budget") or {}).get(name, 95)
-        for _ in range(kc.get("per_run", 1)):
+        for i in range(kc.get("per_run", 1) + kc.get("bootstrap_per_run", 3)):
             if u["n"] >= budget or not want:
                 break
-            # egyenletes elosztás: két lekérés között legalább 24 óra / keret
+            # egyenletes elosztás: két lekérés között legalább 24 óra / keret (kivéve a még hiányzó meccslistákat)
             gap = dt.timedelta(minutes=24 * 60 / budget)
-            if u.get("at") and now - parse_time(u["at"]) < gap:
+            if not (want[0] in urgent) and (i >= kc.get("per_run", 1) or (u.get("at") and now - parse_time(u["at"]) < gap)):
                 break
             sid = want.pop(0)
             try:
@@ -143,7 +166,11 @@ def refresh(state, pairs, now, cfg):
             u["n"] += 1
             u["at"] = now.isoformat()
             state["last"][str(sid)] = now.isoformat()
-            got = pair(evs, SPORTS[sid], pairs, now, cfg)
+            fixtures, own = events_and_books(evs, SPORTS[sid], now)
+            state.setdefault("events", {})[SPORTS[sid]] = {"t": now.isoformat(), "data": fixtures}
+            got = {**pair(evs, SPORTS[sid], pairs, now, cfg), **own}
+            if sid in urgent:
+                urgent.remove(sid)
             for fid, mk in got.items():
                 state.setdefault("books", {})[fid] = {"t": now.isoformat(), "src": name,
                                                       "mk": [[k[0], k[1], v] for k, v in mk.items()]}
@@ -155,6 +182,16 @@ def refresh(state, pairs, now, cfg):
         if now - parse_time(books[fid]["t"]) > keep:
             del books[fid]
     return stats
+
+
+def fixtures(state, now):
+    """Meccslista (OddsPapi-szerkezetben) a kit-forrásokból: {fixtureId: meccs} – a még el nem kezdődöttek."""
+    out = {}
+    for sp, e in (state.get("events") or {}).items():
+        for f in e.get("data") or []:
+            if parse_time(f["startTime"]) > now:
+                out[f["fixtureId"]] = f
+    return out
 
 
 def current(state):

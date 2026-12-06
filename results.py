@@ -69,8 +69,21 @@ def _asian(x, line):
 
 
 def regular_time(b):
-    """A végeredményből (rendes játékidő) számolható-e: foci, vagy kifejezetten rendes játékidős piac."""
-    return b.get("sport") == "Soccer" or "rendes játékidő" in (b.get("label") or "")
+    """A végeredményből számolható-e: foci, kifejezetten rendes játékidős piac, vagy győztes (moneyline)."""
+    return b.get("sport") == "Soccer" or "rendes játékidő" in (b.get("label") or "") or b.get("mtype") == "moneyline"
+
+
+def by_winner(b, e):
+    """Győztes-piac (hosszabbítással): a végeredmény + hosszabbítás alapján; döntetlen/büntetők esetén nem dönt."""
+    sc, ot = e.get("fulltimeScore") or {}, e.get("overtimeScore") or {}
+    if sc.get("participant1Score") is None:
+        return None
+    h = float(sc["participant1Score"]) + float(ot.get("participant1Score") or 0)
+    a = float(sc["participant2Score"]) + float(ot.get("participant2Score") or 0)
+    if h == a:
+        return None
+    o = str(b.get("outcome"))
+    return {"1": "WIN" if h > a else "LOSE", "2": "WIN" if a > h else "LOSE"}.get(o)
 
 
 def by_score(b, h, a):
@@ -133,7 +146,9 @@ def settle_free(bets, cfg, now, settle_fn, after_hours=3):
             continue
         res = by_code(b, e) if b.get("channel") == "classic" else None
         sc = e.get("fulltimeScore") or {}
-        if res is None and regular_time(b) and sc.get("participant1Score") is not None:
+        if res is None and b.get("mtype") == "moneyline":
+            res = by_winner(b, e)
+        if res is None and regular_time(b) and b.get("mtype") != "moneyline" and sc.get("participant1Score") is not None:
             res = by_score(b, int(sc["participant1Score"]), int(sc["participant2Score"]))
         if res:
             settle_fn(b, res, now)

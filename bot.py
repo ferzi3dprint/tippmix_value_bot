@@ -367,6 +367,10 @@ def hu_fixtures(client, cfg, now):
     if c and c.get("date") == today and c.get("key") == key:
         return c["data"]
     if paid_calls_left(client, cfg) < 3:
+        kit = kitfeed.fixtures(load_json("cache/kit_state.json", {}), now)
+        if kit:            # elfogyott az OddsPapi-keret: a Pinnacle-meccslista a pinnapi/PinnOdds lekérésekből
+            print(f"[meccslista] OddsPapi-keret elfogyott – Pinnacle-lista a kit-forrásokból ({len(kit)} meccs)")
+            return {k: v for k, v in kit.items() if v["sportName"] in set(scan_sports(cfg))}
         print("[meccslista] a havi keret elfogyott – a régi listával megy tovább")
         return (c or {}).get("data", {})
     out, want = {}, set(scan_sports(cfg))
@@ -506,6 +510,13 @@ def scan_hu(client, bets, cfg, now, stats, signals, fast=False):
     meta = markets_meta(client, now)
     if fast:
         return scan_hu_pairs(client, bets, cfg, now, stats, signals, meta, load_json("cache/pairs_hu.json", {}), fast=True)
+    if delayed(cfg) and kitfeed.available() and os.getenv("MOCK_API") != "1":
+        try:             # a kit-lekérés egyben meccslista is: a párosítás előtt frissítjük
+            state = load_json("cache/kit_state.json", {})
+            stats["kit_prefetch"] = kitfeed.refresh(state, {}, now, cfg)
+            save_json("cache/kit_state.json", state)
+        except Exception as e:
+            print(f"[kit] {e.__class__.__name__}: {str(e)[:150]}")
     fixtures = hu_fixtures(client, cfg, now)
     sports_hu = [tippmixfeed.SPORT_HU.get(s, s) for s in scan_sports(cfg)]
     days = cfg["hu"].get("days_ahead", 0)
@@ -890,6 +901,9 @@ def replay_finished(client, bets, signals, cfg, now, meta, stats):
     hu = cfg["hu"]
     wait = dt.timedelta(hours=hu.get("replay_after_hours", 3))
     retry = dt.timedelta(hours=2)
+    for fid, s in SNAPS.items():          # Pinnacle-azonosítós (kit) meccseknél nincs OddsPapi-előzmény: élőben értékeltük
+        if str(fid).startswith("pin:"):
+            s["done"] = True
     due = sorted((fid for fid, s in SNAPS.items() if not s.get("done")
                   and now >= parse_time(s["fx"]["startTime"]) + wait
                   and (not s.get("tried") or now - parse_time(s["tried"]) >= retry)),

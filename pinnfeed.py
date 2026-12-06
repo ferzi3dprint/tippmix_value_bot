@@ -19,6 +19,7 @@ SPORT_EN = {"soccer": "Soccer", "tennis": "Tennis", "basketball": "Basketball", 
             "handball": "Handball", "volleyball": "Volleyball", "baseball": "Baseball", "football": "American Football",
             "mma": "MMA", "boxing": "Boxing", "rugby": "Rugby", "esports": None, "cricket": "Cricket", "golf": None}
 _last = [0.0]
+DISABLED = []      # az ingyenes csomag napi 2 IP-címet enged: ha betelt, ebben a futásban nem próbálkozunk
 
 
 def key():
@@ -32,6 +33,8 @@ def _get(path, **params):
     _last[0] = time.time()
     r = requests.get(API + path, headers={"x-api-key": key()}, params=params, timeout=20)
     if r.status_code == 429:
+        if "ip_limit" in r.text:
+            DISABLED.append(1)
         raise RuntimeError(f"PinnFeed 429 (napi keret vagy sebesség): {r.text[:150]}")
     r.raise_for_status()
     return r.json()
@@ -76,8 +79,8 @@ def _markets(evs):
 
 def live_books(pairs, meta, now, cfg):
     """{fixtureId: {(fajta, vonal): árak}} a PinnFeed élő áraiból, a párokhoz illesztve. Hiba esetén üres."""
-    if not key():
-        return {}, {}
+    if not key() or DISABLED:
+        return {}, ({"disabled": "ip_limit"} if DISABLED else {})
     stats = {}
     try:
         groups = {}
@@ -96,7 +99,7 @@ def live_books(pairs, meta, now, cfg):
         return {}, {"error": str(e)[:120]}
     books, n = {}, 0
     for en, by in groups.items():
-        fx = [p["fx"] for p in pairs.values() if p["fx"].get("sportName") == en]
+        fx = [p["fx"] for p in pairs.values() if p["fx"].get("sportName") == en and not str(p["fx"]["fixtureId"]).startswith("pin:")]
         tms = []
         for gid, evs in by.items():
             main = next((e for e in evs if e.get("units") != "Games"), evs[0])
@@ -109,5 +112,9 @@ def live_books(pairs, meta, now, cfg):
             if mk:
                 books[f["fixtureId"]] = mk
                 n += 1
+        for gid, evs in by.items():       # a kit-forrásokból épített meccslista Pinnacle-azonosítóval
+            mk = _markets(evs)
+            if mk and f"pin:{gid}" in pairs:
+                books[f"pin:{gid}"] = mk
     stats["paired"] = n
     return books, stats
