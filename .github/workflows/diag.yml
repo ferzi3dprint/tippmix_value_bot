@@ -14,6 +14,7 @@ jobs:
       - run: python diag_api.py
         env:
           ODDSPAPI_KEY: ${{ secrets.ODDSPAPI_KEY }}
+          PINNODDS_API_KEY: ${{ secrets.PINNODDS_API_KEY }}
           PINNFEED_API_KEY: ${{ secrets.PINNFEED_API_KEY }}
           PINNAPI_API_KEY: ${{ secrets.PINNAPI_API_KEY }}
           PINNWIRE_API_KEY: ${{ secrets.PINNWIRE_API_KEY }}
