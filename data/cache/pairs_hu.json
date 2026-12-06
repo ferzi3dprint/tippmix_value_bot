@@ -1,119 +1,4 @@
 {
- "pin:1641197394": {
-  "tm": {
-   "id": "320696836907147264",
-   "sport": "Labdarúgás",
-   "name": "Alemannia Aachen - TSV Havelse",
-   "home": "Alemannia Aachen",
-   "away": "TSV Havelse",
-   "home_pid": "206",
-   "away_pid": "318352",
-   "tournament": "Bundesliga 3.",
-   "category": "Németország",
-   "tm_sport_id": "1",
-   "start": "2026-12-06T18:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641197394",
-   "startTime": "2026-12-06T18:30:00Z",
-   "participant1Name": "Alemannia Aachen",
-   "participant2Name": "Havelse",
-   "tournamentName": "Germany - 3. Liga",
-   "tournamentId": 1844,
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5656230,
-   "name": "Aachen - Havelse",
-   "score": 1.0
-  }
- },
- "pin:1640982319": {
-  "tm": {
-   "id": "320696836824309760",
-   "sport": "Labdarúgás",
-   "name": "Virtus Entella - Empoli",
-   "home": "Virtus Entella",
-   "away": "Empoli",
-   "home_pid": "130608",
-   "away_pid": "182",
-   "tournament": "Olasz B",
-   "category": "Olaszország",
-   "tm_sport_id": "1",
-   "start": "2026-12-06T18:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1640982319",
-   "startTime": "2026-12-06T18:30:00Z",
-   "participant1Name": "Virtus Entella",
-   "participant2Name": "Empoli",
-   "tournamentName": "Italy - Serie B",
-   "tournamentId": 2438,
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5615817,
-   "name": "Entella - Empoli",
-   "score": 1.0
-  }
- },
- "pin:1641409748": {
-  "tm": {
-   "id": "320696836722597888",
-   "sport": "Labdarúgás",
-   "name": "Beitar Jerusalem - Hapoel Beer Sheva",
-   "home": "Beitar Jerusalem",
-   "away": "Hapoel Beer Sheva",
-   "home_pid": "1994",
-   "away_pid": "3372",
-   "tournament": "Izraeli bajnokság",
-   "category": "Izrael",
-   "tm_sport_id": "1",
-   "start": "2026-12-06T18:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641409748",
-   "startTime": "2026-12-06T18:30:00Z",
-   "participant1Name": "Beitar Jerusalem",
-   "participant2Name": "Hapoel Beer Sheva",
-   "tournamentName": "Israel - Premier League",
-   "tournamentId": 2136,
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5615816,
-   "name": "Beitar Jerusalem - Hapoel Beer Sheva",
-   "score": 1.0
-  }
- },
- "pin:1641408484": {
-  "tm": {
-   "id": "320696837099036672",
-   "sport": "Labdarúgás",
-   "name": "GKS Tychy - Stal Stalowa Wola",
-   "home": "GKS Tychy",
-   "away": "Stal Stalowa Wola",
-   "home_pid": "81050",
-   "away_pid": "9016",
-   "tournament": "Lengyel 3.",
-   "category": "Lengyelország",
-   "tm_sport_id": "1",
-   "start": "2026-12-06T18:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641408484",
-   "startTime": "2026-12-06T18:30:00Z",
-   "participant1Name": "GKS Tychy",
-   "participant2Name": "Stal Stalowa Wola",
-   "tournamentName": "Poland - 2nd Liga",
-   "tournamentId": 2368,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
  "pin:1641583785": {
   "tm": {
    "id": "321147249239334912",
@@ -647,7 +532,12 @@
    "tournamentId": 2663,
    "sportName": "Soccer"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5656197,
+   "name": "Dallas - St. Louis",
+   "score": 1.0
+  }
  },
  "pin:1641409783": {
   "tm": {
@@ -2909,31 +2799,6 @@
   },
   "score": 1.0
  },
- "pin:1641729568": {
-  "tm": {
-   "id": "321875751060185088",
-   "sport": "Labdarúgás",
-   "name": "Sportivo Bella Italia - Deutscher FK",
-   "home": "Sportivo Bella Italia",
-   "away": "Deutscher FK",
-   "home_pid": "208331412712091648",
-   "away_pid": "213164810507014144",
-   "tournament": "Uruguayi 3.",
-   "category": "Uruguay",
-   "tm_sport_id": "1",
-   "start": "2026-12-06T18:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641729568",
-   "startTime": "2026-12-06T18:30:00Z",
-   "participant1Name": "Sportivo Bella Italia",
-   "participant2Name": "Deutscher",
-   "tournamentName": "Uruguay - Primera Division Amateur",
-   "tournamentId": 238834,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
  "pin:1641429365": {
   "tm": {
    "id": "320781712611155968",
@@ -4457,7 +4322,12 @@
    "tournamentId": 303,
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5622786,
+   "name": "Shanxi - Beijing Ducks",
+   "score": 1.0
+  }
  },
  "pin:1641413654": {
   "tm": {
@@ -4482,7 +4352,12 @@
    "tournamentId": 303,
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5622788,
+   "name": "Tianjin - Shanghai Sharks",
+   "score": 1.0
+  }
  },
  "pin:1641423798": {
   "tm": {
@@ -4507,7 +4382,12 @@
    "tournamentId": 303,
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5622789,
+   "name": "Beijing Royal Fighters - Sichuan",
+   "score": 1.0
+  }
  },
  "pin:1641413653": {
   "tm": {
@@ -4532,7 +4412,12 @@
    "tournamentId": 303,
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5622787,
+   "name": "Fujian - Guangzhou",
+   "score": 1.0
+  }
  },
  "pin:1641415927": {
   "tm": {
@@ -4557,7 +4442,12 @@
    "tournamentId": 303,
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5622790,
+   "name": "Xinjiang - Qingdao",
+   "score": 1.0
+  }
  },
  "pin:1641413652": {
   "tm": {
@@ -5073,6 +4963,126 @@
    "sportName": "Basketball"
   },
   "score": 1.0
+ },
+ "pin:1641413633": {
+  "tm": {
+   "id": "320804080639352832",
+   "sport": "Kosárlabda",
+   "name": "Shinshu - Chiba Jets",
+   "home": "Shinshu",
+   "away": "Chiba Jets",
+   "home_pid": "614326",
+   "away_pid": "614324",
+   "tournament": "Japán bajnokság",
+   "category": "Japán",
+   "tm_sport_id": "8",
+   "start": "2026-12-07T10:05:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641413633",
+   "startTime": "2026-12-07T10:05:00Z",
+   "participant1Name": "Shinshu Brave Warriors",
+   "participant2Name": "Chiba Jets Funabashi",
+   "tournamentName": "Japan - B.League Premier",
+   "tournamentId": 197721,
+   "sportName": "Basketball"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5622814,
+   "name": "Shinshu - Chiba Jets Funabashi",
+   "score": 1.0
+  }
+ },
+ "pin:1641413632": {
+  "tm": {
+   "id": "320804080295419904",
+   "sport": "Kosárlabda",
+   "name": "Kobe Storks - Ibaraki",
+   "home": "Kobe Storks",
+   "away": "Ibaraki",
+   "home_pid": "182295051556147200",
+   "away_pid": "3175580826365952",
+   "tournament": "Japán bajnokság",
+   "category": "Japán",
+   "tm_sport_id": "8",
+   "start": "2026-12-07T10:05:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641413632",
+   "startTime": "2026-12-07T10:05:00Z",
+   "participant1Name": "Kobe Storks",
+   "participant2Name": "Ibaraki Robots",
+   "tournamentName": "Japan - B.League Premier",
+   "tournamentId": 197721,
+   "sportName": "Basketball"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5622811,
+   "name": "Kobe Storks - Ibaraki",
+   "score": 1.0
+  }
+ },
+ "pin:1641410268": {
+  "tm": {
+   "id": "320804080445366272",
+   "sport": "Kosárlabda",
+   "name": "Tokyo Alvark - Altiri Chiba",
+   "home": "Tokyo Alvark",
+   "away": "Altiri Chiba",
+   "home_pid": "420834",
+   "away_pid": "151936969894580224",
+   "tournament": "Japán bajnokság",
+   "category": "Japán",
+   "tm_sport_id": "8",
+   "start": "2026-12-07T10:05:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641410268",
+   "startTime": "2026-12-07T10:05:00Z",
+   "participant1Name": "Alvark Tokyo",
+   "participant2Name": "Altiri Chiba",
+   "tournamentName": "Japan - B.League Premier",
+   "tournamentId": 197721,
+   "sportName": "Basketball"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5622813,
+   "name": "Tokyo Alvark - Altiri Chiba",
+   "score": 1.0
+  }
+ },
+ "pin:1641413634": {
+  "tm": {
+   "id": "320804080367771648",
+   "sport": "Kosárlabda",
+   "name": "Hiroshima - Akita",
+   "home": "Hiroshima",
+   "away": "Akita",
+   "home_pid": "1139096",
+   "away_pid": "439512",
+   "tournament": "Japán bajnokság",
+   "category": "Japán",
+   "tm_sport_id": "8",
+   "start": "2026-12-07T10:05:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641413634",
+   "startTime": "2026-12-07T10:05:00Z",
+   "participant1Name": "Hiroshima Dragonflies",
+   "participant2Name": "Akita Northern Happinets",
+   "tournamentName": "Japan - B.League Premier",
+   "tournamentId": 197721,
+   "sportName": "Basketball"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5622810,
+   "name": "Hiroshima - Akita",
+   "score": 1.0
+  }
  },
  "pin:1641438221": {
   "tm": {
@@ -6103,6 +6113,27 @@
    "home": "Nagaland United SC",
    "away": "Chanmari FC",
    "tournament": "Indiai I-Liga"
+  }
+ },
+ "pin:1641805385": {
+  "tm": null,
+  "fx": {
+   "fixtureId": "pin:1641805385",
+   "startTime": "2026-12-06T20:00:00Z",
+   "participant1Name": "Corsini Lorenzo Sverzut",
+   "participant2Name": "Nicolas Hollender",
+   "tournamentName": "ATP Challenger La Paz - Qualifiers",
+   "tournamentId": 302958,
+   "sportName": "Tennis"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5716312,
+   "name": "L. Sverzut Corsini - N. Hollender",
+   "score": 1.0,
+   "home": "L. Sverzut Corsini",
+   "away": "N. Hollender",
+   "tournament": "La Paz-selejtező, férfi egyes"
   }
  },
  "pin:1641795227": {
