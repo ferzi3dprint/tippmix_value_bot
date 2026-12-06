@@ -1,27 +1,5 @@
 [
  {
-  "time": "2026-12-05T16:09:35.426307+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 206,
-  "fixtures_both": 0,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "snapshots": 1365,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 0,
-  "free_calls": 0
- },
- {
   "time": "2026-12-05T16:14:35.426557+00:00",
   "mode": "hu",
   "settled": 0,
@@ -18633,5 +18611,50 @@
   "not_executable": 0,
   "api_calls": 5,
   "free_calls": 2
+ },
+ {
+  "time": "2026-12-06T23:01:54.135823+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnapi:Soccer": 617,
+    "pinnodds:American Football": 6
+   },
+   "pinnfeed": {
+    "disabled": "ip_limit"
+   },
+   "live_fixtures": 153
+  },
+  "top_ev": [
+   "-0.7% Diriangen FC – Real Esteli · Gólszám 2: Több @1.44 (fair 1.449)",
+   "-0.7% Once Caldas – Independiente Santa Fe · 1X2: Once Caldas győz @1.99 (fair 2.005)",
+   "-1.9% Independiente Medellin – Atl. Nacional Medellin · Gólszám 1.5: Több @1.23 (fair 1.254)",
+   "-2.0% Vancouver Whitecaps – San Jose · Gólszám 1.5: Több @1.15 (fair 1.173)",
+   "-2.0% Vancouver Whitecaps – San Jose · 1X2: Vancouver Whitecaps győz @1.36 (fair 1.387)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 1,
+  "fast": true,
+  "fixtures_checked": 26,
+  "fixtures_both": 14,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 14,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-2.5% Quimsa – San Lorenzo · Győztes (hosszabbítással): Quimsa győz @1.03 (fair 1.057)",
+   "-3.2% Once Caldas – Independiente Santa Fe · 1X2: Once Caldas győz @1.94 (fair 2.005)",
+   "-3.2% Vancouver Whitecaps – San Jose · Gólszám 4.5: Kevesebb @1.26 (fair 1.302)",
+   "-3.5% Independiente Medellin – Atl. Nacional Medellin · Gólszám 1.5: Több @1.21 (fair 1.254)",
+   "-3.7% Rosario Central – Boca Juniors · Gólszám 0.5: Több @1.09 (fair 1.132)"
+  ],
+  "snapshots": 74,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 0,
+  "free_calls": 0
  }
 ]
