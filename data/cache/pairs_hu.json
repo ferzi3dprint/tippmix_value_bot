@@ -1,64 +1,4 @@
 {
- "id1000013672897448": {
-  "tm": {
-   "id": "319398018298224640",
-   "sport": "Labdarúgás",
-   "name": "Sydney FC - Melbourne Victory",
-   "home": "Sydney FC",
-   "away": "Melbourne Victory",
-   "home_pid": "50994",
-   "away_pid": "50992",
-   "tournament": "Ausztrál bajnokság",
-   "category": "Ausztrália",
-   "tm_sport_id": "1",
-   "start": "2026-12-06T06:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000013672897448",
-   "startTime": "2026-12-06T06:00:00.000Z",
-   "participant1Name": "Sydney FC",
-   "participant2Name": "Melbourne Victory FC",
-   "tournamentId": 136,
-   "tournamentName": "A-League",
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5615005,
-   "name": "Sydney FC - Melbourne Victory",
-   "score": 1.0
-  }
- },
- "id1000040272151444": {
-  "tm": {
-   "id": "320649836903866368",
-   "sport": "Labdarúgás",
-   "name": "Imabari - Oita Trinita",
-   "home": "Imabari",
-   "away": "Oita Trinita",
-   "home_pid": "1465326",
-   "away_pid": "2062",
-   "tournament": "Japán 2.",
-   "category": "Japán",
-   "tm_sport_id": "1",
-   "start": "2026-12-06T06:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000040272151444",
-   "startTime": "2026-12-06T06:00:00.000Z",
-   "participant1Name": "FC Imabari",
-   "participant2Name": "Oita Trinita",
-   "tournamentId": 402,
-   "tournamentName": "J2 League",
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5615010,
-   "name": "Imabari - Oita Trinita",
-   "score": 1.0
-  }
- },
  "id1000019672149940": {
   "tm": {
    "id": "320652993531813888",
@@ -8234,6 +8174,31 @@
   },
   "score": 1.0
  },
+ "id1000054472505348": {
+  "tm": {
+   "id": "321504962996674560",
+   "sport": "Labdarúgás",
+   "name": "Gimnastica Torrelavega - Compostela",
+   "home": "Gimnastica Torrelavega",
+   "away": "Compostela",
+   "home_pid": "84575",
+   "away_pid": "811887",
+   "tournament": "Spanyol 4., 1. csoport",
+   "category": "Spanyolország",
+   "tm_sport_id": "1",
+   "start": "2026-12-06T18:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1000054472505348",
+   "startTime": "2026-12-06T18:00:00.000Z",
+   "participant1Name": "RS Gimnastica de Torrelavega",
+   "participant2Name": "SD Compostela",
+   "tournamentId": 544,
+   "tournamentName": "Segunda Federacion",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
  "id1000002067015498": {
   "tm": {
    "id": "320695573706514432",
@@ -8763,36 +8728,6 @@
    "sportName": "Soccer"
   },
   "score": 0.82
- },
- "id1000019672149946": {
-  "tm": {
-   "id": "320649836803203072",
-   "sport": "Labdarúgás",
-   "name": "Gamba Osaka - Yokohama FM",
-   "home": "Gamba Osaka",
-   "away": "Yokohama FM",
-   "home_pid": "1324",
-   "away_pid": "1330",
-   "tournament": "Japán bajnokság",
-   "category": "Japán",
-   "tm_sport_id": "1",
-   "start": "2026-12-06T06:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000019672149946",
-   "startTime": "2026-12-06T06:00:00.000Z",
-   "participant1Name": "Gamba Osaka",
-   "participant2Name": "Yokohama F. Marinos",
-   "tournamentId": 196,
-   "tournamentName": "J1 League",
-   "sportName": "Soccer"
-  },
-  "score": 0.819,
-  "cl": {
-   "id": 5615007,
-   "name": "Gamba Osaka - Yokohama FM",
-   "score": 1.0
-  }
  },
  "id1000018572936170": {
   "tm": {
@@ -11460,6 +11395,31 @@
    "participant2Name": "Elfic Fribourg",
    "tournamentId": 35468,
    "tournamentName": "SB League, Women",
+   "sportName": "Basketball"
+  },
+  "score": 1.0
+ },
+ "id1104485573442354": {
+  "tm": {
+   "id": "320623034000023552",
+   "sport": "Kosárlabda",
+   "name": "Mercede Alghero - Ragusa",
+   "home": "Mercede Alghero",
+   "away": "Ragusa",
+   "home_pid": "315962659443908608",
+   "away_pid": "1505568",
+   "tournament": "Olasz 2., női",
+   "category": "Olaszország",
+   "tm_sport_id": "8",
+   "start": "2026-12-06T18:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1104485573442354",
+   "startTime": "2026-12-06T18:00:00.000Z",
+   "participant1Name": "Mercede Alghero",
+   "participant2Name": "Virtus Eirene Ragusa",
+   "tournamentId": 44855,
+   "tournamentName": "Serie A2, Women",
    "sportName": "Basketball"
   },
   "score": 1.0
