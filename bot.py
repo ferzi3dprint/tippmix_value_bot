@@ -19,6 +19,7 @@ import tippmixfeed
 import classicfeed
 import replay
 import results
+import pinnfeed
 from freefeed import snapshot, steam_from_history
 from matcher import match_fixtures, odds_consistent
 from valuefinder import devig, find_values, kelly_stake, market_prices, odds_band, outcome_label
@@ -424,6 +425,7 @@ def delayed(cfg):
 
 
 def fetch_hu(client, cfg, pair, now, meta):
+    live_ho = None
     """Egy párosított meccs: (fixture a bothoz, Tippmix-könyv, Pinnacle-könyv, steam_fn)."""
     sess = tm_session()
     m, fx = pair.get("tm"), pair["fx"]
@@ -437,6 +439,8 @@ def fetch_hu(client, cfg, pair, now, meta):
         m = {"id": None, **(pair.get("cl") or {})}
     if delayed(cfg):
         h = {}
+        if LIVE.get(fx["fixtureId"]):
+            live_ho = LIVE[fx["fixtureId"]]
     else:
         try:
             h = client.historical_odds(fx["fixtureId"], ",".join(ref_books(cfg))) or {}
@@ -460,6 +464,8 @@ def fetch_hu(client, cfg, pair, now, meta):
             fxb["cl_id"] = cl["id"]
         except Exception as e:
             print(f"[klasszikus] {cl.get('id')}: {e.__class__.__name__}: {str(e)[:120]}")
+    if live_ho is not None:            # élő PinnFeed-ár: steam a saját feljegyzett Pinnacle-előzményből
+        return fxb, so, live_ho, None
     return fxb, so, ho, (lambda mid, oids: steam_from_history(sh, mid, oids, now, cfg))
 
 
@@ -598,7 +604,11 @@ def scan_hu_pairs(client, bets, cfg, now, stats, signals, meta, pairs, fast=Fals
         elif not last or now - parse_time(last) >= dt.timedelta(minutes=fr["far_recheck_minutes"]):
             far.append((mins, fid))
     order = [f for _, f in sorted(near)] + [f for _, f in sorted(far)]
+    refresh_live(pairs, meta, now, cfg, stats)
+    if LIVE:     # élő árral rendelkező meccsek előre
+        order = [f for f in order if f in LIVE] + [f for f in order if f not in LIVE]
     order = order[: (cfg["hu"].get("delayed_max_fixtures", 400) if delayed(cfg) else fr["max_fixtures_per_run"])]
+    hist = load_json(HIST, {}) if LIVE else None
 
     cands, hot, sharp_now, both, rejected, near_miss, rej_ex, no_main = [], [], {}, 0, 0, [], [], 0
     cl_cands, cl_miss, cl_checked = [], [], 0
@@ -615,14 +625,16 @@ def scan_hu_pairs(client, bets, cfg, now, stats, signals, meta, pairs, fast=Fals
         checked[fid] = now.isoformat()
         if delayed(cfg):
             replay.record(SNAPS, fx, so, fx.get("cl_book"), now)
-            continue
+            if fid not in LIVE:
+                continue
+            record_sharp(hist, fid, fx, ho, meta, now, cfg)
         if ho:
             sharp_now[fid] = ho
         cb = fx.get("cl_book")
         if cb and cb.get("markets") and main_consistent(cb, ho, meta, cfg) is not False:
             cl_checked += 1
             fxc = {**fx, "tm_url": classicfeed.HOME, "tm_id": fx.get("cl_id")}
-            cs2, _ = evaluate(fxc, cb, ho, meta, None, now, cfg, steam_fn)
+            cs2, _ = evaluate(fxc, cb, ho, meta, hist, now, cfg, steam_fn)
             cl_cands += [(fxc, cb, c) for c in cs2]
             for c in find_values(fxc, cb, ho, meta, LOOSE):
                 cl_miss.append((c["ev"], f"{fx['participant1Name']} – {fx['participant2Name']} · {outcome_label(fx, c)} @{c['odds']} (fair {c['fair_odds']})"))
@@ -642,13 +654,16 @@ def scan_hu_pairs(client, bets, cfg, now, stats, signals, meta, pairs, fast=Fals
                               f"[{pairs[fid].get('score')}] TM {market_prices(so, mk, oids) if mk else '-'} / ref {market_prices(ho, mk, oids) if mk else '-'}")
             continue
         both += 1
-        cs, steamy = evaluate(fx, so, ho, meta, None, now, cfg, steam_fn)
+        cs, steamy = evaluate(fx, so, ho, meta, hist, now, cfg, steam_fn)
         cands += [(fx, so, c) for c in cs]
         if steamy and len(ledger.active_on_fixture(bets, fid)) < cfg["filters"]["max_bets_per_fixture"]:
             hot.append(fid)
         for c in find_values(fx, so, ho, meta, LOOSE):          # átláthatóság: a legjobb EV-k küszöbtől függetlenül
             near_miss.append((c["ev"], f"{fx['participant1Name']} – {fx['participant2Name']} · {outcome_label(fx, c)} @{c['odds']} (fair {c['fair_odds']})"))
     save_json("cache/checked.json", checked)
+    if hist is not None:
+        prune_history(hist, now, cfg)
+        save_json(HIST, hist)
     stats["top_ev"] = [f"{ev * 100:+.1f}% {txt}" for ev, txt in sorted(near_miss, reverse=True)[:5]]
     stats["rejected_examples"] = rej_ex
     stats["no_main_market"] = no_main
@@ -794,6 +809,20 @@ def scan(client, bets, cfg, now, stats, hist, signals):
 
 # --- végrehajthatóság és gyors újraellenőrzés -------------------------------
 
+LIVE = {}    # élő Pinnacle-könyvek a PinnFeedből: {fixtureId: könyv} (körönként frissül)
+
+
+def refresh_live(pairs, meta, now, cfg, stats=None):
+    """Élő Pinnacle-árak (PinnFeed) a párokhoz; utólagos módban ezekre a meccsekre azonnali ajánlás megy."""
+    if not delayed(cfg) or not pinnfeed.key() or os.getenv("MOCK_API") == "1":
+        return
+    books, st = pinnfeed.live_books(pairs, meta, now, cfg)
+    LIVE.clear()
+    LIVE.update(books)
+    if stats is not None:
+        stats["live_ref"] = st
+
+
 SNAPS = {}   # utólagos mód: a Tippmix-odds feljegyzések (run() tölti be és menti)
 
 
@@ -914,6 +943,8 @@ def recheck(client, bets, cfg, now, hot, hist, stats):
            and now - parse_time(b["placed_at"]) >= dt.timedelta(minutes=ex.get("confirm_after_minutes", 3))]
     fids = list(dict.fromkeys([b["fixture_id"] for b in due] + hot[: cfg["steam"]["recheck_fixtures"]]))
     fresh = {}
+    if fids and delayed(cfg):        # friss élő Pinnacle-ár a 3 perces ellenőrzéshez
+        refresh_live(load_json("cache/pairs_hu.json", {}), meta, now, cfg)
     free = api.get("mode") in ("free", "hu")
     fixtures = load_json("cache/fixtures.json", {}).get("data", {}) if free else {}
     for fid in fids:
@@ -1033,7 +1064,7 @@ def run(cfg):
         if not quick and os.getenv("MOCK_API") != "1":
             paid_calls_left(client, cfg)         # kvóta-állapot frissítése (ingyenes hívás) a napi plafonhoz
         stats["settled"] = len(settled)
-        if (cfg.get("execution") or {}).get("enabled") and not delayed(cfg):
+        if (cfg.get("execution") or {}).get("enabled") and (not delayed(cfg) or pinnfeed.key()):
             _, g = recheck(client, bets, cfg, now, [], hist, stats)       # előző futásból maradt függő fogadások
             gone += g
         if cfg["api"].get("mode") == "hu" and not quick and (cfg.get("hu") or {}).get("watch_boosts", True) \
@@ -1062,7 +1093,7 @@ def run(cfg):
                     for b in sorted(past, key=lambda x: x["placed_at"]):     # minden fogadás részletesen, linkkel
                         txt, btn = report.bet_card(b, cfg)
                         notify.send(txt, buttons=btn)
-                new, hot = [], []
+                hot = [] if not LIVE else hot      # az élő (PinnFeed) ajánlások mennek tovább a megszokott módon
         elif cfg["api"].get("mode") == "free":
             new, hot = scan_free(client, bets, cfg, now, stats, signals)
         else:

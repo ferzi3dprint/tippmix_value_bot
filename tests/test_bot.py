@@ -439,3 +439,23 @@ def test_free_settlement_by_score():
     assert results.by_score({"mtype": "bothteamsscore", "outcome": "No"}, 0, 3) == "WIN"
     e = {"markets": [{"realNo": "32453", "outcomes": [{"no": 1, "result": "winner"}, {"no": 2, "result": "loser"}]}]}
     assert results.by_code({"tm_tip": "Ázsiai gólszám 2 → Kevesebb (esemény-kód 32453, tipp 1)"}, e) == "WIN"
+
+
+def test_pinnfeed_markets():
+    import pinnfeed
+    ev = {"sport": "soccer", "units": "Regular", "markets": [
+        {"type": "moneyline", "period": 0, "line": None, "outcomes": [
+            {"name": "home", "decimal": 3.34}, {"name": "away", "decimal": 2.4}, {"name": "draw", "decimal": 2.72}]},
+        {"type": "spread", "period": 0, "line": 0.25, "outcomes": [{"name": "home", "decimal": 1.787}, {"name": "away", "decimal": 2.01}]},
+        {"type": "total", "period": 0, "line": 1.75, "outcomes": [{"name": "over", "decimal": 1.806}, {"name": "under", "decimal": 1.98}]},
+        {"type": "total", "period": 1, "line": 0.75, "outcomes": [{"name": "over", "decimal": 1.9}, {"name": "under", "decimal": 1.9}]}]}
+    mk = pinnfeed._markets([ev])
+    assert mk[("main", 0.0)] == {"home": 3.34, "away": 2.4, "draw": 2.72}
+    assert mk[("ah", 0.25)] == {"home": 1.787, "away": 2.01} and mk[("ou", 1.75)]["under"] == 1.98
+    assert ("ou", 0.75) not in mk
+    t = [{"sport": "tennis", "units": "Regular", "markets": [{"type": "moneyline", "period": 0, "outcomes": [
+             {"name": "home", "decimal": 1.5}, {"name": "away", "decimal": 2.6}]}]},
+         {"sport": "tennis", "units": "Games", "markets": [{"type": "total", "period": 0, "line": 22, "outcomes": [
+             {"name": "over", "decimal": 1.92}, {"name": "under", "decimal": 1.89}]}]}]
+    mk = pinnfeed._markets(t)
+    assert mk[("main", 0.0)] == {"home": 1.5, "away": 2.6} and mk[("ou", 22.0)] == {"over": 1.92, "under": 1.89}
