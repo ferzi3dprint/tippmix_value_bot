@@ -1,153 +1,5 @@
 [
  {
-  "time": "2026-12-05T13:25:18.827652+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "boosts": 0,
-  "classic": {
-   "events": 1140,
-   "paired": 679,
-   "classic_only": 92
-  },
-  "tippmix_matches": 2258,
-  "pinnacle_fixtures": 2366,
-  "paired": 1286,
-  "by_sport": {
-   "Soccer": [
-    910,
-    684
-   ],
-   "Tennis": [
-    78,
-    4
-   ],
-   "Basketball": [
-    544,
-    316
-   ],
-   "Ice Hockey": [
-    191,
-    118
-   ],
-   "Handball": [
-    121,
-    47
-   ],
-   "Volleyball": [
-    191,
-    40
-   ],
-   "Table Tennis": [
-    32,
-    0
-   ],
-   "Cricket": [
-    28,
-    6
-   ],
-   "Badminton": [
-    2,
-    0
-   ],
-   "Darts": [
-    9,
-    0
-   ],
-   "Futsal": [
-    17,
-    2
-   ],
-   "Waterpolo": [
-    13,
-    8
-   ],
-   "ESport Counter-Strike": [
-    24,
-    8
-   ],
-   "ESport Dota": [
-    7,
-    3
-   ],
-   "ESport League of Legends": [
-    5,
-    0
-   ],
-   "eSoccer": [
-    76,
-    0
-   ],
-   "eBasketball": [
-    6,
-    0
-   ],
-   "American Football": [
-    0,
-    11
-   ],
-   "Boxing": [
-    1,
-    5
-   ],
-   "MMA": [
-    0,
-    14
-   ],
-   "Snooker": [
-    0,
-    0
-   ],
-   "Rugby": [
-    0,
-    13
-   ],
-   "Aussie Rules": [
-    0,
-    0
-   ],
-   "Squash": [
-    0,
-    0
-   ],
-   "Baseball": [
-    0,
-    0
-   ],
-   "Beach Volley": [
-    0,
-    0
-   ],
-   "Bandy": [
-    0,
-    0
-   ],
-   "Floorball": [
-    3,
-    7
-   ]
-  },
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": false,
-  "fixtures_checked": 400,
-  "fixtures_both": 0,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "replayed": 1,
-  "replay_due": 3,
-  "replay_bets": 0,
-  "snapshots": 1484,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 1
- },
- {
   "time": "2026-12-05T13:30:18.827710+00:00",
   "mode": "hu",
   "settled": 0,
@@ -18465,5 +18317,50 @@
   "not_executable": 0,
   "api_calls": 12,
   "free_calls": 19
+ },
+ {
+  "time": "2026-12-06T21:20:56.176846+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnapi:Basketball": 118,
+    "pinnodds:Ice Hockey": 79
+   },
+   "pinnfeed": {
+    "disabled": "ip_limit"
+   },
+   "live_fixtures": 180
+  },
+  "top_ev": [
+   "+4.3% Sol de America – CD Recoleta · Gólszám 2: Több @1.61 (fair 1.543)",
+   "+2.2% Sol de America – CD Recoleta · Gólszám 3: Több @3.1 (fair 3.033)",
+   "+0.3% Sol de America – CD Recoleta · Gólszám 2.5: Több @2.11 (fair 2.104)",
+   "-2.0% Penarol Montevideo – Liverpool Montevideo · Gólszám 2: Több @1.86 (fair 1.898)",
+   "-2.3% Atl. Atlanta – Dep. Madryn · Ázsiai hendikep: Dep. Madryn (+1) @1.25 (fair 1.279)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 3,
+  "fast": true,
+  "fixtures_checked": 21,
+  "fixtures_both": 12,
+  "rejected_mismatch": 0,
+  "candidates": 1,
+  "steam_fixtures": 0,
+  "classic_checked": 12,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-1.5% Atl. Atlanta – Dep. Madryn · Ázsiai hendikep: Dep. Madryn (+0.5) @1.67 (fair 1.695)",
+   "-2.7% River Plate – Independiente Avellaneda · Gólszám 2: Több @1.48 (fair 1.522)",
+   "-3.0% Atl. Atlanta – Dep. Madryn · Ázsiai hendikep: Dep. Madryn (+0.25) @1.93 (fair 1.991)",
+   "-3.1% Penarol Montevideo – Liverpool Montevideo · Gólszám 3.5: Kevesebb @1.18 (fair 1.217)",
+   "-3.1% Atl. Atlanta – Dep. Madryn · Gólszám 3.5: Kevesebb @1.12 (fair 1.156)"
+  ],
+  "snapshots": 90,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 0,
+  "free_calls": 0
  }
 ]
