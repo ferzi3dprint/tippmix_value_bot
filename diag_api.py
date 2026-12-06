@@ -1,29 +1,23 @@
-"""Diagnosztika: pinnapi és PinnOdds kulcs – a válasz szerkezete (a kulcsot nem írja ki)."""
+"""Diagnosztika: a kit/v1 sportazonosítók (PinnOdds próbakulccsal) + tenisz/hoki minta."""
 import json, os, requests
-for name, base, env in (("pinnapi", "https://pinnapi.com", "PINNAPI_API_KEY"), ("pinnodds", "https://pinnodds.com", "PINNODDS_API_KEY")):
-    k = os.getenv(env) or ""
-    print("=====", name, "KULCS", "beállítva" if k else "NINCS", len(k))
-    if not k:
-        continue
-    H = {"x-portal-apikey": k}
-    for path, params in (("/health", {}), ("/kit/v1/sports", {}), ("/kit/v1/markets", {"sport_id": 1, "event_type": "prematch"}),
-                         ("/kit/v1/prematch/fixtures", {"sport_id": 1})):
-        try:
-            r = requests.get(base + path, headers=H, params=params, timeout=30)
-        except Exception as e:
-            print("HIBA", path, e); continue
-        hd = {h: v for h, v in r.headers.items() if "limit" in h.lower() or "quota" in h.lower() or "remaining" in h.lower()}
-        print("HTTP", name, path, params, r.status_code, len(r.text), hd)
-        try:
-            j = r.json()
-        except Exception:
-            print("   ", r.text[:300]); continue
-        if isinstance(j, dict):
-            evs = j.get("events")
-            print("   KULCSOK", list(j.keys())[:15], "események:", len(evs) if isinstance(evs, list) else None)
-            if isinstance(evs, list) and evs:
-                print("   MINTA", json.dumps(evs[0], ensure_ascii=False)[:2500])
-            elif not evs:
-                print("   ", json.dumps(j, ensure_ascii=False)[:800])
-        else:
-            print("   LISTA", len(j), json.dumps(j[:3], ensure_ascii=False)[:800])
+k = os.getenv("PINNODDS_API_KEY")
+H = {"x-portal-apikey": k}
+for sid in range(1, 16):
+    r = requests.get("https://pinnodds.com/kit/v1/markets", headers=H, params={"sport_id": sid, "event_type": "prematch"}, timeout=60)
+    try:
+        j = r.json()
+    except Exception:
+        print("SPORT", sid, r.status_code, r.text[:100]); continue
+    evs = j.get("events") or []
+    print("SPORT", sid, r.status_code, j.get("sport_name"), len(evs))
+    if sid in (2, 4) and evs:
+        for e in evs[:40]:
+            if sid == 2 and "(Games)" not in e["home"] and not e.get("parent_id"):
+                continue
+            p0 = (e.get("periods") or {}).get("num_0") or {}
+            print("  MINTA", sid, e["home"], "|", e["away"], "parent", e.get("parent_id"), "periods", list((e.get("periods") or {}).keys()),
+                  "ml", p0.get("money_line"), "tot", list((p0.get("totals") or {}).items())[:2], "desc", p0.get("description"))
+            break
+        for e in evs[:3]:
+            p = e.get("periods") or {}
+            print("  PERIÓDUSOK", sid, e["home"], {k2: (v.get("description"), v.get("money_line")) for k2, v in p.items()})
