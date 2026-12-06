@@ -8294,6 +8294,31 @@
   },
   "score": 1.0
  },
+ "id1002604273586708": {
+  "tm": {
+   "id": "321665446387458048",
+   "sport": "Labdarúgás",
+   "name": "UCAM Murcia 2 - CA Pulpileno",
+   "home": "UCAM Murcia 2",
+   "away": "CA Pulpileno",
+   "home_pid": "1481981",
+   "away_pid": "1329095",
+   "tournament": "Spanyol 5., 13. csoport",
+   "category": "Spanyolország",
+   "tm_sport_id": "1",
+   "start": "2026-12-06T15:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1002604273586708",
+   "startTime": "2026-12-06T15:00:00.000Z",
+   "participant1Name": "UCAM Murcia II",
+   "participant2Name": "CA Pulpileno",
+   "tournamentId": 26042,
+   "tournamentName": "Tercera Federacion, Group 13",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
  "id1000002067015498": {
   "tm": {
    "id": "320695573706514432",
@@ -8623,36 +8648,6 @@
    "sportName": "Soccer"
   },
   "score": 0.844
- },
- "id1002746477357954": {
-  "tm": {
-   "id": "321548505740025856",
-   "sport": "Labdarúgás",
-   "name": "Cruz Azul - Dep. Toluca",
-   "home": "Cruz Azul",
-   "away": "Dep. Toluca",
-   "home_pid": "1001",
-   "away_pid": "1010",
-   "tournament": "Mexikói bajnokság, rájátszás",
-   "category": "Mexikó",
-   "tm_sport_id": "1",
-   "start": "2026-12-06T03:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1002746477357954",
-   "startTime": "2026-12-06T03:00:00.000Z",
-   "participant1Name": "CF Cruz Azul",
-   "participant2Name": "Deportivo Toluca FC",
-   "tournamentId": 27464,
-   "tournamentName": "Liga MX",
-   "sportName": "Soccer"
-  },
-  "score": 0.838,
-  "cl": {
-   "id": 5702207,
-   "name": "Cruz Azul - Dep. Toluca",
-   "score": 1.0
-  }
  },
  "id1000015272388140": {
   "tm": {
@@ -9326,36 +9321,6 @@
   "cl": {
    "id": 5615810,
    "name": "Barcelona Guayaquil - Macara Ambato",
-   "score": 1.0
-  }
- },
- "id1100013277258504": {
-  "tm": {
-   "id": "321186791245815808",
-   "sport": "Kosárlabda",
-   "name": "Portland - Memphis",
-   "home": "Portland",
-   "away": "Memphis",
-   "home_pid": "2202",
-   "away_pid": "5729",
-   "tournament": "NBA",
-   "category": "USA",
-   "tm_sport_id": "8",
-   "start": "2026-12-06T03:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1100013277258504",
-   "startTime": "2026-12-06T03:00:00.000Z",
-   "participant1Name": "Portland Trail Blazers",
-   "participant2Name": "Memphis Grizzlies",
-   "tournamentId": 132,
-   "tournamentName": "NBA",
-   "sportName": "Basketball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5695285,
-   "name": "Portland - Memphis",
    "score": 1.0
   }
  },
@@ -14386,69 +14351,6 @@
    "tournament": "Francia bajnokság, női"
   }
  },
- "id1500023472909782": {
-  "tm": null,
-  "fx": {
-   "fixtureId": "id1500023472909782",
-   "startTime": "2026-12-06T03:00:00.000Z",
-   "participant1Name": "Vancouver Canucks",
-   "participant2Name": "Dallas Stars",
-   "tournamentId": 234,
-   "tournamentName": "NHL",
-   "sportName": "Ice Hockey"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5615139,
-   "name": "Vancouver - Dallas",
-   "score": 1.0,
-   "home": "Vancouver",
-   "away": "Dallas",
-   "tournament": "NHL"
-  }
- },
- "id1500023472909780": {
-  "tm": null,
-  "fx": {
-   "fixtureId": "id1500023472909780",
-   "startTime": "2026-12-06T03:00:00.000Z",
-   "participant1Name": "Los Angeles Kings",
-   "participant2Name": "Utah Mammoth",
-   "tournamentId": 234,
-   "tournamentName": "NHL",
-   "sportName": "Ice Hockey"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5615144,
-   "name": "Los Angeles - Utah",
-   "score": 1.0,
-   "home": "Los Angeles",
-   "away": "Utah",
-   "tournament": "NHL"
-  }
- },
- "id1500084472733822": {
-  "tm": null,
-  "fx": {
-   "fixtureId": "id1500084472733822",
-   "startTime": "2026-12-06T03:10:00.000Z",
-   "participant1Name": "Bakersfield Condors",
-   "participant2Name": "Ontario Reign",
-   "tournamentId": 844,
-   "tournamentName": "AHL",
-   "sportName": "Ice Hockey"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5615143,
-   "name": "Bakersfield - Ontario Reign",
-   "score": 1.0,
-   "home": "Bakersfield",
-   "away": "Ontario Reign",
-   "tournament": "AHL"
-  }
- },
  "id2200024872982686": {
   "tm": null,
   "fx": {
@@ -14699,6 +14601,27 @@
    "home": "NY Giants",
    "away": "San Francisco",
    "tournament": "NFL"
+  }
+ },
+ "id2102432777218212": {
+  "tm": null,
+  "fx": {
+   "fixtureId": "id2102432777218212",
+   "startTime": "2026-12-06T04:00:00.000Z",
+   "participant1Name": "Ortiz Jr., Vergil",
+   "participant2Name": "Mendoza, Brian",
+   "tournamentId": 24327,
+   "tournamentName": "International Matchups",
+   "sportName": "Boxing"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5692292,
+   "name": "Vergil Ortiz Jr. - Brian Mendoza",
+   "score": 1.0,
+   "home": "Vergil Ortiz Jr.",
+   "away": "Brian Mendoza",
+   "tournament": "Profi mérkőzés"
   }
  },
  "id2102432777400982": {
