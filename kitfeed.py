@@ -137,6 +137,9 @@ def refresh(state, pairs, now, cfg):
     """Körönként legfeljebb `per_run` lekérés forrásonként, a napi keretet egyenletesen elosztva.
     state: {"usage": {forrás: {"day": d, "n": n}}, "last": {sport_id: idő}, "books": {fid: {"t", "src", "mk"}}}"""
     kc = cfg.get("kit") or {}
+    if state.get("v") != 2:          # régi (szöglet-eseményekkel kevert) könyvek eldobása
+        state.pop("books", None)
+        state["v"] = 2
     srcs = available()
     if not srcs:
         return {}
