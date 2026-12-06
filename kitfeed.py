@@ -154,7 +154,21 @@ def refresh(state, pairs, now, cfg):
               if not evs_age.get(sp) or now - parse_time(evs_age[sp]) > dt.timedelta(hours=kc.get("list_refresh_hours", 12))]
     want = list(dict.fromkeys(urgent + [sid for sid, sp in SPORTS.items() if sp in soon]))
     # a legrégebben frissített (és a leghamarabb kezdődő) sportág előre
-    want.sort(key=lambda s: (s not in urgent, state.setdefault("last", {}).get(str(s), ""), soon.get(SPORTS[s], 1e9)))
+    nsoon = {}
+    for p in pairs.values():
+        mins = (parse_time(p["fx"]["startTime"]) - now).total_seconds() / 60
+        if 0 < mins <= kc.get("lookahead_hours", 6) * 60:
+            nsoon[p["fx"]["sportName"]] = nsoon.get(p["fx"]["sportName"], 0) + 1
+    if not pairs:          # párok nélkül (a kör eleji meccslista-frissítésnél) a meccslisták mérete a súly
+        for sp, e in (state.get("events") or {}).items():
+            nsoon[sp] = sum(1 for f in e.get("data") or [] if 0 < (parse_time(f["startTime"]) - now).total_seconds() / 60
+                            <= kc.get("lookahead_hours", 6) * 60)
+
+    def prio(sid):          # a régóta nem frissített ÉS sok közelgő meccset tartalmazó sportág előre
+        last = state.setdefault("last", {}).get(str(sid))
+        age = (now - parse_time(last)).total_seconds() / 60 if last else 1e6
+        return (sid not in urgent, -age * (1 + nsoon.get(SPORTS[sid], 0) / 40))
+    want.sort(key=prio)
     stats = {}
     for name, base, key in srcs:
         u = state.setdefault("usage", {}).setdefault(name, {"day": day, "n": 0})

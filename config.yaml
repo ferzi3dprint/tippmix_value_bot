@@ -20,10 +20,12 @@ api:
   tournaments_per_call: 10     # odds-by-tournaments: ennyi bajnokság egy kérésben
 
 void_bets: ["02c27349e1", "18b981864d", "14994b401a", "3e9c10aa9a", "df0be4d665", "1e88f7259e", "69d367f5a2", "8d2b5ee7e8", "4898087105", "2cd3dc7421", "bd2b32e890", "284cdd7902", "47da6ee6cc"]   # adathiba miatt érvénytelenített ajánlások (kimaradnak a statisztikából)
+pinnfeed:
+  from_hour_utc: 10            # ingyenes csomag: napi 2 IP-cím → csak a 10:00 UTC után induló futások használják
 kit:                           # élő Pinnacle-ár: pinnapi / PinnOdds (kit/v1) – sportáganként forgatva
   daily_budget: {pinnapi: 95, pinnodds: 95}   # napi kérés-keret forrásonként (ingyenes: 100)
   per_run: 1                   # körönként ennyi lekérés forrásonként (a keret egyenletesen oszlik el)
-  max_age_minutes: 40          # ennél régebbi ár nem számít élőnek
+  max_age_minutes: 60          # ennél régebbi ár nem számít élőnek
   lookahead_hours: 6           # csak olyan sportág, ahol ennyi órán belül kezdődik párosított meccs
 classic:                       # klasszikus (lottózós) Tippmix: külön tőke, külön kimutatás; ugyanazok a szűrők
   enabled: true

@@ -19,7 +19,8 @@ SPORT_EN = {"soccer": "Soccer", "tennis": "Tennis", "basketball": "Basketball", 
             "handball": "Handball", "volleyball": "Volleyball", "baseball": "Baseball", "football": "American Football",
             "mma": "MMA", "boxing": "Boxing", "rugby": "Rugby", "esports": None, "cricket": "Cricket", "golf": None}
 _last = [0.0]
-DISABLED = []      # az ingyenes csomag napi 2 IP-címet enged: ha betelt, ebben a futásban nem próbálkozunk
+DISABLED = []
+STARTED = dt.datetime.now(dt.timezone.utc)   # a futás kezdete (GitHub Actions: futásonként új IP-cím)      # az ingyenes csomag napi 2 IP-címet enged: ha betelt, ebben a futásban nem próbálkozunk
 
 
 def key():
@@ -81,6 +82,9 @@ def live_books(pairs, meta, now, cfg):
     """{fixtureId: {(fajta, vonal): árak}} a PinnFeed élő áraiból, a párokhoz illesztve. Hiba esetén üres."""
     if not key() or DISABLED:
         return {}, ({"disabled": "ip_limit"} if DISABLED else {})
+    # az ingyenes csomag napi 2 IP-címet enged: a délutáni/esti futásokra tartogatjuk
+    if STARTED.hour < (cfg.get("pinnfeed") or {}).get("from_hour_utc", 10):
+        return {}, {"disabled": f"csak {(cfg.get('pinnfeed') or {}).get('from_hour_utc', 10)}:00 UTC után induló futásban"}
     stats = {}
     try:
         groups = {}
