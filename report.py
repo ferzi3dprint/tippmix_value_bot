@@ -27,18 +27,27 @@ def bet_card(b, cfg):
     tz = ZoneInfo(cfg["timezone"])
     t = parse_time(b["start"]).astimezone(tz).strftime("%m.%d %H:%M")
     classic = b.get("channel") == "classic"
-    lines = (["🎰 KLASSZIKUS TIPPMIX (lottózó / tippmix.hu)"] if classic else []) + \
-        [f"{SPORT_ICON.get(b['sport'], '🏟️')} {_match(b)}", f"   {b['tournament']} · kezdés {t}"]
+    head = []
+    if b.get("delayed"):
+        st = parse_time(b["placed_at"]).astimezone(tz).strftime("%m.%d %H:%M")
+        head.append(f"🕰️ UTÓLAGOS – ezt {st}-kor kellett volna megrakni (a meccs már lement)")
+    head += ["🎰 KLASSZIKUS TIPPMIX (lottózó / tippmix.hu)"] if classic else ["📱 TIPPMIXPRO (online)"]
+    lines = head + [f"{SPORT_ICON.get(b['sport'], '🏟️')} {_match(b)}", f"   {b['tournament']} · kezdés {t}"]
     if b.get("trigger") == "steam":
-        lines.append(f"⚡ STEAM: a Pinnacle-ár mozog (+{(b.get('steam') or 0) * 100:.0f}%) – siess")
+        lines.append(f"⚡ STEAM: a Pinnacle-ár mozog (+{(b.get('steam') or 0) * 100:.0f}%)" + ("" if b.get("delayed") else " – siess"))
     where = "A szelvényen" if classic else "A Tippmixpro-n"
     lines += [f"🎯 Tipp: {b['label']}"] + ([f"🔎 {where}: {b['tm_tip']}"] if b.get("tm_tip") else []) + [
               f"💵 Tét: {huf(b['stake'])}",
-              f"📈 Tippmix-odds most: {o2(b['odds'])}  (fair: {o2(b['fair_odds'])}, {b.get('ref') or 'Pinnacle'}, EV {pct(b['ev'])})"]
+              f"📈 Tippmix-odds {'akkor' if b.get('delayed') else 'most'}: {o2(b['odds'])}  (fair: {o2(b['fair_odds'])}, {b.get('ref') or 'Pinnacle'}, EV {pct(b['ev'])})"]
     if b.get("min_odds"):
         lines.append(f"✅ Megéri legalább {o2(b['min_odds'])}-es oddsig. Ha ennél kisebb, hagyd ki.")
+    if b.get("delayed") and b.get("exec_status"):
+        ex = {"ok": "✔️ 3 perc múlva is megvolt", "moved": f"↘️ 3 perc múlva {o2(b.get('exec_odds'))}-re esett, de még megérte",
+              "gone": f"❌ 3 perc múlva már nem volt megtehető ({o2(b.get('exec_odds')) if b.get('exec_odds') else 'levették'})"}
+        lines.append(ex.get(b["exec_status"], ""))
     if classic:
-        buttons = [("🎰 tippmix.hu megnyitása", "https://www.tippmix.hu/")]
+        url = f"https://www.tippmix.hu/esemeny?id={b['tm_id']}" if b.get("tm_id") else "https://www.tippmix.hu/"
+        buttons = [("🎰 Esemény megnyitása a tippmix.hu-n", url)]
     elif b.get("tm_url"):
         buttons = [("🟢 Meccs megnyitása a Tippmixpro-n", b["tm_url"])]
     else:

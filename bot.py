@@ -1059,6 +1059,9 @@ def run(cfg):
                 stats["snapshots"] = len(SNAPS)
                 if past and cfg["notify"]["each_run_new_bets"]:
                     notify.send(report.replay_message(past, bets, cfg))
+                    for b in sorted(past, key=lambda x: x["placed_at"]):     # minden fogadás részletesen, linkkel
+                        txt, btn = report.bet_card(b, cfg)
+                        notify.send(txt, buttons=btn)
                 new, hot = [], []
         elif cfg["api"].get("mode") == "free":
             new, hot = scan_free(client, bets, cfg, now, stats, signals)
