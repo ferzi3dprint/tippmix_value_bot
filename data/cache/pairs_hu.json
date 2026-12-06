@@ -1,34 +1,4 @@
 {
- "id1000024276760650": {
-  "tm": {
-   "id": "321630835060056064",
-   "sport": "Labdarúgás",
-   "name": "New England - Columbus",
-   "home": "New England",
-   "away": "Columbus",
-   "home_pid": "1478",
-   "away_pid": "1477",
-   "tournament": "MLS",
-   "category": "USA",
-   "tm_sport_id": "1",
-   "start": "2026-12-06T00:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1000024276760650",
-   "startTime": "2026-12-06T00:30:00.000Z",
-   "participant1Name": "New England Revolution",
-   "participant2Name": "Columbus Crew",
-   "tournamentId": 242,
-   "tournamentName": "MLS",
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5656199,
-   "name": "New England - Columbus",
-   "score": 1.0
-  }
- },
  "id1004800077125906": {
   "tm": {
    "id": "321442023120904192",
@@ -8154,6 +8124,31 @@
   },
   "score": 1.0
  },
+ "id1000054472506880": {
+  "tm": {
+   "id": "321493878635044864",
+   "sport": "Labdarúgás",
+   "name": "SD Logrones - UD Logrones 2",
+   "home": "SD Logrones",
+   "away": "UD Logrones 2",
+   "home_pid": "89788",
+   "away_pid": "1488389",
+   "tournament": "Spanyol 4., 2. csoport",
+   "category": "Spanyolország",
+   "tm_sport_id": "1",
+   "start": "2026-12-06T11:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1000054472506880",
+   "startTime": "2026-12-06T11:00:00.000Z",
+   "participant1Name": "SD Logrones",
+   "participant2Name": "UD Logrones B",
+   "tournamentId": 544,
+   "tournamentName": "Segunda Federacion",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
  "id1000054472508624": {
   "tm": {
    "id": "321538543590645760",
@@ -8300,6 +8295,56 @@
    "participant2Name": "Kendal Tornado FC",
    "tournamentId": 20560,
    "tournamentName": "Championship",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "id1002603073581408": {
+  "tm": {
+   "id": "321666231562215424",
+   "sport": "Labdarúgás",
+   "name": "Leganes 2 - Union Adarve",
+   "home": "Leganes 2",
+   "away": "Union Adarve",
+   "home_pid": "1488410",
+   "away_pid": "84637",
+   "tournament": "Spanyol 5., 7. csoport",
+   "category": "Spanyolország",
+   "tm_sport_id": "1",
+   "start": "2026-12-06T12:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1002603073581408",
+   "startTime": "2026-12-06T12:30:00.000Z",
+   "participant1Name": "CD Leganes B",
+   "participant2Name": "AD Union Adarve",
+   "tournamentId": 26030,
+   "tournamentName": "Tercera Federacion, Group 7",
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "id1002603073581404": {
+  "tm": {
+   "id": "321666231720550400",
+   "sport": "Labdarúgás",
+   "name": "Rayo Vallecano 2 - CP Parla Escuela",
+   "home": "Rayo Vallecano 2",
+   "away": "CP Parla Escuela",
+   "home_pid": "77264",
+   "away_pid": "250469150151970816",
+   "tournament": "Spanyol 5., 7. csoport",
+   "category": "Spanyolország",
+   "tm_sport_id": "1",
+   "start": "2026-12-06T12:45:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "id1002603073581404",
+   "startTime": "2026-12-06T12:45:00.000Z",
+   "participant1Name": "Rayo Vallecano B",
+   "participant2Name": "Cp Parla Escuela",
+   "tournamentId": 26030,
+   "tournamentName": "Tercera Federacion, Group 7",
    "sportName": "Soccer"
   },
   "score": 1.0
@@ -9311,36 +9356,6 @@
   "cl": {
    "id": 5615810,
    "name": "Barcelona Guayaquil - Macara Ambato",
-   "score": 1.0
-  }
- },
- "id1100013277258502": {
-  "tm": {
-   "id": "321186791020371968",
-   "sport": "Kosárlabda",
-   "name": "Detroit - Boston",
-   "home": "Detroit",
-   "away": "Boston",
-   "home_pid": "2194",
-   "away_pid": "2176",
-   "tournament": "NBA",
-   "category": "USA",
-   "tm_sport_id": "8",
-   "start": "2026-12-06T00:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "id1100013277258502",
-   "startTime": "2026-12-06T00:30:00.000Z",
-   "participant1Name": "Detroit Pistons",
-   "participant2Name": "Boston Celtics",
-   "tournamentId": 132,
-   "tournamentName": "NBA",
-   "sportName": "Basketball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5695284,
-   "name": "Detroit - Boston",
    "score": 1.0
   }
  },
