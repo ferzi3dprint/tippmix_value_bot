@@ -6600,11 +6600,11 @@
   "band": "1.50–1.80",
   "trigger": "normál",
   "bet": false,
-  "closing_fair_prob": 0.5084,
-  "closing_fair_odds": 1.967,
-  "closing_sharp_odds": 1.9174,
-  "closing_at": "2026-12-06T19:28:06.199382+00:00",
-  "clv": -0.08488
+  "closing_fair_prob": 0.50968,
+  "closing_fair_odds": 1.962,
+  "closing_sharp_odds": 1.917,
+  "closing_at": "2026-12-06T19:38:40.750530+00:00",
+  "clv": -0.08258
  },
  {
   "fixture_id": "pin:1641579938",
@@ -6622,11 +6622,11 @@
   "band": "2.50–5.00",
   "trigger": "normál",
   "bet": true,
-  "closing_fair_prob": 0.22742,
-  "closing_fair_odds": 4.397,
-  "closing_sharp_odds": 4.0,
-  "closing_at": "2026-12-06T19:28:06.199382+00:00",
-  "clv": -0.26087
+  "closing_fair_prob": 0.2282,
+  "closing_fair_odds": 4.382,
+  "closing_sharp_odds": 3.98,
+  "closing_at": "2026-12-06T19:38:40.750530+00:00",
+  "clv": -0.25834
  },
  {
   "fixture_id": "pin:1641409785",
@@ -6644,11 +6644,11 @@
   "band": "2.10–2.50",
   "trigger": "normál",
   "bet": true,
-  "closing_fair_prob": 0.38799,
-  "closing_fair_odds": 2.577,
-  "closing_sharp_odds": 2.43,
-  "closing_at": "2026-12-06T19:28:06.199382+00:00",
-  "clv": -0.15807
+  "closing_fair_prob": 0.41335,
+  "closing_fair_odds": 2.419,
+  "closing_sharp_odds": 2.29,
+  "closing_at": "2026-12-06T19:38:40.750530+00:00",
+  "clv": -0.10304
  },
  {
   "fixture_id": "pin:1641718227",
@@ -7519,5 +7519,22 @@
   "closing_sharp_odds": 1.826,
   "closing_at": "2026-12-06T15:29:59+00:00",
   "clv": 0.08545
+ },
+ {
+  "fixture_id": "pin:1641583616",
+  "market_id": 1080,
+  "outcome_id": 1080,
+  "first_at": "2026-12-06T19:38:40.750530+00:00",
+  "start": "2026-12-06T20:00:00Z",
+  "home": "Tivoli Gardens",
+  "away": "Waterhouse FC",
+  "tournament": "Jamaikai bajnokság",
+  "label": "Ázsiai hendikep: Tivoli Gardens (+1)",
+  "odds": 1.61,
+  "fair_prob": 0.64858,
+  "ev": 0.04421,
+  "band": "1.50–1.80",
+  "trigger": "normál",
+  "bet": false
  }
 ]
