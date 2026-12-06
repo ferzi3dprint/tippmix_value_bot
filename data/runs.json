@@ -1,27 +1,5 @@
 [
  {
-  "time": "2026-12-05T13:30:18.827710+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 349,
-  "fixtures_both": 0,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "snapshots": 1483,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 0,
-  "free_calls": 0
- },
- {
   "time": "2026-12-05T13:35:18.827791+00:00",
   "mode": "hu",
   "settled": 0,
@@ -18356,6 +18334,48 @@
    "-3.0% Atl. Atlanta – Dep. Madryn · Ázsiai hendikep: Dep. Madryn (+0.25) @1.93 (fair 1.991)",
    "-3.1% Penarol Montevideo – Liverpool Montevideo · Gólszám 3.5: Kevesebb @1.18 (fair 1.217)",
    "-3.1% Atl. Atlanta – Dep. Madryn · Gólszám 3.5: Kevesebb @1.12 (fair 1.156)"
+  ],
+  "snapshots": 90,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 0,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-06T21:25:56.175244+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "ip_limit"
+   },
+   "live_fixtures": 180
+  },
+  "top_ev": [
+   "+4.3% Sol de America – CD Recoleta · Gólszám 2: Több @1.61 (fair 1.543)",
+   "+2.2% Sol de America – CD Recoleta · Gólszám 3: Több @3.1 (fair 3.033)",
+   "+0.3% Sol de America – CD Recoleta · Gólszám 2.5: Több @2.11 (fair 2.104)",
+   "-2.0% Penarol Montevideo – Liverpool Montevideo · Gólszám 2: Több @1.86 (fair 1.898)",
+   "-2.3% Atl. Atlanta – Dep. Madryn · Ázsiai hendikep: Dep. Madryn (+1) @1.25 (fair 1.279)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 3,
+  "fast": true,
+  "fixtures_checked": 21,
+  "fixtures_both": 12,
+  "rejected_mismatch": 0,
+  "candidates": 1,
+  "steam_fixtures": 0,
+  "classic_checked": 12,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-1.4% River Plate – Independiente Avellaneda · Gólszám 2: Több @1.5 (fair 1.522)",
+   "-1.5% Atl. Atlanta – Dep. Madryn · Ázsiai hendikep: Dep. Madryn (+0.5) @1.67 (fair 1.695)",
+   "-2.4% River Plate – Independiente Avellaneda · Gólszám 1.5: Több @1.31 (fair 1.343)",
+   "-2.8% River Plate – Independiente Avellaneda · Gólszám 2.25: Több @1.73 (fair 1.78)",
+   "-3.0% Atl. Atlanta – Dep. Madryn · Ázsiai hendikep: Dep. Madryn (+0.25) @1.93 (fair 1.991)"
   ],
   "snapshots": 90,
   "placed": 0,
