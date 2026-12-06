@@ -90,7 +90,9 @@ def live_books(pairs, meta, now, cfg):
                 continue
             evs = prematch(s["slug"])
             by = {}
-            for ev in evs:      # tenisz: a „(Games)” al-esemény a szülőhöz tartozik
+            for ev in evs:      # tenisz: a „(Games)” al-esemény a szülőhöz tartozik; szöglet/lap al-esemény nem
+                if ev.get("units") not in ("Regular", "Games") or ev.get("special"):
+                    continue
                 by.setdefault(ev.get("parentId") or ev["id"], []).append(ev)
             groups[en] = by
             stats[s["slug"]] = len(evs)

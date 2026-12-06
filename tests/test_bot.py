@@ -476,3 +476,17 @@ def test_kitfeed_markets():
                                                  "totals": {"2.5": {"points": 2.5, "over": 2.0, "under": 1.85}}}}}
     mk = kitfeed.markets([soccer], "Soccer")
     assert mk[("main", 0.0)]["draw"] == 3.65 and mk[("ah", -0.25)]["away"] == 2.04 and ("ou", 2.5) in mk
+
+
+def test_kitfeed_ignores_corner_events():
+    import kitfeed
+    now = dt.datetime(2026, 12, 6, 12, tzinfo=dt.timezone.utc)
+    main = {"event_id": 1, "parent_id": None, "home": "Venezia", "away": "Sassuolo", "starts": "2026-12-06T17:00:00Z",
+            "periods": {"num_0": {"money_line": {"home": 2.0, "away": 3.8, "draw": 3.4},
+                                  "totals": {"2.5": {"points": 2.5, "over": 1.9, "under": 1.95}}}}}
+    corners = {"event_id": 2, "parent_id": 1, "home": "Venezia (Corners)", "away": "Sassuolo (Corners)", "starts": "2026-12-06T17:00:00Z",
+               "periods": {"num_0": {"totals": {"2.5": {"points": 2.5, "over": 1.01, "under": 15.0}},
+                                     "money_line": {"home": 1.8, "away": 2.1, "draw": 9.0}}}}
+    fx, books = kitfeed.events_and_books([main, corners], "Soccer", now)
+    assert [f["fixtureId"] for f in fx] == ["pin:1"]
+    assert books["pin:1"][("ou", 2.5)] == {"over": 1.9, "under": 1.95} and books["pin:1"][("main", 0.0)]["draw"] == 3.4

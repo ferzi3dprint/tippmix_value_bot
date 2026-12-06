@@ -1086,6 +1086,9 @@ def run(cfg):
         last_full = load_json("cache/last_full.json", {}).get("time")
         quick = cfg["api"].get("mode") == "hu" and bool(last_full) and \
             now - parse_time(last_full) < dt.timedelta(minutes=cfg["hu"].get("full_every_minutes", 20) - 1)
+        for b in bets:          # adathiba miatt érvénytelenített ajánlások
+            if b["id"] in (cfg.get("void_bets") or []) and b["status"] == "open":
+                b.update(status="skipped", exec_status="data_error")
         settled = []
         if not quick and cfg["api"].get("mode") == "hu" and os.getenv("MOCK_API") != "1":
             try:      # ingyenes elszámolás a Tippmix eredményeiből; ami így nem megy, az OddsPapi-ra marad

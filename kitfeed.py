@@ -79,6 +79,14 @@ def markets(evs, sport):
     return {k: {a: b for a, b in v.items() if b} for k, v in out.items() if v and all(v.values())}
 
 
+def _usable(ev):
+    """Csak a fő esemény és a tenisz „(Games)” al-eseménye; a szöglet/lap/egyéb al-események (pl. „(Corners)”) nem."""
+    h = str(ev.get("home") or "")
+    if "(Games)" in h:
+        return True
+    return not ev.get("parent_id") and "(" not in h
+
+
 def _clean(n):
     return str(n or "").replace(" (Games)", "").strip()
 
@@ -87,7 +95,8 @@ def events_and_books(evs, sport, now):
     """A lekért események meccslistaként (fixtureId = "pin:<Pinnacle-azonosító>") és a piacaik."""
     by = {}
     for ev in evs:
-        by.setdefault(ev.get("parent_id") or ev["event_id"], []).append(ev)
+        if _usable(ev):
+            by.setdefault(ev.get("parent_id") or ev["event_id"], []).append(ev)
     fixtures, books = [], {}
     for gid, group in by.items():
         main = next((e for e in group if "(Games)" not in str(e.get("home"))), None)
@@ -107,7 +116,8 @@ def pair(evs, sport, pairs, now, cfg):
     """{fixtureId: piacok} – a lekért események illesztése a meglévő párokhoz."""
     by = {}
     for ev in evs:
-        by.setdefault(ev.get("parent_id") or ev["event_id"], []).append(ev)
+        if _usable(ev):
+            by.setdefault(ev.get("parent_id") or ev["event_id"], []).append(ev)
     tms = []
     for gid, group in by.items():
         main = next((e for e in group if "(Games)" not in str(e.get("home"))), group[0])

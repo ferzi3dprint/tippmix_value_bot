@@ -19,6 +19,7 @@ api:
   tournaments_refresh_hours: 6 # ilyen gyakran keresi újra, mely bajnokságokban van Tippmix + Pinnacle odds
   tournaments_per_call: 10     # odds-by-tournaments: ennyi bajnokság egy kérésben
 
+void_bets: ["02c27349e1", "18b981864d", "14994b401a", "3e9c10aa9a", "df0be4d665", "1e88f7259e", "69d367f5a2", "8d2b5ee7e8", "4898087105"]   # adathiba miatt érvénytelenített ajánlások (kimaradnak a statisztikából)
 kit:                           # élő Pinnacle-ár: pinnapi / PinnOdds (kit/v1) – sportáganként forgatva
   daily_budget: {pinnapi: 95, pinnodds: 95}   # napi kérés-keret forrásonként (ingyenes: 100)
   per_run: 1                   # körönként ennyi lekérés forrásonként (a keret egyenletesen oszlik el)
@@ -29,7 +30,7 @@ classic:                       # klasszikus (lottózós) Tippmix: külön tőke,
 hu:                            # csak mode: hu esetén
   delayed: true                # utólagos mód: a Pinnacle-előzmény csak lejátszott meccsre érhető el ingyen -> a Tippmix-oddsokat
                                # most jegyezzük fel, a meccs után visszajátsszuk (replay.py)
-  delayed_max_fixtures: 400    # körönként ennyi meccs Tippmix-oddsát jegyzi fel
+  delayed_max_fixtures: 200    # körönként ennyi meccs Tippmix-oddsát nézi (az élő árral rendelkezők előre)
   replay_after_hours: 3        # a kezdés után ennyivel kéri le a Pinnacle-előzményt
   replay_per_run: 40           # teljes körönként ennyi meccset játszik vissza (5 mp/kérés)
   match_threshold: 0.72        # Tippmix ↔ Pinnacle névegyezés küszöbe (0–1)
@@ -70,7 +71,7 @@ filters:
     - {max_odds: 99.0, min_ev: 0.06}    # 2.50–5.00: nagyobb szórás és bizonytalanabb fair ár -> szigorúbb küszöb
   consensus_extra_ev: 0.015    # konszenzusos (nem Pinnacle) fair árnál ennyivel szigorúbb az EV-küszöb
   max_market_prob_diff: 0.12   # ha egy piacon a két iroda valószínűségei ennél jobban eltérnek: hibás párosítás/vonal -> kihagyja
-  max_ev: 0.25                 # ennél nagyobb EV szinte mindig adathiba (pl. eltérő piacszabály) – kihagyja
+  max_ev: 0.15               # ennél nagyobb EV szinte mindig adathiba (rossz párosítás / piac)
   max_bets_per_fixture: 1      # egy meccsre legfeljebb ennyi szimulált fogadás (korrelált fogadások kerülése)
 
 staking:
