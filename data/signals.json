@@ -6647,7 +6647,7 @@
   "closing_fair_prob": 0.44532,
   "closing_fair_odds": 2.246,
   "closing_sharp_odds": 2.14,
-  "closing_at": "2026-12-06T20:32:41.021963+00:00",
+  "closing_at": "2026-12-06T20:39:47.675719+00:00",
   "clv": -0.03365
  },
  {
@@ -7087,7 +7087,7 @@
   "closing_fair_prob": 0.46356,
   "closing_fair_odds": 2.157,
   "closing_sharp_odds": 1.9174,
-  "closing_at": "2026-12-06T20:32:41.021963+00:00",
+  "closing_at": "2026-12-06T20:39:47.675719+00:00",
   "clv": -0.03116
  },
  {
@@ -7614,10 +7614,27 @@
   "band": "1.50–1.80",
   "trigger": "normál",
   "bet": false,
-  "closing_fair_prob": 0.58149,
-  "closing_fair_odds": 1.72,
-  "closing_sharp_odds": 1.6289,
-  "closing_at": "2026-12-06T20:32:41.021963+00:00",
-  "clv": 0.04669
+  "closing_fair_prob": 0.49111,
+  "closing_fair_odds": 2.036,
+  "closing_sharp_odds": 1.9,
+  "closing_at": "2026-12-06T20:39:47.675719+00:00",
+  "clv": -0.116
+ },
+ {
+  "fixture_id": "pin:1641409783",
+  "market_id": 101,
+  "outcome_id": 101,
+  "first_at": "2026-12-06T20:39:47.675719+00:00",
+  "start": "2026-12-06T21:00:00Z",
+  "home": "Universidad de Chile",
+  "away": "Dep. Union La Calera",
+  "tournament": "Chilei bajnokság",
+  "label": "1X2: Universidad de Chile győz",
+  "odds": 2.24,
+  "fair_prob": 0.46439,
+  "ev": 0.04022,
+  "band": "2.10–2.50",
+  "trigger": "normál",
+  "bet": false
  }
 ]

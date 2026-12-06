@@ -1,153 +1,5 @@
 [
  {
-  "time": "2026-12-05T12:44:55.773585+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "boosts": 0,
-  "classic": {
-   "events": 1180,
-   "paired": 706,
-   "classic_only": 94
-  },
-  "tippmix_matches": 2377,
-  "pinnacle_fixtures": 2366,
-  "paired": 1343,
-  "by_sport": {
-   "Soccer": [
-    964,
-    726
-   ],
-   "Tennis": [
-    86,
-    4
-   ],
-   "Basketball": [
-    554,
-    321
-   ],
-   "Ice Hockey": [
-    194,
-    119
-   ],
-   "Handball": [
-    121,
-    48
-   ],
-   "Volleyball": [
-    203,
-    46
-   ],
-   "Table Tennis": [
-    32,
-    0
-   ],
-   "Cricket": [
-    28,
-    6
-   ],
-   "Badminton": [
-    2,
-    0
-   ],
-   "Darts": [
-    10,
-    0
-   ],
-   "Futsal": [
-    17,
-    2
-   ],
-   "Waterpolo": [
-    15,
-    10
-   ],
-   "ESport Counter-Strike": [
-    23,
-    7
-   ],
-   "ESport Dota": [
-    7,
-    3
-   ],
-   "ESport League of Legends": [
-    5,
-    0
-   ],
-   "eSoccer": [
-    102,
-    0
-   ],
-   "eBasketball": [
-    8,
-    0
-   ],
-   "American Football": [
-    0,
-    11
-   ],
-   "Boxing": [
-    1,
-    5
-   ],
-   "MMA": [
-    0,
-    14
-   ],
-   "Snooker": [
-    0,
-    0
-   ],
-   "Rugby": [
-    0,
-    13
-   ],
-   "Aussie Rules": [
-    0,
-    0
-   ],
-   "Squash": [
-    0,
-    0
-   ],
-   "Baseball": [
-    0,
-    0
-   ],
-   "Beach Volley": [
-    0,
-    0
-   ],
-   "Bandy": [
-    0,
-    1
-   ],
-   "Floorball": [
-    5,
-    7
-   ]
-  },
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": false,
-  "fixtures_checked": 400,
-  "fixtures_both": 0,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "replayed": 7,
-  "replay_due": 8,
-  "replay_bets": 0,
-  "snapshots": 1497,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 1,
-  "free_calls": 7
- },
- {
   "time": "2026-12-05T12:49:55.774185+00:00",
   "mode": "hu",
   "settled": 0,
@@ -18297,5 +18149,50 @@
   "not_executable": 0,
   "api_calls": 1,
   "free_calls": 16
+ },
+ {
+  "time": "2026-12-06T20:39:47.675719+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnapi:Tennis": 46,
+    "pinnodds:Ice Hockey": 80
+   },
+   "pinnfeed": {
+    "disabled": "ip_limit"
+   },
+   "live_fixtures": 195
+  },
+  "top_ev": [
+   "+4.0% Universidad de Chile – Dep. Union La Calera · 1X2: Universidad de Chile győz @2.24 (fair 2.153)",
+   "+0.0% Universidad de Chile – Dep. Union La Calera · Ázsiai hendikep: Universidad de Chile (+0) @1.62 (fair 1.62)",
+   "-1.6% Universidad de Chile – Dep. Union La Calera · Ázsiai hendikep: Universidad de Chile (+0.5) @1.37 (fair 1.393)",
+   "-1.7% Shawinigan Cataractes – Drummondville Voltigeurs · 1X2 (rendes játékidő): Shawinigan Cataractes győz @3.2 (fair 3.255)",
+   "-2.0% Universidad de Chile – Dep. Union La Calera · Ázsiai hendikep: Universidad de Chile (-0.25) @1.86 (fair 1.898)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 7,
+  "fast": true,
+  "fixtures_checked": 39,
+  "fixtures_both": 20,
+  "rejected_mismatch": 0,
+  "candidates": 1,
+  "steam_fixtures": 0,
+  "classic_checked": 24,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "+1.2% Universidad de Chile – Dep. Union La Calera · Ázsiai hendikep: Universidad de Chile (-0.25) @1.92 (fair 1.898)",
+   "+0.5% Universidad de Chile – Dep. Union La Calera · Ázsiai hendikep: Universidad de Chile (+0.25) @1.49 (fair 1.483)",
+   "-0.8% O'Higgins – Coquimbo Unido · Gólszám 4.5: Kevesebb @1.19 (fair 1.2)",
+   "-0.9% Universidad de Chile – Dep. Union La Calera · Ázsiai hendikep: Universidad de Chile (-0.5) @2.16 (fair 2.179)",
+   "-1.7% Universidad de Chile – Dep. Union La Calera · Gólszám 4.5: Kevesebb @1.2 (fair 1.221)"
+  ],
+  "snapshots": 128,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 0,
+  "free_calls": 0
  }
 ]
