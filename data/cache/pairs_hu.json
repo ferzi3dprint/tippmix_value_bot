@@ -1,34 +1,4 @@
 {
- "pin:1641440976": {
-  "tm": {
-   "id": "321431268257505280",
-   "sport": "Labdarúgás",
-   "name": "Chivas Guadalajara - Monterrey",
-   "home": "Chivas Guadalajara",
-   "away": "Monterrey",
-   "home_pid": "1012",
-   "away_pid": "1004",
-   "tournament": "Mexikói bajnokság, rájátszás",
-   "category": "Mexikó",
-   "tm_sport_id": "1",
-   "start": "2026-12-07T02:07:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641440976",
-   "startTime": "2026-12-07T02:06:00Z",
-   "participant1Name": "Chivas Guadalajara",
-   "participant2Name": "Monterrey",
-   "tournamentName": "Mexico - Liga MX",
-   "tournamentId": 2242,
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5702234,
-   "name": "Chivas Guadalajara - Monterrey",
-   "score": 1.0
-  }
- },
  "pin:1641388554": {
   "tm": {
    "id": "321897505672470528",
@@ -1304,31 +1274,6 @@
   },
   "score": 1.0
  },
- "pin:1641442224": {
-  "tm": {
-   "id": "321952805656010752",
-   "sport": "Labdarúgás",
-   "name": "U21Stockport - U21Leeds",
-   "home": "U21Stockport",
-   "away": "U21Leeds",
-   "home_pid": "251623162009128960",
-   "away_pid": "114639474969858048",
-   "tournament": "U21 Angol Premier League Cup",
-   "category": "Anglia",
-   "tm_sport_id": "1",
-   "start": "2026-12-07T19:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641442224",
-   "startTime": "2026-12-07T19:00:00Z",
-   "participant1Name": "Stockport County",
-   "participant2Name": "Leeds United",
-   "tournamentName": "England - Premier League Cup U21",
-   "tournamentId": 200047,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
  "pin:1641440962": {
   "tm": {
    "id": "321949152190734336",
@@ -1373,6 +1318,31 @@
    "startTime": "2026-12-07T19:00:00Z",
    "participant1Name": "Sheffield United",
    "participant2Name": "Brighton",
+   "tournamentName": "England - Premier League Cup U21",
+   "tournamentId": 200047,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "pin:1641442224": {
+  "tm": {
+   "id": "321952805656010752",
+   "sport": "Labdarúgás",
+   "name": "U21Stockport - U21Leeds",
+   "home": "U21Stockport",
+   "away": "U21Leeds",
+   "home_pid": "251623162009128960",
+   "away_pid": "114639474969858048",
+   "tournament": "U21 Angol Premier League Cup",
+   "category": "Anglia",
+   "tm_sport_id": "1",
+   "start": "2026-12-07T19:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641442224",
+   "startTime": "2026-12-07T19:00:00Z",
+   "participant1Name": "Stockport County",
+   "participant2Name": "Leeds United",
    "tournamentName": "England - Premier League Cup U21",
    "tournamentId": 200047,
    "sportName": "Soccer"
@@ -1770,6 +1740,31 @@
    "participant2Name": "Real Potosi",
    "tournamentName": "Bolivia - Primera Division",
    "tournamentId": 5595,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "pin:1641579975": {
+  "tm": {
+   "id": "320440034499043328",
+   "sport": "Labdarúgás",
+   "name": "Racing United - Cavaliers FC",
+   "home": "Racing United",
+   "away": "Cavaliers FC",
+   "home_pid": "248378810674311168",
+   "away_pid": "160113540346204160",
+   "tournament": "Jamaikai bajnokság",
+   "category": "Jamaika",
+   "tm_sport_id": "1",
+   "start": "2026-12-08T01:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641579975",
+   "startTime": "2026-12-08T01:00:00Z",
+   "participant1Name": "Racing United",
+   "participant2Name": "Cavalier",
+   "tournamentName": "Jamaica - Premier League",
+   "tournamentId": 10407,
    "sportName": "Soccer"
   },
   "score": 1.0
@@ -2284,6 +2279,31 @@
   },
   "score": 1.0
  },
+ "pin:1641747548": {
+  "tm": {
+   "id": "321231929960636416",
+   "sport": "Labdarúgás",
+   "name": "Stockport - Port Vale",
+   "home": "Stockport",
+   "away": "Port Vale",
+   "home_pid": "2259133085675520",
+   "away_pid": "53",
+   "tournament": "Angol EFL Trophy",
+   "category": "Anglia",
+   "tm_sport_id": "1",
+   "start": "2026-12-08T19:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641747548",
+   "startTime": "2026-12-08T19:00:00Z",
+   "participant1Name": "Stockport County",
+   "participant2Name": "Port Vale",
+   "tournamentName": "England - EFL Trophy",
+   "tournamentId": 197559,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
  "pin:1641747547": {
   "tm": {
    "id": "321221094482714624",
@@ -2328,31 +2348,6 @@
    "startTime": "2026-12-08T19:00:00Z",
    "participant1Name": "Cambridge United",
    "participant2Name": "Exeter City",
-   "tournamentName": "England - EFL Trophy",
-   "tournamentId": 197559,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
- "pin:1641747548": {
-  "tm": {
-   "id": "321231929960636416",
-   "sport": "Labdarúgás",
-   "name": "Stockport - Port Vale",
-   "home": "Stockport",
-   "away": "Port Vale",
-   "home_pid": "2259133085675520",
-   "away_pid": "53",
-   "tournament": "Angol EFL Trophy",
-   "category": "Anglia",
-   "tm_sport_id": "1",
-   "start": "2026-12-08T19:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641747548",
-   "startTime": "2026-12-08T19:00:00Z",
-   "participant1Name": "Stockport County",
-   "participant2Name": "Port Vale",
    "tournamentName": "England - EFL Trophy",
    "tournamentId": 197559,
    "sportName": "Soccer"
@@ -2659,31 +2654,6 @@
   },
   "score": 1.0
  },
- "pin:1641065495": {
-  "tm": {
-   "id": "320882442384777216",
-   "sport": "Labdarúgás",
-   "name": "Aldershot - Altrincham",
-   "home": "Aldershot",
-   "away": "Altrincham",
-   "home_pid": "6444",
-   "away_pid": "961",
-   "tournament": "Angol Nemzeti Liga",
-   "category": "Anglia",
-   "tm_sport_id": "1",
-   "start": "2026-12-08T19:45:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641065495",
-   "startTime": "2026-12-08T19:45:00Z",
-   "participant1Name": "Aldershot Town",
-   "participant2Name": "Altrincham",
-   "tournamentName": "England - National League",
-   "tournamentId": 1978,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
  "pin:1641059689": {
   "tm": {
    "id": "320882442167721984",
@@ -2753,6 +2723,31 @@
    "startTime": "2026-12-08T19:45:00Z",
    "participant1Name": "Eastleigh",
    "participant2Name": "Hornchurch",
+   "tournamentName": "England - National League",
+   "tournamentId": 1978,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "pin:1641065495": {
+  "tm": {
+   "id": "320882442384777216",
+   "sport": "Labdarúgás",
+   "name": "Aldershot - Altrincham",
+   "home": "Aldershot",
+   "away": "Altrincham",
+   "home_pid": "6444",
+   "away_pid": "961",
+   "tournament": "Angol Nemzeti Liga",
+   "category": "Anglia",
+   "tm_sport_id": "1",
+   "start": "2026-12-08T19:45:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641065495",
+   "startTime": "2026-12-08T19:45:00Z",
+   "participant1Name": "Aldershot Town",
+   "participant2Name": "Altrincham",
    "tournamentName": "England - National League",
    "tournamentId": 1978,
    "sportName": "Soccer"
@@ -2834,31 +2829,6 @@
   },
   "score": 1.0
  },
- "pin:1641502159": {
-  "tm": {
-   "id": "320882440580177920",
-   "sport": "Labdarúgás",
-   "name": "Horsham - Torquay Utd.",
-   "home": "Horsham",
-   "away": "Torquay Utd.",
-   "home_pid": "1339133",
-   "away_pid": "109",
-   "tournament": "Angol Nemzeti Liga 2., Dél",
-   "category": "Anglia",
-   "tm_sport_id": "1",
-   "start": "2026-12-08T19:45:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641502159",
-   "startTime": "2026-12-08T19:45:00Z",
-   "participant1Name": "Horsham",
-   "participant2Name": "Torquay United",
-   "tournamentName": "England - National League South",
-   "tournamentId": 1952,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
  "pin:1641504454": {
   "tm": {
    "id": "320882440261410816",
@@ -2878,6 +2848,31 @@
    "startTime": "2026-12-08T19:45:00Z",
    "participant1Name": "Ebbsfleet United",
    "participant2Name": "Slough Town",
+   "tournamentName": "England - National League South",
+   "tournamentId": 1952,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "pin:1641502159": {
+  "tm": {
+   "id": "320882440580177920",
+   "sport": "Labdarúgás",
+   "name": "Horsham - Torquay Utd.",
+   "home": "Horsham",
+   "away": "Torquay Utd.",
+   "home_pid": "1339133",
+   "away_pid": "109",
+   "tournament": "Angol Nemzeti Liga 2., Dél",
+   "category": "Anglia",
+   "tm_sport_id": "1",
+   "start": "2026-12-08T19:45:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641502159",
+   "startTime": "2026-12-08T19:45:00Z",
+   "participant1Name": "Horsham",
+   "participant2Name": "Torquay United",
    "tournamentName": "England - National League South",
    "tournamentId": 1952,
    "sportName": "Soccer"
@@ -3084,31 +3079,6 @@
   },
   "score": 1.0
  },
- "pin:1641502156": {
-  "tm": {
-   "id": "320882441632948224",
-   "sport": "Labdarúgás",
-   "name": "Harborough Town - Kings Lynn",
-   "home": "Harborough Town",
-   "away": "Kings Lynn",
-   "home_pid": "142629086584426496",
-   "away_pid": "5611",
-   "tournament": "Angol Nemzeti Liga 2., Észak",
-   "category": "Anglia",
-   "tm_sport_id": "1",
-   "start": "2026-12-08T19:45:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641502156",
-   "startTime": "2026-12-08T19:45:00Z",
-   "participant1Name": "Harborough Town",
-   "participant2Name": "Kings Lynn Town",
-   "tournamentName": "England - National League North",
-   "tournamentId": 1951,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
  "pin:1641497602": {
   "tm": {
    "id": "320882441718931456",
@@ -3153,6 +3123,31 @@
    "startTime": "2026-12-08T19:45:00Z",
    "participant1Name": "Bedford Town",
    "participant2Name": "Oxford City",
+   "tournamentName": "England - National League North",
+   "tournamentId": 1951,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "pin:1641502156": {
+  "tm": {
+   "id": "320882441632948224",
+   "sport": "Labdarúgás",
+   "name": "Harborough Town - Kings Lynn",
+   "home": "Harborough Town",
+   "away": "Kings Lynn",
+   "home_pid": "142629086584426496",
+   "away_pid": "5611",
+   "tournament": "Angol Nemzeti Liga 2., Észak",
+   "category": "Anglia",
+   "tm_sport_id": "1",
+   "start": "2026-12-08T19:45:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641502156",
+   "startTime": "2026-12-08T19:45:00Z",
+   "participant1Name": "Harborough Town",
+   "participant2Name": "Kings Lynn Town",
    "tournamentName": "England - National League North",
    "tournamentId": 1951,
    "sportName": "Soccer"
@@ -3460,31 +3455,6 @@
    "participant2Name": "Shastri FC",
    "tournamentName": "India - Delhi Premier League",
    "tournamentId": 216397,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
- "pin:1641579975": {
-  "tm": {
-   "id": "320440034499043328",
-   "sport": "Labdarúgás",
-   "name": "Racing United - Cavaliers FC",
-   "home": "Racing United",
-   "away": "Cavaliers FC",
-   "home_pid": "248378810674311168",
-   "away_pid": "160113540346204160",
-   "tournament": "Jamaikai bajnokság",
-   "category": "Jamaika",
-   "tm_sport_id": "1",
-   "start": "2026-12-08T01:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641579975",
-   "startTime": "2026-12-08T01:00:00Z",
-   "participant1Name": "Racing United",
-   "participant2Name": "Cavalier",
-   "tournamentName": "Jamaica - Premier League",
-   "tournamentId": 10407,
    "sportName": "Soccer"
   },
   "score": 1.0
@@ -3859,6 +3829,31 @@
   },
   "score": 0.825
  },
+ "pin:1641812233": {
+  "tm": {
+   "id": "321952795944099840",
+   "sport": "Labdarúgás",
+   "name": "Nifas Silk Lafto Ketema - Kirkos",
+   "home": "Nifas Silk Lafto Ketema",
+   "away": "Kirkos",
+   "home_pid": "291840382281748480",
+   "away_pid": "252795153836707840",
+   "tournament": "Etiópiai bajnokság, női",
+   "category": "Etiópia",
+   "tm_sport_id": "1",
+   "start": "2026-12-07T07:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641812233",
+   "startTime": "2026-12-07T07:00:00Z",
+   "participant1Name": "Nifas Silk Lafto Sub City",
+   "participant2Name": "Kirkos",
+   "tournamentName": "Ethiopia - Higher League Women",
+   "tournamentId": 301691,
+   "sportName": "Soccer"
+  },
+  "score": 0.825
+ },
  "pin:1641429364": {
   "tm": {
    "id": "320781712801996800",
@@ -4064,36 +4059,6 @@
   },
   "score": 0.767
  },
- "pin:1641408530": {
-  "tm": {
-   "id": "321198508935815168",
-   "sport": "Kosárlabda",
-   "name": "Denver - Sacramento",
-   "home": "Denver",
-   "away": "Sacramento",
-   "home_pid": "2184",
-   "away_pid": "2203",
-   "tournament": "NBA",
-   "category": "USA",
-   "tm_sport_id": "8",
-   "start": "2026-12-07T02:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641408530",
-   "startTime": "2026-12-07T02:10:00Z",
-   "participant1Name": "Denver Nuggets",
-   "participant2Name": "Sacramento Kings",
-   "tournamentName": "NBA",
-   "tournamentId": 487,
-   "sportName": "Basketball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5695379,
-   "name": "Denver - Sacramento",
-   "score": 1.0
-  }
- },
  "pin:1641413596": {
   "tm": {
    "id": "320804073778520064",
@@ -4149,36 +4114,6 @@
    "score": 1.0
   }
  },
- "pin:1641413632": {
-  "tm": {
-   "id": "320804080295419904",
-   "sport": "Kosárlabda",
-   "name": "Kobe Storks - Ibaraki",
-   "home": "Kobe Storks",
-   "away": "Ibaraki",
-   "home_pid": "182295051556147200",
-   "away_pid": "3175580826365952",
-   "tournament": "Japán bajnokság",
-   "category": "Japán",
-   "tm_sport_id": "8",
-   "start": "2026-12-07T10:05:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641413632",
-   "startTime": "2026-12-07T10:05:00Z",
-   "participant1Name": "Kobe Storks",
-   "participant2Name": "Ibaraki Robots",
-   "tournamentName": "Japan - B.League Premier",
-   "tournamentId": 197721,
-   "sportName": "Basketball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5622811,
-   "name": "Kobe Storks - Ibaraki",
-   "score": 1.0
-  }
- },
  "pin:1641413634": {
   "tm": {
    "id": "320804080367771648",
@@ -4206,6 +4141,36 @@
   "cl": {
    "id": 5622810,
    "name": "Hiroshima - Akita",
+   "score": 1.0
+  }
+ },
+ "pin:1641413632": {
+  "tm": {
+   "id": "320804080295419904",
+   "sport": "Kosárlabda",
+   "name": "Kobe Storks - Ibaraki",
+   "home": "Kobe Storks",
+   "away": "Ibaraki",
+   "home_pid": "182295051556147200",
+   "away_pid": "3175580826365952",
+   "tournament": "Japán bajnokság",
+   "category": "Japán",
+   "tm_sport_id": "8",
+   "start": "2026-12-07T10:05:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641413632",
+   "startTime": "2026-12-07T10:05:00Z",
+   "participant1Name": "Kobe Storks",
+   "participant2Name": "Ibaraki Robots",
+   "tournamentName": "Japan - B.League Premier",
+   "tournamentId": 197721,
+   "sportName": "Basketball"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5622811,
+   "name": "Kobe Storks - Ibaraki",
    "score": 1.0
   }
  },
@@ -5014,6 +4979,31 @@
    "score": 1.0
   }
  },
+ "pin:1641624621": {
+  "tm": {
+   "id": "321970580729438208",
+   "sport": "Kosárlabda",
+   "name": "Mississippi Rebels - William & Mary Tribe",
+   "home": "Mississippi Rebels",
+   "away": "William & Mary Tribe",
+   "home_pid": "37499",
+   "away_pid": "186960857592287232",
+   "tournament": "NCAA",
+   "category": "USA",
+   "tm_sport_id": "8",
+   "start": "2026-12-08T01:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641624621",
+   "startTime": "2026-12-08T01:00:00Z",
+   "participant1Name": "Mississippi",
+   "participant2Name": "William & Mary",
+   "tournamentName": "NCAA",
+   "tournamentId": 493,
+   "sportName": "Basketball"
+  },
+  "score": 1.0
+ },
  "pin:1641482871": {
   "tm": {
    "id": "320894725458567168",
@@ -5164,6 +5154,31 @@
   },
   "score": 1.0
  },
+ "pin:1641502003": {
+  "tm": {
+   "id": "320894730470760448",
+   "sport": "Kosárlabda",
+   "name": "Köping - Södertälje",
+   "home": "Köping",
+   "away": "Södertälje",
+   "home_pid": "2418418574585856",
+   "away_pid": "10895",
+   "tournament": "Svéd bajnokság",
+   "category": "Svédország",
+   "tm_sport_id": "8",
+   "start": "2026-12-08T18:04:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641502003",
+   "startTime": "2026-12-08T18:04:00Z",
+   "participant1Name": "Koping Stars",
+   "participant2Name": "Sodertalje BBK",
+   "tournamentName": "Sweden - Basketligan",
+   "tournamentId": 565,
+   "sportName": "Basketball"
+  },
+  "score": 1.0
+ },
  "pin:1641491568": {
   "tm": {
    "id": "320894730084884480",
@@ -5208,31 +5223,6 @@
    "startTime": "2026-12-08T18:04:00Z",
    "participant1Name": "Sloga Uppsala",
    "participant2Name": "Nassjo Basket",
-   "tournamentName": "Sweden - Basketligan",
-   "tournamentId": 565,
-   "sportName": "Basketball"
-  },
-  "score": 1.0
- },
- "pin:1641502003": {
-  "tm": {
-   "id": "320894730470760448",
-   "sport": "Kosárlabda",
-   "name": "Köping - Södertälje",
-   "home": "Köping",
-   "away": "Södertälje",
-   "home_pid": "2418418574585856",
-   "away_pid": "10895",
-   "tournament": "Svéd bajnokság",
-   "category": "Svédország",
-   "tm_sport_id": "8",
-   "start": "2026-12-08T18:04:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641502003",
-   "startTime": "2026-12-08T18:04:00Z",
-   "participant1Name": "Koping Stars",
-   "participant2Name": "Sodertalje BBK",
    "tournamentName": "Sweden - Basketligan",
    "tournamentId": 565,
    "sportName": "Basketball"
@@ -5439,31 +5429,6 @@
   },
   "score": 1.0
  },
- "pin:1641717615": {
-  "tm": {
-   "id": "320894738223931392",
-   "sport": "Kosárlabda",
-   "name": "St. Pölten - UBSC Graz",
-   "home": "St. Pölten",
-   "away": "UBSC Graz",
-   "home_pid": "183525872797536256",
-   "away_pid": "60793",
-   "tournament": "Osztrák bajnokság",
-   "category": "Ausztria",
-   "tm_sport_id": "8",
-   "start": "2026-12-08T16:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641717615",
-   "startTime": "2026-12-08T16:30:00Z",
-   "participant1Name": "SKN St. Polten Basketball",
-   "participant2Name": "UBSC Graz",
-   "tournamentName": "Austria - SuperLiga",
-   "tournamentId": 285,
-   "sportName": "Basketball"
-  },
-  "score": 1.0
- },
  "pin:1641718214": {
   "tm": {
    "id": "320894738149482496",
@@ -5508,6 +5473,31 @@
    "startTime": "2026-12-08T16:30:00Z",
    "participant1Name": "Flyers Wels",
    "participant2Name": "Traiskirchen Lions",
+   "tournamentName": "Austria - SuperLiga",
+   "tournamentId": 285,
+   "sportName": "Basketball"
+  },
+  "score": 1.0
+ },
+ "pin:1641717615": {
+  "tm": {
+   "id": "320894738223931392",
+   "sport": "Kosárlabda",
+   "name": "St. Pölten - UBSC Graz",
+   "home": "St. Pölten",
+   "away": "UBSC Graz",
+   "home_pid": "183525872797536256",
+   "away_pid": "60793",
+   "tournament": "Osztrák bajnokság",
+   "category": "Ausztria",
+   "tm_sport_id": "8",
+   "start": "2026-12-08T16:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641717615",
+   "startTime": "2026-12-08T16:30:00Z",
+   "participant1Name": "SKN St. Polten Basketball",
+   "participant2Name": "UBSC Graz",
    "tournamentName": "Austria - SuperLiga",
    "tournamentId": 285,
    "sportName": "Basketball"
@@ -5860,31 +5850,6 @@
    "participant2Name": "Darica Basketbol Feneri",
    "tournamentName": "Turkey - TKBL Women",
    "tournamentId": 216341,
-   "sportName": "Basketball"
-  },
-  "score": 1.0
- },
- "pin:1641624621": {
-  "tm": {
-   "id": "321970580729438208",
-   "sport": "Kosárlabda",
-   "name": "Mississippi Rebels - William & Mary Tribe",
-   "home": "Mississippi Rebels",
-   "away": "William & Mary Tribe",
-   "home_pid": "37499",
-   "away_pid": "186960857592287232",
-   "tournament": "NCAA",
-   "category": "USA",
-   "tm_sport_id": "8",
-   "start": "2026-12-08T01:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641624621",
-   "startTime": "2026-12-08T01:00:00Z",
-   "participant1Name": "Mississippi",
-   "participant2Name": "William & Mary",
-   "tournamentName": "NCAA",
-   "tournamentId": 493,
    "sportName": "Basketball"
   },
   "score": 1.0
@@ -6384,6 +6349,31 @@
   },
   "score": 1.0
  },
+ "pin:1641491504": {
+  "tm": {
+   "id": "320894608422805504",
+   "sport": "Jégkorong",
+   "name": "HIFK - Vaasan Sport",
+   "home": "HIFK",
+   "away": "Vaasan Sport",
+   "home_pid": "37286",
+   "away_pid": "37730",
+   "tournament": "Finn bajnokság",
+   "category": "Finnország",
+   "tm_sport_id": "6",
+   "start": "2026-12-08T16:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641491504",
+   "startTime": "2026-12-08T16:30:00Z",
+   "participant1Name": "HIFK",
+   "participant2Name": "Vaasan Sport",
+   "tournamentName": "Finland - SM Liiga",
+   "tournamentId": 1401,
+   "sportName": "Ice Hockey"
+  },
+  "score": 1.0
+ },
  "pin:1641494360": {
   "tm": {
    "id": "320894608607354880",
@@ -6428,31 +6418,6 @@
    "startTime": "2026-12-08T16:30:00Z",
    "participant1Name": "SaiPa",
    "participant2Name": "Kiekko-Espoo",
-   "tournamentName": "Finland - SM Liiga",
-   "tournamentId": 1401,
-   "sportName": "Ice Hockey"
-  },
-  "score": 1.0
- },
- "pin:1641491504": {
-  "tm": {
-   "id": "320894608422805504",
-   "sport": "Jégkorong",
-   "name": "HIFK - Vaasan Sport",
-   "home": "HIFK",
-   "away": "Vaasan Sport",
-   "home_pid": "37286",
-   "away_pid": "37730",
-   "tournament": "Finn bajnokság",
-   "category": "Finnország",
-   "tm_sport_id": "6",
-   "start": "2026-12-08T16:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641491504",
-   "startTime": "2026-12-08T16:30:00Z",
-   "participant1Name": "HIFK",
-   "participant2Name": "Vaasan Sport",
    "tournamentName": "Finland - SM Liiga",
    "tournamentId": 1401,
    "sportName": "Ice Hockey"
