@@ -1,219 +1,5 @@
 [
  {
-  "time": "2026-12-06T00:09:23.111521+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 11,
-  "fixtures_both": 0,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "snapshots": 707,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 0,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-06T00:14:23.111913+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 9,
-  "fixtures_both": 0,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "snapshots": 707,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 0,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-06T00:19:23.111970+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 9,
-  "fixtures_both": 0,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "snapshots": 707,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 0,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-06T00:24:23.112515+00:00",
-  "mode": "hu",
-  "settled": 1,
-  "boosts": 0,
-  "classic": {
-   "events": 508,
-   "paired": 258,
-   "classic_only": 25
-  },
-  "tippmix_matches": 1377,
-  "pinnacle_fixtures": 2366,
-  "paired": 545,
-  "by_sport": {
-   "Soccer": [
-    665,
-    340
-   ],
-   "Tennis": [
-    51,
-    0
-   ],
-   "Basketball": [
-    312,
-    109
-   ],
-   "Ice Hockey": [
-    92,
-    51
-   ],
-   "Handball": [
-    42,
-    14
-   ],
-   "Volleyball": [
-    86,
-    8
-   ],
-   "Table Tennis": [
-    14,
-    0
-   ],
-   "Cricket": [
-    36,
-    5
-   ],
-   "Badminton": [
-    5,
-    0
-   ],
-   "Darts": [
-    1,
-    0
-   ],
-   "Futsal": [
-    0,
-    0
-   ],
-   "Waterpolo": [
-    0,
-    0
-   ],
-   "ESport Counter-Strike": [
-    22,
-    6
-   ],
-   "ESport Dota": [
-    9,
-    0
-   ],
-   "ESport League of Legends": [
-    0,
-    0
-   ],
-   "eSoccer": [
-    28,
-    0
-   ],
-   "eBasketball": [
-    9,
-    0
-   ],
-   "American Football": [
-    0,
-    11
-   ],
-   "Boxing": [
-    1,
-    1
-   ],
-   "MMA": [
-    0,
-    0
-   ],
-   "Snooker": [
-    0,
-    0
-   ],
-   "Rugby": [
-    0,
-    0
-   ],
-   "Aussie Rules": [
-    0,
-    0
-   ],
-   "Squash": [
-    0,
-    0
-   ],
-   "Baseball": [
-    0,
-    0
-   ],
-   "Beach Volley": [
-    0,
-    0
-   ],
-   "Bandy": [
-    0,
-    0
-   ],
-   "Floorball": [
-    4,
-    0
-   ]
-  },
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": false,
-  "fixtures_checked": 187,
-  "fixtures_both": 0,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "replayed": 34,
-  "replay_due": 40,
-  "replay_bets": 0,
-  "snapshots": 673,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 6,
-  "free_calls": 34
- },
- {
   "time": "2026-12-06T00:32:37.156100+00:00",
   "mode": "hu",
   "settled": 0,
@@ -19194,6 +18980,281 @@
    "-2.3% Tokyo Alvark – Altiri Chiba · Győztes (hosszabbítással): Tokyo Alvark győz @1.04 (fair 1.065)",
    "-2.5% Wrexham – Charlton · Gólszám 3.5: Kevesebb @1.29 (fair 1.324)",
    "-2.5% Swansea – Bolton · Gólszám 4.5: Kevesebb @1.19 (fair 1.221)"
+  ],
+  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
+  "api_calls": 1,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-07T04:47:26.890168+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnapi:Basketball": 112,
+    "pinnodds:Tennis": 87
+   },
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 276
+  },
+  "top_ev": [],
+  "rejected_examples": [],
+  "no_main_market": 1,
+  "fast": true,
+  "fixtures_checked": 2,
+  "fixtures_both": 1,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 1,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-4.6% M. Malaszszak – Yas. Uchiyama · Győztes: Yas. Uchiyama győz @1.45 (fair 1.52)",
+   "-6.3% M. Malaszszak – Yas. Uchiyama · Játékszám 22.5: Kevesebb @1.68 (fair 1.793)",
+   "-9.5% M. Malaszszak – Yas. Uchiyama · Játékszám 21.5: Kevesebb @1.92 (fair 2.123)",
+   "-10.1% M. Malaszszak – Yas. Uchiyama · Játékszám 21.5: Több @1.7 (fair 1.891)",
+   "-14.2% M. Malaszszak – Yas. Uchiyama · Játékszám 22.5: Több @1.94 (fair 2.261)"
+  ],
+  "snapshots": 23,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 0,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-07T04:52:26.890459+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 276
+  },
+  "top_ev": [],
+  "rejected_examples": [],
+  "no_main_market": 1,
+  "fast": true,
+  "fixtures_checked": 2,
+  "fixtures_both": 1,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 1,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-4.6% M. Malaszszak – Yas. Uchiyama · Győztes: Yas. Uchiyama győz @1.45 (fair 1.52)",
+   "-6.3% M. Malaszszak – Yas. Uchiyama · Játékszám 22.5: Kevesebb @1.68 (fair 1.793)",
+   "-9.5% M. Malaszszak – Yas. Uchiyama · Játékszám 21.5: Kevesebb @1.92 (fair 2.123)",
+   "-10.1% M. Malaszszak – Yas. Uchiyama · Játékszám 21.5: Több @1.7 (fair 1.891)",
+   "-14.2% M. Malaszszak – Yas. Uchiyama · Játékszám 22.5: Több @1.94 (fair 2.261)"
+  ],
+  "snapshots": 23,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 0,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-07T04:57:26.890385+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 276
+  },
+  "top_ev": [],
+  "rejected_examples": [],
+  "no_main_market": 1,
+  "fast": true,
+  "fixtures_checked": 2,
+  "fixtures_both": 1,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 1,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-4.6% M. Malaszszak – Yas. Uchiyama · Győztes: Yas. Uchiyama győz @1.45 (fair 1.52)",
+   "-6.3% M. Malaszszak – Yas. Uchiyama · Játékszám 22.5: Kevesebb @1.68 (fair 1.793)",
+   "-9.5% M. Malaszszak – Yas. Uchiyama · Játékszám 21.5: Kevesebb @1.92 (fair 2.123)",
+   "-10.1% M. Malaszszak – Yas. Uchiyama · Játékszám 21.5: Több @1.7 (fair 1.891)",
+   "-14.2% M. Malaszszak – Yas. Uchiyama · Játékszám 22.5: Több @1.94 (fair 2.261)"
+  ],
+  "snapshots": 23,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 0,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-07T05:02:26.890788+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "boosts": 0,
+  "kit_prefetch": {},
+  "classic": {
+   "events": 187,
+   "paired": 90,
+   "classic_only": 39
+  },
+  "tippmix_matches": 564,
+  "pinnacle_fixtures": 922,
+  "paired": 294,
+  "by_sport": {
+   "Soccer": [
+    200,
+    157
+   ],
+   "Tennis": [
+    73,
+    33
+   ],
+   "Basketball": [
+    104,
+    83
+   ],
+   "Ice Hockey": [
+    17,
+    17
+   ],
+   "Handball": [
+    15,
+    0
+   ],
+   "Volleyball": [
+    16,
+    0
+   ],
+   "Table Tennis": [
+    12,
+    0
+   ],
+   "Cricket": [
+    10,
+    3
+   ],
+   "Badminton": [
+    0,
+    0
+   ],
+   "Darts": [
+    15,
+    0
+   ],
+   "Futsal": [
+    1,
+    0
+   ],
+   "Waterpolo": [
+    1,
+    0
+   ],
+   "ESport Counter-Strike": [
+    17,
+    0
+   ],
+   "ESport Dota": [
+    11,
+    0
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    55,
+    0
+   ],
+   "eBasketball": [
+    12,
+    0
+   ],
+   "American Football": [
+    0,
+    1
+   ],
+   "Boxing": [
+    0,
+    0
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    0
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    0,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    5,
+    0
+   ]
+  },
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 276
+  },
+  "top_ev": [
+   "-2.3% Veresz Rivne – Levy Bereg Kijev · Gólszám 1.5: Több @1.41 (fair 1.444)",
+   "-3.0% Veresz Rivne – Levy Bereg Kijev · Gólszám 2: Több @1.71 (fair 1.764)",
+   "-4.4% U23Gil Vicente – U23Leixoes · Ázsiai hendikep: U23Gil Vicente (+0.5) @1.39 (fair 1.454)",
+   "-4.7% Araz Naxcivan – Qarabag Baku · Ázsiai hendikep: Qarabag Baku (-1) @1.44 (fair 1.51)",
+   "-4.7% Atl. Madrid 2 – Rayo Majadahonda · Gólszám 2: Több @1.3 (fair 1.364)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 4,
+  "fast": false,
+  "fixtures_checked": 34,
+  "fixtures_both": 18,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 16,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-2.0% Hiroshima – Akita · Győztes (hosszabbítással): Hiroshima győz @1.05 (fair 1.072)",
+   "-2.4% Tokyo Alvark – Altiri Chiba · Győztes (hosszabbítással): Tokyo Alvark győz @1.04 (fair 1.065)",
+   "-3.0% Veresz Rivne – Levy Bereg Kijev · Gólszám 3: Kevesebb @1.3 (fair 1.34)",
+   "-3.3% Veresz Rivne – Levy Bereg Kijev · Gólszám 2.75: Kevesebb @1.46 (fair 1.51)",
+   "-4.0% Zorya Luganszk – Kudrivka · Ázsiai hendikep: Zorya Luganszk (-0.75) @1.53 (fair 1.593)"
   ],
   "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
   "api_calls": 1,
