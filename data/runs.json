@@ -1,49 +1,5 @@
 [
  {
-  "time": "2026-12-06T14:46:34.118568+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 101,
-  "fixtures_both": 0,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "snapshots": 471,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 0,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-06T14:51:34.117715+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 101,
-  "fixtures_both": 0,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "snapshots": 471,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 0,
-  "free_calls": 0
- },
- {
   "time": "2026-12-06T14:56:34.117909+00:00",
   "mode": "hu",
   "settled": 0,
@@ -22138,6 +22094,218 @@
   "placed": 0,
   "not_executable": 0,
   "api_calls": 0,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-07T18:18:43.031940+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnodds:Tennis": 74
+   },
+   "pinnfeed": {
+    "soccer": 656,
+    "tennis": 150,
+    "paired": 0
+   },
+   "live_fixtures": 258
+  },
+  "top_ev": [
+   "+1.0% Fiorentina – Cagliari · 1X2: Fiorentina győz @1.74 (fair 1.723)",
+   "-0.1% Fiorentina – Cagliari · Ázsiai hendikep: Fiorentina (+0) @1.29 (fair 1.292)",
+   "-0.3% Sevilla – Malaga · 1X2: Sevilla győz @1.46 (fair 1.465)",
+   "-0.4% Dordrecht – Vitesse · Gólszám 2: Több @1.49 (fair 1.496)",
+   "-0.8% Dordrecht – Vitesse · Gólszám 1.5: Több @1.31 (fair 1.321)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 28,
+  "fixtures_both": 21,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 15,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-1.9% Utrecht 2 – Almere City · Gólszám 5.5: Kevesebb @1.24 (fair 1.264)",
+   "-2.5% Hibernian – Rangers · Gólszám 4.5: Kevesebb @1.19 (fair 1.22)",
+   "-2.8% Zaragoza – Aguilas FC · 1X2: Zaragoza győz @1.33 (fair 1.368)",
+   "-3.1% Sevilla – Malaga · 1X2: Sevilla győz @1.42 (fair 1.465)",
+   "-3.1% Guiseley AFC – Notts County · Gólszám 4.5: Kevesebb @1.19 (fair 1.228)"
+  ],
+  "snapshots": 206,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 0,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-07T18:23:43.031261+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "boosts": 0,
+  "kit_prefetch": {},
+  "classic": {
+   "events": 237,
+   "paired": 105,
+   "classic_only": 29
+  },
+  "tippmix_matches": 565,
+  "pinnacle_fixtures": 999,
+  "paired": 262,
+  "by_sport": {
+   "Soccer": [
+    158,
+    118
+   ],
+   "Tennis": [
+    97,
+    37
+   ],
+   "Basketball": [
+    110,
+    86
+   ],
+   "Ice Hockey": [
+    16,
+    17
+   ],
+   "Handball": [
+    16,
+    0
+   ],
+   "Volleyball": [
+    25,
+    0
+   ],
+   "Table Tennis": [
+    26,
+    0
+   ],
+   "Cricket": [
+    7,
+    3
+   ],
+   "Badminton": [
+    0,
+    0
+   ],
+   "Darts": [
+    15,
+    0
+   ],
+   "Futsal": [
+    2,
+    0
+   ],
+   "Waterpolo": [
+    8,
+    0
+   ],
+   "ESport Counter-Strike": [
+    10,
+    0
+   ],
+   "ESport Dota": [
+    1,
+    0
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    66,
+    0
+   ],
+   "eBasketball": [
+    8,
+    0
+   ],
+   "American Football": [
+    0,
+    1
+   ],
+   "Boxing": [
+    0,
+    0
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    0
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    0,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    0,
+    0
+   ]
+  },
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "soccer": 655,
+    "tennis": 156,
+    "paired": 0
+   },
+   "live_fixtures": 258
+  },
+  "top_ev": [
+   "+3.0% Kolding – Midtjylland · Ázsiai hendikep: Kolding (+0.5) @2.07 (fair 2.009)",
+   "+1.5% Kolding – Midtjylland · Ázsiai hendikep: Kolding (+1) @1.62 (fair 1.596)",
+   "+1.0% Fiorentina – Cagliari · 1X2: Fiorentina győz @1.74 (fair 1.723)",
+   "+0.7% Kolding – Midtjylland · Ázsiai hendikep: Kolding (+0) @3.1 (fair 3.078)",
+   "-0.1% Fiorentina – Cagliari · Ázsiai hendikep: Fiorentina (+0) @1.29 (fair 1.292)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": false,
+  "fixtures_checked": 68,
+  "fixtures_both": 32,
+  "rejected_mismatch": 0,
+  "candidates": 1,
+  "steam_fixtures": 0,
+  "classic_checked": 35,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-1.9% Utrecht 2 – Almere City · Gólszám 5.5: Kevesebb @1.24 (fair 1.264)",
+   "-2.5% Hibernian – Rangers · Gólszám 4.5: Kevesebb @1.19 (fair 1.22)",
+   "-2.8% Zaragoza – Aguilas FC · 1X2: Zaragoza győz @1.33 (fair 1.368)",
+   "-3.1% Sevilla – Malaga · 1X2: Sevilla győz @1.42 (fair 1.465)",
+   "-3.1% Guiseley AFC – Notts County · Gólszám 4.5: Kevesebb @1.19 (fair 1.228)"
+  ],
+  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
+  "api_calls": 1,
   "free_calls": 0
  }
 ]
