@@ -1,219 +1,5 @@
 [
  {
-  "time": "2026-12-06T03:44:16.641301+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 15,
-  "fixtures_both": 0,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "snapshots": 581,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 0,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-06T03:49:16.641534+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 15,
-  "fixtures_both": 0,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "snapshots": 581,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 0,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-06T03:54:16.641842+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "boosts": 0,
-  "classic": {
-   "events": 470,
-   "paired": 251,
-   "classic_only": 21
-  },
-  "tippmix_matches": 1482,
-  "pinnacle_fixtures": 2366,
-  "paired": 538,
-  "by_sport": {
-   "Soccer": [
-    707,
-    342
-   ],
-   "Tennis": [
-    75,
-    0
-   ],
-   "Basketball": [
-    302,
-    106
-   ],
-   "Ice Hockey": [
-    91,
-    46
-   ],
-   "Handball": [
-    42,
-    14
-   ],
-   "Volleyball": [
-    86,
-    8
-   ],
-   "Table Tennis": [
-    6,
-    0
-   ],
-   "Cricket": [
-    28,
-    3
-   ],
-   "Badminton": [
-    5,
-    0
-   ],
-   "Darts": [
-    2,
-    0
-   ],
-   "Futsal": [
-    0,
-    0
-   ],
-   "Waterpolo": [
-    0,
-    0
-   ],
-   "ESport Counter-Strike": [
-    21,
-    6
-   ],
-   "ESport Dota": [
-    11,
-    0
-   ],
-   "ESport League of Legends": [
-    0,
-    0
-   ],
-   "eSoccer": [
-    90,
-    0
-   ],
-   "eBasketball": [
-    11,
-    0
-   ],
-   "American Football": [
-    0,
-    11
-   ],
-   "Boxing": [
-    1,
-    2
-   ],
-   "MMA": [
-    0,
-    0
-   ],
-   "Snooker": [
-    0,
-    0
-   ],
-   "Rugby": [
-    0,
-    0
-   ],
-   "Aussie Rules": [
-    0,
-    0
-   ],
-   "Squash": [
-    0,
-    0
-   ],
-   "Baseball": [
-    0,
-    0
-   ],
-   "Beach Volley": [
-    0,
-    0
-   ],
-   "Bandy": [
-    0,
-    0
-   ],
-   "Floorball": [
-    4,
-    0
-   ]
-  },
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": false,
-  "fixtures_checked": 183,
-  "fixtures_both": 0,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "replayed": 0,
-  "replay_due": 1,
-  "replay_bets": 0,
-  "snapshots": 581,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-06T03:59:16.641522+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 15,
-  "fixtures_both": 0,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "snapshots": 581,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 0,
-  "free_calls": 0
- },
- {
   "time": "2026-12-06T04:04:16.641650+00:00",
   "mode": "hu",
   "settled": 0,
@@ -19843,6 +19629,299 @@
    "-1.0% Igdir FK – Sivasspor · Gólszám 4.5: Kevesebb @1.19 (fair 1.202)",
    "-1.4% Pakhtakor Taskent – Tractor Sazi Tabriz · Ázsiai hendikep: Pakhtakor Taskent (+0.25) @1.43 (fair 1.451)",
    "-1.5% Tokyo Alvark – Altiri Chiba · Győztes (hosszabbítással): Tokyo Alvark győz @1.03 (fair 1.046)"
+  ],
+  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
+  "api_calls": 1,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-07T08:07:26.895112+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnapi:Soccer": 659,
+    "pinnodds:Cricket": 4
+   },
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 303
+  },
+  "top_ev": [
+   "-5.3% RANS Nusantara – Barito Putera · Ázsiai hendikep: RANS Nusantara (+0) @1.81 (fair 1.91)",
+   "-7.1% Juba Sangha FC – Northern Utd. · Ázsiai hendikep: Northern Utd. (+0.5) @1.95 (fair 2.098)",
+   "-7.1% Yangon Royals – ISPE · Gólszám 4.5: Több @1.93 (fair 2.078)",
+   "-7.3% Juba Sangha FC – Northern Utd. · Gólszám 3: Kevesebb @1.56 (fair 1.683)",
+   "-7.7% RANS Nusantara – Barito Putera · Gólszám 2.5: Több @1.79 (fair 1.939)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 4,
+  "fast": true,
+  "fixtures_checked": 21,
+  "fixtures_both": 6,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 14,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-1.5% Tokyo Alvark – Altiri Chiba · Győztes (hosszabbítással): Tokyo Alvark győz @1.03 (fair 1.046)",
+   "-2.5% Hiroshima – Akita · Győztes (hosszabbítással): Hiroshima győz @1.05 (fair 1.076)",
+   "-3.7% Tokyo Alvark – Altiri Chiba · Hendikep (hosszabbítással): Tokyo Alvark (-17.5) @1.74 (fair 1.806)",
+   "-3.9% Shinshu – Chiba Jets · Győztes (hosszabbítással): Chiba Jets győz @1.64 (fair 1.707)",
+   "-4.1% J. Fekete – M. Krajci · Győztes: M. Krajci győz @1.15 (fair 1.2)"
+  ],
+  "snapshots": 45,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 0,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-07T08:12:26.894336+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 303
+  },
+  "top_ev": [
+   "-6.2% Dagon Star Utd. – Chinland FC (GFA) · Ázsiai hendikep: Dagon Star Utd. (-1.5) @1.8 (fair 1.919)",
+   "-6.7% Juba Sangha FC – Northern Utd. · Gólszám 3: Kevesebb @1.57 (fair 1.683)",
+   "-7.1% Juba Sangha FC – Northern Utd. · Ázsiai hendikep: Northern Utd. (+0.5) @1.95 (fair 2.098)",
+   "-8.1% Yangon Royals – ISPE · Gólszám 4.5: Több @1.91 (fair 2.078)",
+   "-9.1% Juba Sangha FC – Northern Utd. · Gólszám 2.5: Kevesebb @1.96 (fair 2.156)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 3,
+  "fast": true,
+  "fixtures_checked": 18,
+  "fixtures_both": 3,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 14,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-1.5% Tokyo Alvark – Altiri Chiba · Győztes (hosszabbítással): Tokyo Alvark győz @1.03 (fair 1.046)",
+   "-2.5% Hiroshima – Akita · Győztes (hosszabbítással): Hiroshima győz @1.05 (fair 1.076)",
+   "-3.7% Tokyo Alvark – Altiri Chiba · Hendikep (hosszabbítással): Tokyo Alvark (-17.5) @1.74 (fair 1.806)",
+   "-3.9% Shinshu – Chiba Jets · Győztes (hosszabbítással): Chiba Jets győz @1.64 (fair 1.707)",
+   "-4.1% J. Fekete – M. Krajci · Győztes: M. Krajci győz @1.15 (fair 1.2)"
+  ],
+  "snapshots": 45,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 0,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-07T08:17:26.894387+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 303
+  },
+  "top_ev": [
+   "-6.2% Dagon Star Utd. – Chinland FC (GFA) · Ázsiai hendikep: Dagon Star Utd. (-1.5) @1.8 (fair 1.919)",
+   "-7.1% Juba Sangha FC – Northern Utd. · Ázsiai hendikep: Northern Utd. (+0.5) @1.95 (fair 2.098)",
+   "-7.3% Juba Sangha FC – Northern Utd. · Gólszám 3: Kevesebb @1.56 (fair 1.683)",
+   "-9.1% Juba Sangha FC – Northern Utd. · Gólszám 2.5: Kevesebb @1.96 (fair 2.156)",
+   "-10.3% Dagon Star Utd. – Chinland FC (GFA) · Gólszám 4: Több @1.86 (fair 2.074)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 3,
+  "fast": true,
+  "fixtures_checked": 18,
+  "fixtures_both": 3,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 14,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-1.5% Tokyo Alvark – Altiri Chiba · Győztes (hosszabbítással): Tokyo Alvark győz @1.03 (fair 1.046)",
+   "-2.5% Hiroshima – Akita · Győztes (hosszabbítással): Hiroshima győz @1.05 (fair 1.076)",
+   "-3.7% Tokyo Alvark – Altiri Chiba · Hendikep (hosszabbítással): Tokyo Alvark (-17.5) @1.74 (fair 1.806)",
+   "-3.9% Shinshu – Chiba Jets · Győztes (hosszabbítással): Chiba Jets győz @1.64 (fair 1.707)",
+   "-4.1% J. Fekete – M. Krajci · Győztes: M. Krajci győz @1.15 (fair 1.2)"
+  ],
+  "snapshots": 45,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 0,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-07T08:22:26.894546+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "boosts": 0,
+  "kit_prefetch": {},
+  "classic": {
+   "events": 323,
+   "paired": 144,
+   "classic_only": 50
+  },
+  "tippmix_matches": 654,
+  "pinnacle_fixtures": 947,
+  "paired": 329,
+  "by_sport": {
+   "Soccer": [
+    212,
+    180
+   ],
+   "Tennis": [
+    104,
+    42
+   ],
+   "Basketball": [
+    110,
+    85
+   ],
+   "Ice Hockey": [
+    22,
+    18
+   ],
+   "Handball": [
+    27,
+    0
+   ],
+   "Volleyball": [
+    18,
+    0
+   ],
+   "Table Tennis": [
+    47,
+    0
+   ],
+   "Cricket": [
+    7,
+    3
+   ],
+   "Badminton": [
+    0,
+    0
+   ],
+   "Darts": [
+    15,
+    0
+   ],
+   "Futsal": [
+    1,
+    0
+   ],
+   "Waterpolo": [
+    6,
+    0
+   ],
+   "ESport Counter-Strike": [
+    27,
+    0
+   ],
+   "ESport Dota": [
+    12,
+    0
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    38,
+    0
+   ],
+   "eBasketball": [
+    4,
+    0
+   ],
+   "American Football": [
+    0,
+    1
+   ],
+   "Boxing": [
+    0,
+    0
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    0
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    0,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    4,
+    0
+   ]
+  },
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 310
+  },
+  "top_ev": [
+   "+1.1% Vora – AF Elbasani · Ázsiai hendikep: Vora (+0) @1.78 (fair 1.76)",
+   "-1.0% Radnicki Nis – IMT Novi Belgrád · Gólszám 1.5: Több @1.35 (fair 1.363)",
+   "-1.8% Veresz Rivne – Levy Bereg Kijev · Gólszám 1.5: Több @1.41 (fair 1.436)",
+   "-1.9% Veresz Rivne – Levy Bereg Kijev · Gólszám 2: Több @1.71 (fair 1.743)",
+   "-2.0% Radnicki Nis – IMT Novi Belgrád · Ázsiai hendikep: IMT Novi Belgrád (+0.5) @1.28 (fair 1.306)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 21,
+  "fast": false,
+  "fixtures_checked": 82,
+  "fixtures_both": 49,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 44,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-1.0% Igdir FK – Sivasspor · Gólszám 4.5: Kevesebb @1.19 (fair 1.202)",
+   "-1.5% Tokyo Alvark – Altiri Chiba · Győztes (hosszabbítással): Tokyo Alvark győz @1.03 (fair 1.046)",
+   "-2.2% Pakhtakor Taskent – Tractor Sazi Tabriz · Gólszám 3.5: Kevesebb @1.23 (fair 1.258)",
+   "-2.5% Hiroshima – Akita · Győztes (hosszabbítással): Hiroshima győz @1.05 (fair 1.076)",
+   "-2.5% Radnicki Nis – IMT Novi Belgrád · Gólszám 3: Kevesebb @1.39 (fair 1.425)"
   ],
   "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
   "api_calls": 1,
