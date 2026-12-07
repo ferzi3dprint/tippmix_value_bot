@@ -7849,7 +7849,7 @@
   "closing_fair_prob": 0.36426,
   "closing_fair_odds": 2.745,
   "closing_sharp_odds": 2.54,
-  "closing_at": "2026-12-07T16:23:43.028381+00:00",
+  "closing_at": "2026-12-07T18:03:43.030778+00:00",
   "clv": -0.10028
  },
  {
@@ -7866,6 +7866,40 @@
   "fair_prob": 0.58532,
   "ev": 0.03017,
   "band": "1.50–1.80",
+  "trigger": "normál",
+  "bet": false
+ },
+ {
+  "fixture_id": "pin:1641440962",
+  "market_id": 101,
+  "outcome_id": 101,
+  "first_at": "2026-12-07T18:03:43.030778+00:00",
+  "start": "2026-12-07T19:00:00Z",
+  "home": "U21Preston",
+  "away": "U21Burnley",
+  "tournament": "U21 Angol Premier League Cup",
+  "label": "1X2: U21Preston győz",
+  "odds": 2.29,
+  "fair_prob": 0.45718,
+  "ev": 0.04695,
+  "band": "2.10–2.50",
+  "trigger": "normál",
+  "bet": false
+ },
+ {
+  "fixture_id": "pin:1641442223",
+  "market_id": 101,
+  "outcome_id": 103,
+  "first_at": "2026-12-07T18:03:43.030778+00:00",
+  "start": "2026-12-07T19:00:00Z",
+  "home": "U21Sheffield Utd.",
+  "away": "U21Brighton",
+  "tournament": "U21 Angol Premier League Cup",
+  "label": "1X2: U21Brighton győz",
+  "odds": 2.02,
+  "fair_prob": 0.51796,
+  "ev": 0.04627,
+  "band": "1.80–2.10",
   "trigger": "normál",
   "bet": false
  }
