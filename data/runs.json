@@ -1,219 +1,5 @@
 [
  {
-  "time": "2026-12-06T02:44:16.639931+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 7,
-  "fixtures_both": 0,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "snapshots": 597,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 0,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-06T02:49:16.640163+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 7,
-  "fixtures_both": 0,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "snapshots": 597,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 0,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-06T02:54:16.640124+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "boosts": 0,
-  "classic": {
-   "events": 483,
-   "paired": 253,
-   "classic_only": 23
-  },
-  "tippmix_matches": 1458,
-  "pinnacle_fixtures": 2366,
-  "paired": 542,
-  "by_sport": {
-   "Soccer": [
-    698,
-    341
-   ],
-   "Tennis": [
-    77,
-    0
-   ],
-   "Basketball": [
-    306,
-    107
-   ],
-   "Ice Hockey": [
-    92,
-    49
-   ],
-   "Handball": [
-    42,
-    14
-   ],
-   "Volleyball": [
-    86,
-    8
-   ],
-   "Table Tennis": [
-    17,
-    0
-   ],
-   "Cricket": [
-    32,
-    5
-   ],
-   "Badminton": [
-    5,
-    0
-   ],
-   "Darts": [
-    2,
-    0
-   ],
-   "Futsal": [
-    0,
-    0
-   ],
-   "Waterpolo": [
-    0,
-    0
-   ],
-   "ESport Counter-Strike": [
-    22,
-    6
-   ],
-   "ESport Dota": [
-    11,
-    0
-   ],
-   "ESport League of Legends": [
-    0,
-    0
-   ],
-   "eSoccer": [
-    55,
-    0
-   ],
-   "eBasketball": [
-    8,
-    0
-   ],
-   "American Football": [
-    0,
-    11
-   ],
-   "Boxing": [
-    1,
-    1
-   ],
-   "MMA": [
-    0,
-    0
-   ],
-   "Snooker": [
-    0,
-    0
-   ],
-   "Rugby": [
-    0,
-    0
-   ],
-   "Aussie Rules": [
-    0,
-    0
-   ],
-   "Squash": [
-    0,
-    0
-   ],
-   "Baseball": [
-    0,
-    0
-   ],
-   "Beach Volley": [
-    0,
-    0
-   ],
-   "Bandy": [
-    0,
-    0
-   ],
-   "Floorball": [
-    4,
-    0
-   ]
-  },
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": false,
-  "fixtures_checked": 104,
-  "fixtures_both": 0,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "replayed": 0,
-  "replay_due": 4,
-  "replay_bets": 0,
-  "snapshots": 597,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 4,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-06T02:59:16.640599+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 4,
-  "fixtures_both": 0,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "snapshots": 597,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 0,
-  "free_calls": 0
- },
- {
   "time": "2026-12-06T03:04:16.640506+00:00",
   "mode": "hu",
   "settled": 0,
@@ -19618,6 +19404,299 @@
   "top_ev_classic": [
    "-1.0% Al-Ahli (KSA) – Shabab Al-Ahli (UAE) · Gólszám 4.5: Kevesebb @1.24 (fair 1.253)",
    "-1.6% Tokyo Alvark – Altiri Chiba · Győztes (hosszabbítással): Tokyo Alvark győz @1.03 (fair 1.046)",
+   "-2.5% Radnicki Nis – IMT Novi Belgrád · Gólszám 3: Kevesebb @1.39 (fair 1.425)",
+   "-2.5% Hiroshima – Akita · Győztes (hosszabbítással): Hiroshima győz @1.05 (fair 1.077)",
+   "-2.8% Nagaland United SC – Chanmari · Gólszám 3.5: Kevesebb @1.45 (fair 1.491)"
+  ],
+  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
+  "api_calls": 1,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-07T07:07:26.892939+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnapi:Basketball": 113,
+    "pinnodds:Cricket": 4
+   },
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 298
+  },
+  "top_ev": [
+   "-3.7% Persiku Kudus – Sumsel Utd. · Gólszám 3.5: Kevesebb @1.64 (fair 1.702)",
+   "-4.9% RANS Nusantara – Barito Putera · Ázsiai hendikep: Barito Putera (-0) @1.71 (fair 1.798)",
+   "-7.6% Persiku Kudus – Sumsel Utd. · Gólszám 3: Kevesebb @2.05 (fair 2.217)",
+   "-8.7% Persiku Kudus – Sumsel Utd. · Ázsiai hendikep: Sumsel Utd. (-1.5) @1.73 (fair 1.894)",
+   "-8.8% RANS Nusantara – Barito Putera · Gólszám 2.5: Több @1.8 (fair 1.973)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 3,
+  "fast": true,
+  "fixtures_checked": 7,
+  "fixtures_both": 5,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 2,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-6.2% P. Delage – J. van Herzeele · Játékszám 21.5: Több @1.74 (fair 1.856)",
+   "-6.4% P. Delage – J. van Herzeele · Győztes: P. Delage győz @1.43 (fair 1.527)",
+   "-7.2% A. Deckers – N. Slavic · Győztes: A. Deckers győz @1.37 (fair 1.476)",
+   "-9.8% P. Delage – J. van Herzeele · Játékszám 22.5: Kevesebb @1.65 (fair 1.83)",
+   "-10.2% P. Delage – J. van Herzeele · Játékszám 22.5: Több @1.98 (fair 2.205)"
+  ],
+  "snapshots": 30,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 0,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-07T07:12:26.893030+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 298
+  },
+  "top_ev": [
+   "-3.7% Persiku Kudus – Sumsel Utd. · Gólszám 3.5: Kevesebb @1.64 (fair 1.702)",
+   "-4.9% RANS Nusantara – Barito Putera · Ázsiai hendikep: Barito Putera (-0) @1.71 (fair 1.798)",
+   "-7.6% Persiku Kudus – Sumsel Utd. · Gólszám 3: Kevesebb @2.05 (fair 2.217)",
+   "-8.7% Persiku Kudus – Sumsel Utd. · Ázsiai hendikep: Sumsel Utd. (-1.5) @1.73 (fair 1.894)",
+   "-8.8% RANS Nusantara – Barito Putera · Gólszám 2.5: Több @1.8 (fair 1.973)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 3,
+  "fast": true,
+  "fixtures_checked": 7,
+  "fixtures_both": 5,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 2,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-6.2% P. Delage – J. van Herzeele · Játékszám 21.5: Több @1.74 (fair 1.856)",
+   "-6.4% P. Delage – J. van Herzeele · Győztes: P. Delage győz @1.43 (fair 1.527)",
+   "-7.2% A. Deckers – N. Slavic · Győztes: A. Deckers győz @1.37 (fair 1.476)",
+   "-9.8% P. Delage – J. van Herzeele · Játékszám 22.5: Kevesebb @1.65 (fair 1.83)",
+   "-10.2% P. Delage – J. van Herzeele · Játékszám 22.5: Több @1.98 (fair 2.205)"
+  ],
+  "snapshots": 30,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 0,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-07T07:17:26.893128+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 298
+  },
+  "top_ev": [
+   "-3.7% Persiku Kudus – Sumsel Utd. · Gólszám 3.5: Kevesebb @1.64 (fair 1.702)",
+   "-4.9% RANS Nusantara – Barito Putera · Ázsiai hendikep: Barito Putera (-0) @1.71 (fair 1.798)",
+   "-7.6% Persiku Kudus – Sumsel Utd. · Gólszám 3: Kevesebb @2.05 (fair 2.217)",
+   "-8.7% Persiku Kudus – Sumsel Utd. · Ázsiai hendikep: Sumsel Utd. (-1.5) @1.73 (fair 1.894)",
+   "-8.8% RANS Nusantara – Barito Putera · Gólszám 2.5: Több @1.8 (fair 1.973)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 3,
+  "fast": true,
+  "fixtures_checked": 7,
+  "fixtures_both": 5,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 2,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-6.2% P. Delage – J. van Herzeele · Játékszám 21.5: Több @1.74 (fair 1.856)",
+   "-6.4% P. Delage – J. van Herzeele · Győztes: P. Delage győz @1.43 (fair 1.527)",
+   "-7.2% A. Deckers – N. Slavic · Győztes: A. Deckers győz @1.37 (fair 1.476)",
+   "-9.8% P. Delage – J. van Herzeele · Játékszám 22.5: Kevesebb @1.65 (fair 1.83)",
+   "-10.2% P. Delage – J. van Herzeele · Játékszám 22.5: Több @1.98 (fair 2.205)"
+  ],
+  "snapshots": 30,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 0,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-07T07:22:26.893709+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "boosts": 0,
+  "kit_prefetch": {},
+  "classic": {
+   "events": 334,
+   "paired": 144,
+   "classic_only": 51
+  },
+  "tippmix_matches": 571,
+  "pinnacle_fixtures": 926,
+  "paired": 316,
+  "by_sport": {
+   "Soccer": [
+    202,
+    167
+   ],
+   "Tennis": [
+    70,
+    43
+   ],
+   "Basketball": [
+    106,
+    84
+   ],
+   "Ice Hockey": [
+    17,
+    18
+   ],
+   "Handball": [
+    21,
+    0
+   ],
+   "Volleyball": [
+    16,
+    0
+   ],
+   "Table Tennis": [
+    31,
+    0
+   ],
+   "Cricket": [
+    8,
+    3
+   ],
+   "Badminton": [
+    0,
+    0
+   ],
+   "Darts": [
+    15,
+    0
+   ],
+   "Futsal": [
+    1,
+    0
+   ],
+   "Waterpolo": [
+    1,
+    0
+   ],
+   "ESport Counter-Strike": [
+    27,
+    0
+   ],
+   "ESport Dota": [
+    11,
+    0
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    37,
+    0
+   ],
+   "eBasketball": [
+    4,
+    0
+   ],
+   "American Football": [
+    0,
+    1
+   ],
+   "Boxing": [
+    0,
+    0
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    0
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    0,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    4,
+    0
+   ]
+  },
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 297
+  },
+  "top_ev": [
+   "-0.0% Vora – AF Elbasani · Ázsiai hendikep: Vora (+0) @1.83 (fair 1.83)",
+   "-1.0% Radnicki Nis – IMT Novi Belgrád · Gólszám 1.5: Több @1.35 (fair 1.363)",
+   "-1.2% U21Shabab Al Ahli Dubai – U21Al Arabi · Gólszám 5.5: Kevesebb @1.74 (fair 1.76)",
+   "-1.8% Veresz Rivne – Levy Bereg Kijev · Gólszám 1.5: Több @1.41 (fair 1.436)",
+   "-1.9% Veresz Rivne – Levy Bereg Kijev · Gólszám 2: Több @1.71 (fair 1.743)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 12,
+  "fast": false,
+  "fixtures_checked": 77,
+  "fixtures_both": 32,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 51,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-1.6% Tokyo Alvark – Altiri Chiba · Győztes (hosszabbítással): Tokyo Alvark győz @1.03 (fair 1.046)",
+   "-1.9% Carlos Eduardo Lino – N. Kicker · Győztes: N. Kicker győz @1.01 (fair 1.03)",
    "-2.5% Radnicki Nis – IMT Novi Belgrád · Gólszám 3: Kevesebb @1.39 (fair 1.425)",
    "-2.5% Hiroshima – Akita · Győztes (hosszabbítással): Hiroshima győz @1.05 (fair 1.077)",
    "-2.8% Nagaland United SC – Chanmari · Gólszám 3.5: Kevesebb @1.45 (fair 1.491)"
