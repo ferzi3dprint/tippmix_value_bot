@@ -1,153 +1,5 @@
 [
  {
-  "time": "2026-12-05T23:44:53.065838+00:00",
-  "mode": "hu",
-  "settled": 2,
-  "boosts": 0,
-  "classic": {
-   "events": 474,
-   "paired": 263,
-   "classic_only": 34
-  },
-  "tippmix_matches": 1416,
-  "pinnacle_fixtures": 2366,
-  "paired": 560,
-  "by_sport": {
-   "Soccer": [
-    668,
-    343
-   ],
-   "Tennis": [
-    52,
-    0
-   ],
-   "Basketball": [
-    319,
-    110
-   ],
-   "Ice Hockey": [
-    114,
-    62
-   ],
-   "Handball": [
-    42,
-    14
-   ],
-   "Volleyball": [
-    88,
-    8
-   ],
-   "Table Tennis": [
-    15,
-    0
-   ],
-   "Cricket": [
-    36,
-    5
-   ],
-   "Badminton": [
-    5,
-    0
-   ],
-   "Darts": [
-    1,
-    0
-   ],
-   "Futsal": [
-    0,
-    0
-   ],
-   "Waterpolo": [
-    0,
-    0
-   ],
-   "ESport Counter-Strike": [
-    23,
-    6
-   ],
-   "ESport Dota": [
-    9,
-    0
-   ],
-   "ESport League of Legends": [
-    0,
-    0
-   ],
-   "eSoccer": [
-    31,
-    0
-   ],
-   "eBasketball": [
-    8,
-    0
-   ],
-   "American Football": [
-    0,
-    11
-   ],
-   "Boxing": [
-    1,
-    1
-   ],
-   "MMA": [
-    0,
-    0
-   ],
-   "Snooker": [
-    0,
-    0
-   ],
-   "Rugby": [
-    0,
-    0
-   ],
-   "Aussie Rules": [
-    0,
-    0
-   ],
-   "Squash": [
-    0,
-    0
-   ],
-   "Baseball": [
-    0,
-    0
-   ],
-   "Beach Volley": [
-    0,
-    0
-   ],
-   "Bandy": [
-    0,
-    0
-   ],
-   "Floorball": [
-    4,
-    0
-   ]
-  },
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": false,
-  "fixtures_checked": 286,
-  "fixtures_both": 0,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "replayed": 39,
-  "replay_due": 40,
-  "replay_bets": 1,
-  "snapshots": 738,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 1,
-  "free_calls": 39
- },
- {
   "time": "2026-12-05T23:54:15.336584+00:00",
   "mode": "hu",
   "settled": 0,
@@ -19259,6 +19111,48 @@
   ],
   "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
   "api_calls": 1,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-07T04:32:04.818010+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnapi:Boxing": 7,
+    "pinnapi:Cricket": 4,
+    "pinnapi:Volleyball": 0,
+    "pinnapi:Handball": 0,
+    "pinnodds:Soccer": 630
+   },
+   "pinnfeed": {
+    "disabled": "ip_limit"
+   },
+   "live_fixtures": 274
+  },
+  "top_ev": [],
+  "rejected_examples": [],
+  "no_main_market": 1,
+  "fast": true,
+  "fixtures_checked": 2,
+  "fixtures_both": 1,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 1,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-6.3% M. Malaszszak – Yas. Uchiyama · Játékszám 22.5: Kevesebb @1.68 (fair 1.793)",
+   "-6.7% M. Malaszszak – Yas. Uchiyama · Győztes: Yas. Uchiyama győz @1.45 (fair 1.555)",
+   "-9.5% M. Malaszszak – Yas. Uchiyama · Játékszám 21.5: Kevesebb @1.92 (fair 2.123)",
+   "-10.1% M. Malaszszak – Yas. Uchiyama · Játékszám 21.5: Több @1.7 (fair 1.891)",
+   "-14.2% M. Malaszszak – Yas. Uchiyama · Játékszám 22.5: Több @1.94 (fair 2.26)"
+  ],
+  "snapshots": 23,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 0,
   "free_calls": 0
  }
 ]
