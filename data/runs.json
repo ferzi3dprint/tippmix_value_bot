@@ -1,195 +1,5 @@
 [
  {
-  "time": "2026-12-06T16:26:34.119449+00:00",
-  "mode": "hu",
-  "settled": 3,
-  "rechecked": 7,
-  "boosts": 0,
-  "kit_prefetch": {
-   "pinnapi:Soccer": 621,
-   "pinnapi:Tennis": 46,
-   "pinnapi:Basketball": 173,
-   "pinnapi:Ice Hockey": 86,
-   "pinnodds:American Football": 13,
-   "pinnodds:Rugby": 1,
-   "pinnodds:Boxing": 7,
-   "pinnodds:Cricket": 2
-  },
-  "classic": {
-   "events": 361,
-   "paired": 206,
-   "classic_only": 39
-  },
-  "tippmix_matches": 633,
-  "pinnacle_fixtures": 949,
-  "paired": 373,
-  "by_sport": {
-   "Soccer": [
-    224,
-    172
-   ],
-   "Tennis": [
-    41,
-    9
-   ],
-   "Basketball": [
-    160,
-    125
-   ],
-   "Ice Hockey": [
-    49,
-    52
-   ],
-   "Handball": [
-    31,
-    0
-   ],
-   "Volleyball": [
-    23,
-    0
-   ],
-   "Table Tennis": [
-    39,
-    0
-   ],
-   "Cricket": [
-    17,
-    2
-   ],
-   "Badminton": [
-    0,
-    0
-   ],
-   "Darts": [
-    1,
-    0
-   ],
-   "Futsal": [
-    1,
-    0
-   ],
-   "Waterpolo": [
-    2,
-    0
-   ],
-   "ESport Counter-Strike": [
-    7,
-    0
-   ],
-   "ESport Dota": [
-    3,
-    0
-   ],
-   "ESport League of Legends": [
-    0,
-    0
-   ],
-   "eSoccer": [
-    30,
-    0
-   ],
-   "eBasketball": [
-    2,
-    0
-   ],
-   "American Football": [
-    0,
-    12
-   ],
-   "Boxing": [
-    0,
-    0
-   ],
-   "MMA": [
-    0,
-    0
-   ],
-   "Snooker": [
-    0,
-    0
-   ],
-   "Rugby": [
-    0,
-    1
-   ],
-   "Aussie Rules": [
-    0,
-    0
-   ],
-   "Squash": [
-    0,
-    0
-   ],
-   "Baseball": [
-    0,
-    0
-   ],
-   "Beach Volley": [
-    0,
-    0
-   ],
-   "Bandy": [
-    0,
-    0
-   ],
-   "Floorball": [
-    3,
-    0
-   ]
-  },
-  "live_ref": {
-   "kit": {
-    "pinnapi:Volleyball": 0,
-    "pinnapi:Handball": 0
-   },
-   "pinnfeed": {
-    "error": "PinnFeed 429 (napi keret vagy sebesség): {\"error\":{\"code\":\"ip_limit\",\"message\":\"The Free plan allows 2 distinct client I"
-   },
-   "live_fixtures": 373
-  },
-  "top_ev": [
-   "+24.9% Venezia – Sassuolo · Gólszám 3.5: Több @3.05 (fair 2.443)",
-   "+20.3% Dallas – St. Louis · Ázsiai hendikep: St. Louis (-0.5) @3.25 (fair 2.702)",
-   "+16.6% AD Ceuta – Albacete · Ázsiai hendikep: AD Ceuta (-0.5) @2.5 (fair 2.144)",
-   "+15.7% Torreense – Sporting CP 2 · Ázsiai hendikep: Torreense (-0.5) @2.23 (fair 1.927)",
-   "+14.8% Ham-Kam – Sandefjord · Ázsiai hendikep: Ham-Kam (-0.5) @2.41 (fair 2.099)"
-  ],
-  "rejected_examples": [
-   "Juventus - Udinese <-> Juventus - Udinese [1.0] TM [7.0, 1.5, 4.2] / ref [1.7519, 4.14, 3.63]",
-   "Charlotte FC - Cincinnati <-> Charlotte FC - FC Cincinnati [1.0] TM [2.75, 2.38, 3.5] / ref [1.7634, 3.3, 4.58]",
-   "Sp. Gijon - Granada <-> Sporting Gijon - Granada [1.0] TM [3.5, 2.1, 3.25] / ref [1.9901, 2.7, 4.69]",
-   "Gremio RS - Palmeiras SP <-> Gremio - Palmeiras [1.0] TM [1.64, 5.5, 3.25] / ref [3.18, 1.7576, 4.89]",
-   "Milan - Parma <-> AC Milan - Parma [1.0] TM [10.0, 1.27, 6.0] / ref [1.7692, 4.39, 3.4]",
-   "Marseille - Nice <-> Marseille - Nice [1.0] TM [3.45, 2.05, 3.65] / ref [1.9009, 3.16, 4.11]",
-   "Atl. Madrid - Betis <-> Atletico Madrid - Real Betis [0.86] TM [5.75, 1.53, 4.45] / ref [2.37, 2.45, 3.96]",
-   "Girona - Valladolid <-> Girona - Real Valladolid [1.0] TM [4.7, 1.68, 3.85] / ref [1.813, 3.09, 4.71]"
-  ],
-  "no_main_market": 89,
-  "fast": false,
-  "fixtures_checked": 345,
-  "fixtures_both": 178,
-  "rejected_mismatch": 10,
-  "candidates": 18,
-  "steam_fixtures": 0,
-  "classic_checked": 215,
-  "classic_candidates": 9,
-  "top_ev_classic": [
-   "+15.4% Beitar Jerusalem – Hapoel Beer Sheva · Ázsiai hendikep: Beitar Jerusalem (-0.5) @2.23 (fair 1.932)",
-   "+11.9% Ham-Kam – Sandefjord · Ázsiai hendikep: Ham-Kam (-0.5) @2.35 (fair 2.099)",
-   "+11.4% Venezia – Sassuolo · Gólszám 4: Több @3.85 (fair 3.456)",
-   "+10.4% Venezia – Sassuolo · Gólszám 3: Több @2.12 (fair 1.92)",
-   "+8.5% Dallas – St. Louis · Ázsiai hendikep: St. Louis (+0.5) @1.75 (fair 1.613)"
-  ],
-  "replayed": 30,
-  "replay_due": 35,
-  "replay_bets": 1,
-  "snapshots": 404,
-  "placed": 9,
-  "not_executable": 0,
-  "api_calls": 5,
-  "free_calls": 30
- },
- {
   "time": "2026-12-06T16:58:52.072497+00:00",
   "mode": "hu",
   "settled": 1,
@@ -22372,6 +22182,52 @@
    "-2.3% Rodez Aveyron – Reims · Gólszám 1.5: Több @1.17 (fair 1.198)",
    "-2.5% Hibernian – Rangers · Gólszám 4.5: Kevesebb @1.19 (fair 1.22)",
    "-2.7% Fiorentina – Cagliari · Gólszám 3.75: Kevesebb @1.28 (fair 1.315)",
+   "-2.8% Rodez Aveyron – Reims · Gólszám 2.5: Több @1.59 (fair 1.636)"
+  ],
+  "snapshots": 209,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 0,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-07T19:13:43.032382+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnapi:Basketball": 185
+   },
+   "pinnfeed": {
+    "soccer": 657,
+    "tennis": 158,
+    "paired": 0
+   },
+   "live_fixtures": 254
+  },
+  "top_ev": [
+   "+3.5% Rodez Aveyron – Reims · Gólszám 3: Több @2.08 (fair 2.01)",
+   "+1.0% Rodez Aveyron – Reims · Gólszám 1.5: Több @1.21 (fair 1.198)",
+   "+0.6% Fiorentina – Cagliari · 1X2: Fiorentina győz @1.77 (fair 1.759)",
+   "+0.3% Rodez Aveyron – Reims · Gólszám 3.5: Több @2.61 (fair 2.603)",
+   "+0.2% Rodez Aveyron – Reims · Gólszám 2.5: Több @1.64 (fair 1.636)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 12,
+  "fixtures_both": 9,
+  "rejected_mismatch": 0,
+  "candidates": 1,
+  "steam_fixtures": 0,
+  "classic_checked": 7,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-2.3% Rodez Aveyron – Reims · Gólszám 1.5: Több @1.17 (fair 1.198)",
+   "-2.5% Hibernian – Rangers · Gólszám 4.5: Kevesebb @1.19 (fair 1.22)",
+   "-2.7% Fiorentina – Cagliari · Gólszám 3.75: Kevesebb @1.28 (fair 1.315)",
+   "-2.7% Sevilla – Malaga · 1X2: Sevilla győz @1.44 (fair 1.48)",
    "-2.8% Rodez Aveyron – Reims · Gólszám 2.5: Több @1.59 (fair 1.636)"
   ],
   "snapshots": 209,
