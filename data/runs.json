@@ -1,219 +1,5 @@
 [
  {
-  "time": "2026-12-06T08:36:40.417140+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 24,
-  "fixtures_both": 0,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "snapshots": 559,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 0,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-06T08:41:40.416885+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "boosts": 0,
-  "classic": {
-   "events": 403,
-   "paired": 238,
-   "classic_only": 19
-  },
-  "tippmix_matches": 1431,
-  "pinnacle_fixtures": 2366,
-  "paired": 523,
-  "by_sport": {
-   "Soccer": [
-    728,
-    329
-   ],
-   "Tennis": [
-    61,
-    0
-   ],
-   "Basketball": [
-    278,
-    105
-   ],
-   "Ice Hockey": [
-    103,
-    46
-   ],
-   "Handball": [
-    53,
-    14
-   ],
-   "Volleyball": [
-    69,
-    8
-   ],
-   "Table Tennis": [
-    39,
-    0
-   ],
-   "Cricket": [
-    17,
-    3
-   ],
-   "Badminton": [
-    2,
-    0
-   ],
-   "Darts": [
-    2,
-    0
-   ],
-   "Futsal": [
-    0,
-    0
-   ],
-   "Waterpolo": [
-    6,
-    0
-   ],
-   "ESport Counter-Strike": [
-    20,
-    6
-   ],
-   "ESport Dota": [
-    11,
-    0
-   ],
-   "ESport League of Legends": [
-    1,
-    0
-   ],
-   "eSoccer": [
-    31,
-    0
-   ],
-   "eBasketball": [
-    4,
-    0
-   ],
-   "American Football": [
-    0,
-    11
-   ],
-   "Boxing": [
-    0,
-    1
-   ],
-   "MMA": [
-    0,
-    0
-   ],
-   "Snooker": [
-    0,
-    0
-   ],
-   "Rugby": [
-    0,
-    0
-   ],
-   "Aussie Rules": [
-    0,
-    0
-   ],
-   "Squash": [
-    0,
-    0
-   ],
-   "Baseball": [
-    0,
-    0
-   ],
-   "Beach Volley": [
-    0,
-    0
-   ],
-   "Bandy": [
-    0,
-    0
-   ],
-   "Floorball": [
-    6,
-    0
-   ]
-  },
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": false,
-  "fixtures_checked": 244,
-  "fixtures_both": 0,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "replayed": 0,
-  "replay_due": 5,
-  "replay_bets": 0,
-  "snapshots": 559,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 5,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-06T08:46:40.417039+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 22,
-  "fixtures_both": 0,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "snapshots": 559,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 0,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-06T08:51:40.417327+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 22,
-  "fixtures_both": 0,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "snapshots": 559,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 0,
-  "free_calls": 0
- },
- {
   "time": "2026-12-06T08:56:40.417206+00:00",
   "mode": "hu",
   "settled": 0,
@@ -20969,6 +20755,300 @@
    "-0.1% San Martin de Corientes – Asociacion Deportiva Atenas Cordoba · Győztes (hosszabbítással): San Martin de Corientes győz @1.85 (fair 1.852)",
    "-0.9% Amarante – AVS SAD · Gólszám 3.5: Kevesebb @1.32 (fair 1.332)",
    "-1.1% Rijeka – Lokomotív Zágráb · Gólszám 4.5: Kevesebb @1.19 (fair 1.203)"
+  ],
+  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
+  "api_calls": 1,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-07T12:47:56.043761+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 301
+  },
+  "top_ev": [
+   "-0.8% Igdir FK – Sivasspor · Gólszám 4.5: Kevesebb @1.17 (fair 1.179)",
+   "-1.8% Igdir FK – Sivasspor · Gólszám 3.5: Kevesebb @1.45 (fair 1.476)",
+   "-2.3% Igdir FK – Sivasspor · Gólszám 3: Kevesebb @1.7 (fair 1.74)",
+   "-2.5% Pakhtakor Taskent – Tractor Sazi Tabriz · Gólszám 1.5: Több @1.4 (fair 1.436)",
+   "-2.8% Abha – Al-Kholood · Gólszám 1.5: Több @1.26 (fair 1.296)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 12,
+  "fixtures_both": 8,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 4,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "+0.1% Igdir FK – Sivasspor · Gólszám 4.5: Kevesebb @1.18 (fair 1.179)",
+   "-1.1% Igdir FK – Sivasspor · Gólszám 3.5: Kevesebb @1.46 (fair 1.476)",
+   "-1.2% Abha – Al-Kholood · Gólszám 3.5: Kevesebb @1.39 (fair 1.408)",
+   "-1.3% Abha – Al-Kholood · Gólszám 3: Kevesebb @1.58 (fair 1.601)",
+   "-1.4% Abha – Al-Kholood · Gólszám 4.5: Kevesebb @1.14 (fair 1.156)"
+  ],
+  "snapshots": 108,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 0,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-07T12:52:56.044009+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 301
+  },
+  "top_ev": [
+   "-0.8% Igdir FK – Sivasspor · Gólszám 4.5: Kevesebb @1.17 (fair 1.179)",
+   "-1.8% Igdir FK – Sivasspor · Gólszám 3.5: Kevesebb @1.45 (fair 1.476)",
+   "-2.3% Igdir FK – Sivasspor · Gólszám 3: Kevesebb @1.7 (fair 1.74)",
+   "-2.5% Pakhtakor Taskent – Tractor Sazi Tabriz · Gólszám 1.5: Több @1.4 (fair 1.436)",
+   "-2.9% Pakhtakor Taskent – Tractor Sazi Tabriz · Gólszám 2: Több @1.69 (fair 1.74)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 12,
+  "fixtures_both": 8,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 4,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "+0.1% Igdir FK – Sivasspor · Gólszám 4.5: Kevesebb @1.18 (fair 1.179)",
+   "-0.0% Abha – Al-Kholood · Gólszám 3: Kevesebb @1.6 (fair 1.601)",
+   "-0.5% Abha – Al-Kholood · Gólszám 4.5: Kevesebb @1.15 (fair 1.156)",
+   "-0.5% Abha – Al-Kholood · Gólszám 3.5: Kevesebb @1.4 (fair 1.408)",
+   "-1.1% Igdir FK – Sivasspor · Gólszám 3.5: Kevesebb @1.46 (fair 1.476)"
+  ],
+  "snapshots": 108,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 0,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-07T12:57:56.044200+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnapi:American Football": 15
+   },
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 302
+  },
+  "top_ev": [
+   "-0.8% Igdir FK – Sivasspor · Gólszám 4.5: Kevesebb @1.17 (fair 1.179)",
+   "-1.8% Igdir FK – Sivasspor · Gólszám 3.5: Kevesebb @1.45 (fair 1.476)",
+   "-2.3% Igdir FK – Sivasspor · Gólszám 3: Kevesebb @1.7 (fair 1.74)",
+   "-2.5% Pakhtakor Taskent – Tractor Sazi Tabriz · Gólszám 1.5: Több @1.4 (fair 1.436)",
+   "-2.9% Pakhtakor Taskent – Tractor Sazi Tabriz · Gólszám 2: Több @1.69 (fair 1.74)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 13,
+  "fixtures_both": 9,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 4,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "+0.1% Igdir FK – Sivasspor · Gólszám 4.5: Kevesebb @1.18 (fair 1.179)",
+   "-0.0% Abha – Al-Kholood · Gólszám 3: Kevesebb @1.6 (fair 1.601)",
+   "-0.5% Abha – Al-Kholood · Gólszám 4.5: Kevesebb @1.15 (fair 1.156)",
+   "-0.5% Abha – Al-Kholood · Gólszám 3.5: Kevesebb @1.4 (fair 1.408)",
+   "-1.1% Igdir FK – Sivasspor · Gólszám 3.5: Kevesebb @1.46 (fair 1.476)"
+  ],
+  "snapshots": 109,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 0,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-07T13:02:56.044171+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "boosts": 0,
+  "kit_prefetch": {},
+  "classic": {
+   "events": 336,
+   "paired": 138,
+   "classic_only": 42
+  },
+  "tippmix_matches": 616,
+  "pinnacle_fixtures": 954,
+  "paired": 294,
+  "by_sport": {
+   "Soccer": [
+    198,
+    161
+   ],
+   "Tennis": [
+    75,
+    32
+   ],
+   "Basketball": [
+    104,
+    77
+   ],
+   "Ice Hockey": [
+    21,
+    20
+   ],
+   "Handball": [
+    28,
+    0
+   ],
+   "Volleyball": [
+    19,
+    0
+   ],
+   "Table Tennis": [
+    26,
+    0
+   ],
+   "Cricket": [
+    6,
+    3
+   ],
+   "Badminton": [
+    0,
+    0
+   ],
+   "Darts": [
+    2,
+    0
+   ],
+   "Futsal": [
+    2,
+    0
+   ],
+   "Waterpolo": [
+    13,
+    0
+   ],
+   "ESport Counter-Strike": [
+    23,
+    0
+   ],
+   "ESport Dota": [
+    8,
+    0
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    78,
+    0
+   ],
+   "eBasketball": [
+    11,
+    0
+   ],
+   "American Football": [
+    0,
+    1
+   ],
+   "Boxing": [
+    0,
+    0
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    0
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    0,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    2,
+    0
+   ]
+  },
+  "live_ref": {
+   "kit": {
+    "pinnodds:Basketball": 125
+   },
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 291
+  },
+  "top_ev": [
+   "+5.3% U21Wigan – U21Peterborough · 1X2: U21Wigan győz @2.47 (fair 2.346)",
+   "+0.0% SaiPa – Kiekko-Espoo · Győztes (hosszabbítással): SaiPa győz @1.46 (fair 1.46)",
+   "-0.5% Swansea – Bolton · 1X2: Swansea győz @1.72 (fair 1.728)",
+   "-0.8% Igdir FK – Sivasspor · Gólszám 4.5: Kevesebb @1.17 (fair 1.179)",
+   "-0.8% Bayern München – Slavia Praha · Gólszám 3: Több @1.29 (fair 1.301)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 7,
+  "fast": false,
+  "fixtures_checked": 182,
+  "fixtures_both": 116,
+  "rejected_mismatch": 0,
+  "candidates": 1,
+  "steam_fixtures": 0,
+  "classic_checked": 116,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "+1.0% Independiente Petrolero – The Strongest · Gólszám 3.5: Kevesebb @1.86 (fair 1.841)",
+   "+0.1% Igdir FK – Sivasspor · Gólszám 4.5: Kevesebb @1.18 (fair 1.179)",
+   "-0.0% Abha – Al-Kholood · Gólszám 3: Kevesebb @1.6 (fair 1.601)",
+   "-0.5% Abha – Al-Kholood · Gólszám 4.5: Kevesebb @1.15 (fair 1.156)",
+   "-0.5% Abha – Al-Kholood · Gólszám 3.5: Kevesebb @1.4 (fair 1.408)"
   ],
   "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
   "api_calls": 1,

@@ -2,9 +2,9 @@
  "last": {
   "1": "2026-12-07T12:42:56.044091+00:00",
   "2": "2026-12-07T12:22:56.043747+00:00",
-  "3": "2026-12-07T12:22:56.043747+00:00",
+  "3": "2026-12-07T13:02:56.044171+00:00",
   "4": "2026-12-07T12:42:56.044091+00:00",
-  "5": "2026-12-07T00:53:34.202621+00:00",
+  "5": "2026-12-07T12:57:56.044200+00:00",
   "7": "2026-12-07T07:27:26.894163+00:00",
   "9": "2026-12-07T04:32:04.818010+00:00",
   "13": "2026-12-07T11:02:56.042160+00:00",
@@ -14,13 +14,13 @@
  "usage": {
   "pinnapi": {
    "day": "2026-12-07",
-   "n": 42,
-   "at": "2026-12-07T12:42:56.044091+00:00"
+   "n": 43,
+   "at": "2026-12-07T12:57:56.044200+00:00"
   },
   "pinnodds": {
    "day": "2026-12-07",
-   "n": 39,
-   "at": "2026-12-07T12:42:56.044091+00:00"
+   "n": 40,
+   "at": "2026-12-07T13:02:56.044171+00:00"
   }
  },
  "events": {
@@ -6722,7 +6722,7 @@
    ]
   },
   "Basketball": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "data": [
     {
      "fixtureId": "pin:1641364752",
@@ -6779,15 +6779,6 @@
      "sportName": "Basketball"
     },
     {
-     "fixtureId": "pin:1641427442",
-     "startTime": "2026-12-07T12:30:00Z",
-     "participant1Name": "Asa Koroivos",
-     "participant2Name": "Anagennisi",
-     "tournamentName": "Greece - Elite League",
-     "tournamentId": 439,
-     "sportName": "Basketball"
-    },
-    {
      "fixtureId": "pin:1641427463",
      "startTime": "2026-12-07T14:00:00Z",
      "participant1Name": "Universitet Yugra Surgut",
@@ -6821,15 +6812,6 @@
      "participant2Name": "AS Papagou",
      "tournamentName": "Greece - Elite League",
      "tournamentId": 439,
-     "sportName": "Basketball"
-    },
-    {
-     "fixtureId": "pin:1641429274",
-     "startTime": "2026-12-07T13:00:00Z",
-     "participant1Name": "Temp Sumz Revda",
-     "participant2Name": "Metallurg Magnitogorsk",
-     "tournamentName": "Russia - Super League",
-     "tournamentId": 238365,
      "sportName": "Basketball"
     },
     {
@@ -7118,6 +7100,15 @@
      "participant2Name": "Darica Basketbol Feneri",
      "tournamentName": "Turkey - TKBL Women",
      "tournamentId": 216341,
+     "sportName": "Basketball"
+    },
+    {
+     "fixtureId": "pin:1641462845",
+     "startTime": "2026-12-07T21:30:00Z",
+     "participant1Name": "Seixal Superveda",
+     "participant2Name": "CA Queluz U23",
+     "tournamentName": "Portugal - Nacional 1.Division",
+     "tournamentId": 210671,
      "sportName": "Basketball"
     },
     {
@@ -7652,6 +7643,15 @@
      "sportName": "Basketball"
     },
     {
+     "fixtureId": "pin:1641550115",
+     "startTime": "2026-12-09T12:30:00Z",
+     "participant1Name": "BC Enisey",
+     "participant2Name": "Lokomotiv Kuban",
+     "tournamentName": "Europe - VTB United League",
+     "tournamentId": 374,
+     "sportName": "Basketball"
+    },
+    {
      "fixtureId": "pin:1641577184",
      "startTime": "2026-12-10T00:30:00Z",
      "participant1Name": "Club Malvin",
@@ -7838,6 +7838,15 @@
      "participant2Name": "Danubz Linz",
      "tournamentName": "Austria - SuperLiga Women",
      "tournamentId": 210680,
+     "sportName": "Basketball"
+    },
+    {
+     "fixtureId": "pin:1641846085",
+     "startTime": "2026-12-07T22:00:00Z",
+     "participant1Name": "CD Gumiraes",
+     "participant2Name": "SC Conimbricense",
+     "tournamentName": "Portugal - Nacional 2.Division",
+     "tournamentId": 217103,
      "sportName": "Basketball"
     }
    ]
@@ -8631,7 +8640,7 @@
    ]
   },
   "American Football": {
-   "t": "2026-12-07T00:53:34.202621+00:00",
+   "t": "2026-12-07T12:57:56.044200+00:00",
    "data": [
     {
      "fixtureId": "pin:1640935540",
@@ -8644,7 +8653,7 @@
     },
     {
      "fixtureId": "pin:1641839326",
-     "startTime": "2026-12-19T01:00:00Z",
+     "startTime": "2026-12-19T17:00:00Z",
      "participant1Name": "Tennessee",
      "participant2Name": "Iowa",
      "tournamentName": "NCAA",
@@ -8653,7 +8662,7 @@
     },
     {
      "fixtureId": "pin:1641837570",
-     "startTime": "2026-12-19T17:00:00Z",
+     "startTime": "2026-12-20T00:30:00Z",
      "participant1Name": "Miami Florida",
      "participant2Name": "Texas Tech",
      "tournamentName": "NCAA",
@@ -8662,7 +8671,7 @@
     },
     {
      "fixtureId": "pin:1641836184",
-     "startTime": "2026-12-20T00:30:00Z",
+     "startTime": "2026-12-19T20:30:00Z",
      "participant1Name": "Texas",
      "participant2Name": "Boise State",
      "tournamentName": "NCAA",
@@ -8671,7 +8680,7 @@
     },
     {
      "fixtureId": "pin:1641839327",
-     "startTime": "2026-12-19T20:30:00Z",
+     "startTime": "2026-12-19T01:00:00Z",
      "participant1Name": "BYU",
      "participant2Name": "Indiana",
      "tournamentName": "NCAA",
@@ -8679,19 +8688,91 @@
      "sportName": "American Football"
     },
     {
-     "fixtureId": "pin:1640850562",
-     "startTime": "2026-12-07T01:20:00Z",
-     "participant1Name": "Pittsburgh Steelers",
-     "participant2Name": "Houston Texans",
+     "fixtureId": "pin:1641065557",
+     "startTime": "2026-12-11T01:15:00Z",
+     "participant1Name": "New England Patriots",
+     "participant2Name": "Minnesota Vikings",
      "tournamentName": "NFL",
      "tournamentId": 889,
      "sportName": "American Football"
     },
     {
-     "fixtureId": "pin:1641065557",
-     "startTime": "2026-12-11T01:15:00Z",
-     "participant1Name": "New England Patriots",
-     "participant2Name": "Minnesota Vikings",
+     "fixtureId": "pin:1641290922",
+     "startTime": "2026-12-13T21:25:00Z",
+     "participant1Name": "Cincinnati Bengals",
+     "participant2Name": "Kansas City Chiefs",
+     "tournamentName": "NFL",
+     "tournamentId": 889,
+     "sportName": "American Football"
+    },
+    {
+     "fixtureId": "pin:1641284206",
+     "startTime": "2026-12-13T21:25:00Z",
+     "participant1Name": "San Francisco 49ers",
+     "participant2Name": "Los Angeles Rams",
+     "tournamentName": "NFL",
+     "tournamentId": 889,
+     "sportName": "American Football"
+    },
+    {
+     "fixtureId": "pin:1641254824",
+     "startTime": "2026-12-13T18:00:00Z",
+     "participant1Name": "Baltimore Ravens",
+     "participant2Name": "Tampa Bay Buccaneers",
+     "tournamentName": "NFL",
+     "tournamentId": 889,
+     "sportName": "American Football"
+    },
+    {
+     "fixtureId": "pin:1641268438",
+     "startTime": "2026-12-13T18:00:00Z",
+     "participant1Name": "New York Jets",
+     "participant2Name": "Denver Broncos",
+     "tournamentName": "NFL",
+     "tournamentId": 889,
+     "sportName": "American Football"
+    },
+    {
+     "fixtureId": "pin:1641244410",
+     "startTime": "2026-12-13T18:00:00Z",
+     "participant1Name": "Cleveland Browns",
+     "participant2Name": "Atlanta Falcons",
+     "tournamentName": "NFL",
+     "tournamentId": 889,
+     "sportName": "American Football"
+    },
+    {
+     "fixtureId": "pin:1641268440",
+     "startTime": "2026-12-13T18:00:00Z",
+     "participant1Name": "Miami Dolphins",
+     "participant2Name": "Chicago Bears",
+     "tournamentName": "NFL",
+     "tournamentId": 889,
+     "sportName": "American Football"
+    },
+    {
+     "fixtureId": "pin:1641244409",
+     "startTime": "2026-12-13T18:00:00Z",
+     "participant1Name": "Detroit Lions",
+     "participant2Name": "Tennessee Titans",
+     "tournamentName": "NFL",
+     "tournamentId": 889,
+     "sportName": "American Football"
+    },
+    {
+     "fixtureId": "pin:1641284237",
+     "startTime": "2026-12-14T01:20:00Z",
+     "participant1Name": "Green Bay Packers",
+     "participant2Name": "Buffalo Bills",
+     "tournamentName": "NFL",
+     "tournamentId": 889,
+     "sportName": "American Football"
+    },
+    {
+     "fixtureId": "pin:1641277209",
+     "startTime": "2026-12-13T21:05:00Z",
+     "participant1Name": "Las Vegas Raiders",
+     "participant2Name": "Los Angeles Chargers",
      "tournamentName": "NFL",
      "tournamentId": 889,
      "sportName": "American Football"
@@ -42299,133 +42380,6 @@
      {
       "home": 1.2513,
       "away": 3.74
-     }
-    ]
-   ]
-  },
-  "pin:1641423821": {
-   "t": "2026-12-07T12:02:56.042989+00:00",
-   "src": "pinnodds",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 2.01,
-      "draw": 3.41,
-      "away": 3.73
-     }
-    ],
-    [
-     "ou",
-     2.5,
-     {
-      "over": 1.97,
-      "under": 1.869
-     }
-    ],
-    [
-     "ou",
-     1.75,
-     {
-      "over": 1.354,
-      "under": 3.09
-     }
-    ],
-    [
-     "ou",
-     2.0,
-     {
-      "over": 1.454,
-      "under": 2.67
-     }
-    ],
-    [
-     "ou",
-     2.25,
-     {
-      "over": 1.709,
-      "under": 2.14
-     }
-    ],
-    [
-     "ou",
-     2.75,
-     {
-      "over": 2.22,
-      "under": 1.662
-     }
-    ],
-    [
-     "ou",
-     3.0,
-     {
-      "over": 2.66,
-      "under": 1.458
-     }
-    ],
-    [
-     "ou",
-     3.25,
-     {
-      "over": 2.99,
-      "under": 1.375
-     }
-    ],
-    [
-     "ah",
-     -0.5,
-     {
-      "home": 2.01,
-      "away": 1.847
-     }
-    ],
-    [
-     "ah",
-     -1.25,
-     {
-      "home": 3.27,
-      "away": 1.331
-     }
-    ],
-    [
-     "ah",
-     -1.0,
-     {
-      "home": 2.88,
-      "away": 1.409
-     }
-    ],
-    [
-     "ah",
-     -0.75,
-     {
-      "home": 2.31,
-      "away": 1.625
-     }
-    ],
-    [
-     "ah",
-     -0.25,
-     {
-      "home": 1.735,
-      "away": 2.12
-     }
-    ],
-    [
-     "ah",
-     0.0,
-     {
-      "home": 1.458,
-      "away": 2.69
-     }
-    ],
-    [
-     "ah",
-     0.25,
-     {
-      "home": 1.35,
-      "away": 3.16
      }
     ]
    ]
@@ -83505,7 +83459,7 @@
    ]
   },
   "pin:1641364752": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -83725,14 +83679,14 @@
    ]
   },
   "pin:1641427507": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
      "main",
      0.0,
      {
-      "home": 1.324,
+      "home": 1.325,
       "away": 3.04
      }
     ],
@@ -83844,8 +83798,8 @@
      "ah",
      -8.0,
      {
-      "home": 2.19,
-      "away": 1.606
+      "home": 2.2,
+      "away": 1.602
      }
     ],
     [
@@ -83908,14 +83862,14 @@
      "ah",
      -3.5,
      {
-      "home": 1.568,
+      "home": 1.571,
       "away": 2.26
      }
     ]
    ]
   },
   "pin:1641427519": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -84105,7 +84059,7 @@
    ]
   },
   "pin:1641427520": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -84295,197 +84249,197 @@
    ]
   },
   "pin:1641429363": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
      "main",
      0.0,
      {
-      "home": 5.04,
-      "away": 1.155
+      "home": 4.87,
+      "away": 1.164
      }
     ],
     [
      "ou",
      163.5,
      {
-      "over": 1.826,
-      "under": 2.0
+      "over": 1.813,
+      "under": 2.02
      }
     ],
     [
      "ou",
      161.0,
      {
-      "over": 1.621,
-      "under": 2.31
+      "over": 1.609,
+      "under": 2.33
      }
     ],
     [
      "ou",
      161.5,
      {
-      "over": 1.653,
-      "under": 2.25
+      "over": 1.641,
+      "under": 2.27
      }
     ],
     [
      "ou",
      162.0,
      {
-      "over": 1.689,
-      "under": 2.19
+      "over": 1.68,
+      "under": 2.21
      }
     ],
     [
      "ou",
      162.5,
      {
-      "over": 1.729,
-      "under": 2.13
+      "over": 1.719,
+      "under": 2.14
      }
     ],
     [
      "ou",
      163.0,
      {
-      "over": 1.775,
-      "under": 2.06
+      "over": 1.763,
+      "under": 2.08
      }
     ],
     [
      "ou",
      164.0,
      {
-      "over": 1.877,
-      "under": 1.943
+      "over": 1.862,
+      "under": 1.961
      }
     ],
     [
      "ou",
      164.5,
      {
-      "over": 1.934,
-      "under": 1.884
+      "over": 1.917,
+      "under": 1.9
      }
     ],
     [
      "ou",
      165.0,
      {
-      "over": 1.98,
-      "under": 1.84
+      "over": 1.961,
+      "under": 1.854
      }
     ],
     [
      "ou",
      165.5,
      {
-      "over": 2.03,
-      "under": 1.8
+      "over": 2.02,
+      "under": 1.813
      }
     ],
     [
      "ou",
      166.0,
      {
-      "over": 2.09,
-      "under": 1.757
+      "over": 2.07,
+      "under": 1.775
      }
     ],
     [
      "ah",
      10.5,
      {
-      "home": 1.952,
-      "away": 1.862
+      "home": 1.877,
+      "away": 1.943
      }
     ],
     [
      "ah",
      8.0,
      {
-      "home": 2.38,
-      "away": 1.568
+      "home": 2.27,
+      "away": 1.621
      }
     ],
     [
      "ah",
      8.5,
      {
-      "home": 2.3,
-      "away": 1.609
+      "home": 2.19,
+      "away": 1.666
      }
     ],
     [
      "ah",
      9.0,
      {
-      "home": 2.21,
-      "away": 1.657
+      "home": 2.11,
+      "away": 1.719
      }
     ],
     [
      "ah",
      9.5,
      {
-      "home": 2.13,
-      "away": 1.714
+      "home": 2.04,
+      "away": 1.781
      }
     ],
     [
      "ah",
      10.0,
      {
-      "home": 2.04,
-      "away": 1.787
+      "home": 1.961,
+      "away": 1.854
      }
     ],
     [
      "ah",
      11.0,
      {
-      "home": 1.869,
-      "away": 1.943
+      "home": 1.8,
+      "away": 2.02
      }
     ],
     [
      "ah",
      11.5,
      {
-      "home": 1.793,
-      "away": 2.02
+      "home": 1.729,
+      "away": 2.11
      }
     ],
     [
      "ah",
      12.0,
      {
-      "home": 1.729,
-      "away": 2.09
+      "home": 1.671,
+      "away": 2.19
      }
     ],
     [
      "ah",
      12.5,
      {
-      "home": 1.68,
-      "away": 2.17
+      "home": 1.621,
+      "away": 2.28
      }
     ],
     [
      "ah",
      13.0,
      {
-      "home": 1.632,
-      "away": 2.25
+      "home": 1.578,
+      "away": 2.36
      }
     ]
    ]
   },
   "pin:1641438221": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -84675,52 +84629,20 @@
    ]
   },
   "pin:1641438242": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
      "main",
      0.0,
      {
-      "home": 1.11,
-      "away": 5.15
+      "home": 1.109,
+      "away": 5.16
      }
     ],
     [
      "ou",
      156.0,
-     {
-      "over": 1.9,
-      "under": 1.84
-     }
-    ],
-    [
-     "ou",
-     153.5,
-     {
-      "over": 1.675,
-      "under": 2.11
-     }
-    ],
-    [
-     "ou",
-     154.0,
-     {
-      "over": 1.714,
-      "under": 2.06
-     }
-    ],
-    [
-     "ou",
-     154.5,
-     {
-      "over": 1.751,
-      "under": 2.0
-     }
-    ],
-    [
-     "ou",
-     155.0,
      {
       "over": 1.793,
       "under": 1.952
@@ -84728,7 +84650,47 @@
     ],
     [
      "ou",
+     153.5,
+     {
+      "over": 1.591,
+      "under": 2.25
+     }
+    ],
+    [
+     "ou",
+     154.0,
+     {
+      "over": 1.625,
+      "under": 2.19
+     }
+    ],
+    [
+     "ou",
+     154.5,
+     {
+      "over": 1.657,
+      "under": 2.13
+     }
+    ],
+    [
+     "ou",
+     155.0,
+     {
+      "over": 1.699,
+      "under": 2.07
+     }
+    ],
+    [
+     "ou",
      155.5,
+     {
+      "over": 1.746,
+      "under": 2.01
+     }
+    ],
+    [
+     "ou",
+     156.5,
      {
       "over": 1.847,
       "under": 1.892
@@ -84736,136 +84698,128 @@
     ],
     [
      "ou",
-     156.5,
-     {
-      "over": 1.961,
-      "under": 1.787
-     }
-    ],
-    [
-     "ou",
      157.0,
      {
-      "over": 2.02,
-      "under": 1.74
+      "over": 1.9,
+      "under": 1.84
      }
     ],
     [
      "ou",
      157.5,
      {
-      "over": 2.07,
-      "under": 1.699
+      "over": 1.952,
+      "under": 1.793
      }
     ],
     [
      "ou",
      158.0,
      {
-      "over": 2.13,
-      "under": 1.662
+      "over": 2.0,
+      "under": 1.757
      }
     ],
     [
      "ou",
      158.5,
      {
-      "over": 2.19,
-      "under": 1.628
+      "over": 2.05,
+      "under": 1.714
      }
     ],
     [
      "ah",
      -11.0,
      {
-      "home": 1.917,
-      "away": 1.826
+      "home": 1.9,
+      "away": 1.833
      }
     ],
     [
      "ah",
      -13.5,
      {
-      "home": 2.33,
-      "away": 1.534
+      "home": 2.32,
+      "away": 1.54
      }
     ],
     [
      "ah",
      -13.0,
      {
-      "home": 2.25,
-      "away": 1.574
+      "home": 2.23,
+      "away": 1.584
      }
     ],
     [
      "ah",
      -12.5,
      {
-      "home": 2.16,
-      "away": 1.625
+      "home": 2.15,
+      "away": 1.632
      }
     ],
     [
      "ah",
      -12.0,
      {
-      "home": 2.08,
-      "away": 1.68
+      "home": 2.07,
+      "away": 1.689
      }
     ],
     [
      "ah",
      -11.5,
      {
-      "home": 2.0,
-      "away": 1.746
+      "home": 1.99,
+      "away": 1.757
      }
     ],
     [
      "ah",
      -10.5,
      {
-      "home": 1.833,
-      "away": 1.9
+      "home": 1.819,
+      "away": 1.917
      }
     ],
     [
      "ah",
      -10.0,
      {
-      "home": 1.757,
-      "away": 1.98
+      "home": 1.746,
+      "away": 1.99
      }
     ],
     [
      "ah",
      -9.5,
      {
-      "home": 1.694,
-      "away": 2.05
+      "home": 1.684,
+      "away": 2.07
      }
     ],
     [
      "ah",
      -9.0,
      {
-      "home": 1.645,
-      "away": 2.13
+      "home": 1.636,
+      "away": 2.14
      }
     ],
     [
      "ah",
      -8.5,
      {
-      "home": 1.598,
-      "away": 2.21
+      "home": 1.591,
+      "away": 2.22
      }
     ]
    ]
   },
   "pin:1641438243": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -85055,71 +85009,71 @@
    ]
   },
   "pin:1641438244": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
      "main",
      0.0,
      {
-      "home": 2.67,
-      "away": 1.473
+      "home": 2.88,
+      "away": 1.413
      }
     ],
     [
      "ou",
      170.5,
      {
-      "over": 1.854,
-      "under": 1.961
+      "over": 1.847,
+      "under": 1.97
      }
     ],
     [
      "ou",
      168.0,
      {
-      "over": 1.645,
-      "under": 2.26
+      "over": 1.641,
+      "under": 2.28
      }
     ],
     [
      "ou",
      168.5,
      {
-      "over": 1.68,
-      "under": 2.2
+      "over": 1.675,
+      "under": 2.21
      }
     ],
     [
      "ou",
      169.0,
      {
-      "over": 1.719,
-      "under": 2.14
+      "over": 1.709,
+      "under": 2.15
      }
     ],
     [
      "ou",
      169.5,
      {
-      "over": 1.757,
-      "under": 2.08
+      "over": 1.751,
+      "under": 2.09
      }
     ],
     [
      "ou",
      170.0,
      {
-      "over": 1.806,
-      "under": 2.02
+      "over": 1.8,
+      "under": 2.03
      }
     ],
     [
      "ou",
      171.0,
      {
-      "over": 1.909,
-      "under": 1.909
+      "over": 1.9,
+      "under": 1.917
      }
     ],
     [
@@ -85127,140 +85081,140 @@
      171.5,
      {
       "over": 1.961,
-      "under": 1.854
+      "under": 1.862
      }
     ],
     [
      "ou",
      172.0,
      {
-      "over": 2.02,
-      "under": 1.806
+      "over": 2.01,
+      "under": 1.819
      }
     ],
     [
      "ou",
      172.5,
      {
-      "over": 2.07,
-      "under": 1.769
+      "over": 2.06,
+      "under": 1.775
      }
     ],
     [
      "ou",
      173.0,
      {
-      "over": 2.13,
-      "under": 1.729
+      "over": 2.12,
+      "under": 1.735
      }
     ],
     [
      "ah",
      5.0,
      {
-      "home": 1.869,
-      "away": 1.952
+      "home": 2.02,
+      "away": 1.806
      }
     ],
     [
      "ah",
      2.5,
      {
-      "home": 2.26,
-      "away": 1.628
+      "home": 2.48,
+      "away": 1.526
      }
     ],
     [
      "ah",
      3.0,
      {
-      "home": 2.18,
-      "away": 1.675
+      "home": 2.39,
+      "away": 1.568
      }
     ],
     [
      "ah",
      3.5,
      {
-      "home": 2.1,
-      "away": 1.729
+      "home": 2.29,
+      "away": 1.613
      }
     ],
     [
      "ah",
      4.0,
      {
-      "home": 2.02,
-      "away": 1.793
+      "home": 2.2,
+      "away": 1.666
      }
     ],
     [
      "ah",
      4.5,
      {
-      "home": 1.943,
-      "away": 1.862
+      "home": 2.11,
+      "away": 1.735
      }
     ],
     [
      "ah",
      5.5,
      {
-      "home": 1.787,
-      "away": 2.04
+      "home": 1.925,
+      "away": 1.884
      }
     ],
     [
      "ah",
      6.0,
      {
-      "home": 1.719,
-      "away": 2.12
+      "home": 1.847,
+      "away": 1.952
      }
     ],
     [
      "ah",
      6.5,
      {
-      "home": 1.662,
-      "away": 2.2
+      "home": 1.781,
+      "away": 2.02
      }
     ],
     [
      "ah",
      7.0,
      {
-      "home": 1.613,
-      "away": 2.29
+      "home": 1.729,
+      "away": 2.1
      }
     ],
     [
      "ah",
      7.5,
      {
-      "home": 1.571,
-      "away": 2.38
+      "home": 1.68,
+      "away": 2.17
      }
     ]
    ]
   },
   "pin:1641438270": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
      "main",
      0.0,
      {
-      "home": 4.52,
-      "away": 1.17
+      "home": 4.47,
+      "away": 1.173
      }
     ],
     [
      "ou",
      169.5,
      {
-      "over": 1.847,
+      "over": 1.854,
       "under": 1.934
      }
     ],
@@ -85268,15 +85222,15 @@
      "ou",
      167.0,
      {
-      "over": 1.636,
-      "under": 2.23
+      "over": 1.645,
+      "under": 2.22
      }
     ],
     [
      "ou",
      167.5,
      {
-      "over": 1.671,
+      "over": 1.675,
       "under": 2.17
      }
     ],
@@ -85284,32 +85238,32 @@
      "ou",
      168.0,
      {
-      "over": 1.709,
-      "under": 2.12
+      "over": 1.714,
+      "under": 2.11
      }
     ],
     [
      "ou",
      168.5,
      {
-      "over": 1.751,
-      "under": 2.06
+      "over": 1.757,
+      "under": 2.05
      }
     ],
     [
      "ou",
      169.0,
      {
-      "over": 1.8,
-      "under": 2.0
+      "over": 1.806,
+      "under": 1.99
      }
     ],
     [
      "ou",
      170.0,
      {
-      "over": 1.9,
-      "under": 1.884
+      "over": 1.909,
+      "under": 1.877
      }
     ],
     [
@@ -85317,125 +85271,125 @@
      170.5,
      {
       "over": 1.961,
-      "under": 1.833
+      "under": 1.826
      }
     ],
     [
      "ou",
      171.0,
      {
-      "over": 2.01,
-      "under": 1.787
+      "over": 2.02,
+      "under": 1.781
      }
     ],
     [
      "ou",
      171.5,
      {
-      "over": 2.06,
-      "under": 1.746
+      "over": 2.07,
+      "under": 1.74
      }
     ],
     [
      "ou",
      172.0,
      {
-      "over": 2.12,
-      "under": 1.709
+      "over": 2.13,
+      "under": 1.704
      }
     ],
     [
      "ah",
      12.0,
      {
-      "home": 1.9,
-      "away": 1.884
+      "home": 1.826,
+      "away": 1.97
      }
     ],
     [
      "ah",
      9.5,
      {
-      "home": 2.31,
-      "away": 1.578
+      "home": 2.2,
+      "away": 1.641
      }
     ],
     [
      "ah",
      10.0,
      {
-      "home": 2.23,
-      "away": 1.621
+      "home": 2.12,
+      "away": 1.684
      }
     ],
     [
      "ah",
      10.5,
      {
-      "home": 2.15,
-      "away": 1.671
+      "home": 2.05,
+      "away": 1.74
      }
     ],
     [
      "ah",
      11.0,
      {
-      "home": 2.07,
-      "away": 1.729
+      "home": 1.97,
+      "away": 1.806
      }
     ],
     [
      "ah",
      11.5,
      {
-      "home": 1.99,
-      "away": 1.8
+      "home": 1.9,
+      "away": 1.877
      }
     ],
     [
      "ah",
      12.5,
      {
-      "home": 1.819,
-      "away": 1.961
+      "home": 1.746,
+      "away": 2.05
      }
     ],
     [
      "ah",
      13.0,
      {
-      "home": 1.751,
-      "away": 2.04
+      "home": 1.68,
+      "away": 2.14
      }
     ],
     [
      "ah",
      13.5,
      {
-      "home": 1.689,
-      "away": 2.12
+      "home": 1.621,
+      "away": 2.23
      }
     ],
     [
      "ah",
      14.0,
      {
-      "home": 1.636,
-      "away": 2.2
+      "home": 1.574,
+      "away": 2.32
      }
     ],
     [
      "ah",
      14.5,
      {
-      "home": 1.595,
-      "away": 2.28
+      "home": 1.534,
+      "away": 2.4
      }
     ]
    ]
   },
   "pin:1641438274": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -85625,7 +85579,7 @@
    ]
   },
   "pin:1641438275": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -85815,7 +85769,7 @@
    ]
   },
   "pin:1641440928": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -86005,7 +85959,7 @@
    ]
   },
   "pin:1641440933": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -86195,7 +86149,7 @@
    ]
   },
   "pin:1641440934": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -86385,7 +86339,7 @@
    ]
   },
   "pin:1641440935": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -86575,7 +86529,7 @@
    ]
   },
   "pin:1641440936": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -86765,7 +86719,7 @@
    ]
   },
   "pin:1641440937": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -86955,7 +86909,7 @@
    ]
   },
   "pin:1641440956": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -87145,205 +87099,205 @@
    ]
   },
   "pin:1641440958": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
      "main",
      0.0,
      {
-      "home": 1.377,
-      "away": 3.06
+      "home": 1.448,
+      "away": 2.84
      }
     ],
     [
      "ou",
      171.0,
      {
-      "over": 1.826,
-      "under": 1.98
+      "over": 1.84,
+      "under": 2.0
      }
     ],
     [
      "ou",
      168.5,
      {
-      "over": 1.628,
-      "under": 2.28
+      "over": 1.645,
+      "under": 2.3
      }
     ],
     [
      "ou",
      169.0,
      {
-      "over": 1.662,
-      "under": 2.22
+      "over": 1.68,
+      "under": 2.24
      }
     ],
     [
      "ou",
      169.5,
      {
-      "over": 1.699,
-      "under": 2.16
+      "over": 1.714,
+      "under": 2.18
      }
     ],
     [
      "ou",
      170.0,
      {
-      "over": 1.735,
-      "under": 2.1
+      "over": 1.751,
+      "under": 2.12
      }
     ],
     [
      "ou",
      170.5,
      {
-      "over": 1.775,
-      "under": 2.04
+      "over": 1.793,
+      "under": 2.06
      }
     ],
     [
      "ou",
      171.5,
      {
-      "over": 1.877,
-      "under": 1.925
+      "over": 1.892,
+      "under": 1.943
      }
     ],
     [
      "ou",
      172.0,
      {
-      "over": 1.925,
-      "under": 1.877
+      "over": 1.943,
+      "under": 1.892
      }
     ],
     [
      "ou",
      172.5,
      {
-      "over": 1.97,
-      "under": 1.833
+      "over": 2.0,
+      "under": 1.847
      }
     ],
     [
      "ou",
      173.0,
      {
-      "over": 2.02,
-      "under": 1.793
+      "over": 2.05,
+      "under": 1.806
      }
     ],
     [
      "ou",
      173.5,
      {
-      "over": 2.07,
-      "under": 1.757
-     }
-    ],
-    [
-     "ah",
-     -6.0,
-     {
-      "home": 1.884,
-      "away": 1.917
-     }
-    ],
-    [
-     "ah",
-     -8.5,
-     {
-      "home": 2.26,
-      "away": 1.625
-     }
-    ],
-    [
-     "ah",
-     -8.0,
-     {
-      "home": 2.18,
-      "away": 1.666
-     }
-    ],
-    [
-     "ah",
-     -7.5,
-     {
-      "home": 2.11,
-      "away": 1.714
-     }
-    ],
-    [
-     "ah",
-     -7.0,
-     {
-      "home": 2.03,
-      "away": 1.775
-     }
-    ],
-    [
-     "ah",
-     -6.5,
-     {
-      "home": 1.961,
-      "away": 1.84
-     }
-    ],
-    [
-     "ah",
-     -5.5,
-     {
-      "home": 1.806,
-      "away": 2.0
+      "over": 2.1,
+      "under": 1.769
      }
     ],
     [
      "ah",
      -5.0,
      {
-      "home": 1.74,
-      "away": 2.08
+      "home": 1.917,
+      "away": 1.917
+     }
+    ],
+    [
+     "ah",
+     -7.5,
+     {
+      "home": 2.31,
+      "away": 1.621
+     }
+    ],
+    [
+     "ah",
+     -7.0,
+     {
+      "home": 2.23,
+      "away": 1.662
+     }
+    ],
+    [
+     "ah",
+     -6.5,
+     {
+      "home": 2.15,
+      "away": 1.709
+     }
+    ],
+    [
+     "ah",
+     -6.0,
+     {
+      "home": 2.07,
+      "away": 1.769
+     }
+    ],
+    [
+     "ah",
+     -5.5,
+     {
+      "home": 2.0,
+      "away": 1.84
      }
     ],
     [
      "ah",
      -4.5,
      {
-      "home": 1.684,
-      "away": 2.15
+      "home": 1.84,
+      "away": 2.0
      }
     ],
     [
      "ah",
      -4.0,
      {
-      "home": 1.636,
-      "away": 2.23
+      "home": 1.769,
+      "away": 2.07
      }
     ],
     [
      "ah",
      -3.5,
      {
-      "home": 1.595,
+      "home": 1.709,
+      "away": 2.15
+     }
+    ],
+    [
+     "ah",
+     -3.0,
+     {
+      "home": 1.662,
+      "away": 2.23
+     }
+    ],
+    [
+     "ah",
+     -2.5,
+     {
+      "home": 1.621,
       "away": 2.31
      }
     ]
    ]
   },
   "pin:1641440979": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
      "main",
      0.0,
      {
-      "home": 1.775,
-      "away": 2.06
+      "home": 1.793,
+      "away": 2.04
      }
     ],
     [
@@ -87438,259 +87392,267 @@
      "ah",
      -2.0,
      {
-      "home": 1.925,
-      "away": 1.892
+      "home": 1.943,
+      "away": 1.877
      }
     ],
     [
      "ah",
      -4.5,
      {
-      "home": 2.33,
-      "away": 1.591
+      "home": 2.36,
+      "away": 1.578
      }
     ],
     [
      "ah",
      -4.0,
      {
-      "home": 2.25,
-      "away": 1.636
+      "home": 2.27,
+      "away": 1.621
      }
     ],
     [
      "ah",
      -3.5,
      {
-      "home": 2.16,
-      "away": 1.684
+      "home": 2.19,
+      "away": 1.671
      }
     ],
     [
      "ah",
      -3.0,
      {
-      "home": 2.08,
-      "away": 1.746
+      "home": 2.1,
+      "away": 1.729
      }
     ],
     [
      "ah",
      -2.5,
      {
-      "home": 2.0,
-      "away": 1.819
+      "home": 2.02,
+      "away": 1.8
      }
     ],
     [
      "ah",
      -1.5,
      {
-      "home": 1.847,
-      "away": 1.961
+      "home": 1.869,
+      "away": 1.943
      }
     ],
     [
      "ah",
      -1.0,
      {
-      "home": 1.8,
-      "away": 2.01
+      "home": 1.813,
+      "away": 1.99
      }
     ],
     [
      "ah",
      1.0,
      {
-      "home": 1.714,
-      "away": 2.12
+      "home": 1.729,
+      "away": 2.1
      }
     ],
     [
      "ah",
      1.5,
      {
-      "home": 1.68,
-      "away": 2.17
+      "home": 1.694,
+      "away": 2.15
      }
     ],
     [
      "ah",
      2.0,
      {
-      "home": 1.636,
-      "away": 2.25
+      "home": 1.649,
+      "away": 2.22
      }
     ]
    ]
   },
   "pin:1641440997": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
      "main",
      0.0,
      {
-      "home": 1.041,
-      "away": 7.78
+      "home": 1.083,
+      "away": 5.83
      }
     ],
     [
      "ou",
      168.0,
      {
-      "over": 1.854,
-      "under": 1.884
+      "over": 1.884,
+      "under": 1.854
      }
     ],
     [
      "ou",
      165.5,
      {
-      "over": 1.636,
-      "under": 2.17
+      "over": 1.666,
+      "under": 2.12
      }
     ],
     [
      "ou",
      166.0,
      {
-      "over": 1.675,
-      "under": 2.11
+      "over": 1.699,
+      "under": 2.07
      }
     ],
     [
      "ou",
      166.5,
      {
-      "over": 1.714,
-      "under": 2.06
+      "over": 1.74,
+      "under": 2.02
      }
     ],
     [
      "ou",
      167.0,
      {
-      "over": 1.751,
-      "under": 2.0
+      "over": 1.781,
+      "under": 1.961
      }
     ],
     [
      "ou",
      167.5,
      {
-      "over": 1.8,
-      "under": 1.943
+      "over": 1.833,
+      "under": 1.909
      }
     ],
     [
      "ou",
      168.5,
      {
-      "over": 1.909,
-      "under": 1.833
+      "over": 1.943,
+      "under": 1.8
      }
     ],
     [
      "ou",
      169.0,
      {
-      "over": 1.961,
-      "under": 1.781
+      "over": 2.0,
+      "under": 1.751
      }
     ],
     [
      "ou",
      169.5,
      {
-      "over": 2.02,
-      "under": 1.74
+      "over": 2.06,
+      "under": 1.709
      }
     ],
     [
      "ou",
      170.0,
      {
-      "over": 2.07,
-      "under": 1.699
+      "over": 2.11,
+      "under": 1.671
      }
     ],
     [
      "ou",
      170.5,
      {
-      "over": 2.13,
-      "under": 1.662
+      "over": 2.17,
+      "under": 1.636
      }
     ],
     [
      "ah",
      -17.0,
      {
-      "home": 1.877,
-      "away": 1.862
+      "home": 1.934,
+      "away": 1.806
      }
     ],
     [
      "ah",
      -19.5,
      {
-      "home": 2.28,
-      "away": 1.561
+      "home": 2.36,
+      "away": 1.518
      }
     ],
     [
      "ah",
      -19.0,
      {
-      "home": 2.2,
-      "away": 1.606
+      "home": 2.28,
+      "away": 1.558
      }
     ],
     [
      "ah",
      -18.5,
      {
-      "home": 2.11,
-      "away": 1.653
+      "home": 2.19,
+      "away": 1.606
      }
     ],
     [
      "ah",
      -18.0,
      {
-      "home": 2.04,
-      "away": 1.714
+      "home": 2.11,
+      "away": 1.662
      }
     ],
     [
      "ah",
      -17.5,
      {
-      "home": 1.952,
-      "away": 1.781
+      "home": 2.02,
+      "away": 1.729
      }
     ],
     [
      "ah",
      -16.5,
      {
-      "home": 1.793,
-      "away": 1.943
+      "home": 1.854,
+      "away": 1.877
      }
     ],
     [
      "ah",
      -16.0,
      {
-      "home": 1.724,
-      "away": 2.02
+      "home": 1.775,
+      "away": 1.952
      }
     ],
     [
      "ah",
      -15.5,
+     {
+      "home": 1.714,
+      "away": 2.03
+     }
+    ],
+    [
+     "ah",
+     -15.0,
      {
       "home": 1.662,
       "away": 2.1
@@ -87698,24 +87660,16 @@
     ],
     [
      "ah",
-     -15.0,
+     -14.5,
      {
       "home": 1.613,
       "away": 2.18
-     }
-    ],
-    [
-     "ah",
-     -14.5,
-     {
-      "home": 1.571,
-      "away": 2.26
      }
     ]
    ]
   },
   "pin:1641442210": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -87905,7 +87859,7 @@
    ]
   },
   "pin:1641442213": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -87927,15 +87881,15 @@
    ]
   },
   "pin:1641442222": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
      "main",
      0.0,
      {
-      "home": 3.28,
-      "away": 1.309
+      "home": 3.39,
+      "away": 1.289
      }
     ],
     [
@@ -87943,14 +87897,14 @@
      186.0,
      {
       "over": 1.847,
-      "under": 1.934
+      "under": 1.943
      }
     ],
     [
      "ou",
      183.5,
      {
-      "over": 1.641,
+      "over": 1.636,
       "under": 2.23
      }
     ],
@@ -87959,7 +87913,7 @@
      184.0,
      {
       "over": 1.671,
-      "under": 2.17
+      "under": 2.18
      }
     ],
     [
@@ -87967,7 +87921,7 @@
      184.5,
      {
       "over": 1.709,
-      "under": 2.11
+      "under": 2.12
      }
     ],
     [
@@ -87991,14 +87945,14 @@
      186.5,
      {
       "over": 1.9,
-      "under": 1.877
+      "under": 1.884
      }
     ],
     [
      "ou",
      187.0,
      {
-      "over": 1.961,
+      "over": 1.952,
       "under": 1.833
      }
     ],
@@ -88014,7 +87968,7 @@
      "ou",
      188.0,
      {
-      "over": 2.07,
+      "over": 2.06,
       "under": 1.746
      }
     ],
@@ -88028,111 +87982,111 @@
     ],
     [
      "ah",
-     5.5,
+     6.5,
      {
-      "home": 1.97,
-      "away": 1.819
-     }
-    ],
-    [
-     "ah",
-     3.0,
-     {
-      "home": 2.41,
-      "away": 1.531
-     }
-    ],
-    [
-     "ah",
-     3.5,
-     {
-      "home": 2.32,
-      "away": 1.571
+      "home": 1.877,
+      "away": 1.909
      }
     ],
     [
      "ah",
      4.0,
      {
-      "home": 2.23,
-      "away": 1.617
+      "home": 2.27,
+      "away": 1.598
      }
     ],
     [
      "ah",
      4.5,
      {
-      "home": 2.15,
-      "away": 1.675
+      "home": 2.19,
+      "away": 1.645
      }
     ],
     [
      "ah",
      5.0,
      {
-      "home": 2.06,
-      "away": 1.74
+      "home": 2.11,
+      "away": 1.694
+     }
+    ],
+    [
+     "ah",
+     5.5,
+     {
+      "home": 2.03,
+      "away": 1.757
      }
     ],
     [
      "ah",
      6.0,
      {
-      "home": 1.884,
-      "away": 1.892
-     }
-    ],
-    [
-     "ah",
-     6.5,
-     {
-      "home": 1.806,
-      "away": 1.97
+      "home": 1.952,
+      "away": 1.826
      }
     ],
     [
      "ah",
      7.0,
      {
-      "home": 1.746,
-      "away": 2.04
+      "home": 1.793,
+      "away": 1.99
      }
     ],
     [
      "ah",
      7.5,
      {
-      "home": 1.689,
-      "away": 2.12
+      "home": 1.724,
+      "away": 2.08
      }
     ],
     [
      "ah",
      8.0,
      {
-      "home": 1.645,
-      "away": 2.19
+      "home": 1.666,
+      "away": 2.16
+     }
+    ],
+    [
+     "ah",
+     8.5,
+     {
+      "home": 1.617,
+      "away": 2.24
+     }
+    ],
+    [
+     "ah",
+     9.0,
+     {
+      "home": 1.571,
+      "away": 2.32
      }
     ]
    ]
   },
   "pin:1641442226": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
      "main",
      0.0,
      {
-      "home": 1.534,
-      "away": 2.45
+      "home": 1.625,
+      "away": 2.25
      }
     ],
     [
      "ou",
      173.0,
      {
-      "over": 1.833,
+      "over": 1.84,
       "under": 1.952
      }
     ],
@@ -88140,7 +88094,7 @@
      "ou",
      170.5,
      {
-      "over": 1.625,
+      "over": 1.628,
       "under": 2.25
      }
     ],
@@ -88180,8 +88134,8 @@
      "ou",
      173.5,
      {
-      "over": 1.884,
-      "under": 1.9
+      "over": 1.892,
+      "under": 1.892
      }
     ],
     [
@@ -88189,15 +88143,15 @@
      174.0,
      {
       "over": 1.943,
-      "under": 1.847
+      "under": 1.84
      }
     ],
     [
      "ou",
      174.5,
      {
-      "over": 1.99,
-      "under": 1.8
+      "over": 2.0,
+      "under": 1.793
      }
     ],
     [
@@ -88205,109 +88159,109 @@
      175.0,
      {
       "over": 2.05,
-      "under": 1.757
+      "under": 1.751
      }
     ],
     [
      "ou",
      175.5,
      {
-      "over": 2.1,
+      "over": 2.11,
       "under": 1.719
-     }
-    ],
-    [
-     "ah",
-     -4.0,
-     {
-      "home": 1.9,
-      "away": 1.884
-     }
-    ],
-    [
-     "ah",
-     -6.5,
-     {
-      "home": 2.3,
-      "away": 1.581
-     }
-    ],
-    [
-     "ah",
-     -6.0,
-     {
-      "home": 2.22,
-      "away": 1.625
-     }
-    ],
-    [
-     "ah",
-     -5.5,
-     {
-      "home": 2.14,
-      "away": 1.675
-     }
-    ],
-    [
-     "ah",
-     -5.0,
-     {
-      "home": 2.06,
-      "away": 1.735
-     }
-    ],
-    [
-     "ah",
-     -4.5,
-     {
-      "home": 1.98,
-      "away": 1.806
-     }
-    ],
-    [
-     "ah",
-     -3.5,
-     {
-      "home": 1.813,
-      "away": 1.97
      }
     ],
     [
      "ah",
      -3.0,
      {
-      "home": 1.746,
-      "away": 2.05
+      "home": 1.877,
+      "away": 1.909
+     }
+    ],
+    [
+     "ah",
+     -5.5,
+     {
+      "home": 2.27,
+      "away": 1.598
+     }
+    ],
+    [
+     "ah",
+     -5.0,
+     {
+      "home": 2.19,
+      "away": 1.645
+     }
+    ],
+    [
+     "ah",
+     -4.5,
+     {
+      "home": 2.11,
+      "away": 1.694
+     }
+    ],
+    [
+     "ah",
+     -4.0,
+     {
+      "home": 2.03,
+      "away": 1.757
+     }
+    ],
+    [
+     "ah",
+     -3.5,
+     {
+      "home": 1.952,
+      "away": 1.826
      }
     ],
     [
      "ah",
      -2.5,
      {
-      "home": 1.684,
-      "away": 2.13
+      "home": 1.793,
+      "away": 1.99
      }
     ],
     [
      "ah",
      -2.0,
      {
-      "home": 1.636,
-      "away": 2.2
+      "home": 1.729,
+      "away": 2.07
      }
     ],
     [
      "ah",
      -1.5,
      {
-      "home": 1.598,
-      "away": 2.27
+      "home": 1.675,
+      "away": 2.14
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 1.641,
+      "away": 2.19
+     }
+    ],
+    [
+     "ah",
+     1.0,
+     {
+      "home": 1.581,
+      "away": 2.31
      }
     ]
    ]
   },
   "pin:1641442227": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -88497,7 +88451,7 @@
    ]
   },
   "pin:1641442248": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -88687,7 +88641,7 @@
    ]
   },
   "pin:1641442264": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -88877,7 +88831,7 @@
    ]
   },
   "pin:1641442270": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -89067,7 +89021,7 @@
    ]
   },
   "pin:1641449441": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -89257,7 +89211,7 @@
    ]
   },
   "pin:1641449494": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -89287,7 +89241,7 @@
    ]
   },
   "pin:1641462802": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -89317,7 +89271,7 @@
    ]
   },
   "pin:1641462824": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -89507,197 +89461,197 @@
    ]
   },
   "pin:1641482823": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
      "main",
      0.0,
      {
-      "home": 5.19,
-      "away": 1.074
-     }
-    ],
-    [
-     "ou",
-     183.5,
-     {
-      "over": 1.854,
-      "under": 1.813
-     }
-    ],
-    [
-     "ou",
-     181.0,
-     {
-      "over": 1.632,
-      "under": 2.08
+      "home": 4.9,
+      "away": 1.087
      }
     ],
     [
      "ou",
      181.5,
      {
-      "over": 1.671,
-      "under": 2.03
+      "over": 1.826,
+      "under": 1.84
+     }
+    ],
+    [
+     "ou",
+     179.0,
+     {
+      "over": 1.613,
+      "under": 2.11
+     }
+    ],
+    [
+     "ou",
+     179.5,
+     {
+      "over": 1.645,
+      "under": 2.06
+     }
+    ],
+    [
+     "ou",
+     180.0,
+     {
+      "over": 1.684,
+      "under": 2.01
+     }
+    ],
+    [
+     "ou",
+     180.5,
+     {
+      "over": 1.724,
+      "under": 1.952
+     }
+    ],
+    [
+     "ou",
+     181.0,
+     {
+      "over": 1.775,
+      "under": 1.892
      }
     ],
     [
      "ou",
      182.0,
      {
-      "over": 1.709,
-      "under": 1.97
+      "over": 1.877,
+      "under": 1.787
      }
     ],
     [
      "ou",
      182.5,
      {
-      "over": 1.751,
-      "under": 1.925
+      "over": 1.934,
+      "under": 1.74
      }
     ],
     [
      "ou",
      183.0,
      {
-      "over": 1.8,
-      "under": 1.869
+      "over": 1.99,
+      "under": 1.699
+     }
+    ],
+    [
+     "ou",
+     183.5,
+     {
+      "over": 2.04,
+      "under": 1.657
      }
     ],
     [
      "ou",
      184.0,
      {
-      "over": 1.909,
-      "under": 1.763
-     }
-    ],
-    [
-     "ou",
-     184.5,
-     {
-      "over": 1.961,
-      "under": 1.719
-     }
-    ],
-    [
-     "ou",
-     185.0,
-     {
-      "over": 2.02,
-      "under": 1.675
-     }
-    ],
-    [
-     "ou",
-     185.5,
-     {
-      "over": 2.07,
-      "under": 1.636
-     }
-    ],
-    [
-     "ou",
-     186.0,
-     {
-      "over": 2.13,
-      "under": 1.602
-     }
-    ],
-    [
-     "ah",
-     12.0,
-     {
-      "home": 1.84,
-      "away": 1.826
-     }
-    ],
-    [
-     "ah",
-     9.5,
-     {
-      "home": 2.23,
-      "away": 1.531
-     }
-    ],
-    [
-     "ah",
-     10.0,
-     {
-      "home": 2.15,
-      "away": 1.574
-     }
-    ],
-    [
-     "ah",
-     10.5,
-     {
-      "home": 2.07,
-      "away": 1.621
+      "over": 2.09,
+      "under": 1.625
      }
     ],
     [
      "ah",
      11.0,
      {
-      "home": 2.0,
-      "away": 1.68
+      "home": 1.833,
+      "away": 1.833
+     }
+    ],
+    [
+     "ah",
+     8.5,
+     {
+      "home": 2.22,
+      "away": 1.537
+     }
+    ],
+    [
+     "ah",
+     9.0,
+     {
+      "home": 2.14,
+      "away": 1.578
+     }
+    ],
+    [
+     "ah",
+     9.5,
+     {
+      "home": 2.06,
+      "away": 1.628
+     }
+    ],
+    [
+     "ah",
+     10.0,
+     {
+      "home": 1.99,
+      "away": 1.684
+     }
+    ],
+    [
+     "ah",
+     10.5,
+     {
+      "home": 1.909,
+      "away": 1.757
      }
     ],
     [
      "ah",
      11.5,
      {
-      "home": 1.917,
-      "away": 1.746
+      "home": 1.751,
+      "away": 1.917
+     }
+    ],
+    [
+     "ah",
+     12.0,
+     {
+      "home": 1.684,
+      "away": 1.99
      }
     ],
     [
      "ah",
      12.5,
      {
-      "home": 1.757,
-      "away": 1.909
+      "home": 1.625,
+      "away": 2.07
      }
     ],
     [
      "ah",
      13.0,
      {
-      "home": 1.689,
-      "away": 1.98
+      "home": 1.574,
+      "away": 2.15
      }
     ],
     [
      "ah",
      13.5,
      {
-      "home": 1.628,
-      "away": 2.06
-     }
-    ],
-    [
-     "ah",
-     14.0,
-     {
-      "home": 1.581,
-      "away": 2.14
-     }
-    ],
-    [
-     "ah",
-     14.5,
-     {
-      "home": 1.537,
-      "away": 2.22
+      "home": 1.531,
+      "away": 2.23
      }
     ]
    ]
   },
   "pin:1641482871": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -89887,7 +89841,7 @@
    ]
   },
   "pin:1641482873": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -90077,7 +90031,7 @@
    ]
   },
   "pin:1641491499": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -90267,7 +90221,7 @@
    ]
   },
   "pin:1641491513": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -90457,7 +90411,7 @@
    ]
   },
   "pin:1641491522": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -90647,7 +90601,7 @@
    ]
   },
   "pin:1641494362": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -90837,7 +90791,7 @@
    ]
   },
   "pin:1641497509": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -91019,7 +90973,7 @@
    ]
   },
   "pin:1641497511": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -91209,7 +91163,7 @@
    ]
   },
   "pin:1641497514": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -91399,7 +91353,7 @@
    ]
   },
   "pin:1641497515": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -91589,204 +91543,204 @@
    ]
   },
   "pin:1641497516": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
      "ou",
      175.0,
      {
-      "over": 1.826,
-      "under": 1.84
+      "over": 1.769,
+      "under": 1.9
      }
     ],
     [
      "ou",
      172.5,
      {
-      "over": 1.613,
-      "under": 2.11
+      "over": 1.568,
+      "under": 2.19
      }
     ],
     [
      "ou",
      173.0,
      {
-      "over": 1.649,
-      "under": 2.06
+      "over": 1.598,
+      "under": 2.14
      }
     ],
     [
      "ou",
      173.5,
      {
-      "over": 1.684,
-      "under": 2.0
+      "over": 1.636,
+      "under": 2.08
      }
     ],
     [
      "ou",
      174.0,
      {
-      "over": 1.729,
-      "under": 1.952
+      "over": 1.675,
+      "under": 2.02
      }
     ],
     [
      "ou",
      174.5,
      {
-      "over": 1.775,
-      "under": 1.892
+      "over": 1.719,
+      "under": 1.961
      }
     ],
     [
      "ou",
      175.5,
      {
-      "over": 1.884,
-      "under": 1.787
+      "over": 1.819,
+      "under": 1.847
      }
     ],
     [
      "ou",
      176.0,
      {
-      "over": 1.934,
-      "under": 1.74
+      "over": 1.869,
+      "under": 1.793
      }
     ],
     [
      "ou",
      176.5,
      {
-      "over": 1.99,
-      "under": 1.699
+      "over": 1.925,
+      "under": 1.751
      }
     ],
     [
      "ou",
      177.0,
      {
-      "over": 2.04,
-      "under": 1.657
+      "over": 1.97,
+      "under": 1.709
      }
     ],
     [
      "ou",
      177.5,
      {
-      "over": 2.1,
-      "under": 1.625
-     }
-    ],
-    [
-     "ah",
-     32.5,
-     {
-      "home": 1.909,
-      "away": 1.769
-     }
-    ],
-    [
-     "ah",
-     30.0,
-     {
-      "home": 2.32,
-      "away": 1.485
-     }
-    ],
-    [
-     "ah",
-     30.5,
-     {
-      "home": 2.24,
-      "away": 1.526
-     }
-    ],
-    [
-     "ah",
-     31.0,
-     {
-      "home": 2.15,
-      "away": 1.571
-     }
-    ],
-    [
-     "ah",
-     31.5,
-     {
-      "home": 2.07,
-      "away": 1.628
-     }
-    ],
-    [
-     "ah",
-     32.0,
-     {
-      "home": 1.99,
-      "away": 1.689
-     }
-    ],
-    [
-     "ah",
-     33.0,
-     {
-      "home": 1.819,
-      "away": 1.84
-     }
-    ],
-    [
-     "ah",
-     33.5,
-     {
-      "home": 1.746,
-      "away": 1.909
-     }
-    ],
-    [
-     "ah",
-     34.0,
-     {
-      "home": 1.684,
-      "away": 1.98
-     }
-    ],
-    [
-     "ah",
-     34.5,
-     {
-      "home": 1.632,
-      "away": 2.06
+      "over": 2.02,
+      "under": 1.675
      }
     ],
     [
      "ah",
      35.0,
      {
-      "home": 1.588,
-      "away": 2.13
+      "home": 1.877,
+      "away": 1.793
+     }
+    ],
+    [
+     "ah",
+     32.5,
+     {
+      "home": 2.28,
+      "away": 1.505
+     }
+    ],
+    [
+     "ah",
+     33.0,
+     {
+      "home": 2.2,
+      "away": 1.546
+     }
+    ],
+    [
+     "ah",
+     33.5,
+     {
+      "home": 2.12,
+      "away": 1.591
+     }
+    ],
+    [
+     "ah",
+     34.0,
+     {
+      "home": 2.04,
+      "away": 1.649
+     }
+    ],
+    [
+     "ah",
+     34.5,
+     {
+      "home": 1.961,
+      "away": 1.714
+     }
+    ],
+    [
+     "ah",
+     35.5,
+     {
+      "home": 1.793,
+      "away": 1.869
+     }
+    ],
+    [
+     "ah",
+     36.0,
+     {
+      "home": 1.724,
+      "away": 1.943
+     }
+    ],
+    [
+     "ah",
+     36.5,
+     {
+      "home": 1.662,
+      "away": 2.02
+     }
+    ],
+    [
+     "ah",
+     37.0,
+     {
+      "home": 1.609,
+      "away": 2.09
+     }
+    ],
+    [
+     "ah",
+     37.5,
+     {
+      "home": 1.564,
+      "away": 2.17
      }
     ]
    ]
   },
   "pin:1641502072": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
      "main",
      0.0,
      {
-      "home": 1.48,
-      "away": 2.65
+      "home": 1.507,
+      "away": 2.57
      }
     ],
     [
      "ou",
      164.0,
      {
-      "over": 1.8,
+      "over": 1.806,
       "under": 2.03
      }
     ],
@@ -91802,8 +91756,8 @@
      "ou",
      162.0,
      {
-      "over": 1.632,
-      "under": 2.29
+      "over": 1.636,
+      "under": 2.28
      }
     ],
     [
@@ -91819,14 +91773,14 @@
      163.0,
      {
       "over": 1.709,
-      "under": 2.16
+      "under": 2.15
      }
     ],
     [
      "ou",
      163.5,
      {
-      "over": 1.751,
+      "over": 1.757,
       "under": 2.09
      }
     ],
@@ -91842,8 +91796,8 @@
      "ou",
      165.0,
      {
-      "over": 1.9,
-      "under": 1.917
+      "over": 1.909,
+      "under": 1.909
      }
     ],
     [
@@ -91851,14 +91805,14 @@
      165.5,
      {
       "over": 1.952,
-      "under": 1.869
+      "under": 1.862
      }
     ],
     [
      "ou",
      166.0,
      {
-      "over": 2.0,
+      "over": 2.01,
       "under": 1.819
      }
     ],
@@ -91866,7 +91820,7 @@
      "ou",
      166.5,
      {
-      "over": 2.05,
+      "over": 2.06,
       "under": 1.781
      }
     ],
@@ -91874,13 +91828,21 @@
      "ah",
      -4.5,
      {
-      "home": 1.869,
-      "away": 1.943
+      "home": 1.934,
+      "away": 1.884
      }
     ],
     [
      "ah",
      -7.0,
+     {
+      "home": 2.35,
+      "away": 1.581
+     }
+    ],
+    [
+     "ah",
+     -6.5,
      {
       "home": 2.27,
       "away": 1.625
@@ -91888,80 +91850,72 @@
     ],
     [
      "ah",
-     -6.5,
-     {
-      "home": 2.19,
-      "away": 1.671
-     }
-    ],
-    [
-     "ah",
      -6.0,
      {
-      "home": 2.11,
-      "away": 1.724
+      "home": 2.18,
+      "away": 1.675
      }
     ],
     [
      "ah",
      -5.5,
      {
-      "home": 2.03,
-      "away": 1.787
+      "home": 2.1,
+      "away": 1.735
      }
     ],
     [
      "ah",
      -5.0,
      {
-      "home": 1.952,
-      "away": 1.862
+      "home": 2.02,
+      "away": 1.806
      }
     ],
     [
      "ah",
      -4.0,
      {
-      "home": 1.793,
-      "away": 2.03
+      "home": 1.847,
+      "away": 1.961
      }
     ],
     [
      "ah",
      -3.5,
      {
-      "home": 1.724,
-      "away": 2.11
+      "home": 1.775,
+      "away": 2.04
      }
     ],
     [
      "ah",
      -3.0,
      {
-      "home": 1.666,
-      "away": 2.2
+      "home": 1.714,
+      "away": 2.12
      }
     ],
     [
      "ah",
      -2.5,
      {
-      "home": 1.617,
-      "away": 2.28
+      "home": 1.662,
+      "away": 2.2
      }
     ],
     [
      "ah",
      -2.0,
      {
-      "home": 1.578,
-      "away": 2.36
+      "home": 1.621,
+      "away": 2.27
      }
     ]
    ]
   },
   "pin:1641507536": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -92151,7 +92105,7 @@
    ]
   },
   "pin:1641579953": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -92181,7 +92135,7 @@
    ]
   },
   "pin:1641579966": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -92211,7 +92165,7 @@
    ]
   },
   "pin:1641583737": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -92241,22 +92195,22 @@
    ]
   },
   "pin:1641598429": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
      "main",
      0.0,
      {
-      "home": 1.116,
-      "away": 4.41
+      "home": 1.113,
+      "away": 4.45
      }
     ],
     [
      "ou",
      156.0,
      {
-      "over": 1.793,
+      "over": 1.787,
       "under": 1.877
      }
     ],
@@ -92272,15 +92226,15 @@
      "ou",
      154.0,
      {
-      "over": 1.621,
-      "under": 2.1
+      "over": 1.617,
+      "under": 2.11
      }
     ],
     [
      "ou",
      154.5,
      {
-      "over": 1.657,
+      "over": 1.653,
       "under": 2.05
      }
     ],
@@ -92288,7 +92242,7 @@
      "ou",
      155.0,
      {
-      "over": 1.699,
+      "over": 1.694,
       "under": 1.99
      }
     ],
@@ -92304,15 +92258,15 @@
      "ou",
      156.5,
      {
-      "over": 1.847,
-      "under": 1.819
+      "over": 1.84,
+      "under": 1.826
      }
     ],
     [
      "ou",
      157.0,
      {
-      "over": 1.9,
+      "over": 1.892,
       "under": 1.775
      }
     ],
@@ -92320,7 +92274,7 @@
      "ou",
      157.5,
      {
-      "over": 1.952,
+      "over": 1.943,
       "under": 1.729
      }
     ],
@@ -92344,94 +92298,94 @@
      "ah",
      -10.0,
      {
-      "home": 1.862,
-      "away": 1.806
+      "home": 1.84,
+      "away": 1.826
      }
     ],
     [
      "ah",
      -12.5,
      {
-      "home": 2.26,
-      "away": 1.515
+      "home": 2.23,
+      "away": 1.531
      }
     ],
     [
      "ah",
      -12.0,
      {
-      "home": 2.18,
-      "away": 1.555
+      "home": 2.15,
+      "away": 1.574
      }
     ],
     [
      "ah",
      -11.5,
      {
-      "home": 2.1,
-      "away": 1.602
+      "home": 2.07,
+      "away": 1.621
      }
     ],
     [
      "ah",
      -11.0,
      {
-      "home": 2.02,
-      "away": 1.662
+      "home": 2.0,
+      "away": 1.68
      }
     ],
     [
      "ah",
      -10.5,
      {
-      "home": 1.943,
-      "away": 1.729
+      "home": 1.917,
+      "away": 1.746
      }
     ],
     [
      "ah",
      -9.5,
      {
-      "home": 1.781,
-      "away": 1.884
+      "home": 1.757,
+      "away": 1.909
      }
     ],
     [
      "ah",
      -9.0,
      {
-      "home": 1.709,
-      "away": 1.961
+      "home": 1.689,
+      "away": 1.98
      }
     ],
     [
      "ah",
      -8.5,
      {
-      "home": 1.649,
-      "away": 2.03
+      "home": 1.628,
+      "away": 2.06
      }
     ],
     [
      "ah",
      -8.0,
      {
-      "home": 1.598,
-      "away": 2.11
+      "home": 1.581,
+      "away": 2.14
      }
     ],
     [
      "ah",
      -7.5,
      {
-      "home": 1.555,
-      "away": 2.18
+      "home": 1.537,
+      "away": 2.21
      }
     ]
    ]
   },
   "pin:1641624634": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -92461,7 +92415,7 @@
    ]
   },
   "pin:1641631052": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -92491,7 +92445,7 @@
    ]
   },
   "pin:1641713765": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -92681,7 +92635,7 @@
    ]
   },
   "pin:1641717615": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -92871,7 +92825,7 @@
    ]
   },
   "pin:1641718214": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -93061,7 +93015,7 @@
    ]
   },
   "pin:1641805448": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -93091,7 +93045,7 @@
    ]
   },
   "pin:1641811874": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -94591,7 +94545,7 @@
    ]
   },
   "pin:1641494416": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -94781,7 +94735,7 @@
    ]
   },
   "pin:1641643877": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -94803,7 +94757,7 @@
    ]
   },
   "pin:1641491568": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -94993,7 +94947,7 @@
    ]
   },
   "pin:1641491569": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -95183,7 +95137,7 @@
    ]
   },
   "pin:1641497541": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -95213,7 +95167,7 @@
    ]
   },
   "pin:1641497547": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -95403,7 +95357,7 @@
    ]
   },
   "pin:1641502002": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -95433,7 +95387,7 @@
    ]
   },
   "pin:1641502003": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -95623,7 +95577,7 @@
    ]
   },
   "pin:1641502004": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -97474,7 +97428,7 @@
    ]
   },
   "pin:1641502120": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -97664,7 +97618,7 @@
    ]
   },
   "pin:1641502121": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -97854,7 +97808,7 @@
    ]
   },
   "pin:1641497575": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -98044,7 +97998,7 @@
    ]
   },
   "pin:1641497576": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -98234,7 +98188,7 @@
    ]
   },
   "pin:1641497577": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -98424,7 +98378,7 @@
    ]
   },
   "pin:1641502028": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -98614,7 +98568,7 @@
    ]
   },
   "pin:1641502029": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -98804,7 +98758,7 @@
    ]
   },
   "pin:1641502030": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -98994,7 +98948,7 @@
    ]
   },
   "pin:1641502034": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -99024,7 +98978,7 @@
    ]
   },
   "pin:1641717617": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -99214,7 +99168,7 @@
    ]
   },
   "pin:1641718215": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -99404,7 +99358,7 @@
    ]
   },
   "pin:1641713764": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -102031,7 +101985,7 @@
    ]
   },
   "pin:1641497529": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -102061,7 +102015,7 @@
    ]
   },
   "pin:1641502048": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -102091,7 +102045,7 @@
    ]
   },
   "pin:1641502151": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -108903,7 +108857,7 @@
    ]
   },
   "pin:1641508857": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -108933,7 +108887,7 @@
    ]
   },
   "pin:1641507481": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -109504,7 +109458,7 @@
    ]
   },
   "pin:1641819724": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -109662,7 +109616,7 @@
    ]
   },
   "pin:1641507527": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -110153,133 +110107,6 @@
     ]
    ]
   },
-  "pin:1641544511": {
-   "t": "2026-12-07T12:02:56.042989+00:00",
-   "src": "pinnodds",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 1.485,
-      "draw": 4.14,
-      "away": 5.22
-     }
-    ],
-    [
-     "ou",
-     3.25,
-     {
-      "over": 1.98,
-      "under": 1.769
-     }
-    ],
-    [
-     "ou",
-     2.5,
-     {
-      "over": 1.483,
-      "under": 2.42
-     }
-    ],
-    [
-     "ou",
-     2.75,
-     {
-      "over": 1.584,
-      "under": 2.19
-     }
-    ],
-    [
-     "ou",
-     3.0,
-     {
-      "over": 1.751,
-      "under": 1.97
-     }
-    ],
-    [
-     "ou",
-     3.5,
-     {
-      "over": 2.18,
-      "under": 1.613
-     }
-    ],
-    [
-     "ou",
-     3.75,
-     {
-      "over": 2.47,
-      "under": 1.465
-     }
-    ],
-    [
-     "ou",
-     4.0,
-     {
-      "over": 3.0,
-      "under": 1.324
-     }
-    ],
-    [
-     "ah",
-     -1.0,
-     {
-      "home": 1.787,
-      "away": 1.961
-     }
-    ],
-    [
-     "ah",
-     -1.75,
-     {
-      "home": 2.64,
-      "away": 1.411
-     }
-    ],
-    [
-     "ah",
-     -1.5,
-     {
-      "home": 2.26,
-      "away": 1.555
-     }
-    ],
-    [
-     "ah",
-     -1.25,
-     {
-      "home": 2.03,
-      "away": 1.709
-     }
-    ],
-    [
-     "ah",
-     -0.75,
-     {
-      "home": 1.591,
-      "away": 2.22
-     }
-    ],
-    [
-     "ah",
-     -0.5,
-     {
-      "home": 1.467,
-      "away": 2.47
-     }
-    ],
-    [
-     "ah",
-     -0.25,
-     {
-      "home": 1.324,
-      "away": 3.0
-     }
-    ]
-   ]
-  },
   "pin:1641839379": {
    "t": "2026-12-07T12:42:56.044091+00:00",
    "src": "pinnapi",
@@ -110432,7 +110259,7 @@
    ]
   },
   "pin:1641577184": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -110622,7 +110449,7 @@
    ]
   },
   "pin:1641624621": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -110962,7 +110789,7 @@
    ]
   },
   "pin:1641415926": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -111152,7 +110979,7 @@
    ]
   },
   "pin:1641427434": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -111160,14 +110987,14 @@
      0.0,
      {
       "home": 1.649,
-      "away": 2.36
+      "away": 2.39
      }
     ],
     [
      "ou",
      230.5,
      {
-      "over": 1.917,
+      "over": 1.934,
       "under": 1.952
      }
     ],
@@ -111175,15 +111002,15 @@
      "ou",
      228.0,
      {
-      "over": 1.699,
-      "under": 2.22
+      "over": 1.714,
+      "under": 2.21
      }
     ],
     [
      "ou",
      228.5,
      {
-      "over": 1.74,
+      "over": 1.757,
       "under": 2.15
      }
     ],
@@ -111191,7 +111018,7 @@
      "ou",
      229.0,
      {
-      "over": 1.775,
+      "over": 1.793,
       "under": 2.1
      }
     ],
@@ -111199,39 +111026,39 @@
      "ou",
      229.5,
      {
-      "over": 1.819,
-      "under": 2.05
+      "over": 1.84,
+      "under": 2.04
      }
     ],
     [
      "ou",
      230.0,
      {
-      "over": 1.862,
-      "under": 2.0
+      "over": 1.877,
+      "under": 1.99
      }
     ],
     [
      "ou",
      231.0,
      {
-      "over": 1.952,
-      "under": 1.9
+      "over": 1.97,
+      "under": 1.892
      }
     ],
     [
      "ou",
      231.5,
      {
-      "over": 2.0,
-      "under": 1.862
+      "over": 2.02,
+      "under": 1.854
      }
     ],
     [
      "ou",
      232.0,
      {
-      "over": 2.05,
+      "over": 2.07,
       "under": 1.813
      }
     ],
@@ -111239,48 +111066,48 @@
      "ou",
      232.5,
      {
-      "over": 2.1,
-      "under": 1.781
+      "over": 2.12,
+      "under": 1.775
      }
     ],
     [
      "ou",
      233.0,
      {
-      "over": 2.15,
-      "under": 1.74
+      "over": 2.18,
+      "under": 1.735
      }
     ],
     [
      "ah",
      -3.0,
      {
-      "home": 1.9,
-      "away": 1.99
+      "home": 1.892,
+      "away": 2.01
      }
     ],
     [
      "ah",
      1.0,
      {
-      "home": 1.609,
-      "away": 2.41
+      "home": 1.606,
+      "away": 2.45
      }
     ],
     [
      "ah",
      -1.0,
      {
-      "home": 1.666,
-      "away": 2.3
+      "home": 1.662,
+      "away": 2.33
      }
     ],
     [
      "ah",
      -1.5,
      {
-      "home": 1.699,
-      "away": 2.24
+      "home": 1.694,
+      "away": 2.27
      }
     ],
     [
@@ -111288,15 +111115,15 @@
      -2.0,
      {
       "home": 1.751,
-      "away": 2.15
+      "away": 2.18
      }
     ],
     [
      "ah",
      -2.5,
      {
-      "home": 1.819,
-      "away": 2.07
+      "home": 1.813,
+      "away": 2.09
      }
     ],
     [
@@ -111304,7 +111131,7 @@
      -3.5,
      {
       "home": 1.97,
-      "away": 1.9
+      "away": 1.917
      }
     ],
     [
@@ -111312,23 +111139,23 @@
      -4.0,
      {
       "home": 2.05,
-      "away": 1.826
+      "away": 1.847
      }
     ],
     [
      "ah",
      -4.5,
      {
-      "home": 2.13,
-      "away": 1.769
+      "home": 2.12,
+      "away": 1.787
      }
     ],
     [
      "ah",
      -5.0,
      {
-      "home": 2.21,
-      "away": 1.719
+      "home": 2.2,
+      "away": 1.735
      }
     ],
     [
@@ -111336,13 +111163,13 @@
      -5.5,
      {
       "home": 2.29,
-      "away": 1.671
+      "away": 1.684
      }
     ]
    ]
   },
   "pin:1641427435": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -111350,62 +111177,62 @@
      0.0,
      {
       "home": 2.3,
-      "away": 1.68
+      "away": 1.694
      }
     ],
     [
      "ou",
      231.0,
      {
-      "over": 1.892,
-      "under": 1.97
+      "over": 1.909,
+      "under": 1.98
      }
     ],
     [
      "ou",
      228.5,
      {
-      "over": 1.704,
-      "under": 2.21
+      "over": 1.714,
+      "under": 2.22
      }
     ],
     [
      "ou",
      229.0,
      {
-      "over": 1.735,
-      "under": 2.16
+      "over": 1.74,
+      "under": 2.17
      }
     ],
     [
      "ou",
      229.5,
      {
-      "over": 1.775,
-      "under": 2.11
+      "over": 1.781,
+      "under": 2.12
      }
     ],
     [
      "ou",
      230.0,
      {
-      "over": 1.806,
-      "under": 2.06
+      "over": 1.813,
+      "under": 2.07
      }
     ],
     [
      "ou",
      230.5,
      {
-      "over": 1.847,
-      "under": 2.01
+      "over": 1.854,
+      "under": 2.02
      }
     ],
     [
      "ou",
      231.5,
      {
-      "over": 1.925,
+      "over": 1.943,
       "under": 1.925
      }
     ],
@@ -111413,32 +111240,32 @@
      "ou",
      232.0,
      {
-      "over": 1.97,
-      "under": 1.877
+      "over": 1.99,
+      "under": 1.884
      }
     ],
     [
      "ou",
      232.5,
      {
-      "over": 2.02,
-      "under": 1.84
+      "over": 2.03,
+      "under": 1.847
      }
     ],
     [
      "ou",
      233.0,
      {
-      "over": 2.07,
-      "under": 1.8
+      "over": 2.08,
+      "under": 1.806
      }
     ],
     [
      "ou",
      233.5,
      {
-      "over": 2.12,
-      "under": 1.769
+      "over": 2.13,
+      "under": 1.775
      }
     ],
     [
@@ -111446,31 +111273,31 @@
      3.0,
      {
       "home": 1.943,
-      "away": 1.943
+      "away": 1.961
      }
     ],
     [
      "ah",
      5.5,
      {
-      "home": 1.636,
-      "away": 2.36
+      "home": 1.641,
+      "away": 2.38
      }
     ],
     [
      "ah",
      5.0,
      {
-      "home": 1.684,
-      "away": 2.27
+      "home": 1.689,
+      "away": 2.28
      }
     ],
     [
      "ah",
      4.5,
      {
-      "home": 1.735,
-      "away": 2.18
+      "home": 1.74,
+      "away": 2.2
      }
     ],
     [
@@ -111478,15 +111305,15 @@
      4.0,
      {
       "home": 1.793,
-      "away": 2.1
+      "away": 2.12
      }
     ],
     [
      "ah",
      3.5,
      {
-      "home": 1.854,
-      "away": 2.02
+      "home": 1.862,
+      "away": 2.03
      }
     ],
     [
@@ -111494,31 +111321,31 @@
      2.5,
      {
       "home": 2.02,
-      "away": 1.854
+      "away": 1.869
      }
     ],
     [
      "ah",
      2.0,
      {
-      "home": 2.1,
-      "away": 1.793
+      "home": 2.11,
+      "away": 1.8
      }
     ],
     [
      "ah",
      1.5,
      {
-      "home": 2.18,
-      "away": 1.735
+      "home": 2.19,
+      "away": 1.746
      }
     ],
     [
      "ah",
      1.0,
      {
-      "home": 2.24,
-      "away": 1.699
+      "home": 2.25,
+      "away": 1.709
      }
     ],
     [
@@ -111526,13 +111353,13 @@
      -1.0,
      {
       "home": 2.35,
-      "away": 1.641
+      "away": 1.653
      }
     ]
    ]
   },
   "pin:1641427436": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -112809,360 +112636,6 @@
     ]
    ]
   },
-  "pin:1641427443": {
-   "t": "2026-12-07T12:02:56.042989+00:00",
-   "src": "pinnodds",
-   "mk": [
-    [
-     "ou",
-     2.5,
-     {
-      "over": 1.97,
-      "under": 1.775
-     }
-    ],
-    [
-     "ou",
-     1.75,
-     {
-      "over": 1.35,
-      "under": 2.88
-     }
-    ],
-    [
-     "ou",
-     2.0,
-     {
-      "over": 1.458,
-      "under": 2.49
-     }
-    ],
-    [
-     "ou",
-     2.25,
-     {
-      "over": 1.714,
-      "under": 2.02
-     }
-    ],
-    [
-     "ou",
-     2.75,
-     {
-      "over": 2.24,
-      "under": 1.584
-     }
-    ],
-    [
-     "ou",
-     3.0,
-     {
-      "over": 2.7,
-      "under": 1.395
-     }
-    ],
-    [
-     "ou",
-     3.25,
-     {
-      "over": 3.01,
-      "under": 1.322
-     }
-    ],
-    [
-     "ah",
-     -0.25,
-     {
-      "home": 1.833,
-      "away": 1.909
-     }
-    ],
-    [
-     "ah",
-     -1.0,
-     {
-      "home": 3.12,
-      "away": 1.302
-     }
-    ],
-    [
-     "ah",
-     -0.75,
-     {
-      "home": 2.43,
-      "away": 1.48
-     }
-    ],
-    [
-     "ah",
-     -0.5,
-     {
-      "home": 2.09,
-      "away": 1.666
-     }
-    ],
-    [
-     "ah",
-     0.0,
-     {
-      "home": 1.534,
-      "away": 2.34
-     }
-    ],
-    [
-     "ah",
-     0.25,
-     {
-      "home": 1.39,
-      "away": 2.72
-     }
-    ],
-    [
-     "ah",
-     0.5,
-     {
-      "home": 1.306,
-      "away": 3.1
-     }
-    ]
-   ]
-  },
-  "pin:1641518517": {
-   "t": "2026-12-07T12:02:56.042989+00:00",
-   "src": "pinnodds",
-   "mk": [
-    [
-     "ou",
-     2.25,
-     {
-      "over": 1.925,
-      "under": 1.813
-     }
-    ],
-    [
-     "ou",
-     1.5,
-     {
-      "over": 1.341,
-      "under": 2.92
-     }
-    ],
-    [
-     "ou",
-     1.75,
-     {
-      "over": 1.438,
-      "under": 2.55
-     }
-    ],
-    [
-     "ou",
-     2.0,
-     {
-      "over": 1.613,
-      "under": 2.18
-     }
-    ],
-    [
-     "ou",
-     2.5,
-     {
-      "over": 2.21,
-      "under": 1.598
-     }
-    ],
-    [
-     "ou",
-     2.75,
-     {
-      "over": 2.54,
-      "under": 1.44
-     }
-    ],
-    [
-     "ou",
-     3.0,
-     {
-      "over": 3.19,
-      "under": 1.29
-     }
-    ],
-    [
-     "ah",
-     0.0,
-     {
-      "home": 1.775,
-      "away": 1.98
-     }
-    ],
-    [
-     "ah",
-     -0.75,
-     {
-      "home": 2.98,
-      "away": 1.33
-     }
-    ],
-    [
-     "ah",
-     -0.5,
-     {
-      "home": 2.46,
-      "away": 1.471
-     }
-    ],
-    [
-     "ah",
-     -0.25,
-     {
-      "home": 2.13,
-      "away": 1.645
-     }
-    ],
-    [
-     "ah",
-     0.25,
-     {
-      "home": 1.526,
-      "away": 2.37
-     }
-    ],
-    [
-     "ah",
-     0.5,
-     {
-      "home": 1.389,
-      "away": 2.72
-     }
-    ],
-    [
-     "ah",
-     0.75,
-     {
-      "home": 1.265,
-      "away": 3.35
-     }
-    ]
-   ]
-  },
-  "pin:1641839312": {
-   "t": "2026-12-07T12:02:56.042989+00:00",
-   "src": "pinnodds",
-   "mk": [
-    [
-     "ou",
-     3.25,
-     {
-      "over": 1.781,
-      "under": 1.952
-     }
-    ],
-    [
-     "ou",
-     2.5,
-     {
-      "over": 1.361,
-      "under": 2.8
-     }
-    ],
-    [
-     "ou",
-     2.75,
-     {
-      "over": 1.436,
-      "under": 2.53
-     }
-    ],
-    [
-     "ou",
-     3.0,
-     {
-      "over": 1.561,
-      "under": 2.26
-     }
-    ],
-    [
-     "ou",
-     3.5,
-     {
-      "over": 1.98,
-      "under": 1.735
-     }
-    ],
-    [
-     "ou",
-     3.75,
-     {
-      "over": 2.21,
-      "under": 1.564
-     }
-    ],
-    [
-     "ou",
-     4.0,
-     {
-      "over": 2.64,
-      "under": 1.403
-     }
-    ],
-    [
-     "ah",
-     -2.5,
-     {
-      "home": 1.917,
-      "away": 1.813
-     }
-    ],
-    [
-     "ah",
-     -3.25,
-     {
-      "home": 2.82,
-      "away": 1.355
-     }
-    ],
-    [
-     "ah",
-     -3.0,
-     {
-      "home": 2.53,
-      "away": 1.434
-     }
-    ],
-    [
-     "ah",
-     -2.75,
-     {
-      "home": 2.15,
-      "away": 1.621
-     }
-    ],
-    [
-     "ah",
-     -2.25,
-     {
-      "home": 1.699,
-      "away": 2.03
-     }
-    ],
-    [
-     "ah",
-     -2.0,
-     {
-      "home": 1.478,
-      "away": 2.41
-     }
-    ],
-    [
-     "ah",
-     -1.75,
-     {
-      "home": 1.38,
-      "away": 2.72
-     }
-    ]
-   ]
-  },
   "pin:1641725680": {
    "t": "2026-12-07T12:42:56.044091+00:00",
    "src": "pinnapi",
@@ -113454,7 +112927,7 @@
    ]
   },
   "pin:1641839402": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -116517,7 +115990,7 @@
    ]
   },
   "pin:1641427463": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -116707,7 +116180,7 @@
    ]
   },
   "pin:1641429298": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -116897,7 +116370,7 @@
    ]
   },
   "pin:1641429347": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -117593,7 +117066,7 @@
    ]
   },
   "pin:1641842845": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -117783,7 +117256,7 @@
    ]
   },
   "pin:1641482835": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -117973,15 +117446,15 @@
    ]
   },
   "pin:1641491507": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
      "main",
      0.0,
      {
-      "home": 1.813,
-      "away": 1.854
+      "home": 1.657,
+      "away": 2.04
      }
     ],
     [
@@ -118004,7 +117477,7 @@
      "ou",
      165.5,
      {
-      "over": 1.684,
+      "over": 1.68,
       "under": 2.01
      }
     ],
@@ -118012,7 +117485,7 @@
      "ou",
      166.0,
      {
-      "over": 1.724,
+      "over": 1.719,
       "under": 1.961
      }
     ],
@@ -118037,7 +117510,7 @@
      168.0,
      {
       "over": 1.925,
-      "under": 1.746
+      "under": 1.751
      }
     ],
     [
@@ -118074,79 +117547,71 @@
     ],
     [
      "ah",
-     -1.0,
+     -2.0,
      {
-      "home": 1.854,
-      "away": 1.813
+      "home": 1.8,
+      "away": 1.869
+     }
+    ],
+    [
+     "ah",
+     -4.5,
+     {
+      "home": 2.17,
+      "away": 1.564
+     }
+    ],
+    [
+     "ah",
+     -4.0,
+     {
+      "home": 2.09,
+      "away": 1.609
      }
     ],
     [
      "ah",
      -3.5,
      {
-      "home": 2.21,
-      "away": 1.543
+      "home": 2.01,
+      "away": 1.662
      }
     ],
     [
      "ah",
      -3.0,
      {
-      "home": 2.13,
-      "away": 1.588
+      "home": 1.943,
+      "away": 1.724
      }
     ],
     [
      "ah",
      -2.5,
      {
-      "home": 2.05,
-      "away": 1.641
-     }
-    ],
-    [
-     "ah",
-     -2.0,
-     {
-      "home": 1.98,
-      "away": 1.694
+      "home": 1.869,
+      "away": 1.793
      }
     ],
     [
      "ah",
      -1.5,
      {
-      "home": 1.909,
-      "away": 1.757
+      "home": 1.729,
+      "away": 1.943
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 1.68,
+      "away": 1.99
      }
     ],
     [
      "ah",
      1.0,
-     {
-      "home": 1.746,
-      "away": 1.917
-     }
-    ],
-    [
-     "ah",
-     1.5,
-     {
-      "home": 1.704,
-      "away": 1.97
-     }
-    ],
-    [
-     "ah",
-     2.0,
-     {
-      "home": 1.649,
-      "away": 2.03
-     }
-    ],
-    [
-     "ah",
-     2.5,
      {
       "home": 1.602,
       "away": 2.1
@@ -118154,16 +117619,24 @@
     ],
     [
      "ah",
-     3.0,
+     1.5,
      {
-      "home": 1.558,
-      "away": 2.18
+      "home": 1.571,
+      "away": 2.16
+     }
+    ],
+    [
+     "ah",
+     2.0,
+     {
+      "home": 1.531,
+      "away": 2.23
      }
     ]
    ]
   },
   "pin:1641518538": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -118353,31 +117826,31 @@
    ]
   },
   "pin:1641364755": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
      "main",
      0.0,
      {
-      "home": 1.48,
-      "away": 2.26
+      "home": 1.369,
+      "away": 2.68
      }
     ],
     [
      "ou",
-     158.5,
+     156.0,
      {
-      "over": 1.8,
-      "under": 1.8
+      "over": 1.826,
+      "under": 1.84
      }
     ],
     [
      "ah",
-     -3.5,
+     -5.5,
      {
-      "home": 1.746,
-      "away": 1.854
+      "home": 1.847,
+      "away": 1.819
      }
     ]
    ]
@@ -118746,7 +118219,7 @@
    ]
   },
   "pin:1641518462": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -118936,15 +118409,15 @@
    ]
   },
   "pin:1641518543": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
      "main",
      0.0,
      {
-      "home": 2.13,
-      "away": 1.606
+      "home": 2.4,
+      "away": 1.467
      }
     ],
     [
@@ -118959,15 +118432,15 @@
      "ou",
      149.0,
      {
-      "over": 1.621,
-      "under": 2.1
+      "over": 1.617,
+      "under": 2.11
      }
     ],
     [
      "ou",
      149.5,
      {
-      "over": 1.657,
+      "over": 1.649,
       "under": 2.05
      }
     ],
@@ -118975,15 +118448,15 @@
      "ou",
      150.0,
      {
-      "over": 1.694,
-      "under": 1.99
+      "over": 1.689,
+      "under": 2.0
      }
     ],
     [
      "ou",
      150.5,
      {
-      "over": 1.735,
+      "over": 1.729,
       "under": 1.943
      }
     ],
@@ -118992,15 +118465,15 @@
      151.0,
      {
       "over": 1.781,
-      "under": 1.884
+      "under": 1.892
      }
     ],
     [
      "ou",
      152.0,
      {
-      "over": 1.892,
-      "under": 1.775
+      "over": 1.884,
+      "under": 1.781
      }
     ],
     [
@@ -119008,15 +118481,15 @@
      152.5,
      {
       "over": 1.943,
-      "under": 1.729
+      "under": 1.735
      }
     ],
     [
      "ou",
      153.0,
      {
-      "over": 2.0,
-      "under": 1.689
+      "over": 1.99,
+      "under": 1.694
      }
     ],
     [
@@ -119024,109 +118497,109 @@
      153.5,
      {
       "over": 2.05,
-      "under": 1.649
+      "under": 1.653
      }
     ],
     [
      "ou",
      154.0,
      {
-      "over": 2.11,
-      "under": 1.617
-     }
-    ],
-    [
-     "ah",
-     3.0,
-     {
-      "home": 1.826,
-      "away": 1.84
-     }
-    ],
-    [
-     "ah",
-     -1.0,
-     {
-      "home": 2.19,
-      "away": 1.549
-     }
-    ],
-    [
-     "ah",
-     1.0,
-     {
-      "home": 2.09,
-      "away": 1.609
-     }
-    ],
-    [
-     "ah",
-     1.5,
-     {
-      "home": 2.04,
-      "away": 1.645
-     }
-    ],
-    [
-     "ah",
-     2.0,
-     {
-      "home": 1.97,
-      "away": 1.699
-     }
-    ],
-    [
-     "ah",
-     2.5,
-     {
-      "home": 1.9,
-      "away": 1.763
-     }
-    ],
-    [
-     "ah",
-     3.5,
-     {
-      "home": 1.746,
-      "away": 1.917
-     }
-    ],
-    [
-     "ah",
-     4.0,
-     {
-      "home": 1.68,
-      "away": 2.0
+      "over": 2.1,
+      "under": 1.621
      }
     ],
     [
      "ah",
      4.5,
      {
-      "home": 1.621,
-      "away": 2.08
+      "home": 1.8,
+      "away": 1.869
+     }
+    ],
+    [
+     "ah",
+     2.0,
+     {
+      "home": 2.17,
+      "away": 1.564
+     }
+    ],
+    [
+     "ah",
+     2.5,
+     {
+      "home": 2.1,
+      "away": 1.602
+     }
+    ],
+    [
+     "ah",
+     3.0,
+     {
+      "home": 2.03,
+      "away": 1.653
+     }
+    ],
+    [
+     "ah",
+     3.5,
+     {
+      "home": 1.952,
+      "away": 1.714
+     }
+    ],
+    [
+     "ah",
+     4.0,
+     {
+      "home": 1.877,
+      "away": 1.787
      }
     ],
     [
      "ah",
      5.0,
      {
-      "home": 1.571,
-      "away": 2.16
+      "home": 1.724,
+      "away": 1.952
      }
     ],
     [
      "ah",
      5.5,
      {
-      "home": 1.529,
-      "away": 2.23
+      "home": 1.657,
+      "away": 2.03
+     }
+    ],
+    [
+     "ah",
+     6.0,
+     {
+      "home": 1.598,
+      "away": 2.11
+     }
+    ],
+    [
+     "ah",
+     6.5,
+     {
+      "home": 1.552,
+      "away": 2.19
+     }
+    ],
+    [
+     "ah",
+     7.0,
+     {
+      "home": 1.51,
+      "away": 2.27
      }
     ]
    ]
   },
   "pin:1641846043": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -119156,63 +118629,63 @@
    ]
   },
   "pin:1641494415": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
      "main",
      0.0,
      {
-      "home": 2.41,
-      "away": 1.568
+      "home": 2.61,
+      "away": 1.495
      }
     ],
     [
      "ou",
      163.0,
      {
-      "over": 1.9,
-      "under": 1.9
+      "over": 1.892,
+      "under": 1.909
      }
     ],
     [
      "ou",
      160.5,
      {
-      "over": 1.694,
-      "under": 2.17
+      "over": 1.684,
+      "under": 2.18
      }
     ],
     [
      "ou",
      161.0,
      {
-      "over": 1.724,
-      "under": 2.12
+      "over": 1.719,
+      "under": 2.13
      }
     ],
     [
      "ou",
      161.5,
      {
-      "over": 1.763,
-      "under": 2.06
+      "over": 1.757,
+      "under": 2.07
      }
     ],
     [
      "ou",
      162.0,
      {
-      "over": 1.806,
-      "under": 2.01
+      "over": 1.8,
+      "under": 2.02
      }
     ],
     [
      "ou",
      162.5,
      {
-      "over": 1.847,
-      "under": 1.952
+      "over": 1.84,
+      "under": 1.961
      }
     ],
     [
@@ -119220,15 +118693,15 @@
      163.5,
      {
       "over": 1.952,
-      "under": 1.847
+      "under": 1.854
      }
     ],
     [
      "ou",
      164.0,
      {
-      "over": 2.01,
-      "under": 1.8
+      "over": 2.0,
+      "under": 1.813
      }
     ],
     [
@@ -119236,44 +118709,36 @@
      164.5,
      {
       "over": 2.06,
-      "under": 1.763
+      "under": 1.769
      }
     ],
     [
      "ou",
      165.0,
      {
-      "over": 2.12,
-      "under": 1.724
+      "over": 2.11,
+      "under": 1.729
      }
     ],
     [
      "ou",
      165.5,
      {
-      "over": 2.17,
-      "under": 1.689
+      "over": 2.16,
+      "under": 1.699
      }
     ],
     [
      "ah",
-     3.5,
+     4.5,
      {
-      "home": 1.961,
-      "away": 1.847
+      "home": 1.9,
+      "away": 1.9
      }
     ],
     [
      "ah",
-     1.0,
-     {
-      "home": 2.33,
-      "away": 1.591
-     }
-    ],
-    [
-     "ah",
-     1.5,
+     2.0,
      {
       "home": 2.27,
       "away": 1.617
@@ -119281,55 +118746,55 @@
     ],
     [
      "ah",
-     2.0,
-     {
-      "home": 2.19,
-      "away": 1.657
-     }
-    ],
-    [
-     "ah",
      2.5,
      {
-      "home": 2.12,
-      "away": 1.709
+      "home": 2.2,
+      "away": 1.653
      }
     ],
     [
      "ah",
      3.0,
      {
-      "home": 2.04,
-      "away": 1.769
+      "home": 2.12,
+      "away": 1.699
+     }
+    ],
+    [
+     "ah",
+     3.5,
+     {
+      "home": 2.05,
+      "away": 1.757
      }
     ],
     [
      "ah",
      4.0,
      {
-      "home": 1.877,
-      "away": 1.917
-     }
-    ],
-    [
-     "ah",
-     4.5,
-     {
-      "home": 1.806,
-      "away": 1.99
+      "home": 1.97,
+      "away": 1.826
      }
     ],
     [
      "ah",
      5.0,
      {
-      "home": 1.746,
-      "away": 2.06
+      "home": 1.819,
+      "away": 1.98
      }
     ],
     [
      "ah",
      5.5,
+     {
+      "home": 1.751,
+      "away": 2.06
+     }
+    ],
+    [
+     "ah",
+     6.0,
      {
       "home": 1.694,
       "away": 2.13
@@ -119337,16 +118802,24 @@
     ],
     [
      "ah",
-     6.0,
+     6.5,
      {
-      "home": 1.653,
+      "home": 1.649,
       "away": 2.21
+     }
+    ],
+    [
+     "ah",
+     7.0,
+     {
+      "home": 1.606,
+      "away": 2.29
      }
     ]
    ]
   },
   "pin:1641497510": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -119536,7 +119009,7 @@
    ]
   },
   "pin:1641518359": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -119726,218 +119199,44 @@
    ]
   },
   "pin:1641518360": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
      "main",
      0.0,
      {
-      "home": 2.47,
-      "away": 1.44
+      "home": 2.84,
+      "away": 1.326
      }
     ],
     [
      "ou",
      158.5,
      {
-      "over": 1.8,
-      "under": 1.869
+      "over": 1.787,
+      "under": 1.877
      }
     ],
     [
      "ou",
      156.0,
      {
-      "over": 1.591,
-      "under": 2.15
+      "over": 1.584,
+      "under": 2.16
      }
     ],
     [
      "ou",
      156.5,
      {
-      "over": 1.625,
-      "under": 2.1
+      "over": 1.617,
+      "under": 2.11
      }
     ],
     [
      "ou",
      157.0,
-     {
-      "over": 1.662,
-      "under": 2.04
-     }
-    ],
-    [
-     "ou",
-     157.5,
-     {
-      "over": 1.704,
-      "under": 1.98
-     }
-    ],
-    [
-     "ou",
-     158.0,
-     {
-      "over": 1.746,
-      "under": 1.925
-     }
-    ],
-    [
-     "ou",
-     159.0,
-     {
-      "over": 1.854,
-      "under": 1.813
-     }
-    ],
-    [
-     "ou",
-     159.5,
-     {
-      "over": 1.9,
-      "under": 1.769
-     }
-    ],
-    [
-     "ou",
-     160.0,
-     {
-      "over": 1.952,
-      "under": 1.724
-     }
-    ],
-    [
-     "ou",
-     160.5,
-     {
-      "over": 2.01,
-      "under": 1.684
-     }
-    ],
-    [
-     "ou",
-     161.0,
-     {
-      "over": 2.06,
-      "under": 1.649
-     }
-    ],
-    [
-     "ah",
-     4.5,
-     {
-      "home": 1.813,
-      "away": 1.854
-     }
-    ],
-    [
-     "ah",
-     2.0,
-     {
-      "home": 2.19,
-      "away": 1.555
-     }
-    ],
-    [
-     "ah",
-     2.5,
-     {
-      "home": 2.12,
-      "away": 1.591
-     }
-    ],
-    [
-     "ah",
-     3.0,
-     {
-      "home": 2.04,
-      "away": 1.641
-     }
-    ],
-    [
-     "ah",
-     3.5,
-     {
-      "home": 1.97,
-      "away": 1.704
-     }
-    ],
-    [
-     "ah",
-     4.0,
-     {
-      "home": 1.892,
-      "away": 1.775
-     }
-    ],
-    [
-     "ah",
-     5.0,
-     {
-      "home": 1.735,
-      "away": 1.934
-     }
-    ],
-    [
-     "ah",
-     5.5,
-     {
-      "home": 1.666,
-      "away": 2.01
-     }
-    ],
-    [
-     "ah",
-     6.0,
-     {
-      "home": 1.609,
-      "away": 2.09
-     }
-    ],
-    [
-     "ah",
-     6.5,
-     {
-      "home": 1.561,
-      "away": 2.17
-     }
-    ],
-    [
-     "ah",
-     7.0,
-     {
-      "home": 1.52,
-      "away": 2.25
-     }
-    ]
-   ]
-  },
-  "pin:1641518456": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
-   "src": "pinnodds",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 4.49,
-      "away": 1.111
-     }
-    ],
-    [
-     "ou",
-     157.0,
-     {
-      "over": 1.877,
-      "under": 1.793
-     }
-    ],
-    [
-     "ou",
-     154.5,
      {
       "over": 1.653,
       "under": 2.05
@@ -119945,168 +119244,342 @@
     ],
     [
      "ou",
-     155.0,
-     {
-      "over": 1.689,
-      "under": 2.0
-     }
-    ],
-    [
-     "ou",
-     155.5,
-     {
-      "over": 1.729,
-      "under": 1.952
-     }
-    ],
-    [
-     "ou",
-     156.0,
-     {
-      "over": 1.775,
-      "under": 1.892
-     }
-    ],
-    [
-     "ou",
-     156.5,
-     {
-      "over": 1.819,
-      "under": 1.847
-     }
-    ],
-    [
-     "ou",
      157.5,
      {
-      "over": 1.934,
-      "under": 1.74
+      "over": 1.694,
+      "under": 1.99
      }
     ],
     [
      "ou",
      158.0,
      {
-      "over": 1.99,
-      "under": 1.694
-     }
-    ],
-    [
-     "ou",
-     158.5,
-     {
-      "over": 2.05,
-      "under": 1.653
+      "over": 1.74,
+      "under": 1.934
      }
     ],
     [
      "ou",
      159.0,
      {
-      "over": 2.1,
-      "under": 1.617
+      "over": 1.84,
+      "under": 1.826
      }
     ],
     [
      "ou",
      159.5,
      {
-      "over": 2.16,
-      "under": 1.584
+      "over": 1.892,
+      "under": 1.775
+     }
+    ],
+    [
+     "ou",
+     160.0,
+     {
+      "over": 1.943,
+      "under": 1.729
+     }
+    ],
+    [
+     "ou",
+     160.5,
+     {
+      "over": 2.0,
+      "under": 1.689
+     }
+    ],
+    [
+     "ou",
+     161.0,
+     {
+      "over": 2.05,
+      "under": 1.653
      }
     ],
     [
      "ah",
-     10.5,
+     6.0,
      {
-      "home": 1.892,
-      "away": 1.775
+      "home": 1.847,
+      "away": 1.813
+     }
+    ],
+    [
+     "ah",
+     3.5,
+     {
+      "home": 2.25,
+      "away": 1.523
+     }
+    ],
+    [
+     "ah",
+     4.0,
+     {
+      "home": 2.17,
+      "away": 1.564
+     }
+    ],
+    [
+     "ah",
+     4.5,
+     {
+      "home": 2.09,
+      "away": 1.613
+     }
+    ],
+    [
+     "ah",
+     5.0,
+     {
+      "home": 2.01,
+      "away": 1.671
+     }
+    ],
+    [
+     "ah",
+     5.5,
+     {
+      "home": 1.934,
+      "away": 1.735
+     }
+    ],
+    [
+     "ah",
+     6.5,
+     {
+      "home": 1.769,
+      "away": 1.892
+     }
+    ],
+    [
+     "ah",
+     7.0,
+     {
+      "home": 1.699,
+      "away": 1.97
+     }
+    ],
+    [
+     "ah",
+     7.5,
+     {
+      "home": 1.641,
+      "away": 2.04
      }
     ],
     [
      "ah",
      8.0,
      {
-      "home": 2.3,
-      "away": 1.495
+      "home": 1.591,
+      "away": 2.12
      }
     ],
     [
      "ah",
      8.5,
      {
-      "home": 2.22,
-      "away": 1.534
+      "home": 1.546,
+      "away": 2.2
+     }
+    ]
+   ]
+  },
+  "pin:1641518456": {
+   "t": "2026-12-07T13:02:56.044171+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 6.01,
+      "away": 1.048
+     }
+    ],
+    [
+     "ou",
+     157.0,
+     {
+      "over": 1.84,
+      "under": 1.826
+     }
+    ],
+    [
+     "ou",
+     154.5,
+     {
+      "over": 1.621,
+      "under": 2.1
+     }
+    ],
+    [
+     "ou",
+     155.0,
+     {
+      "over": 1.657,
+      "under": 2.05
+     }
+    ],
+    [
+     "ou",
+     155.5,
+     {
+      "over": 1.694,
+      "under": 1.99
+     }
+    ],
+    [
+     "ou",
+     156.0,
+     {
+      "over": 1.74,
+      "under": 1.934
+     }
+    ],
+    [
+     "ou",
+     156.5,
+     {
+      "over": 1.787,
+      "under": 1.884
+     }
+    ],
+    [
+     "ou",
+     157.5,
+     {
+      "over": 1.892,
+      "under": 1.775
+     }
+    ],
+    [
+     "ou",
+     158.0,
+     {
+      "over": 1.943,
+      "under": 1.729
+     }
+    ],
+    [
+     "ou",
+     158.5,
+     {
+      "over": 2.0,
+      "under": 1.689
+     }
+    ],
+    [
+     "ou",
+     159.0,
+     {
+      "over": 2.06,
+      "under": 1.649
+     }
+    ],
+    [
+     "ou",
+     159.5,
+     {
+      "over": 2.11,
+      "under": 1.613
      }
     ],
     [
      "ah",
-     9.0,
+     13.5,
      {
-      "home": 2.14,
-      "away": 1.581
-     }
-    ],
-    [
-     "ah",
-     9.5,
-     {
-      "home": 2.06,
-      "away": 1.636
-     }
-    ],
-    [
-     "ah",
-     10.0,
-     {
-      "home": 1.97,
-      "away": 1.704
+      "home": 1.854,
+      "away": 1.806
      }
     ],
     [
      "ah",
      11.0,
      {
-      "home": 1.806,
-      "away": 1.854
+      "home": 2.26,
+      "away": 1.518
      }
     ],
     [
      "ah",
      11.5,
      {
-      "home": 1.735,
-      "away": 1.925
+      "home": 2.18,
+      "away": 1.558
      }
     ],
     [
      "ah",
      12.0,
      {
-      "home": 1.675,
-      "away": 2.0
+      "home": 2.1,
+      "away": 1.606
      }
     ],
     [
      "ah",
      12.5,
      {
-      "home": 1.621,
-      "away": 2.07
+      "home": 2.02,
+      "away": 1.662
      }
     ],
     [
      "ah",
      13.0,
      {
-      "home": 1.578,
-      "away": 2.14
+      "home": 1.943,
+      "away": 1.729
+     }
+    ],
+    [
+     "ah",
+     14.0,
+     {
+      "home": 1.775,
+      "away": 1.884
+     }
+    ],
+    [
+     "ah",
+     14.5,
+     {
+      "home": 1.709,
+      "away": 1.961
+     }
+    ],
+    [
+     "ah",
+     15.0,
+     {
+      "home": 1.645,
+      "away": 2.04
+     }
+    ],
+    [
+     "ah",
+     15.5,
+     {
+      "home": 1.595,
+      "away": 2.11
+     }
+    ],
+    [
+     "ah",
+     16.0,
+     {
+      "home": 1.552,
+      "away": 2.19
      }
     ]
    ]
   },
   "pin:1641518361": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -120296,7 +119769,7 @@
    ]
   },
   "pin:1641518457": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -120486,205 +119959,205 @@
    ]
   },
   "pin:1641518458": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
      "main",
      0.0,
      {
-      "home": 1.386,
-      "away": 2.62
+      "home": 1.269,
+      "away": 3.1
      }
     ],
     [
      "ou",
      162.0,
      {
-      "over": 1.869,
-      "under": 1.8
+      "over": 1.854,
+      "under": 1.813
      }
     ],
     [
      "ou",
      159.5,
      {
-      "over": 1.645,
-      "under": 2.06
+      "over": 1.636,
+      "under": 2.08
      }
     ],
     [
      "ou",
      160.0,
      {
-      "over": 1.68,
-      "under": 2.01
+      "over": 1.671,
+      "under": 2.03
      }
     ],
     [
      "ou",
      160.5,
      {
-      "over": 1.719,
-      "under": 1.961
+      "over": 1.709,
+      "under": 1.97
      }
     ],
     [
      "ou",
      161.0,
      {
-      "over": 1.763,
-      "under": 1.909
+      "over": 1.751,
+      "under": 1.917
      }
     ],
     [
      "ou",
      161.5,
      {
-      "over": 1.813,
-      "under": 1.854
+      "over": 1.8,
+      "under": 1.869
      }
     ],
     [
      "ou",
      162.5,
      {
-      "over": 1.925,
-      "under": 1.751
+      "over": 1.909,
+      "under": 1.763
      }
     ],
     [
      "ou",
      163.0,
      {
-      "over": 1.98,
-      "under": 1.704
+      "over": 1.97,
+      "under": 1.714
      }
     ],
     [
      "ou",
      163.5,
      {
-      "over": 2.04,
-      "under": 1.662
+      "over": 2.02,
+      "under": 1.675
      }
     ],
     [
      "ou",
      164.0,
      {
-      "over": 2.09,
-      "under": 1.625
+      "over": 2.08,
+      "under": 1.636
      }
     ],
     [
      "ou",
      164.5,
      {
-      "over": 2.15,
-      "under": 1.591
-     }
-    ],
-    [
-     "ah",
-     -5.0,
-     {
-      "home": 1.862,
-      "away": 1.806
-     }
-    ],
-    [
-     "ah",
-     -7.5,
-     {
-      "home": 2.27,
-      "away": 1.512
+      "over": 2.13,
+      "under": 1.602
      }
     ],
     [
      "ah",
      -7.0,
      {
-      "home": 2.18,
-      "away": 1.555
+      "home": 1.819,
+      "away": 1.847
+     }
+    ],
+    [
+     "ah",
+     -9.5,
+     {
+      "home": 2.2,
+      "away": 1.543
+     }
+    ],
+    [
+     "ah",
+     -9.0,
+     {
+      "home": 2.13,
+      "away": 1.588
+     }
+    ],
+    [
+     "ah",
+     -8.5,
+     {
+      "home": 2.05,
+      "away": 1.636
+     }
+    ],
+    [
+     "ah",
+     -8.0,
+     {
+      "home": 1.97,
+      "away": 1.699
+     }
+    ],
+    [
+     "ah",
+     -7.5,
+     {
+      "home": 1.9,
+      "away": 1.763
      }
     ],
     [
      "ah",
      -6.5,
      {
-      "home": 2.1,
-      "away": 1.602
+      "home": 1.74,
+      "away": 1.925
      }
     ],
     [
      "ah",
      -6.0,
      {
-      "home": 2.03,
-      "away": 1.657
+      "home": 1.675,
+      "away": 2.01
      }
     ],
     [
      "ah",
      -5.5,
      {
-      "home": 1.943,
-      "away": 1.724
+      "home": 1.617,
+      "away": 2.08
+     }
+    ],
+    [
+     "ah",
+     -5.0,
+     {
+      "home": 1.568,
+      "away": 2.16
      }
     ],
     [
      "ah",
      -4.5,
      {
-      "home": 1.781,
-      "away": 1.877
-     }
-    ],
-    [
-     "ah",
-     -4.0,
-     {
-      "home": 1.709,
-      "away": 1.952
-     }
-    ],
-    [
-     "ah",
-     -3.5,
-     {
-      "home": 1.649,
-      "away": 2.03
-     }
-    ],
-    [
-     "ah",
-     -3.0,
-     {
-      "home": 1.602,
-      "away": 2.11
-     }
-    ],
-    [
-     "ah",
-     -2.5,
-     {
-      "home": 1.555,
-      "away": 2.18
+      "home": 1.526,
+      "away": 2.24
      }
     ]
    ]
   },
   "pin:1641518459": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
      "main",
      0.0,
      {
-      "home": 1.925,
-      "away": 1.746
+      "home": 2.01,
+      "away": 1.684
      }
     ],
     [
@@ -120715,7 +120188,7 @@
      "ou",
      157.5,
      {
-      "over": 1.746,
+      "over": 1.74,
       "under": 1.934
      }
     ],
@@ -120740,7 +120213,7 @@
      159.5,
      {
       "over": 1.952,
-      "under": 1.724
+      "under": 1.729
      }
     ],
     [
@@ -120756,7 +120229,7 @@
      160.5,
      {
       "over": 2.07,
-      "under": 1.641
+      "under": 1.645
      }
     ],
     [
@@ -120777,286 +120250,286 @@
     ],
     [
      "ah",
-     1.0,
+     2.0,
      {
-      "home": 1.884,
-      "away": 1.787
-     }
-    ],
-    [
-     "ah",
-     -3.0,
-     {
-      "home": 2.28,
-      "away": 1.507
-     }
-    ],
-    [
-     "ah",
-     -2.5,
-     {
-      "home": 2.19,
-      "away": 1.549
+      "home": 1.84,
+      "away": 1.826
      }
     ],
     [
      "ah",
      -2.0,
      {
-      "home": 2.12,
-      "away": 1.591
+      "home": 2.19,
+      "away": 1.555
      }
     ],
     [
      "ah",
      -1.5,
      {
-      "home": 2.05,
-      "away": 1.645
+      "home": 2.12,
+      "away": 1.595
      }
     ],
     [
      "ah",
      -1.0,
      {
-      "home": 2.0,
-      "away": 1.684
+      "home": 2.06,
+      "away": 1.628
+     }
+    ],
+    [
+     "ah",
+     1.0,
+     {
+      "home": 1.961,
+      "away": 1.709
      }
     ],
     [
      "ah",
      1.5,
      {
-      "home": 1.826,
-      "away": 1.833
-     }
-    ],
-    [
-     "ah",
-     2.0,
-     {
-      "home": 1.757,
-      "away": 1.9
+      "home": 1.909,
+      "away": 1.757
      }
     ],
     [
      "ah",
      2.5,
      {
-      "home": 1.699,
-      "away": 1.961
+      "home": 1.763,
+      "away": 1.9
      }
     ],
     [
      "ah",
      3.0,
      {
-      "home": 1.645,
-      "away": 2.04
+      "home": 1.694,
+      "away": 1.98
      }
     ],
     [
      "ah",
      3.5,
      {
-      "home": 1.595,
-      "away": 2.11
+      "home": 1.636,
+      "away": 2.05
+     }
+    ],
+    [
+     "ah",
+     4.0,
+     {
+      "home": 1.584,
+      "away": 2.13
+     }
+    ],
+    [
+     "ah",
+     4.5,
+     {
+      "home": 1.543,
+      "away": 2.21
      }
     ]
    ]
   },
   "pin:1641518559": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
      "main",
      0.0,
      {
-      "home": 1.14,
-      "away": 4.09
+      "home": 1.159,
+      "away": 3.89
      }
     ],
     [
      "ou",
      170.5,
      {
-      "over": 1.813,
-      "under": 1.854
+      "over": 1.826,
+      "under": 1.84
      }
     ],
     [
      "ou",
      168.0,
      {
-      "over": 1.606,
-      "under": 2.13
+      "over": 1.613,
+      "under": 2.11
      }
     ],
     [
      "ou",
      168.5,
      {
-      "over": 1.636,
-      "under": 2.07
+      "over": 1.645,
+      "under": 2.06
      }
     ],
     [
      "ou",
      169.0,
      {
-      "over": 1.675,
-      "under": 2.02
+      "over": 1.684,
+      "under": 2.01
      }
     ],
     [
      "ou",
      169.5,
      {
-      "over": 1.719,
-      "under": 1.961
+      "over": 1.724,
+      "under": 1.952
      }
     ],
     [
      "ou",
      170.0,
      {
-      "over": 1.763,
-      "under": 1.909
+      "over": 1.775,
+      "under": 1.9
      }
     ],
     [
      "ou",
      171.0,
      {
-      "over": 1.869,
-      "under": 1.8
+      "over": 1.877,
+      "under": 1.787
      }
     ],
     [
      "ou",
      171.5,
      {
-      "over": 1.925,
-      "under": 1.751
+      "over": 1.934,
+      "under": 1.74
      }
     ],
     [
      "ou",
      172.0,
      {
-      "over": 1.98,
-      "under": 1.709
+      "over": 1.99,
+      "under": 1.699
      }
     ],
     [
      "ou",
      172.5,
      {
-      "over": 2.03,
-      "under": 1.666
+      "over": 2.04,
+      "under": 1.662
      }
     ],
     [
      "ou",
      173.0,
      {
-      "over": 2.08,
-      "under": 1.632
-     }
-    ],
-    [
-     "ah",
-     -9.5,
-     {
-      "home": 1.869,
-      "away": 1.793
-     }
-    ],
-    [
-     "ah",
-     -12.0,
-     {
-      "home": 2.28,
-      "away": 1.507
-     }
-    ],
-    [
-     "ah",
-     -11.5,
-     {
-      "home": 2.2,
-      "away": 1.549
-     }
-    ],
-    [
-     "ah",
-     -11.0,
-     {
-      "home": 2.11,
-      "away": 1.595
-     }
-    ],
-    [
-     "ah",
-     -10.5,
-     {
-      "home": 2.04,
-      "away": 1.653
-     }
-    ],
-    [
-     "ah",
-     -10.0,
-     {
-      "home": 1.952,
-      "away": 1.719
-     }
-    ],
-    [
-     "ah",
-     -9.0,
-     {
-      "home": 1.787,
-      "away": 1.869
+      "over": 2.09,
+      "under": 1.625
      }
     ],
     [
      "ah",
      -8.5,
      {
-      "home": 1.719,
-      "away": 1.943
+      "home": 1.84,
+      "away": 1.826
+     }
+    ],
+    [
+     "ah",
+     -11.0,
+     {
+      "home": 2.23,
+      "away": 1.529
+     }
+    ],
+    [
+     "ah",
+     -10.5,
+     {
+      "home": 2.16,
+      "away": 1.571
+     }
+    ],
+    [
+     "ah",
+     -10.0,
+     {
+      "home": 2.08,
+      "away": 1.621
+     }
+    ],
+    [
+     "ah",
+     -9.5,
+     {
+      "home": 2.0,
+      "away": 1.68
+     }
+    ],
+    [
+     "ah",
+     -9.0,
+     {
+      "home": 1.917,
+      "away": 1.746
      }
     ],
     [
      "ah",
      -8.0,
      {
-      "home": 1.657,
-      "away": 2.02
+      "home": 1.763,
+      "away": 1.9
      }
     ],
     [
      "ah",
      -7.5,
      {
-      "home": 1.606,
-      "away": 2.1
+      "home": 1.694,
+      "away": 1.98
      }
     ],
     [
      "ah",
      -7.0,
      {
-      "home": 1.561,
-      "away": 2.17
+      "home": 1.632,
+      "away": 2.06
+     }
+    ],
+    [
+     "ah",
+     -6.5,
+     {
+      "home": 1.584,
+      "away": 2.13
+     }
+    ],
+    [
+     "ah",
+     -6.0,
+     {
+      "home": 1.54,
+      "away": 2.21
      }
     ]
    ]
   },
   "pin:1641518560": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -121246,7 +120719,7 @@
    ]
   },
   "pin:1641518561": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -121436,197 +120909,197 @@
    ]
   },
   "pin:1641518562": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
      "main",
      0.0,
      {
-      "home": 4.16,
-      "away": 1.134
+      "home": 4.45,
+      "away": 1.113
      }
     ],
     [
      "ou",
      176.0,
      {
-      "over": 1.819,
-      "under": 1.847
+      "over": 1.806,
+      "under": 1.862
      }
     ],
     [
      "ou",
      173.5,
      {
-      "over": 1.606,
-      "under": 2.13
+      "over": 1.595,
+      "under": 2.14
      }
     ],
     [
      "ou",
      174.0,
      {
-      "over": 1.641,
-      "under": 2.07
+      "over": 1.628,
+      "under": 2.09
      }
     ],
     [
      "ou",
      174.5,
      {
-      "over": 1.675,
-      "under": 2.02
+      "over": 1.666,
+      "under": 2.03
      }
     ],
     [
      "ou",
      175.0,
      {
-      "over": 1.719,
-      "under": 1.961
+      "over": 1.709,
+      "under": 1.98
      }
     ],
     [
      "ou",
      175.5,
      {
-      "over": 1.763,
-      "under": 1.909
+      "over": 1.751,
+      "under": 1.917
      }
     ],
     [
      "ou",
      176.5,
      {
-      "over": 1.869,
-      "under": 1.8
+      "over": 1.854,
+      "under": 1.806
      }
     ],
     [
      "ou",
      177.0,
      {
-      "over": 1.925,
-      "under": 1.751
+      "over": 1.909,
+      "under": 1.763
      }
     ],
     [
      "ou",
      177.5,
      {
-      "over": 1.98,
-      "under": 1.704
+      "over": 1.961,
+      "under": 1.719
      }
     ],
     [
      "ou",
      178.0,
      {
-      "over": 2.03,
-      "under": 1.666
+      "over": 2.02,
+      "under": 1.68
      }
     ],
     [
      "ou",
      178.5,
      {
-      "over": 2.08,
-      "under": 1.632
-     }
-    ],
-    [
-     "ah",
-     10.0,
-     {
-      "home": 1.862,
-      "away": 1.806
-     }
-    ],
-    [
-     "ah",
-     7.5,
-     {
-      "home": 2.26,
-      "away": 1.512
-     }
-    ],
-    [
-     "ah",
-     8.0,
-     {
-      "home": 2.18,
-      "away": 1.555
-     }
-    ],
-    [
-     "ah",
-     8.5,
-     {
-      "home": 2.1,
-      "away": 1.602
-     }
-    ],
-    [
-     "ah",
-     9.0,
-     {
-      "home": 2.02,
-      "away": 1.662
-     }
-    ],
-    [
-     "ah",
-     9.5,
-     {
-      "home": 1.943,
-      "away": 1.724
-     }
-    ],
-    [
-     "ah",
-     10.5,
-     {
-      "home": 1.781,
-      "away": 1.884
-     }
-    ],
-    [
-     "ah",
-     11.0,
-     {
-      "home": 1.709,
-      "away": 1.952
+      "over": 2.07,
+      "under": 1.641
      }
     ],
     [
      "ah",
      11.5,
      {
-      "home": 1.649,
-      "away": 2.03
+      "home": 1.793,
+      "away": 1.869
+     }
+    ],
+    [
+     "ah",
+     9.0,
+     {
+      "home": 2.17,
+      "away": 1.564
+     }
+    ],
+    [
+     "ah",
+     9.5,
+     {
+      "home": 2.09,
+      "away": 1.606
+     }
+    ],
+    [
+     "ah",
+     10.0,
+     {
+      "home": 2.02,
+      "away": 1.657
+     }
+    ],
+    [
+     "ah",
+     10.5,
+     {
+      "home": 1.943,
+      "away": 1.719
+     }
+    ],
+    [
+     "ah",
+     11.0,
+     {
+      "home": 1.869,
+      "away": 1.787
      }
     ],
     [
      "ah",
      12.0,
      {
-      "home": 1.598,
-      "away": 2.11
+      "home": 1.719,
+      "away": 1.952
      }
     ],
     [
      "ah",
      12.5,
      {
-      "home": 1.555,
-      "away": 2.18
+      "home": 1.653,
+      "away": 2.04
+     }
+    ],
+    [
+     "ah",
+     13.0,
+     {
+      "home": 1.595,
+      "away": 2.11
+     }
+    ],
+    [
+     "ah",
+     13.5,
+     {
+      "home": 1.549,
+      "away": 2.2
+     }
+    ],
+    [
+     "ah",
+     14.0,
+     {
+      "home": 1.507,
+      "away": 2.28
      }
     ]
    ]
   },
   "pin:1641491567": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -121816,7 +121289,7 @@
    ]
   },
   "pin:1641502134": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -135809,7 +135282,7 @@
    ]
   },
   "pin:1641529928": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -135839,7 +135312,7 @@
    ]
   },
   "pin:1641550097": {
-   "t": "2026-12-07T12:22:56.043747+00:00",
+   "t": "2026-12-07T13:02:56.044171+00:00",
    "src": "pinnodds",
    "mk": [
     [
@@ -136222,6 +135695,3322 @@
      {
       "home": 1.666,
       "away": 2.12
+     }
+    ]
+   ]
+  },
+  "pin:1640935540": {
+   "t": "2026-12-07T12:57:56.044200+00:00",
+   "src": "pinnapi",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.365,
+      "away": 3.38
+     }
+    ],
+    [
+     "ou",
+     49.0,
+     {
+      "over": 1.6536,
+      "under": 2.3
+     }
+    ],
+    [
+     "ou",
+     50.0,
+     {
+      "over": 1.7519,
+      "under": 2.14
+     }
+    ],
+    [
+     "ou",
+     51.0,
+     {
+      "over": 1.8621,
+      "under": 1.9901
+     }
+    ],
+    [
+     "ou",
+     52.0,
+     {
+      "over": 2.01,
+      "under": 1.8547
+     }
+    ],
+    [
+     "ou",
+     53.0,
+     {
+      "over": 2.15,
+      "under": 1.7407
+     }
+    ],
+    [
+     "ou",
+     54.0,
+     {
+      "over": 2.32,
+      "under": 1.6452
+     }
+    ],
+    [
+     "ou",
+     51.5,
+     {
+      "over": 1.9434,
+      "under": 1.9259
+     }
+    ],
+    [
+     "ou",
+     44.5,
+     {
+      "over": 1.369,
+      "under": 3.18
+     }
+    ],
+    [
+     "ou",
+     49.5,
+     {
+      "over": 1.6993,
+      "under": 2.22
+     }
+    ],
+    [
+     "ou",
+     50.5,
+     {
+      "over": 1.8,
+      "under": 2.07
+     }
+    ],
+    [
+     "ou",
+     52.5,
+     {
+      "over": 2.08,
+      "under": 1.7937
+     }
+    ],
+    [
+     "ou",
+     53.5,
+     {
+      "over": 2.23,
+      "under": 1.6897
+     }
+    ],
+    [
+     "ou",
+     58.5,
+     {
+      "over": 3.06,
+      "under": 1.3953
+     }
+    ],
+    [
+     "ah",
+     -7.0,
+     {
+      "home": 2.07,
+      "away": 1.8264
+     }
+    ],
+    [
+     "ah",
+     -3.5,
+     {
+      "home": 1.6667,
+      "away": 2.29
+     }
+    ],
+    [
+     "ah",
+     -4.5,
+     {
+      "home": 1.7092,
+      "away": 2.21
+     }
+    ],
+    [
+     "ah",
+     -5.0,
+     {
+      "home": 1.7519,
+      "away": 2.14
+     }
+    ],
+    [
+     "ah",
+     -5.5,
+     {
+      "home": 1.7937,
+      "away": 2.09
+     }
+    ],
+    [
+     "ah",
+     -6.0,
+     {
+      "home": 1.8621,
+      "away": 2.02
+     }
+    ],
+    [
+     "ah",
+     -6.5,
+     {
+      "home": 1.9346,
+      "away": 1.9434
+     }
+    ],
+    [
+     "ah",
+     -7.5,
+     {
+      "home": 2.21,
+      "away": 1.7246
+     }
+    ],
+    [
+     "ah",
+     -8.0,
+     {
+      "home": 2.26,
+      "away": 1.6849
+     }
+    ],
+    [
+     "ah",
+     -8.5,
+     {
+      "home": 2.32,
+      "away": 1.6452
+     }
+    ],
+    [
+     "ah",
+     -9.0,
+     {
+      "home": 2.38,
+      "away": 1.6211
+     }
+    ],
+    [
+     "ah",
+     -14.5,
+     {
+      "home": 3.54,
+      "away": 1.3125
+     }
+    ]
+   ]
+  },
+  "pin:1641839326": {
+   "t": "2026-12-07T12:57:56.044200+00:00",
+   "src": "pinnapi",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.5025,
+      "away": 2.77
+     }
+    ],
+    [
+     "ou",
+     36.0,
+     {
+      "over": 1.6944,
+      "under": 2.18
+     }
+    ],
+    [
+     "ou",
+     37.0,
+     {
+      "over": 1.8065,
+      "under": 2.03
+     }
+    ],
+    [
+     "ou",
+     38.0,
+     {
+      "over": 1.9709,
+      "under": 1.8475
+     }
+    ],
+    [
+     "ou",
+     39.0,
+     {
+      "over": 2.09,
+      "under": 1.7576
+     }
+    ],
+    [
+     "ou",
+     37.5,
+     {
+      "over": 1.9174,
+      "under": 1.9346
+     }
+    ],
+    [
+     "ou",
+     35.5,
+     {
+      "over": 1.6711,
+      "under": 2.22
+     }
+    ],
+    [
+     "ou",
+     36.5,
+     {
+      "over": 1.7299,
+      "under": 2.13
+     }
+    ],
+    [
+     "ou",
+     38.5,
+     {
+      "over": 2.05,
+      "under": 1.7874
+     }
+    ],
+    [
+     "ou",
+     39.5,
+     {
+      "over": 2.12,
+      "under": 1.7353
+     }
+    ],
+    [
+     "ah",
+     -4.0,
+     {
+      "home": 1.9259,
+      "away": 1.9259
+     }
+    ],
+    [
+     "ah",
+     -2.0,
+     {
+      "home": 1.5682,
+      "away": 2.43
+     }
+    ],
+    [
+     "ah",
+     -2.5,
+     {
+      "home": 1.6061,
+      "away": 2.34
+     }
+    ],
+    [
+     "ah",
+     -3.0,
+     {
+      "home": 1.7042,
+      "away": 2.17
+     }
+    ],
+    [
+     "ah",
+     -3.5,
+     {
+      "home": 1.8403,
+      "away": 1.9804
+     }
+    ],
+    [
+     "ah",
+     -4.5,
+     {
+      "home": 1.9804,
+      "away": 1.8403
+     }
+    ],
+    [
+     "ah",
+     -5.0,
+     {
+      "home": 2.03,
+      "away": 1.8
+     }
+    ],
+    [
+     "ah",
+     -5.5,
+     {
+      "home": 2.07,
+      "away": 1.7692
+     }
+    ],
+    [
+     "ah",
+     -6.0,
+     {
+      "home": 2.14,
+      "away": 1.7194
+     }
+    ]
+   ]
+  },
+  "pin:1641837570": {
+   "t": "2026-12-07T12:57:56.044200+00:00",
+   "src": "pinnapi",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.4202,
+      "away": 3.09
+     }
+    ],
+    [
+     "ou",
+     62.0,
+     {
+      "over": 1.7813,
+      "under": 2.06
+     }
+    ],
+    [
+     "ou",
+     63.0,
+     {
+      "over": 1.8772,
+      "under": 1.9434
+     }
+    ],
+    [
+     "ou",
+     64.0,
+     {
+      "over": 1.9615,
+      "under": 1.8547
+     }
+    ],
+    [
+     "ou",
+     65.0,
+     {
+      "over": 2.08,
+      "under": 1.7634
+     }
+    ],
+    [
+     "ou",
+     63.5,
+     {
+      "over": 1.9434,
+      "under": 1.9091
+     }
+    ],
+    [
+     "ou",
+     61.5,
+     {
+      "over": 1.7353,
+      "under": 2.12
+     }
+    ],
+    [
+     "ou",
+     62.5,
+     {
+      "over": 1.8333,
+      "under": 1.9901
+     }
+    ],
+    [
+     "ou",
+     64.5,
+     {
+      "over": 2.0,
+      "under": 1.8264
+     }
+    ],
+    [
+     "ou",
+     65.5,
+     {
+      "over": 2.14,
+      "under": 1.7194
+     }
+    ],
+    [
+     "ah",
+     -6.0,
+     {
+      "home": 1.8772,
+      "away": 1.9709
+     }
+    ],
+    [
+     "ah",
+     -4.0,
+     {
+      "home": 1.7042,
+      "away": 2.16
+     }
+    ],
+    [
+     "ah",
+     -4.5,
+     {
+      "home": 1.7463,
+      "away": 2.1
+     }
+    ],
+    [
+     "ah",
+     -5.0,
+     {
+      "home": 1.7813,
+      "away": 2.06
+     }
+    ],
+    [
+     "ah",
+     -5.5,
+     {
+      "home": 1.813,
+      "away": 2.01
+     }
+    ],
+    [
+     "ah",
+     -6.5,
+     {
+      "home": 1.9174,
+      "away": 1.9009
+     }
+    ],
+    [
+     "ah",
+     -7.0,
+     {
+      "home": 2.03,
+      "away": 1.8
+     }
+    ],
+    [
+     "ah",
+     -7.5,
+     {
+      "home": 2.14,
+      "away": 1.7246
+     }
+    ],
+    [
+     "ah",
+     -8.0,
+     {
+      "home": 2.21,
+      "away": 1.6803
+     }
+    ]
+   ]
+  },
+  "pin:1641836184": {
+   "t": "2026-12-07T12:57:56.044200+00:00",
+   "src": "pinnapi",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.0765,
+      "away": 9.87
+     }
+    ],
+    [
+     "ou",
+     50.0,
+     {
+      "over": 1.7634,
+      "under": 2.08
+     }
+    ],
+    [
+     "ou",
+     51.0,
+     {
+      "over": 1.8621,
+      "under": 1.9524
+     }
+    ],
+    [
+     "ou",
+     52.0,
+     {
+      "over": 2.01,
+      "under": 1.813
+     }
+    ],
+    [
+     "ou",
+     53.0,
+     {
+      "over": 2.12,
+      "under": 1.7353
+     }
+    ],
+    [
+     "ou",
+     51.5,
+     {
+      "over": 1.9615,
+      "under": 1.8929
+     }
+    ],
+    [
+     "ou",
+     49.5,
+     {
+      "over": 1.7353,
+      "under": 2.12
+     }
+    ],
+    [
+     "ou",
+     50.5,
+     {
+      "over": 1.8,
+      "under": 2.03
+     }
+    ],
+    [
+     "ou",
+     52.5,
+     {
+      "over": 2.09,
+      "under": 1.7576
+     }
+    ],
+    [
+     "ou",
+     53.5,
+     {
+      "over": 2.15,
+      "under": 1.7143
+     }
+    ],
+    [
+     "ah",
+     -20.5,
+     {
+      "home": 1.9615,
+      "away": 1.8929
+     }
+    ],
+    [
+     "ah",
+     -18.5,
+     {
+      "home": 1.8197,
+      "away": 2.01
+     }
+    ],
+    [
+     "ah",
+     -19.0,
+     {
+      "home": 1.8475,
+      "away": 1.9804
+     }
+    ],
+    [
+     "ah",
+     -19.5,
+     {
+      "home": 1.8772,
+      "away": 1.9434
+     }
+    ],
+    [
+     "ah",
+     -20.0,
+     {
+      "home": 1.9091,
+      "away": 1.9091
+     }
+    ],
+    [
+     "ah",
+     -21.0,
+     {
+      "home": 2.04,
+      "away": 1.8
+     }
+    ],
+    [
+     "ah",
+     -21.5,
+     {
+      "home": 2.12,
+      "away": 1.7353
+     }
+    ],
+    [
+     "ah",
+     -22.0,
+     {
+      "home": 2.15,
+      "away": 1.7143
+     }
+    ],
+    [
+     "ah",
+     -22.5,
+     {
+      "home": 2.18,
+      "away": 1.6944
+     }
+    ]
+   ]
+  },
+  "pin:1641839327": {
+   "t": "2026-12-07T12:57:56.044200+00:00",
+   "src": "pinnapi",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.9709,
+      "away": 1.9346
+     }
+    ],
+    [
+     "ou",
+     42.0,
+     {
+      "over": 1.7299,
+      "under": 2.13
+     }
+    ],
+    [
+     "ou",
+     43.0,
+     {
+      "over": 1.8,
+      "under": 2.03
+     }
+    ],
+    [
+     "ou",
+     44.0,
+     {
+      "over": 1.9346,
+      "under": 1.9174
+     }
+    ],
+    [
+     "ou",
+     45.0,
+     {
+      "over": 2.08,
+      "under": 1.7634
+     }
+    ],
+    [
+     "ou",
+     46.0,
+     {
+      "over": 2.2,
+      "under": 1.6849
+     }
+    ],
+    [
+     "ou",
+     42.5,
+     {
+      "over": 1.7576,
+      "under": 2.08
+     }
+    ],
+    [
+     "ou",
+     43.5,
+     {
+      "over": 1.8475,
+      "under": 1.9804
+     }
+    ],
+    [
+     "ou",
+     44.5,
+     {
+      "over": 1.9901,
+      "under": 1.8333
+     }
+    ],
+    [
+     "ou",
+     45.5,
+     {
+      "over": 2.15,
+      "under": 1.7143
+     }
+    ],
+    [
+     "ah",
+     1.0,
+     {
+      "home": 1.8696,
+      "away": 1.9804
+     }
+    ],
+    [
+     "ah",
+     2.0,
+     {
+      "home": 1.7634,
+      "away": 2.08
+     }
+    ],
+    [
+     "ah",
+     3.0,
+     {
+      "home": 1.6173,
+      "away": 2.32
+     }
+    ],
+    [
+     "ah",
+     2.5,
+     {
+      "home": 1.7299,
+      "away": 2.13
+     }
+    ],
+    [
+     "ah",
+     1.5,
+     {
+      "home": 1.8065,
+      "away": 2.02
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 1.9615,
+      "away": 1.8621
+     }
+    ],
+    [
+     "ah",
+     -1.5,
+     {
+      "home": 2.02,
+      "away": 1.813
+     }
+    ],
+    [
+     "ah",
+     -2.0,
+     {
+      "home": 2.07,
+      "away": 1.7692
+     }
+    ],
+    [
+     "ah",
+     -2.5,
+     {
+      "home": 2.12,
+      "away": 1.7353
+     }
+    ]
+   ]
+  },
+  "pin:1641065557": {
+   "t": "2026-12-07T12:57:56.044200+00:00",
+   "src": "pinnapi",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 3.05,
+      "away": 1.4167
+     }
+    ],
+    [
+     "ou",
+     37.0,
+     {
+      "over": 1.641,
+      "under": 2.3
+     }
+    ],
+    [
+     "ou",
+     38.0,
+     {
+      "over": 1.7353,
+      "under": 2.14
+     }
+    ],
+    [
+     "ou",
+     39.0,
+     {
+      "over": 1.8475,
+      "under": 1.9901
+     }
+    ],
+    [
+     "ou",
+     40.0,
+     {
+      "over": 1.9901,
+      "under": 1.8547
+     }
+    ],
+    [
+     "ou",
+     41.0,
+     {
+      "over": 2.13,
+      "under": 1.7407
+     }
+    ],
+    [
+     "ou",
+     42.0,
+     {
+      "over": 2.29,
+      "under": 1.6452
+     }
+    ],
+    [
+     "ou",
+     39.5,
+     {
+      "over": 1.9259,
+      "under": 1.9259
+     }
+    ],
+    [
+     "ou",
+     32.5,
+     {
+      "over": 1.33,
+      "under": 3.34
+     }
+    ],
+    [
+     "ou",
+     37.5,
+     {
+      "over": 1.6849,
+      "under": 2.22
+     }
+    ],
+    [
+     "ou",
+     38.5,
+     {
+      "over": 1.7874,
+      "under": 2.07
+     }
+    ],
+    [
+     "ou",
+     40.5,
+     {
+      "over": 2.06,
+      "under": 1.7937
+     }
+    ],
+    [
+     "ou",
+     41.5,
+     {
+      "over": 2.21,
+      "under": 1.6897
+     }
+    ],
+    [
+     "ou",
+     46.5,
+     {
+      "over": 3.2,
+      "under": 1.3546
+     }
+    ],
+    [
+     "ah",
+     3.0,
+     {
+      "home": 2.35,
+      "away": 1.6329
+     }
+    ],
+    [
+     "ah",
+     4.0,
+     {
+      "home": 2.08,
+      "away": 1.813
+     }
+    ],
+    [
+     "ah",
+     5.0,
+     {
+      "home": 1.9259,
+      "away": 1.9615
+     }
+    ],
+    [
+     "ah",
+     6.0,
+     {
+      "home": 1.8065,
+      "away": 2.08
+     }
+    ],
+    [
+     "ah",
+     7.0,
+     {
+      "home": 1.6623,
+      "away": 2.3
+     }
+    ],
+    [
+     "ah",
+     10.5,
+     {
+      "home": 1.4082,
+      "away": 3.02
+     }
+    ],
+    [
+     "ah",
+     7.5,
+     {
+      "home": 1.5917,
+      "away": 2.44
+     }
+    ],
+    [
+     "ah",
+     6.5,
+     {
+      "home": 1.7463,
+      "away": 2.16
+     }
+    ],
+    [
+     "ah",
+     5.5,
+     {
+      "home": 1.8772,
+      "away": 2.01
+     }
+    ],
+    [
+     "ah",
+     4.5,
+     {
+      "home": 2.0,
+      "away": 1.885
+     }
+    ],
+    [
+     "ah",
+     3.5,
+     {
+      "home": 2.14,
+      "away": 1.7576
+     }
+    ],
+    [
+     "ah",
+     2.5,
+     {
+      "home": 2.56,
+      "away": 1.5405
+     }
+    ],
+    [
+     "ah",
+     -3.5,
+     {
+      "home": 4.49,
+      "away": 1.2137
+     }
+    ]
+   ]
+  },
+  "pin:1641290922": {
+   "t": "2026-12-07T12:57:56.044200+00:00",
+   "src": "pinnapi",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 2.11,
+      "away": 1.8065
+     }
+    ],
+    [
+     "ou",
+     46.0,
+     {
+      "over": 1.6289,
+      "under": 2.32
+     }
+    ],
+    [
+     "ou",
+     47.0,
+     {
+      "over": 1.7246,
+      "under": 2.15
+     }
+    ],
+    [
+     "ou",
+     48.0,
+     {
+      "over": 1.8547,
+      "under": 2.01
+     }
+    ],
+    [
+     "ou",
+     49.0,
+     {
+      "over": 1.9804,
+      "under": 1.8621
+     }
+    ],
+    [
+     "ou",
+     50.0,
+     {
+      "over": 2.12,
+      "under": 1.7519
+     }
+    ],
+    [
+     "ou",
+     41.5,
+     {
+      "over": 1.3774,
+      "under": 3.09
+     }
+    ],
+    [
+     "ou",
+     45.5,
+     {
+      "over": 1.5882,
+      "under": 2.41
+     }
+    ],
+    [
+     "ou",
+     46.5,
+     {
+      "over": 1.6803,
+      "under": 2.23
+     }
+    ],
+    [
+     "ou",
+     47.5,
+     {
+      "over": 1.7813,
+      "under": 2.08
+     }
+    ],
+    [
+     "ou",
+     48.5,
+     {
+      "over": 1.9091,
+      "under": 1.9259
+     }
+    ],
+    [
+     "ou",
+     49.5,
+     {
+      "over": 2.05,
+      "under": 1.8065
+     }
+    ],
+    [
+     "ou",
+     50.5,
+     {
+      "over": 2.19,
+      "under": 1.6993
+     }
+    ],
+    [
+     "ou",
+     54.5,
+     {
+      "over": 2.94,
+      "under": 1.4115
+     }
+    ],
+    [
+     "ah",
+     1.0,
+     {
+      "home": 2.03,
+      "away": 1.8696
+     }
+    ],
+    [
+     "ah",
+     2.0,
+     {
+      "home": 1.9009,
+      "away": 1.9709
+     }
+    ],
+    [
+     "ah",
+     3.0,
+     {
+      "home": 1.7042,
+      "away": 2.22
+     }
+    ],
+    [
+     "ah",
+     7.5,
+     {
+      "home": 1.3257,
+      "away": 3.46
+     }
+    ],
+    [
+     "ah",
+     3.5,
+     {
+      "home": 1.5952,
+      "away": 2.43
+     }
+    ],
+    [
+     "ah",
+     2.5,
+     {
+      "home": 1.8475,
+      "away": 2.02
+     }
+    ],
+    [
+     "ah",
+     1.5,
+     {
+      "home": 1.9524,
+      "away": 1.9259
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 2.17,
+      "away": 1.7463
+     }
+    ],
+    [
+     "ah",
+     -1.5,
+     {
+      "home": 2.23,
+      "away": 1.7092
+     }
+    ],
+    [
+     "ah",
+     -2.0,
+     {
+      "home": 2.29,
+      "away": 1.6667
+     }
+    ],
+    [
+     "ah",
+     -2.5,
+     {
+      "home": 2.35,
+      "away": 1.6329
+     }
+    ],
+    [
+     "ah",
+     -3.0,
+     {
+      "home": 2.56,
+      "away": 1.5435
+     }
+    ],
+    [
+     "ah",
+     -3.5,
+     {
+      "home": 2.9,
+      "away": 1.4386
+     }
+    ]
+   ]
+  },
+  "pin:1641284206": {
+   "t": "2026-12-07T12:57:56.044200+00:00",
+   "src": "pinnapi",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.4348,
+      "away": 2.98
+     }
+    ],
+    [
+     "ou",
+     45.0,
+     {
+      "over": 1.6944,
+      "under": 2.21
+     }
+    ],
+    [
+     "ou",
+     46.0,
+     {
+      "over": 1.7937,
+      "under": 2.06
+     }
+    ],
+    [
+     "ou",
+     47.0,
+     {
+      "over": 1.9091,
+      "under": 1.9259
+     }
+    ],
+    [
+     "ou",
+     48.0,
+     {
+      "over": 2.06,
+      "under": 1.7937
+     }
+    ],
+    [
+     "ou",
+     49.0,
+     {
+      "over": 2.22,
+      "under": 1.6849
+     }
+    ],
+    [
+     "ou",
+     50.0,
+     {
+      "over": 2.39,
+      "under": 1.5952
+     }
+    ],
+    [
+     "ou",
+     47.5,
+     {
+      "over": 1.9901,
+      "under": 1.8621
+     }
+    ],
+    [
+     "ou",
+     40.5,
+     {
+      "over": 1.3774,
+      "under": 3.09
+     }
+    ],
+    [
+     "ou",
+     45.5,
+     {
+      "over": 1.7407,
+      "under": 2.13
+     }
+    ],
+    [
+     "ou",
+     46.5,
+     {
+      "over": 1.8475,
+      "under": 1.9901
+     }
+    ],
+    [
+     "ou",
+     48.5,
+     {
+      "over": 2.14,
+      "under": 1.7353
+     }
+    ],
+    [
+     "ou",
+     49.5,
+     {
+      "over": 2.3,
+      "under": 1.641
+     }
+    ],
+    [
+     "ou",
+     54.5,
+     {
+      "over": 3.19,
+      "under": 1.3571
+     }
+    ],
+    [
+     "ah",
+     -4.5,
+     {
+      "home": 1.9174,
+      "away": 1.9709
+     }
+    ],
+    [
+     "ah",
+     3.5,
+     {
+      "home": 1.2262,
+      "away": 4.32
+     }
+    ],
+    [
+     "ah",
+     -2.0,
+     {
+      "home": 1.5102,
+      "away": 2.65
+     }
+    ],
+    [
+     "ah",
+     -2.5,
+     {
+      "home": 1.5376,
+      "away": 2.57
+     }
+    ],
+    [
+     "ah",
+     -3.0,
+     {
+      "home": 1.625,
+      "away": 2.37
+     }
+    ],
+    [
+     "ah",
+     -3.5,
+     {
+      "home": 1.7634,
+      "away": 2.14
+     }
+    ],
+    [
+     "ah",
+     -4.0,
+     {
+      "home": 1.8475,
+      "away": 2.04
+     }
+    ],
+    [
+     "ah",
+     -5.0,
+     {
+      "home": 1.9615,
+      "away": 1.9174
+     }
+    ],
+    [
+     "ah",
+     -5.5,
+     {
+      "home": 2.0,
+      "away": 1.8772
+     }
+    ],
+    [
+     "ah",
+     -6.0,
+     {
+      "home": 2.08,
+      "away": 1.8065
+     }
+    ],
+    [
+     "ah",
+     -6.5,
+     {
+      "home": 2.15,
+      "away": 1.7463
+     }
+    ],
+    [
+     "ah",
+     -7.0,
+     {
+      "home": 2.25,
+      "away": 1.6849
+     }
+    ],
+    [
+     "ah",
+     -10.5,
+     {
+      "home": 3.15,
+      "away": 1.3788
+     }
+    ]
+   ]
+  },
+  "pin:1641254824": {
+   "t": "2026-12-07T12:57:56.044200+00:00",
+   "src": "pinnapi",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.7813,
+      "away": 2.14
+     }
+    ],
+    [
+     "ou",
+     41.0,
+     {
+      "over": 1.6849,
+      "under": 2.22
+     }
+    ],
+    [
+     "ou",
+     42.0,
+     {
+      "over": 1.7874,
+      "under": 2.07
+     }
+    ],
+    [
+     "ou",
+     43.0,
+     {
+      "over": 1.9009,
+      "under": 1.9346
+     }
+    ],
+    [
+     "ou",
+     44.0,
+     {
+      "over": 2.05,
+      "under": 1.8
+     }
+    ],
+    [
+     "ou",
+     45.0,
+     {
+      "over": 2.21,
+      "under": 1.6944
+     }
+    ],
+    [
+     "ou",
+     46.0,
+     {
+      "over": 2.38,
+      "under": 1.6024
+     }
+    ],
+    [
+     "ou",
+     43.5,
+     {
+      "over": 1.9804,
+      "under": 1.8696
+     }
+    ],
+    [
+     "ou",
+     36.5,
+     {
+      "over": 1.3534,
+      "under": 3.2
+     }
+    ],
+    [
+     "ou",
+     41.5,
+     {
+      "over": 1.7353,
+      "under": 2.14
+     }
+    ],
+    [
+     "ou",
+     42.5,
+     {
+      "over": 1.8403,
+      "under": 2.0
+     }
+    ],
+    [
+     "ou",
+     44.5,
+     {
+      "over": 2.13,
+      "under": 1.7407
+     }
+    ],
+    [
+     "ou",
+     45.5,
+     {
+      "over": 2.29,
+      "under": 1.6452
+     }
+    ],
+    [
+     "ou",
+     50.5,
+     {
+      "over": 3.17,
+      "under": 1.3597
+     }
+    ],
+    [
+     "ah",
+     1.0,
+     {
+      "home": 1.7246,
+      "away": 2.19
+     }
+    ],
+    [
+     "ah",
+     2.0,
+     {
+      "home": 1.6494,
+      "away": 2.32
+     }
+    ],
+    [
+     "ah",
+     -2.0,
+     {
+      "home": 1.9434,
+      "away": 1.9434
+     }
+    ],
+    [
+     "ah",
+     3.5,
+     {
+      "home": 1.4167,
+      "away": 2.98
+     }
+    ],
+    [
+     "ah",
+     1.5,
+     {
+      "home": 1.6897,
+      "away": 2.25
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 1.8333,
+      "away": 2.05
+     }
+    ],
+    [
+     "ah",
+     -1.5,
+     {
+      "home": 1.8929,
+      "away": 1.9804
+     }
+    ],
+    [
+     "ah",
+     -2.5,
+     {
+      "home": 1.9901,
+      "away": 1.8929
+     }
+    ],
+    [
+     "ah",
+     -3.0,
+     {
+      "home": 2.19,
+      "away": 1.7353
+     }
+    ],
+    [
+     "ah",
+     -3.5,
+     {
+      "home": 2.38,
+      "away": 1.6211
+     }
+    ],
+    [
+     "ah",
+     -4.0,
+     {
+      "home": 2.47,
+      "away": 1.5814
+     }
+    ],
+    [
+     "ah",
+     -4.5,
+     {
+      "home": 2.55,
+      "away": 1.5464
+     }
+    ],
+    [
+     "ah",
+     -7.5,
+     {
+      "home": 3.35,
+      "away": 1.3436
+     }
+    ]
+   ]
+  },
+  "pin:1641268438": {
+   "t": "2026-12-07T12:57:56.044200+00:00",
+   "src": "pinnapi",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 2.61,
+      "away": 1.5405
+     }
+    ],
+    [
+     "ou",
+     39.0,
+     {
+      "over": 1.6494,
+      "under": 2.29
+     }
+    ],
+    [
+     "ou",
+     40.0,
+     {
+      "over": 1.7463,
+      "under": 2.13
+     }
+    ],
+    [
+     "ou",
+     41.0,
+     {
+      "over": 1.8547,
+      "under": 1.9804
+     }
+    ],
+    [
+     "ou",
+     42.0,
+     {
+      "over": 2.0,
+      "under": 1.8403
+     }
+    ],
+    [
+     "ou",
+     43.0,
+     {
+      "over": 2.14,
+      "under": 1.7353
+     }
+    ],
+    [
+     "ou",
+     44.0,
+     {
+      "over": 2.3,
+      "under": 1.6369
+     }
+    ],
+    [
+     "ou",
+     41.5,
+     {
+      "over": 1.9346,
+      "under": 1.9174
+     }
+    ],
+    [
+     "ou",
+     34.5,
+     {
+      "over": 1.346,
+      "under": 3.25
+     }
+    ],
+    [
+     "ou",
+     39.5,
+     {
+      "over": 1.6944,
+      "under": 2.21
+     }
+    ],
+    [
+     "ou",
+     40.5,
+     {
+      "over": 1.7937,
+      "under": 2.06
+     }
+    ],
+    [
+     "ou",
+     42.5,
+     {
+      "over": 2.07,
+      "under": 1.7874
+     }
+    ],
+    [
+     "ou",
+     43.5,
+     {
+      "over": 2.22,
+      "under": 1.6849
+     }
+    ],
+    [
+     "ou",
+     48.5,
+     {
+      "over": 3.17,
+      "under": 1.3597
+     }
+    ],
+    [
+     "ah",
+     1.0,
+     {
+      "home": 2.49,
+      "away": 1.5714
+     }
+    ],
+    [
+     "ah",
+     2.0,
+     {
+      "home": 2.34,
+      "away": 1.6369
+     }
+    ],
+    [
+     "ah",
+     3.0,
+     {
+      "home": 2.09,
+      "away": 1.8065
+     }
+    ],
+    [
+     "ah",
+     4.0,
+     {
+      "home": 1.8333,
+      "away": 2.06
+     }
+    ],
+    [
+     "ah",
+     5.0,
+     {
+      "home": 1.7299,
+      "away": 2.18
+     }
+    ],
+    [
+     "ah",
+     6.0,
+     {
+      "home": 1.641,
+      "away": 2.34
+     }
+    ],
+    [
+     "ah",
+     3.5,
+     {
+      "home": 1.9009,
+      "away": 1.9901
+     }
+    ],
+    [
+     "ah",
+     10.5,
+     {
+      "home": 1.3344,
+      "away": 3.4
+     }
+    ],
+    [
+     "ah",
+     5.5,
+     {
+      "home": 1.6944,
+      "away": 2.24
+     }
+    ],
+    [
+     "ah",
+     4.5,
+     {
+      "home": 1.7692,
+      "away": 2.13
+     }
+    ],
+    [
+     "ah",
+     2.5,
+     {
+      "home": 2.3,
+      "away": 1.6667
+     }
+    ],
+    [
+     "ah",
+     1.5,
+     {
+      "home": 2.41,
+      "away": 1.6061
+     }
+    ],
+    [
+     "ah",
+     -3.5,
+     {
+      "home": 3.87,
+      "away": 1.2717
+     }
+    ]
+   ]
+  },
+  "pin:1641244410": {
+   "t": "2026-12-07T12:57:56.044200+00:00",
+   "src": "pinnapi",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.4878,
+      "away": 2.78
+     }
+    ],
+    [
+     "ou",
+     34.0,
+     {
+      "over": 1.5952,
+      "under": 2.39
+     }
+    ],
+    [
+     "ou",
+     35.0,
+     {
+      "over": 1.6849,
+      "under": 2.22
+     }
+    ],
+    [
+     "ou",
+     36.0,
+     {
+      "over": 1.7874,
+      "under": 2.07
+     }
+    ],
+    [
+     "ou",
+     37.0,
+     {
+      "over": 1.9174,
+      "under": 1.9174
+     }
+    ],
+    [
+     "ou",
+     38.0,
+     {
+      "over": 2.06,
+      "under": 1.7937
+     }
+    ],
+    [
+     "ou",
+     39.0,
+     {
+      "over": 2.2,
+      "under": 1.6944
+     }
+    ],
+    [
+     "ou",
+     36.5,
+     {
+      "over": 1.8621,
+      "under": 2.0
+     }
+    ],
+    [
+     "ou",
+     29.5,
+     {
+      "over": 1.3135,
+      "under": 3.44
+     }
+    ],
+    [
+     "ou",
+     34.5,
+     {
+      "over": 1.6369,
+      "under": 2.31
+     }
+    ],
+    [
+     "ou",
+     35.5,
+     {
+      "over": 1.7353,
+      "under": 2.14
+     }
+    ],
+    [
+     "ou",
+     37.5,
+     {
+      "over": 1.9901,
+      "under": 1.8547
+     }
+    ],
+    [
+     "ou",
+     38.5,
+     {
+      "over": 2.13,
+      "under": 1.7407
+     }
+    ],
+    [
+     "ou",
+     43.5,
+     {
+      "over": 3.24,
+      "under": 1.346
+     }
+    ],
+    [
+     "ah",
+     -4.0,
+     {
+      "home": 1.9524,
+      "away": 1.9346
+     }
+    ],
+    [
+     "ah",
+     3.5,
+     {
+      "home": 1.2392,
+      "away": 4.18
+     }
+    ],
+    [
+     "ah",
+     -1.5,
+     {
+      "home": 1.5525,
+      "away": 2.53
+     }
+    ],
+    [
+     "ah",
+     -2.0,
+     {
+      "home": 1.5814,
+      "away": 2.47
+     }
+    ],
+    [
+     "ah",
+     -2.5,
+     {
+      "home": 1.6098,
+      "away": 2.4
+     }
+    ],
+    [
+     "ah",
+     -3.0,
+     {
+      "home": 1.7143,
+      "away": 2.22
+     }
+    ],
+    [
+     "ah",
+     -3.5,
+     {
+      "home": 1.8621,
+      "away": 2.02
+     }
+    ],
+    [
+     "ah",
+     -4.5,
+     {
+      "home": 2.03,
+      "away": 1.8547
+     }
+    ],
+    [
+     "ah",
+     -5.0,
+     {
+      "home": 2.08,
+      "away": 1.8065
+     }
+    ],
+    [
+     "ah",
+     -5.5,
+     {
+      "home": 2.12,
+      "away": 1.7692
+     }
+    ],
+    [
+     "ah",
+     -6.0,
+     {
+      "home": 2.22,
+      "away": 1.7042
+     }
+    ],
+    [
+     "ah",
+     -6.5,
+     {
+      "home": 2.3,
+      "away": 1.6623
+     }
+    ],
+    [
+     "ah",
+     -10.5,
+     {
+      "home": 3.3,
+      "away": 1.3521
+     }
+    ]
+   ]
+  },
+  "pin:1641268440": {
+   "t": "2026-12-07T12:57:56.044200+00:00",
+   "src": "pinnapi",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 12.31,
+      "away": 1.0495
+     }
+    ],
+    [
+     "ou",
+     40.0,
+     {
+      "over": 1.641,
+      "under": 2.29
+     }
+    ],
+    [
+     "ou",
+     41.0,
+     {
+      "over": 1.7407,
+      "under": 2.13
+     }
+    ],
+    [
+     "ou",
+     42.0,
+     {
+      "over": 1.8696,
+      "under": 1.9901
+     }
+    ],
+    [
+     "ou",
+     43.0,
+     {
+      "over": 2.0,
+      "under": 1.8403
+     }
+    ],
+    [
+     "ou",
+     44.0,
+     {
+      "over": 2.14,
+      "under": 1.7353
+     }
+    ],
+    [
+     "ou",
+     35.5,
+     {
+      "over": 1.3268,
+      "under": 3.35
+     }
+    ],
+    [
+     "ou",
+     39.5,
+     {
+      "over": 1.6024,
+      "under": 2.38
+     }
+    ],
+    [
+     "ou",
+     40.5,
+     {
+      "over": 1.6897,
+      "under": 2.21
+     }
+    ],
+    [
+     "ou",
+     41.5,
+     {
+      "over": 1.7937,
+      "under": 2.06
+     }
+    ],
+    [
+     "ou",
+     42.5,
+     {
+      "over": 1.9259,
+      "under": 1.9091
+     }
+    ],
+    [
+     "ou",
+     43.5,
+     {
+      "over": 2.07,
+      "under": 1.7874
+     }
+    ],
+    [
+     "ou",
+     44.5,
+     {
+      "over": 2.21,
+      "under": 1.6897
+     }
+    ],
+    [
+     "ou",
+     48.5,
+     {
+      "over": 3.04,
+      "under": 1.3861
+     }
+    ],
+    [
+     "ah",
+     15.0,
+     {
+      "home": 2.24,
+      "away": 1.6944
+     }
+    ],
+    [
+     "ah",
+     16.0,
+     {
+      "home": 2.15,
+      "away": 1.7576
+     }
+    ],
+    [
+     "ah",
+     17.0,
+     {
+      "home": 2.01,
+      "away": 1.8772
+     }
+    ],
+    [
+     "ah",
+     18.0,
+     {
+      "home": 1.8621,
+      "away": 2.01
+     }
+    ],
+    [
+     "ah",
+     19.0,
+     {
+      "home": 1.7692,
+      "away": 2.12
+     }
+    ],
+    [
+     "ah",
+     24.5,
+     {
+      "home": 1.3584,
+      "away": 3.26
+     }
+    ],
+    [
+     "ah",
+     19.5,
+     {
+      "home": 1.6993,
+      "away": 2.23
+     }
+    ],
+    [
+     "ah",
+     18.5,
+     {
+      "home": 1.8,
+      "away": 2.08
+     }
+    ],
+    [
+     "ah",
+     17.5,
+     {
+      "home": 1.9174,
+      "away": 1.9615
+     }
+    ],
+    [
+     "ah",
+     16.5,
+     {
+      "home": 2.1,
+      "away": 1.8065
+     }
+    ],
+    [
+     "ah",
+     15.5,
+     {
+      "home": 2.17,
+      "away": 1.7353
+     }
+    ],
+    [
+     "ah",
+     14.5,
+     {
+      "home": 2.29,
+      "away": 1.6623
+     }
+    ],
+    [
+     "ah",
+     10.5,
+     {
+      "home": 3.09,
+      "away": 1.3922
+     }
+    ]
+   ]
+  },
+  "pin:1641244409": {
+   "t": "2026-12-07T12:57:56.044200+00:00",
+   "src": "pinnapi",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.1845,
+      "away": 5.16
+     }
+    ],
+    [
+     "ou",
+     52.0,
+     {
+      "over": 1.6289,
+      "under": 2.32
+     }
+    ],
+    [
+     "ou",
+     53.0,
+     {
+      "over": 1.7194,
+      "under": 2.16
+     }
+    ],
+    [
+     "ou",
+     54.0,
+     {
+      "over": 1.8333,
+      "under": 2.01
+     }
+    ],
+    [
+     "ou",
+     55.0,
+     {
+      "over": 1.9709,
+      "under": 1.8696
+     }
+    ],
+    [
+     "ou",
+     56.0,
+     {
+      "over": 2.11,
+      "under": 1.7576
+     }
+    ],
+    [
+     "ou",
+     57.0,
+     {
+      "over": 2.27,
+      "under": 1.6579
+     }
+    ],
+    [
+     "ou",
+     54.5,
+     {
+      "over": 1.9009,
+      "under": 1.9434
+     }
+    ],
+    [
+     "ou",
+     47.5,
+     {
+      "over": 1.3623,
+      "under": 3.16
+     }
+    ],
+    [
+     "ou",
+     52.5,
+     {
+      "over": 1.6711,
+      "under": 2.24
+     }
+    ],
+    [
+     "ou",
+     53.5,
+     {
+      "over": 1.7692,
+      "under": 2.09
+     }
+    ],
+    [
+     "ou",
+     55.5,
+     {
+      "over": 2.04,
+      "under": 1.8065
+     }
+    ],
+    [
+     "ou",
+     56.5,
+     {
+      "over": 2.19,
+      "under": 1.7042
+     }
+    ],
+    [
+     "ou",
+     61.5,
+     {
+      "over": 2.94,
+      "under": 1.4098
+     }
+    ],
+    [
+     "ah",
+     -10.5,
+     {
+      "home": 1.9804,
+      "away": 1.9091
+     }
+    ],
+    [
+     "ah",
+     -3.5,
+     {
+      "home": 1.3891,
+      "away": 3.1
+     }
+    ],
+    [
+     "ah",
+     -8.0,
+     {
+      "home": 1.6849,
+      "away": 2.25
+     }
+    ],
+    [
+     "ah",
+     -8.5,
+     {
+      "home": 1.7353,
+      "away": 2.17
+     }
+    ],
+    [
+     "ah",
+     -9.0,
+     {
+      "home": 1.7576,
+      "away": 2.14
+     }
+    ],
+    [
+     "ah",
+     -9.5,
+     {
+      "home": 1.7937,
+      "away": 2.1
+     }
+    ],
+    [
+     "ah",
+     -10.0,
+     {
+      "home": 1.8772,
+      "away": 2.0
+     }
+    ],
+    [
+     "ah",
+     -11.0,
+     {
+      "home": 2.04,
+      "away": 1.8475
+     }
+    ],
+    [
+     "ah",
+     -11.5,
+     {
+      "home": 2.11,
+      "away": 1.7874
+     }
+    ],
+    [
+     "ah",
+     -12.0,
+     {
+      "home": 2.15,
+      "away": 1.7519
+     }
+    ],
+    [
+     "ah",
+     -12.5,
+     {
+      "home": 2.19,
+      "away": 1.7246
+     }
+    ],
+    [
+     "ah",
+     -13.0,
+     {
+      "home": 2.24,
+      "away": 1.6897
+     }
+    ],
+    [
+     "ah",
+     -17.5,
+     {
+      "home": 3.1,
+      "away": 1.3906
+     }
+    ]
+   ]
+  },
+  "pin:1641284237": {
+   "t": "2026-12-07T12:57:56.044200+00:00",
+   "src": "pinnapi",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 2.31,
+      "away": 1.6757
+     }
+    ],
+    [
+     "ou",
+     47.0,
+     {
+      "over": 1.641,
+      "under": 2.3
+     }
+    ],
+    [
+     "ou",
+     48.0,
+     {
+      "over": 1.7353,
+      "under": 2.14
+     }
+    ],
+    [
+     "ou",
+     49.0,
+     {
+      "over": 1.8475,
+      "under": 1.9901
+     }
+    ],
+    [
+     "ou",
+     50.0,
+     {
+      "over": 1.9901,
+      "under": 1.8547
+     }
+    ],
+    [
+     "ou",
+     51.0,
+     {
+      "over": 2.13,
+      "under": 1.7407
+     }
+    ],
+    [
+     "ou",
+     52.0,
+     {
+      "over": 2.29,
+      "under": 1.6452
+     }
+    ],
+    [
+     "ou",
+     49.5,
+     {
+      "over": 1.9259,
+      "under": 1.9259
+     }
+    ],
+    [
+     "ou",
+     42.5,
+     {
+      "over": 1.361,
+      "under": 3.17
+     }
+    ],
+    [
+     "ou",
+     47.5,
+     {
+      "over": 1.6849,
+      "under": 2.22
+     }
+    ],
+    [
+     "ou",
+     48.5,
+     {
+      "over": 1.7874,
+      "under": 2.07
+     }
+    ],
+    [
+     "ou",
+     50.5,
+     {
+      "over": 2.06,
+      "under": 1.7937
+     }
+    ],
+    [
+     "ou",
+     51.5,
+     {
+      "over": 2.21,
+      "under": 1.6897
+     }
+    ],
+    [
+     "ou",
+     56.5,
+     {
+      "over": 3.07,
+      "under": 1.3817
+     }
+    ],
+    [
+     "ah",
+     1.0,
+     {
+      "home": 2.2,
+      "away": 1.7143
+     }
+    ],
+    [
+     "ah",
+     2.0,
+     {
+      "home": 2.09,
+      "away": 1.8065
+     }
+    ],
+    [
+     "ah",
+     3.0,
+     {
+      "home": 1.8475,
+      "away": 2.04
+     }
+    ],
+    [
+     "ah",
+     4.0,
+     {
+      "home": 1.6536,
+      "away": 2.31
+     }
+    ],
+    [
+     "ah",
+     5.0,
+     {
+      "home": 1.5814,
+      "away": 2.46
+     }
+    ],
+    [
+     "ah",
+     2.5,
+     {
+      "home": 2.04,
+      "away": 1.8547
+     }
+    ],
+    [
+     "ah",
+     7.5,
+     {
+      "home": 1.4082,
+      "away": 3.02
+     }
+    ],
+    [
+     "ah",
+     4.5,
+     {
+      "home": 1.6135,
+      "away": 2.39
+     }
+    ],
+    [
+     "ah",
+     3.5,
+     {
+      "home": 1.7042,
+      "away": 2.23
+     }
+    ],
+    [
+     "ah",
+     1.5,
+     {
+      "home": 2.15,
+      "away": 1.7576
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 2.33,
+      "away": 1.641
+     }
+    ],
+    [
+     "ah",
+     -1.5,
+     {
+      "home": 2.41,
+      "away": 1.6061
+     }
+    ],
+    [
+     "ah",
+     -3.5,
+     {
+      "home": 3.27,
+      "away": 1.3571
+     }
+    ]
+   ]
+  },
+  "pin:1641277209": {
+   "t": "2026-12-07T12:57:56.044200+00:00",
+   "src": "pinnapi",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.5025,
+      "away": 2.73
+     }
+    ],
+    [
+     "ou",
+     42.0,
+     {
+      "over": 1.6944,
+      "under": 2.2
+     }
+    ],
+    [
+     "ou",
+     43.0,
+     {
+      "over": 1.8,
+      "under": 2.05
+     }
+    ],
+    [
+     "ou",
+     44.0,
+     {
+      "over": 1.9346,
+      "under": 1.9174
+     }
+    ],
+    [
+     "ou",
+     45.0,
+     {
+      "over": 2.08,
+      "under": 1.7813
+     }
+    ],
+    [
+     "ou",
+     46.0,
+     {
+      "over": 2.23,
+      "under": 1.6803
+     }
+    ],
+    [
+     "ou",
+     37.5,
+     {
+      "over": 1.4032,
+      "under": 2.97
+     }
+    ],
+    [
+     "ou",
+     41.5,
+     {
+      "over": 1.6494,
+      "under": 2.28
+     }
+    ],
+    [
+     "ou",
+     42.5,
+     {
+      "over": 1.7463,
+      "under": 2.12
+     }
+    ],
+    [
+     "ou",
+     43.5,
+     {
+      "over": 1.8621,
+      "under": 1.9804
+     }
+    ],
+    [
+     "ou",
+     44.5,
+     {
+      "over": 2.0,
+      "under": 1.8403
+     }
+    ],
+    [
+     "ou",
+     45.5,
+     {
+      "over": 2.15,
+      "under": 1.7299
+     }
+    ],
+    [
+     "ou",
+     46.5,
+     {
+      "over": 2.31,
+      "under": 1.6369
+     }
+    ],
+    [
+     "ou",
+     50.5,
+     {
+      "over": 2.96,
+      "under": 1.4065
+     }
+    ],
+    [
+     "ah",
+     -3.5,
+     {
+      "home": 1.9009,
+      "away": 1.9901
+     }
+    ],
+    [
+     "ah",
+     3.5,
+     {
+      "home": 1.2564,
+      "away": 4.01
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 1.5263,
+      "away": 2.61
+     }
+    ],
+    [
+     "ah",
+     -1.5,
+     {
+      "home": 1.5556,
+      "away": 2.53
+     }
+    ],
+    [
+     "ah",
+     -2.0,
+     {
+      "home": 1.5848,
+      "away": 2.46
+     }
+    ],
+    [
+     "ah",
+     -2.5,
+     {
+      "home": 1.6173,
+      "away": 2.4
+     }
+    ],
+    [
+     "ah",
+     -3.0,
+     {
+      "home": 1.7353,
+      "away": 2.19
+     }
+    ],
+    [
+     "ah",
+     -4.0,
+     {
+      "home": 1.9709,
+      "away": 1.9091
+     }
+    ],
+    [
+     "ah",
+     -4.5,
+     {
+      "home": 2.04,
+      "away": 1.8403
+     }
+    ],
+    [
+     "ah",
+     -5.0,
+     {
+      "home": 2.08,
+      "away": 1.7937
+     }
+    ],
+    [
+     "ah",
+     -5.5,
+     {
+      "home": 2.14,
+      "away": 1.7576
+     }
+    ],
+    [
+     "ah",
+     -6.0,
+     {
+      "home": 2.23,
+      "away": 1.6993
+     }
+    ],
+    [
+     "ah",
+     -10.5,
+     {
+      "home": 3.23,
+      "away": 1.3636
+     }
+    ]
+   ]
+  },
+  "pin:1641462845": {
+   "t": "2026-12-07T13:02:56.044171+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 3.17,
+      "away": 1.215
+     }
+    ],
+    [
+     "ou",
+     165.0,
+     {
+      "over": 1.806,
+      "under": 1.793
+     }
+    ],
+    [
+     "ah",
+     8.0,
+     {
+      "home": 1.806,
+      "away": 1.793
+     }
+    ]
+   ]
+  },
+  "pin:1641550115": {
+   "t": "2026-12-07T13:02:56.044171+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 5.99,
+      "away": 1.048
+     }
+    ],
+    [
+     "ou",
+     169.0,
+     {
+      "over": 1.892,
+      "under": 1.775
+     }
+    ],
+    [
+     "ou",
+     166.5,
+     {
+      "over": 1.666,
+      "under": 2.03
+     }
+    ],
+    [
+     "ou",
+     167.0,
+     {
+      "over": 1.704,
+      "under": 1.98
+     }
+    ],
+    [
+     "ou",
+     167.5,
+     {
+      "over": 1.746,
+      "under": 1.934
+     }
+    ],
+    [
+     "ou",
+     168.0,
+     {
+      "over": 1.787,
+      "under": 1.877
+     }
+    ],
+    [
+     "ou",
+     168.5,
+     {
+      "over": 1.84,
+      "under": 1.826
+     }
+    ],
+    [
+     "ou",
+     169.5,
+     {
+      "over": 1.952,
+      "under": 1.724
+     }
+    ],
+    [
+     "ou",
+     170.0,
+     {
+      "over": 2.01,
+      "under": 1.684
+     }
+    ],
+    [
+     "ou",
+     170.5,
+     {
+      "over": 2.07,
+      "under": 1.641
+     }
+    ],
+    [
+     "ou",
+     171.0,
+     {
+      "over": 2.12,
+      "under": 1.606
+     }
+    ],
+    [
+     "ou",
+     171.5,
+     {
+      "over": 2.18,
+      "under": 1.574
+     }
+    ],
+    [
+     "ah",
+     13.5,
+     {
+      "home": 1.847,
+      "away": 1.819
+     }
+    ],
+    [
+     "ah",
+     11.0,
+     {
+      "home": 2.24,
+      "away": 1.523
+     }
+    ],
+    [
+     "ah",
+     11.5,
+     {
+      "home": 2.17,
+      "away": 1.564
+     }
+    ],
+    [
+     "ah",
+     12.0,
+     {
+      "home": 2.09,
+      "away": 1.613
+     }
+    ],
+    [
+     "ah",
+     12.5,
+     {
+      "home": 2.01,
+      "away": 1.671
+     }
+    ],
+    [
+     "ah",
+     13.0,
+     {
+      "home": 1.925,
+      "away": 1.74
+     }
+    ],
+    [
+     "ah",
+     14.0,
+     {
+      "home": 1.769,
+      "away": 1.892
+     }
+    ],
+    [
+     "ah",
+     14.5,
+     {
+      "home": 1.699,
+      "away": 1.97
+     }
+    ],
+    [
+     "ah",
+     15.0,
+     {
+      "home": 1.641,
+      "away": 2.05
+     }
+    ],
+    [
+     "ah",
+     15.5,
+     {
+      "home": 1.588,
+      "away": 2.12
+     }
+    ],
+    [
+     "ah",
+     16.0,
+     {
+      "home": 1.546,
+      "away": 2.2
+     }
+    ]
+   ]
+  },
+  "pin:1641846085": {
+   "t": "2026-12-07T13:02:56.044171+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 5.08,
+      "away": 1.05
+     }
+    ],
+    [
+     "ou",
+     128.5,
+     {
+      "over": 1.806,
+      "under": 1.793
+     }
+    ],
+    [
+     "ah",
+     12.5,
+     {
+      "home": 1.806,
+      "away": 1.793
      }
     ]
    ]
