@@ -6710,11 +6710,11 @@
   "band": "1.80–2.10",
   "trigger": "normál",
   "bet": false,
-  "closing_fair_prob": 0.384,
-  "closing_fair_odds": 2.604,
-  "closing_sharp_odds": 2.45,
-  "closing_at": "2026-12-07T11:02:56.042160+00:00",
-  "clv": -0.20512
+  "closing_fair_prob": 0.39504,
+  "closing_fair_odds": 2.531,
+  "closing_sharp_odds": 2.39,
+  "closing_at": "2026-12-07T11:22:56.042265+00:00",
+  "clv": -0.18226
  },
  {
   "fixture_id": "pin:1641404124",
@@ -6732,11 +6732,11 @@
   "band": "2.10–2.50",
   "trigger": "normál",
   "bet": false,
-  "closing_fair_prob": 0.37589,
-  "closing_fair_odds": 2.66,
-  "closing_sharp_odds": 2.49,
-  "closing_at": "2026-12-07T11:02:56.042160+00:00",
-  "clv": -0.16177
+  "closing_fair_prob": 0.39504,
+  "closing_fair_odds": 2.531,
+  "closing_sharp_odds": 2.39,
+  "closing_at": "2026-12-07T11:22:56.042265+00:00",
+  "clv": -0.11905
  },
  {
   "fixture_id": "pin:1641409778",
@@ -6754,11 +6754,11 @@
   "band": "2.10–2.50",
   "trigger": "normál",
   "bet": false,
-  "closing_fair_prob": 0.36344,
-  "closing_fair_odds": 2.751,
-  "closing_sharp_odds": 2.62,
-  "closing_at": "2026-12-07T11:02:56.042160+00:00",
-  "clv": -0.1241
+  "closing_fair_prob": 0.36227,
+  "closing_fair_odds": 2.76,
+  "closing_sharp_odds": 2.63,
+  "closing_at": "2026-12-07T11:22:56.042265+00:00",
+  "clv": -0.12693
  },
  {
   "fixture_id": "pin:1641409778",
@@ -6776,11 +6776,11 @@
   "band": "2.10–2.50",
   "trigger": "normál",
   "bet": false,
-  "closing_fair_prob": 0.33255,
-  "closing_fair_odds": 3.007,
+  "closing_fair_prob": 0.33268,
+  "closing_fair_odds": 3.006,
   "closing_sharp_odds": 2.85,
-  "closing_at": "2026-12-07T11:02:56.042160+00:00",
-  "clv": -0.18859
+  "closing_at": "2026-12-07T11:22:56.042265+00:00",
+  "clv": -0.18825
  },
  {
   "fixture_id": "pin:1640969477",
@@ -7695,6 +7695,23 @@
   "fair_prob": 0.5,
   "ev": 0.04,
   "band": "1.80–2.10",
+  "trigger": "normál",
+  "bet": false
+ },
+ {
+  "fixture_id": "pin:1641427443",
+  "market_id": 1072,
+  "outcome_id": 1072,
+  "first_at": "2026-12-07T11:22:56.042265+00:00",
+  "start": "2026-12-07T12:30:00Z",
+  "home": "Vora",
+  "away": "AF Elbasani",
+  "tournament": "Albán bajnokság",
+  "label": "Ázsiai hendikep: Vora (+0)",
+  "odds": 1.78,
+  "fair_prob": 0.582,
+  "ev": 0.03596,
+  "band": "1.50–1.80",
   "trigger": "normál",
   "bet": false
  }
