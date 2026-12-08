@@ -1,47 +1,5 @@
 [
  {
-  "time": "2026-12-07T13:52:56.045315+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 294
-  },
-  "top_ev": [
-   "-2.2% Sepsi OSK – Corvinul Hunedoara · Gólszám 1.5: Több @1.31 (fair 1.339)",
-   "-2.8% Burgos – Cadiz · Gólszám 1.5: Több @1.38 (fair 1.42)",
-   "-2.8% Sepsi OSK – Corvinul Hunedoara · Gólszám 2: Több @1.49 (fair 1.533)",
-   "-3.3% Skenderbeu – Teuta Durres · Ázsiai hendikep: Teuta Durres (-0) @1.47 (fair 1.52)",
-   "-3.6% Burgos – Cadiz · 1X2: Burgos győz @1.98 (fair 2.055)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 2,
-  "fast": true,
-  "fixtures_checked": 18,
-  "fixtures_both": 10,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 12,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-2.6% U20Dánia – U20Ausztria · Gólszám 6.5: Több @2.02 (fair 2.074)",
-   "-3.0% Safa – Neftcsi Baku · Gólszám 3.5: Kevesebb @1.47 (fair 1.516)",
-   "-4.4% Sepsi OSK – Corvinul Hunedoara · Gólszám 1.5: Több @1.28 (fair 1.339)",
-   "-5.1% Safa – Neftcsi Baku · 1X2: Neftcsi Baku győz @1.28 (fair 1.349)",
-   "-5.3% U20Dánia – U20Ausztria · Hendikep (rendes játékidő): U20Ausztria (+1.5) @1.75 (fair 1.848)"
-  ],
-  "snapshots": 123,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 0,
-  "free_calls": 0
- },
- {
   "time": "2026-12-07T13:57:56.045164+00:00",
   "mode": "hu",
   "settled": 0,
@@ -10571,6 +10529,14 @@
  },
  {
   "time": "2026-12-08T14:26:22.929309+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
+  "api_calls": 1,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-08T14:31:22.929407+00:00",
   "mode": "hu",
   "settled": 0,
   "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
