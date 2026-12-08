@@ -1,51 +1,5 @@
 [
  {
-  "time": "2026-12-07T16:13:43.029572+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {
-    "pinnapi:Soccer": 652
-   },
-   "pinnfeed": {
-    "soccer": 652,
-    "tennis": 166,
-    "paired": 0
-   },
-   "live_fixtures": 290
-  },
-  "top_ev": [
-   "+1.1% Venezia – Sassuolo · Gólszám 2: Több @1.47 (fair 1.454)",
-   "+0.9% Venezia – Sassuolo · Gólszám 1.5: Több @1.31 (fair 1.298)",
-   "-0.3% Venezia – Sassuolo · Gólszám 3: Több @2.66 (fair 2.668)",
-   "-0.8% Venezia – Sassuolo · Ázsiai hendikep: Venezia (+0.5) @1.41 (fair 1.421)",
-   "-1.0% Rijeka – Lokomotív Zágráb · Gólszám 4.5: Kevesebb @1.19 (fair 1.202)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 1,
-  "fast": true,
-  "fixtures_checked": 38,
-  "fixtures_both": 23,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 32,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-1.0% Rijeka – Lokomotív Zágráb · Gólszám 4.5: Kevesebb @1.19 (fair 1.202)",
-   "-2.0% Hapoel Bnei Sakhnin – Hapoel TA · Gólszám 3.5: Kevesebb @1.31 (fair 1.336)",
-   "-2.2% Kasimpasa – Göztepe Izmír · Gólszám 4.5: Kevesebb @1.13 (fair 1.155)",
-   "-2.2% Esenler Erokspor – Pendikspor · Gólszám 4.5: Kevesebb @1.18 (fair 1.206)",
-   "-2.2% Hapoel Bnei Sakhnin – Hapoel TA · Gólszám 3: Kevesebb @1.45 (fair 1.483)"
-  ],
-  "snapshots": 176,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 0,
-  "free_calls": 0
- },
- {
   "time": "2026-12-07T16:18:43.028952+00:00",
   "mode": "hu",
   "settled": 0,
@@ -8679,6 +8633,14 @@
  },
  {
   "time": "2026-12-08T16:51:22.932857+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
+  "api_calls": 1,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-08T16:56:22.933057+00:00",
   "mode": "hu",
   "settled": 0,
   "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
