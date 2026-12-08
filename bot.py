@@ -1101,7 +1101,10 @@ def run(cfg):
                 settled = results.settle_free(bets, cfg, now, ledger.settle, cfg["settlement"]["settle_after_hours"])
             except Exception as e:
                 print(f"[eredmény] {e.__class__.__name__}: {str(e)[:150]}")
-        settled += [] if quick else settle_due(client, bets, cfg, now)
+        try:      # OddsPapi-elszámolás (fizetős): ha elfogyott a keret, a többi rész ettől még fut
+            settled += [] if quick else settle_due(client, bets, cfg, now)
+        except Exception as e:
+            print(f"[elszámolás] {e.__class__.__name__}: {str(e)[:150]}")
         if not quick and os.getenv("MOCK_API") != "1":
             paid_calls_left(client, cfg)         # kvóta-állapot frissítése (ingyenes hívás) a napi plafonhoz
         stats["settled"] = len(settled)
@@ -1125,7 +1128,12 @@ def run(cfg):
             if not fast:
                 save_json("cache/last_full.json", {"time": now.isoformat()})
             if delayed(cfg):
-                past = [] if fast else replay_finished(client, bets, signals, cfg, now, markets_meta(client, now), stats)
+                try:      # utólagos visszajátszás (OddsPapi): keret-hiba esetén kimarad, az élő ajánlások mennek
+                    past = [] if fast else replay_finished(client, bets, signals, cfg, now, markets_meta(client, now), stats)
+                except Exception as e:
+                    print(f"[utólag] {e.__class__.__name__}: {str(e)[:150]}")
+                    stats["replay_error"] = str(e)[:120]
+                    past = []
                 replay.prune(SNAPS, now)
                 replay.save(SNAPS)
                 stats["snapshots"] = len(SNAPS)
@@ -1173,7 +1181,7 @@ def run(cfg):
             today = to_local(now, cfg).date().isoformat()
             if sent.get("api_alert") != today:
                 why = "elfogyott a havi keret" if "LIMIT" in str(e) else "a Pinnacle-odds végpontot lezárták"
-                notify.send(f"⚠️ A bot most nem tud tippet keresni: az odds-API-nál {why}. "
+                notify.send(f"⚠️ A bot egy köre leállt: az OddsPapi-nál {why}. "
                             "Amíg ez így van, nem jön ajánlás. A nyitott tippek a dashboardon maradnak.")
                 save_json("sent.json", {**sent, "api_alert": today})
             # 12 órás szünet: ne fogyjon a havi keret hiába
