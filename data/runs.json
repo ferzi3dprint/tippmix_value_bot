@@ -1,51 +1,5 @@
 [
  {
-  "time": "2026-12-07T18:13:43.030963+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {
-    "pinnapi:Soccer": 659
-   },
-   "pinnfeed": {
-    "soccer": 659,
-    "tennis": 150,
-    "paired": 0
-   },
-   "live_fixtures": 258
-  },
-  "top_ev": [
-   "+3.7% U21Stockport – U21Leeds · Ázsiai hendikep: U21Leeds (-2) @1.95 (fair 1.881)",
-   "+2.3% U21Stockport – U21Leeds · Ázsiai hendikep: U21Leeds (-1.5) @1.62 (fair 1.583)",
-   "+1.2% U21Stockport – U21Leeds · 1X2: U21Leeds győz @1.25 (fair 1.235)",
-   "+1.0% Fiorentina – Cagliari · 1X2: Fiorentina győz @1.74 (fair 1.723)",
-   "-0.1% Fiorentina – Cagliari · Ázsiai hendikep: Fiorentina (+0) @1.29 (fair 1.292)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 27,
-  "fixtures_both": 20,
-  "rejected_mismatch": 0,
-  "candidates": 1,
-  "steam_fixtures": 0,
-  "classic_checked": 14,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-1.9% Utrecht 2 – Almere City · Gólszám 5.5: Kevesebb @1.24 (fair 1.264)",
-   "-2.5% Hibernian – Rangers · Gólszám 4.5: Kevesebb @1.19 (fair 1.22)",
-   "-2.8% Zaragoza – Aguilas FC · 1X2: Zaragoza győz @1.33 (fair 1.368)",
-   "-3.1% Sevilla – Malaga · 1X2: Sevilla győz @1.42 (fair 1.465)",
-   "-3.1% Guiseley AFC – Notts County · Gólszám 4.5: Kevesebb @1.19 (fair 1.228)"
-  ],
-  "snapshots": 205,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 0,
-  "free_calls": 0
- },
- {
   "time": "2026-12-07T18:18:43.031940+00:00",
   "mode": "hu",
   "settled": 0,
@@ -7057,6 +7011,14 @@
  },
  {
   "time": "2026-12-08T18:47:01.948688+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
+  "api_calls": 1,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-08T18:52:01.948757+00:00",
   "mode": "hu",
   "settled": 0,
   "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
