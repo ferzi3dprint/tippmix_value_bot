@@ -1,51 +1,5 @@
 [
  {
-  "time": "2026-12-07T18:18:43.031940+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {
-    "pinnodds:Tennis": 74
-   },
-   "pinnfeed": {
-    "soccer": 656,
-    "tennis": 150,
-    "paired": 0
-   },
-   "live_fixtures": 258
-  },
-  "top_ev": [
-   "+1.0% Fiorentina – Cagliari · 1X2: Fiorentina győz @1.74 (fair 1.723)",
-   "-0.1% Fiorentina – Cagliari · Ázsiai hendikep: Fiorentina (+0) @1.29 (fair 1.292)",
-   "-0.3% Sevilla – Malaga · 1X2: Sevilla győz @1.46 (fair 1.465)",
-   "-0.4% Dordrecht – Vitesse · Gólszám 2: Több @1.49 (fair 1.496)",
-   "-0.8% Dordrecht – Vitesse · Gólszám 1.5: Több @1.31 (fair 1.321)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 28,
-  "fixtures_both": 21,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 15,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-1.9% Utrecht 2 – Almere City · Gólszám 5.5: Kevesebb @1.24 (fair 1.264)",
-   "-2.5% Hibernian – Rangers · Gólszám 4.5: Kevesebb @1.19 (fair 1.22)",
-   "-2.8% Zaragoza – Aguilas FC · 1X2: Zaragoza győz @1.33 (fair 1.368)",
-   "-3.1% Sevilla – Malaga · 1X2: Sevilla győz @1.42 (fair 1.465)",
-   "-3.1% Guiseley AFC – Notts County · Gólszám 4.5: Kevesebb @1.19 (fair 1.228)"
-  ],
-  "snapshots": 206,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 0,
-  "free_calls": 0
- },
- {
   "time": "2026-12-07T18:23:43.031261+00:00",
   "mode": "hu",
   "settled": 0,
@@ -7023,6 +6977,184 @@
   "settled": 0,
   "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
   "api_calls": 1,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-08T18:53:24.729827+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "boosts": 0,
+  "kit_prefetch": {
+   "pinnapi:Soccer": 684,
+   "pinnapi:Basketball": 233,
+   "pinnapi:Boxing": 30,
+   "pinnapi:Volleyball": 0,
+   "pinnodds:Handball": 16,
+   "pinnodds:Ice Hockey": 115,
+   "pinnodds:Rugby": 0,
+   "pinnodds:Tennis": 81
+  },
+  "classic": {
+   "events": 426,
+   "paired": 174,
+   "classic_only": 16
+  },
+  "tippmix_matches": 985,
+  "pinnacle_fixtures": 1213,
+  "paired": 397,
+  "by_sport": {
+   "Soccer": [
+    211,
+    153
+   ],
+   "Tennis": [
+    271,
+    45
+   ],
+   "Basketball": [
+    191,
+    156
+   ],
+   "Ice Hockey": [
+    28,
+    31
+   ],
+   "Handball": [
+    17,
+    11
+   ],
+   "Volleyball": [
+    59,
+    0
+   ],
+   "Table Tennis": [
+    46,
+    0
+   ],
+   "Cricket": [
+    22,
+    1
+   ],
+   "Badminton": [
+    20,
+    0
+   ],
+   "Darts": [
+    10,
+    0
+   ],
+   "Futsal": [
+    6,
+    0
+   ],
+   "Waterpolo": [
+    2,
+    0
+   ],
+   "ESport Counter-Strike": [
+    7,
+    0
+   ],
+   "ESport Dota": [
+    3,
+    0
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    82,
+    0
+   ],
+   "eBasketball": [
+    10,
+    0
+   ],
+   "American Football": [
+    0,
+    0
+   ],
+   "Boxing": [
+    0,
+    0
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    0
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    0,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    0,
+    0
+   ]
+  },
+  "live_ref": {
+   "kit": {
+    "pinnapi:American Football": 54,
+    "pinnapi:Cricket": 3
+   },
+   "pinnfeed": {
+    "soccer": 685,
+    "tennis": 165,
+    "paired": 0
+   },
+   "live_fixtures": 397
+  },
+  "top_ev": [
+   "+1.0% Nouakchott King's – Kaedi FC · Gólszám 2: Több @1.7 (fair 1.683)",
+   "+0.9% Horvátország – Hollandia · Hendikep (rendes játékidő): Horvátország (+3.5) @2.09 (fair 2.072)",
+   "+0.2% Horvátország – Hollandia · Gólszám 53.5: Kevesebb @1.71 (fair 1.707)",
+   "-0.6% Manchester Utd. – RB Leipzig · Ázsiai hendikep: Manchester Utd. (+0.5) @1.4 (fair 1.409)",
+   "-0.7% West Ham – Middlesbrough · Gólszám 1.5: Több @1.24 (fair 1.249)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 11,
+  "fast": false,
+  "fixtures_checked": 200,
+  "fixtures_both": 118,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 83,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "+1.9% Osasco – Uniao Corinthians · Összpontszám (hosszabbítással) 159.5: Kevesebb @1.83 (fair 1.796)",
+   "-0.5% Bayern München – Slavia Praha · Gólszám 5: Kevesebb @1.33 (fair 1.337)",
+   "-1.4% Blackburn – Norwich · Gólszám 4.5: Kevesebb @1.17 (fair 1.186)",
+   "-1.9% Harrogate Town – Woking · Gólszám 4.5: Kevesebb @1.23 (fair 1.253)",
+   "-1.9% Bayern München – Slavia Praha · Gólszám 4.75: Kevesebb @1.44 (fair 1.468)"
+  ],
+  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
+  "api_calls": 4,
   "free_calls": 0
  }
 ]
