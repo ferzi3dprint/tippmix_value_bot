@@ -1,295 +1,5 @@
 [
  {
-  "time": "2026-12-07T20:03:43.033998+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "boosts": 0,
-  "kit_prefetch": {},
-  "classic": {
-   "events": 226,
-   "paired": 90,
-   "classic_only": 28
-  },
-  "tippmix_matches": 545,
-  "pinnacle_fixtures": 1050,
-  "paired": 245,
-  "by_sport": {
-   "Soccer": [
-    146,
-    106
-   ],
-   "Tennis": [
-    85,
-    37
-   ],
-   "Basketball": [
-    105,
-    84
-   ],
-   "Ice Hockey": [
-    14,
-    14
-   ],
-   "Handball": [
-    13,
-    0
-   ],
-   "Volleyball": [
-    24,
-    0
-   ],
-   "Table Tennis": [
-    27,
-    0
-   ],
-   "Cricket": [
-    7,
-    3
-   ],
-   "Badminton": [
-    0,
-    0
-   ],
-   "Darts": [
-    15,
-    0
-   ],
-   "Futsal": [
-    2,
-    0
-   ],
-   "Waterpolo": [
-    7,
-    0
-   ],
-   "ESport Counter-Strike": [
-    11,
-    0
-   ],
-   "ESport Dota": [
-    0,
-    0
-   ],
-   "ESport League of Legends": [
-    0,
-    0
-   ],
-   "eSoccer": [
-    80,
-    0
-   ],
-   "eBasketball": [
-    9,
-    0
-   ],
-   "American Football": [
-    0,
-    1
-   ],
-   "Boxing": [
-    0,
-    0
-   ],
-   "MMA": [
-    0,
-    0
-   ],
-   "Snooker": [
-    0,
-    0
-   ],
-   "Rugby": [
-    0,
-    0
-   ],
-   "Aussie Rules": [
-    0,
-    0
-   ],
-   "Squash": [
-    0,
-    0
-   ],
-   "Baseball": [
-    0,
-    0
-   ],
-   "Beach Volley": [
-    0,
-    0
-   ],
-   "Bandy": [
-    0,
-    0
-   ],
-   "Floorball": [
-    0,
-    0
-   ]
-  },
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "soccer": 640,
-    "tennis": 150,
-    "paired": 0
-   },
-   "live_fixtures": 240
-  },
-  "top_ev": [
-   "-1.3% Mladost DG – FK Otrant-Olympic · Gólszám 2: Több @1.37 (fair 1.388)",
-   "-2.8% Nacional Potosi – San Antonio Bulo Bulo · 1X2: Nacional Potosi győz @1.1 (fair 1.132)",
-   "-3.7% Hjörring – ASA Aarhus · Gólszám 4: Kevesebb @1.4 (fair 1.454)",
-   "-3.9% AGF Aarhus – Odense · Gólszám 2: Több @1.29 (fair 1.342)",
-   "-3.9% Cartagena – Envigado · Gólszám 3: Kevesebb @1.27 (fair 1.321)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 4,
-  "fast": false,
-  "fixtures_checked": 50,
-  "fixtures_both": 16,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 24,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-2.3% Chicago – Brooklyn · Hendikep (hosszabbítással): Brooklyn (+5.5) @1.63 (fair 1.668)",
-   "-3.4% Chicago – Brooklyn · Hendikep (hosszabbítással): Brooklyn (+4.5) @1.71 (fair 1.77)",
-   "-3.4% Lamar Cardinals – Texas A&M Commerce Lions · Győztes (hosszabbítással): Lamar Cardinals győz @1.13 (fair 1.17)",
-   "-3.5% Blooming Santa Cruz – Real Potosi · Gólszám 2.5: Kevesebb @2.21 (fair 2.291)",
-   "-5.0% Nacional Potosi – San Antonio Bulo Bulo · Gólszám 4.5: Kevesebb @1.8 (fair 1.895)"
-  ],
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-07T20:08:43.033731+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {
-    "pinnapi:Tennis": 74
-   },
-   "pinnfeed": {
-    "soccer": 640,
-    "tennis": 150,
-    "paired": 0
-   },
-   "live_fixtures": 242
-  },
-  "top_ev": [
-   "-8.5% Molynes United FC – Humble Lions · Gólszám 3: Több @1.52 (fair 1.661)",
-   "-9.4% Molynes United FC – Humble Lions · Gólszám 3.5: Kevesebb @1.71 (fair 1.887)",
-   "-9.6% Molynes United FC – Humble Lions · Ázsiai hendikep: Molynes United FC (-1) @1.58 (fair 1.748)",
-   "-10.1% Molynes United FC – Humble Lions · Ázsiai hendikep: Molynes United FC (-1.5) @2.0 (fair 2.225)",
-   "-10.3% Molynes United FC – Humble Lions · Ázsiai hendikep: Humble Lions (+1.5) @1.63 (fair 1.817)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 5,
-  "fixtures_both": 1,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 1,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-7.9% L.J. Rodriguez – F. Coria · Játékszám 20.5: Több @1.62 (fair 1.76)",
-   "-8.0% L.J. Rodriguez – F. Coria · Győztes: F. Coria győz @1.47 (fair 1.597)",
-   "-8.5% L.J. Rodriguez – F. Coria · Játékszám 21.5: Több @1.78 (fair 1.946)",
-   "-9.8% L.J. Rodriguez – F. Coria · Játékszám 22.5: Több @2.02 (fair 2.24)",
-   "-10.3% L.J. Rodriguez – F. Coria · Játékszám 22.5: Kevesebb @1.62 (fair 1.807)"
-  ],
-  "snapshots": 211,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 0,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-07T20:13:43.034482+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "soccer": 650,
-    "tennis": 150,
-    "paired": 0
-   },
-   "live_fixtures": 242
-  },
-  "top_ev": [
-   "-8.5% Molynes United FC – Humble Lions · Gólszám 3: Több @1.52 (fair 1.661)",
-   "-9.4% Molynes United FC – Humble Lions · Gólszám 3.5: Kevesebb @1.71 (fair 1.887)",
-   "-9.6% Molynes United FC – Humble Lions · Ázsiai hendikep: Molynes United FC (-1) @1.58 (fair 1.748)",
-   "-10.1% Molynes United FC – Humble Lions · Ázsiai hendikep: Molynes United FC (-1.5) @2.0 (fair 2.225)",
-   "-10.3% Molynes United FC – Humble Lions · Ázsiai hendikep: Humble Lions (+1.5) @1.63 (fair 1.817)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 4,
-  "fixtures_both": 1,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "snapshots": 211,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 0,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-07T20:18:43.034577+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {
-    "pinnodds:American Football": 53
-   },
-   "pinnfeed": {
-    "soccer": 649,
-    "tennis": 150,
-    "paired": 0
-   },
-   "live_fixtures": 242
-  },
-  "top_ev": [
-   "-8.5% Molynes United FC – Humble Lions · Gólszám 3: Több @1.52 (fair 1.661)",
-   "-9.4% Molynes United FC – Humble Lions · Gólszám 3.5: Kevesebb @1.71 (fair 1.887)",
-   "-9.6% Molynes United FC – Humble Lions · Ázsiai hendikep: Molynes United FC (-1) @1.58 (fair 1.748)",
-   "-10.1% Molynes United FC – Humble Lions · Ázsiai hendikep: Molynes United FC (-1.5) @2.0 (fair 2.225)",
-   "-10.3% Molynes United FC – Humble Lions · Ázsiai hendikep: Humble Lions (+1.5) @1.63 (fair 1.817)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 5,
-  "fixtures_both": 1,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "snapshots": 212,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 0,
-  "free_calls": 0
- },
- {
   "time": "2026-12-07T20:23:43.034414+00:00",
   "mode": "hu",
   "settled": 0,
@@ -7143,6 +6853,306 @@
    "-2.2% Seoul E-Land – Gwangju · Gólszám 3.5: Kevesebb @1.33 (fair 1.36)",
    "-2.4% Yokohama FC – FC Tokyo · Gólszám 3.5: Kevesebb @1.44 (fair 1.475)",
    "-2.5% Kashiwa Reysol – Okayama · Gólszám 3: Kevesebb @1.6 (fair 1.64)"
+  ],
+  "replayed": 0,
+  "replay_due": 0,
+  "replay_bets": 0,
+  "snapshots": 0,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-08T20:41:18.536923+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnapi:Soccer": 617,
+    "pinnodds:Tennis": 84
+   },
+   "pinnfeed": {
+    "soccer": 618,
+    "tennis": 171,
+    "paired": 0
+   },
+   "live_fixtures": 317
+  },
+  "top_ev": [
+   "-3.7% Toshiki Karigyo – Jack Loutit · Játékszám 19.5: Kevesebb @1.74 (fair 1.806)",
+   "-3.7% Mika Buchnik – Zayah Baker · Győztes: Mika Buchnik győz @1.13 (fair 1.173)",
+   "-4.4% Toshiki Karigyo – Jack Loutit · Győztes: Jack Loutit győz @1.18 (fair 1.234)",
+   "-4.7% Cody Atkinson – Lachlan Rye · Győztes: Cody Atkinson győz @1.26 (fair 1.322)",
+   "-5.1% Eva Lopez – Remika Ohashi · Győztes: Remika Ohashi győz @1.18 (fair 1.244)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 1,
+  "fast": true,
+  "fixtures_checked": 9,
+  "fixtures_both": 6,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 0,
+  "classic_candidates": 0,
+  "top_ev_classic": [],
+  "snapshots": 9,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-08T20:46:18.537177+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "soccer": 618,
+    "tennis": 171,
+    "paired": 0
+   },
+   "live_fixtures": 317
+  },
+  "top_ev": [
+   "-3.7% Toshiki Karigyo – Jack Loutit · Játékszám 19.5: Kevesebb @1.74 (fair 1.806)",
+   "-3.7% Mika Buchnik – Zayah Baker · Győztes: Mika Buchnik győz @1.13 (fair 1.173)",
+   "-3.8% Cartagena – Envigado · Ázsiai hendikep: Cartagena (+0) @1.19 (fair 1.237)",
+   "-4.4% Toshiki Karigyo – Jack Loutit · Győztes: Jack Loutit győz @1.18 (fair 1.234)",
+   "-4.7% Cody Atkinson – Lachlan Rye · Győztes: Cody Atkinson győz @1.26 (fair 1.322)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 1,
+  "fast": true,
+  "fixtures_checked": 10,
+  "fixtures_both": 7,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 1,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-4.6% Cartagena – Envigado · Gólszám 1.5: Több @1.37 (fair 1.436)",
+   "-7.3% Cartagena – Envigado · 1X2: Cartagena győz @1.58 (fair 1.705)",
+   "-9.9% Cartagena – Envigado · Gólszám 2.5: Kevesebb @1.56 (fair 1.732)",
+   "-10.0% Cartagena – Envigado · Gólszám 2.5: Több @2.13 (fair 2.366)",
+   "-17.0% Cartagena – Envigado · 1X2: Döntetlen @3.15 (fair 3.797)"
+  ],
+  "snapshots": 10,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-08T20:51:18.537166+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "soccer": 618,
+    "tennis": 171,
+    "paired": 0
+   },
+   "live_fixtures": 317
+  },
+  "top_ev": [
+   "-3.7% Toshiki Karigyo – Jack Loutit · Játékszám 19.5: Kevesebb @1.74 (fair 1.806)",
+   "-3.7% Mika Buchnik – Zayah Baker · Győztes: Mika Buchnik győz @1.13 (fair 1.173)",
+   "-3.8% Cartagena – Envigado · Ázsiai hendikep: Cartagena (+0) @1.19 (fair 1.237)",
+   "-4.4% Toshiki Karigyo – Jack Loutit · Győztes: Jack Loutit győz @1.18 (fair 1.234)",
+   "-4.7% Cody Atkinson – Lachlan Rye · Győztes: Cody Atkinson győz @1.26 (fair 1.322)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 1,
+  "fast": true,
+  "fixtures_checked": 10,
+  "fixtures_both": 7,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 1,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-4.6% Cartagena – Envigado · Gólszám 1.5: Több @1.37 (fair 1.436)",
+   "-7.3% Cartagena – Envigado · 1X2: Cartagena győz @1.58 (fair 1.705)",
+   "-9.9% Cartagena – Envigado · Gólszám 2.5: Kevesebb @1.56 (fair 1.732)",
+   "-10.0% Cartagena – Envigado · Gólszám 2.5: Több @2.13 (fair 2.366)",
+   "-17.0% Cartagena – Envigado · 1X2: Döntetlen @3.15 (fair 3.794)"
+  ],
+  "snapshots": 10,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-08T20:56:18.537274+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "boosts": 0,
+  "kit_prefetch": {},
+  "classic": {
+   "events": 325,
+   "paired": 133,
+   "classic_only": 13
+  },
+  "tippmix_matches": 781,
+  "pinnacle_fixtures": 1149,
+  "paired": 325,
+  "by_sport": {
+   "Soccer": [
+    147,
+    93
+   ],
+   "Tennis": [
+    225,
+    47
+   ],
+   "Basketball": [
+    172,
+    141
+   ],
+   "Ice Hockey": [
+    28,
+    33
+   ],
+   "Handball": [
+    12,
+    8
+   ],
+   "Volleyball": [
+    49,
+    0
+   ],
+   "Table Tennis": [
+    22,
+    0
+   ],
+   "Cricket": [
+    22,
+    3
+   ],
+   "Badminton": [
+    20,
+    0
+   ],
+   "Darts": [
+    10,
+    0
+   ],
+   "Futsal": [
+    6,
+    0
+   ],
+   "Waterpolo": [
+    2,
+    0
+   ],
+   "ESport Counter-Strike": [
+    7,
+    0
+   ],
+   "ESport Dota": [
+    2,
+    0
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    47,
+    0
+   ],
+   "eBasketball": [
+    10,
+    0
+   ],
+   "American Football": [
+    0,
+    0
+   ],
+   "Boxing": [
+    0,
+    0
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    0
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    0,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    0,
+    0
+   ]
+  },
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "soccer": 618,
+    "tennis": 173,
+    "paired": 0
+   },
+   "live_fixtures": 317
+  },
+  "top_ev": [
+   "+0.5% Ässät – Kookoo · Győztes (hosszabbítással): Ässät győz @1.39 (fair 1.383)",
+   "-1.3% Palmeiras SP – Dep. Toluca · Ázsiai hendikep: Palmeiras SP (+0.5) @1.34 (fair 1.357)",
+   "-1.7% ATK Mohun Bagan – Bengaluru · Gólszám 1.5: Több @1.25 (fair 1.271)",
+   "-2.0% Maximus Zavier Wong – Uisung Park · Győztes: Uisung Park győz @1.01 (fair 1.03)",
+   "-2.0% Palmeiras SP – Dep. Toluca · Ázsiai hendikep: Palmeiras SP (+0.75) @1.22 (fair 1.245)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 5,
+  "fast": false,
+  "fixtures_checked": 172,
+  "fixtures_both": 69,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 63,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-0.9% Odisha FC – Goa · Gólszám 3: Kevesebb @1.53 (fair 1.543)",
+   "-1.0% América de Cali – Atl. Bucaramanga · Gólszám 3.5: Kevesebb @1.29 (fair 1.303)",
+   "-1.0% América de Cali – Atl. Bucaramanga · Gólszám 2.75: Kevesebb @1.6 (fair 1.616)",
+   "-1.1% University of Maryland Baltimore County Retrievers – Bucknell Bisons · Összpontszám (hosszabbítással) 140.5: Több @1.79 (fair 1.81)",
+   "-1.1% Odisha FC – Goa · Gólszám 3.5: Kevesebb @1.36 (fair 1.375)"
   ],
   "replayed": 0,
   "replay_due": 0,
