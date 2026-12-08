@@ -1,47 +1,5 @@
 [
  {
-  "time": "2026-12-07T01:43:34.204794+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "ip_limit"
-   },
-   "live_fixtures": 254
-  },
-  "top_ev": [
-   "-3.3% Chivas Guadalajara – Monterrey · Gólszám 1.5: Több @1.27 (fair 1.313)",
-   "-4.2% Chivas Guadalajara – Monterrey · Gólszám 2: Több @1.41 (fair 1.471)",
-   "-4.4% Chivas Guadalajara – Monterrey · Gólszám 4.5: Kevesebb @1.1 (fair 1.151)",
-   "-5.5% Chivas Guadalajara – Monterrey · 1X2: Chivas Guadalajara győz @1.78 (fair 1.884)",
-   "-6.5% Chivas Guadalajara – Monterrey · Ázsiai hendikep: Chivas Guadalajara (+0.5) @1.19 (fair 1.273)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 5,
-  "fixtures_both": 1,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 5,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-2.0% Seong Chan Hong – C. Crowther · Győztes: Seong Chan Hong győz @1.03 (fair 1.051)",
-   "-3.3% Chivas Guadalajara – Monterrey · Gólszám 3.5: Kevesebb @1.36 (fair 1.406)",
-   "-3.6% Denver – Sacramento · Győztes (hosszabbítással): Denver győz @1.08 (fair 1.12)",
-   "-4.5% Chivas Guadalajara – Monterrey · Gólszám 3: Kevesebb @1.52 (fair 1.592)",
-   "-5.2% J. Simundza – Yan Cheng Chen · Győztes: J. Simundza győz @1.18 (fair 1.245)"
-  ],
-  "snapshots": 24,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 0,
-  "free_calls": 0
- },
- {
   "time": "2026-12-07T01:48:34.203550+00:00",
   "mode": "hu",
   "settled": 0,
@@ -19696,6 +19654,14 @@
  },
  {
   "time": "2026-12-08T02:25:04.027942+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
+  "api_calls": 1,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-08T02:30:04.027993+00:00",
   "mode": "hu",
   "settled": 0,
   "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
