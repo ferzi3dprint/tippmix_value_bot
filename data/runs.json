@@ -1,47 +1,5 @@
 [
  {
-  "time": "2026-12-07T14:07:56.046130+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 286
-  },
-  "top_ev": [
-   "-1.0% Ludogorec Razgrad – Cserno More Várna · Gólszám 4.5: Kevesebb @1.12 (fair 1.131)",
-   "-2.2% Sepsi OSK – Corvinul Hunedoara · Gólszám 1.5: Több @1.31 (fair 1.339)",
-   "-2.7% Burgos – Cadiz · Gólszám 1.5: Több @1.38 (fair 1.418)",
-   "-2.8% Sepsi OSK – Corvinul Hunedoara · Gólszám 2: Több @1.49 (fair 1.533)",
-   "-2.8% Ludogorec Razgrad – Cserno More Várna · Ázsiai hendikep: Cserno More Várna (+2) @1.38 (fair 1.42)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 5,
-  "fast": true,
-  "fixtures_checked": 29,
-  "fixtures_both": 17,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 18,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-1.2% U20Dánia – U20Ausztria · Gólszám 6.5: Több @2.05 (fair 2.074)",
-   "-1.5% Ludogorec Razgrad – Cserno More Várna · Gólszám 3.5: Kevesebb @1.36 (fair 1.381)",
-   "-2.1% Al-Quadisiyah – Al-Shamal · Gólszám 4.5: Kevesebb @1.33 (fair 1.359)",
-   "-2.7% Ludogorec Razgrad – Cserno More Várna · Gólszám 3: Kevesebb @1.53 (fair 1.572)",
-   "-3.0% Safa – Neftcsi Baku · Gólszám 3.5: Kevesebb @1.47 (fair 1.516)"
-  ],
-  "snapshots": 134,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 0,
-  "free_calls": 0
- },
- {
   "time": "2026-12-07T14:12:56.045202+00:00",
   "mode": "hu",
   "settled": 0,
@@ -10343,6 +10301,14 @@
  },
  {
   "time": "2026-12-08T14:41:22.929663+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
+  "api_calls": 1,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-08T14:46:22.929980+00:00",
   "mode": "hu",
   "settled": 0,
   "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
