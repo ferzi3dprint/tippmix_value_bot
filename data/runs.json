@@ -1,44 +1,5 @@
 [
  {
-  "time": "2026-12-07T01:53:34.204210+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {
-    "pinnapi:Basketball": 109,
-    "pinnodds:Tennis": 90
-   },
-   "pinnfeed": {
-    "disabled": "ip_limit"
-   },
-   "live_fixtures": 253
-  },
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 3,
-  "fixtures_both": 0,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 3,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-1.9% Seong Chan Hong – C. Crowther · Győztes: Seong Chan Hong győz @1.03 (fair 1.05)",
-   "-5.2% J. Simundza – Yan Cheng Chen · Győztes: J. Simundza győz @1.18 (fair 1.244)",
-   "-5.5% S.D. Prajwal Dev – V. Kamput · Győztes: S.D. Prajwal Dev győz @1.14 (fair 1.206)",
-   "-24.4% J. Simundza – Yan Cheng Chen · Győztes: Yan Cheng Chen győz @3.85 (fair 5.091)",
-   "-25.8% S.D. Prajwal Dev – V. Kamput · Győztes: V. Kamput győz @4.35 (fair 5.861)"
-  ],
-  "snapshots": 24,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 0,
-  "free_calls": 0
- },
- {
   "time": "2026-12-07T01:58:34.203786+00:00",
   "mode": "hu",
   "settled": 0,
@@ -19634,6 +19595,14 @@
  },
  {
   "time": "2026-12-08T02:35:04.028254+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
+  "api_calls": 1,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-08T02:40:04.028030+00:00",
   "mode": "hu",
   "settled": 0,
   "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
