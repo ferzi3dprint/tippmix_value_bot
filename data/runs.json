@@ -1,47 +1,5 @@
 [
  {
-  "time": "2026-12-07T14:52:56.046796+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 294
-  },
-  "top_ev": [
-   "-1.0% Ludogorec Razgrad – Cserno More Várna · Gólszám 4.5: Kevesebb @1.12 (fair 1.131)",
-   "-2.1% Burgos – Cadiz · 1X2: Burgos győz @1.99 (fair 2.032)",
-   "-2.2% Al-Wasl – Al-Ittihad (KSA) · 1X2: Al-Wasl győz @1.97 (fair 2.013)",
-   "-2.5% Polonia Bytom – TBB Nieciecza · Gólszám 1.5: Több @1.18 (fair 1.21)",
-   "-2.8% Al-Quadisiyah – Al-Shamal · Gólszám 5.5: Kevesebb @1.11 (fair 1.142)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 4,
-  "fast": true,
-  "fixtures_checked": 17,
-  "fixtures_both": 10,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 10,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-2.2% Ludogorec Razgrad – Cserno More Várna · Gólszám 3.5: Kevesebb @1.35 (fair 1.381)",
-   "-2.5% Al-Quadisiyah – Al-Shamal · Gólszám 4.5: Kevesebb @1.32 (fair 1.353)",
-   "-3.0% Polonia Bytom – TBB Nieciecza · Gólszám 4.5: Kevesebb @1.2 (fair 1.238)",
-   "-3.2% OFK Belgrád – Cukaricki · Gólszám 3.5: Kevesebb @1.39 (fair 1.437)",
-   "-3.3% Ludogorec Razgrad – Cserno More Várna · Gólszám 3: Kevesebb @1.52 (fair 1.572)"
-  ],
-  "snapshots": 139,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 0,
-  "free_calls": 0
- },
- {
   "time": "2026-12-07T14:57:56.046515+00:00",
   "mode": "hu",
   "settled": 0,
@@ -9785,6 +9743,14 @@
  },
  {
   "time": "2026-12-08T15:26:22.930694+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
+  "api_calls": 1,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-08T15:31:22.930973+00:00",
   "mode": "hu",
   "settled": 0,
   "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
