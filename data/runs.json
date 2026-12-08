@@ -1,47 +1,5 @@
 [
  {
-  "time": "2026-12-07T00:03:34.201789+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "ip_limit"
-   },
-   "live_fixtures": 270
-  },
-  "top_ev": [
-   "-5.2% Rosario Central – Boca Juniors · Gólszám 0.5: Több @1.06 (fair 1.118)",
-   "-6.5% Rosario Central – Boca Juniors · Gólszám 1.5: Több @1.4 (fair 1.498)",
-   "-6.6% Rosario Central – Boca Juniors · Gólszám 3.5: Kevesebb @1.14 (fair 1.22)",
-   "-8.2% Rosario Central – Boca Juniors · Ázsiai hendikep: Rosario Central (+0.5) @1.51 (fair 1.644)",
-   "-8.4% Rosario Central – Boca Juniors · Gólszám 2.5: Kevesebb @1.47 (fair 1.604)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 7,
-  "fixtures_both": 1,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 6,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-3.4% Rosario Central – Boca Juniors · Gólszám 0.5: Több @1.08 (fair 1.118)",
-   "-4.1% Rosario Central – Boca Juniors · Gólszám 3.5: Kevesebb @1.17 (fair 1.22)",
-   "-4.6% Coachella Valley – Bakersfield · Győztes (hosszabbítással): Coachella Valley győz @1.54 (fair 1.614)",
-   "-5.0% California Golden Bears – Vanderbilt Commodores · Győztes (hosszabbítással): Vanderbilt Commodores győz @1.18 (fair 1.243)",
-   "-5.2% Seattle – Buffalo · Hendikep (rendes játékidő): Buffalo (+0.5) @1.33 (fair 1.403)"
-  ],
-  "snapshots": 36,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 0,
-  "free_calls": 0
- },
- {
   "time": "2026-12-07T00:08:34.201834+00:00",
   "mode": "hu",
   "settled": 0,
@@ -21016,6 +20974,14 @@
  },
  {
   "time": "2026-12-08T00:49:20.911733+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
+  "api_calls": 1,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-08T00:54:20.911847+00:00",
   "mode": "hu",
   "settled": 0,
   "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
