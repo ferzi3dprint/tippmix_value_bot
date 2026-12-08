@@ -1,47 +1,5 @@
 [
  {
-  "time": "2026-12-07T10:52:56.042033+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 299
-  },
-  "top_ev": [
-   "+1.1% Vora – AF Elbasani · Ázsiai hendikep: Vora (+0) @1.78 (fair 1.76)",
-   "-1.1% Radnicki Nis – IMT Novi Belgrád · Gólszám 1.5: Több @1.35 (fair 1.365)",
-   "-2.1% Radnicki Nis – IMT Novi Belgrád · Ázsiai hendikep: IMT Novi Belgrád (+0.5) @1.28 (fair 1.308)",
-   "-2.1% Radnicki Nis – IMT Novi Belgrád · Gólszám 2: Több @1.57 (fair 1.604)",
-   "-2.8% Al Zulfi FC – Damac · Gólszám 2: Több @1.48 (fair 1.523)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 8,
-  "fast": true,
-  "fixtures_checked": 28,
-  "fixtures_both": 15,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 16,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "+1.5% Radnicki Nis – IMT Novi Belgrád · 1X2: Döntetlen @3.2 (fair 3.153)",
-   "+0.0% Shaanxi Loongs Brave Tigers – Beijing Ducks · Összpontszám (hosszabbítással) 183.5: Kevesebb @1.72 (fair 1.72)",
-   "-1.1% Shaanxi Loongs Brave Tigers – Beijing Ducks · Összpontszám (hosszabbítással) 182.5: Kevesebb @1.78 (fair 1.799)",
-   "-2.2% Shaanxi Loongs Brave Tigers – Beijing Ducks · Összpontszám (hosszabbítással) 181.5: Kevesebb @1.86 (fair 1.902)",
-   "-2.6% Radnicki Nis – IMT Novi Belgrád · Gólszám 3: Kevesebb @1.39 (fair 1.427)"
-  ],
-  "snapshots": 83,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 0,
-  "free_calls": 0
- },
- {
   "time": "2026-12-07T10:57:56.041542+00:00",
   "mode": "hu",
   "settled": 0,
@@ -12923,6 +12881,14 @@
  },
  {
   "time": "2026-12-08T11:30:35.718028+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
+  "api_calls": 1,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-08T11:35:35.718083+00:00",
   "mode": "hu",
   "settled": 0,
   "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
