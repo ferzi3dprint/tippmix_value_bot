@@ -1,44 +1,5 @@
 [
  {
-  "time": "2026-12-07T07:52:26.893842+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 303
-  },
-  "top_ev": [
-   "+1.1% Juba Sangha FC – Northern Utd. · Gólszám 3: Több @2.1 (fair 2.078)",
-   "-6.9% Dagon Star Utd. – Chinland FC (GFA) · Gólszám 3.5: Több @1.62 (fair 1.739)",
-   "-7.2% RANS Nusantara – Barito Putera · Gólszám 2.5: Több @1.8 (fair 1.939)",
-   "-8.2% Dagon Star Utd. – Chinland FC (GFA) · Ázsiai hendikep: Dagon Star Utd. (-1.5) @1.78 (fair 1.939)",
-   "-8.4% Yangon Royals – ISPE · Ázsiai hendikep: Yangon Royals (-2.5) @1.75 (fair 1.911)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 4,
-  "fast": true,
-  "fixtures_checked": 8,
-  "fixtures_both": 6,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 1,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-7.6% A. Deckers – N. Slavic · Győztes: A. Deckers győz @1.37 (fair 1.482)",
-   "-14.4% A. Deckers – N. Slavic · Győztes: N. Slavic győz @2.63 (fair 3.073)"
-  ],
-  "snapshots": 32,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 0,
-  "free_calls": 0
- },
- {
   "time": "2026-12-07T07:57:26.894027+00:00",
   "mode": "hu",
   "settled": 0,
@@ -15297,6 +15258,14 @@
  },
  {
   "time": "2026-12-08T08:25:35.717055+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
+  "api_calls": 1,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-08T08:30:35.713949+00:00",
   "mode": "hu",
   "settled": 0,
   "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
