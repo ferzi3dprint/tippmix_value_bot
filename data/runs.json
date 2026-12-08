@@ -1,171 +1,5 @@
 [
  {
-  "time": "2026-12-07T18:43:43.031730+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "boosts": 0,
-  "kit_prefetch": {},
-  "classic": {
-   "events": 231,
-   "paired": 104,
-   "classic_only": 28
-  },
-  "tippmix_matches": 573,
-  "pinnacle_fixtures": 1011,
-  "paired": 264,
-  "by_sport": {
-   "Soccer": [
-    158,
-    118
-   ],
-   "Tennis": [
-    93,
-    37
-   ],
-   "Basketball": [
-    111,
-    90
-   ],
-   "Ice Hockey": [
-    15,
-    15
-   ],
-   "Handball": [
-    15,
-    0
-   ],
-   "Volleyball": [
-    25,
-    0
-   ],
-   "Table Tennis": [
-    26,
-    0
-   ],
-   "Cricket": [
-    7,
-    3
-   ],
-   "Badminton": [
-    0,
-    0
-   ],
-   "Darts": [
-    15,
-    0
-   ],
-   "Futsal": [
-    2,
-    0
-   ],
-   "Waterpolo": [
-    8,
-    0
-   ],
-   "ESport Counter-Strike": [
-    12,
-    0
-   ],
-   "ESport Dota": [
-    1,
-    0
-   ],
-   "ESport League of Legends": [
-    0,
-    0
-   ],
-   "eSoccer": [
-    78,
-    0
-   ],
-   "eBasketball": [
-    7,
-    0
-   ],
-   "American Football": [
-    0,
-    1
-   ],
-   "Boxing": [
-    0,
-    0
-   ],
-   "MMA": [
-    0,
-    0
-   ],
-   "Snooker": [
-    0,
-    0
-   ],
-   "Rugby": [
-    0,
-    0
-   ],
-   "Aussie Rules": [
-    0,
-    0
-   ],
-   "Squash": [
-    0,
-    0
-   ],
-   "Baseball": [
-    0,
-    0
-   ],
-   "Beach Volley": [
-    0,
-    0
-   ],
-   "Bandy": [
-    0,
-    0
-   ],
-   "Floorball": [
-    0,
-    0
-   ]
-  },
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "soccer": 658,
-    "tennis": 156,
-    "paired": 0
-   },
-   "live_fixtures": 260
-  },
-  "top_ev": [
-   "-0.1% Fiorentina – Cagliari · Ázsiai hendikep: Fiorentina (+0) @1.29 (fair 1.292)",
-   "-0.2% Fiorentina – Cagliari · 1X2: Fiorentina győz @1.74 (fair 1.743)",
-   "-0.2% Sevilla – Malaga · 1X2: Sevilla győz @1.46 (fair 1.463)",
-   "-1.1% Zaragoza – Aguilas FC · Ázsiai hendikep: Aguilas FC (+2) @1.34 (fair 1.355)",
-   "-1.5% Rodez Aveyron – Reims · Gólszám 1.5: Több @1.18 (fair 1.198)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": false,
-  "fixtures_checked": 56,
-  "fixtures_both": 19,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 33,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-2.5% Hibernian – Rangers · Gólszám 4.5: Kevesebb @1.19 (fair 1.22)",
-   "-2.9% Sevilla – Malaga · 1X2: Sevilla győz @1.42 (fair 1.463)",
-   "-3.1% Guiseley AFC – Notts County · Gólszám 4.5: Kevesebb @1.19 (fair 1.228)",
-   "-3.2% Fiorentina – Cagliari · Gólszám 3.75: Kevesebb @1.28 (fair 1.322)",
-   "-3.2% Alverca – Moreirense · Gólszám 3.5: Kevesebb @1.24 (fair 1.281)"
-  ],
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
   "time": "2026-12-07T18:48:43.031776+00:00",
   "mode": "hu",
   "settled": 0,
@@ -7159,6 +6993,50 @@
   "placed": 2,
   "not_executable": 0,
   "api_calls": 4,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-08T19:21:18.535603+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 1,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "soccer": 670,
+    "tennis": 161,
+    "paired": 0
+   },
+   "live_fixtures": 372
+  },
+  "top_ev": [
+   "+1.0% Nouakchott King's – Kaedi FC · Gólszám 2: Több @1.7 (fair 1.683)",
+   "+0.8% Wrexham – Charlton · 1X2: Wrexham győz @1.7 (fair 1.687)",
+   "+0.0% AEK Athén – Galatasaray · Gólszám 2: Több @1.34 (fair 1.339)",
+   "-0.2% Horsham – Torquay Utd. · Gólszám 2: Több @1.32 (fair 1.323)",
+   "-0.7% Bayern München – Slavia Praha · Ázsiai hendikep: Bayern München (-1.25) @1.31 (fair 1.319)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 1,
+  "fast": true,
+  "fixtures_checked": 56,
+  "fixtures_both": 42,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 24,
+  "classic_candidates": 2,
+  "top_ev_classic": [
+   "+4.0% Tenerife – London Lions · Hendikep (hosszabbítással): Tenerife (-11.5) @1.69 (fair 1.625)",
+   "+3.1% Tenerife – London Lions · Hendikep (hosszabbítással): Tenerife (-12.5) @1.78 (fair 1.726)",
+   "+1.6% Tenerife – London Lions · Hendikep (hosszabbítással): Tenerife (-13.5) @1.89 (fair 1.86)",
+   "-1.0% Millwall – Sheffield Utd. · Gólszám 2.75: Kevesebb @1.61 (fair 1.626)",
+   "-1.2% Bayern München – Slavia Praha · Gólszám 5: Kevesebb @1.36 (fair 1.376)"
+  ],
+  "snapshots": 56,
+  "placed": 1,
+  "not_executable": 0,
+  "api_calls": 3,
   "free_calls": 0
  }
 ]
