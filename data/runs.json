@@ -1,49 +1,5 @@
 [
  {
-  "time": "2026-12-07T16:28:43.028362+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "soccer": 652,
-    "tennis": 164,
-    "paired": 0
-   },
-   "live_fixtures": 290
-  },
-  "top_ev": [
-   "+1.8% Venezia – Sassuolo · Gólszám 2: Több @1.48 (fair 1.454)",
-   "+1.2% Venezia – Sassuolo · Gólszám 3: Több @2.7 (fair 2.668)",
-   "+0.9% Venezia – Sassuolo · Gólszám 1.5: Több @1.31 (fair 1.298)",
-   "-0.8% Venezia – Sassuolo · Ázsiai hendikep: Venezia (+0.5) @1.41 (fair 1.421)",
-   "-1.0% Rijeka – Lokomotív Zágráb · Gólszám 4.5: Kevesebb @1.19 (fair 1.202)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 1,
-  "fast": true,
-  "fixtures_checked": 41,
-  "fixtures_both": 26,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 35,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-1.0% Rijeka – Lokomotív Zágráb · Gólszám 4.5: Kevesebb @1.19 (fair 1.202)",
-   "-2.0% Al-Sadd – Al-Quwa Al-Jawiya · Gólszám 4.5: Kevesebb @1.37 (fair 1.397)",
-   "-2.0% Hapoel Bnei Sakhnin – Hapoel TA · Gólszám 3.5: Kevesebb @1.31 (fair 1.336)",
-   "-2.2% Kasimpasa – Göztepe Izmír · Gólszám 4.5: Kevesebb @1.13 (fair 1.155)",
-   "-2.2% Esenler Erokspor – Pendikspor · Gólszám 4.5: Kevesebb @1.18 (fair 1.206)"
-  ],
-  "snapshots": 179,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 0,
-  "free_calls": 0
- },
- {
   "time": "2026-12-07T16:33:43.028596+00:00",
   "mode": "hu",
   "settled": 0,
@@ -8445,6 +8401,14 @@
  },
  {
   "time": "2026-12-08T17:06:22.933185+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
+  "api_calls": 1,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-08T17:11:22.933298+00:00",
   "mode": "hu",
   "settled": 0,
   "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
