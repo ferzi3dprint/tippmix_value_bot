@@ -1,47 +1,5 @@
 [
  {
-  "time": "2026-12-07T12:17:56.043221+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 305
-  },
-  "top_ev": [
-   "-0.6% Igdir FK – Sivasspor · Gólszám 4.5: Kevesebb @1.17 (fair 1.177)",
-   "-1.5% Igdir FK – Sivasspor · Gólszám 3.5: Kevesebb @1.45 (fair 1.473)",
-   "-1.8% Igdir FK – Sivasspor · Gólszám 3: Kevesebb @1.7 (fair 1.731)",
-   "-2.1% Nagaland United SC – Chanmari · Gólszám 2: Több @1.33 (fair 1.359)",
-   "-2.2% Pakhtakor Taskent – Tractor Sazi Tabriz · Gólszám 1.5: Több @1.4 (fair 1.431)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 10,
-  "fast": true,
-  "fixtures_checked": 24,
-  "fixtures_both": 19,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 7,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "+0.2% Igdir FK – Sivasspor · Gólszám 4.5: Kevesebb @1.18 (fair 1.177)",
-   "-0.9% Igdir FK – Sivasspor · Gólszám 3.5: Kevesebb @1.46 (fair 1.473)",
-   "-1.4% Nesztosz Chryszoupoli – Kalamaria · Gólszám 2.5: Kevesebb @1.59 (fair 1.613)",
-   "-1.6% Igdir FK – Sivasspor · Gólszám 3.25: Kevesebb @1.55 (fair 1.575)",
-   "-1.8% Igdir FK – Sivasspor · Gólszám 3: Kevesebb @1.7 (fair 1.731)"
-  ],
-  "snapshots": 104,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 0,
-  "free_calls": 0
- },
- {
   "time": "2026-12-07T12:22:56.043747+00:00",
   "mode": "hu",
   "settled": 0,
@@ -11845,6 +11803,14 @@
  },
  {
   "time": "2026-12-08T12:51:22.927309+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
+  "api_calls": 1,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-08T12:56:22.927398+00:00",
   "mode": "hu",
   "settled": 0,
   "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
