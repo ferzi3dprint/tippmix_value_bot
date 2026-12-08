@@ -1,47 +1,5 @@
 [
  {
-  "time": "2026-12-07T09:37:26.896166+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 302
-  },
-  "top_ev": [
-   "-2.1% Veresz Rivne – Levy Bereg Kijev · Gólszám 1.5: Több @1.41 (fair 1.44)",
-   "-2.4% Veresz Rivne – Levy Bereg Kijev · Gólszám 2: Több @1.71 (fair 1.751)",
-   "-2.8% Zorya Luganszk – Kudrivka · 1X2: Zorya Luganszk győz @1.45 (fair 1.492)",
-   "-4.8% Araz Naxcivan – Qarabag Baku · 1X2: Qarabag Baku győz @1.28 (fair 1.344)",
-   "-4.9% Da Nang – The Cong Viettel · Gólszám 1.5: Több @1.42 (fair 1.493)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 1,
-  "fast": true,
-  "fixtures_checked": 27,
-  "fixtures_both": 8,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 24,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-2.1% Shenzhen Leopards – Zhejiang Golden Bulls · Hendikep (hosszabbítással): Shenzhen Leopards (+5.5) @1.92 (fair 1.961)",
-   "-2.4% Tokyo Alvark – Altiri Chiba · Győztes (hosszabbítással): Tokyo Alvark győz @1.02 (fair 1.045)",
-   "-2.6% Hiroshima – Akita · Győztes (hosszabbítással): Hiroshima győz @1.05 (fair 1.078)",
-   "-2.8% Shinshu – Chiba Jets · Győztes (hosszabbítással): Chiba Jets győz @1.56 (fair 1.604)",
-   "-2.8% Shenzhen Leopards – Zhejiang Golden Bulls · Hendikep (hosszabbítással): Shenzhen Leopards (+6.5) @1.77 (fair 1.821)"
-  ],
-  "snapshots": 61,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 0,
-  "free_calls": 0
- },
- {
   "time": "2026-12-07T09:42:26.896235+00:00",
   "mode": "hu",
   "settled": 0,
@@ -13967,6 +13925,14 @@
  },
  {
   "time": "2026-12-08T10:10:35.716028+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
+  "api_calls": 1,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-08T10:15:35.716185+00:00",
   "mode": "hu",
   "settled": 0,
   "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
