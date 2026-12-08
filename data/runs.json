@@ -1,44 +1,5 @@
 [
  {
-  "time": "2026-12-07T04:13:34.207300+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {
-    "pinnapi:Tennis": 87,
-    "pinnodds:Basketball": 112
-   },
-   "pinnfeed": {
-    "disabled": "ip_limit"
-   },
-   "live_fixtures": 273
-  },
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 1,
-  "fixtures_both": 0,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 1,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-6.3% M. Malaszszak – Yas. Uchiyama · Játékszám 22.5: Kevesebb @1.68 (fair 1.793)",
-   "-6.7% M. Malaszszak – Yas. Uchiyama · Győztes: Yas. Uchiyama győz @1.45 (fair 1.555)",
-   "-9.5% M. Malaszszak – Yas. Uchiyama · Játékszám 21.5: Kevesebb @1.92 (fair 2.123)",
-   "-10.1% M. Malaszszak – Yas. Uchiyama · Játékszám 21.5: Több @1.7 (fair 1.891)",
-   "-14.2% M. Malaszszak – Yas. Uchiyama · Játékszám 22.5: Több @1.94 (fair 2.26)"
-  ],
-  "snapshots": 22,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 0,
-  "free_calls": 0
- },
- {
   "time": "2026-12-07T04:18:34.207483+00:00",
   "mode": "hu",
   "settled": 0,
@@ -17981,6 +17942,14 @@
  },
  {
   "time": "2026-12-08T04:55:04.031043+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
+  "api_calls": 1,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-08T05:00:04.031366+00:00",
   "mode": "hu",
   "settled": 0,
   "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
