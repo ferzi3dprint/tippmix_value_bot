@@ -1,298 +1,5 @@
 [
  {
-  "time": "2026-12-07T19:43:43.033073+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "boosts": 0,
-  "kit_prefetch": {},
-  "classic": {
-   "events": 231,
-   "paired": 95,
-   "classic_only": 28
-  },
-  "tippmix_matches": 551,
-  "pinnacle_fixtures": 1057,
-  "paired": 253,
-  "by_sport": {
-   "Soccer": [
-    152,
-    114
-   ],
-   "Tennis": [
-    85,
-    37
-   ],
-   "Basketball": [
-    105,
-    84
-   ],
-   "Ice Hockey": [
-    14,
-    14
-   ],
-   "Handball": [
-    13,
-    0
-   ],
-   "Volleyball": [
-    24,
-    0
-   ],
-   "Table Tennis": [
-    25,
-    0
-   ],
-   "Cricket": [
-    7,
-    3
-   ],
-   "Badminton": [
-    0,
-    0
-   ],
-   "Darts": [
-    15,
-    0
-   ],
-   "Futsal": [
-    2,
-    0
-   ],
-   "Waterpolo": [
-    7,
-    0
-   ],
-   "ESport Counter-Strike": [
-    12,
-    0
-   ],
-   "ESport Dota": [
-    0,
-    0
-   ],
-   "ESport League of Legends": [
-    0,
-    0
-   ],
-   "eSoccer": [
-    81,
-    0
-   ],
-   "eBasketball": [
-    9,
-    0
-   ],
-   "American Football": [
-    0,
-    1
-   ],
-   "Boxing": [
-    0,
-    0
-   ],
-   "MMA": [
-    0,
-    0
-   ],
-   "Snooker": [
-    0,
-    0
-   ],
-   "Rugby": [
-    0,
-    0
-   ],
-   "Aussie Rules": [
-    0,
-    0
-   ],
-   "Squash": [
-    0,
-    0
-   ],
-   "Baseball": [
-    0,
-    0
-   ],
-   "Beach Volley": [
-    0,
-    0
-   ],
-   "Bandy": [
-    0,
-    0
-   ],
-   "Floorball": [
-    0,
-    0
-   ]
-  },
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "soccer": 655,
-    "tennis": 152,
-    "paired": 0
-   },
-   "live_fixtures": 236
-  },
-  "top_ev": [
-   "-0.7% Birmingham – Watford · 1X2: Birmingham győz @1.48 (fair 1.49)",
-   "-0.9% Bayern München – Slavia Praha · Gólszám 3: Több @1.29 (fair 1.302)",
-   "-1.0% Bayern München – Slavia Praha · 1X2: Bayern München győz @1.14 (fair 1.152)",
-   "-1.2% Manchester Utd. – RB Leipzig · 1X2: Manchester Utd. győz @1.98 (fair 2.004)",
-   "-1.4% Bayern München – Slavia Praha · Gólszám 3.25: Több @1.44 (fair 1.461)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 2,
-  "fast": false,
-  "fixtures_checked": 115,
-  "fixtures_both": 51,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 53,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-0.7% Boreham – Sutton · Gólszám 4.5: Kevesebb @1.27 (fair 1.279)",
-   "-0.9% Harrogate Town – Woking · Gólszám 4.5: Kevesebb @1.22 (fair 1.231)",
-   "-1.7% Larne – Dungannon · Gólszám 4.5: Kevesebb @1.18 (fair 1.2)",
-   "-1.7% Stockport – Port Vale · Gólszám 3.5: Kevesebb @1.51 (fair 1.536)",
-   "-1.8% Aldershot – Altrincham · Gólszám 3.5: Kevesebb @1.49 (fair 1.517)"
-  ],
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-07T19:48:43.033706+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {
-    "pinnapi:Ice Hockey": 89
-   },
-   "pinnfeed": {
-    "soccer": 649,
-    "tennis": 152,
-    "paired": 0
-   },
-   "live_fixtures": 250
-  },
-  "top_ev": [
-   "-1.5% Alverca – Moreirense · Ázsiai hendikep: Alverca (+0) @1.42 (fair 1.441)",
-   "-1.6% Alverca – Moreirense · Ázsiai hendikep: Alverca (+0.5) @1.25 (fair 1.27)",
-   "-1.8% Alverca – Moreirense · Ázsiai hendikep: Alverca (+0.25) @1.31 (fair 1.335)",
-   "-2.6% Alverca – Moreirense · Gólszám 1.5: Több @1.42 (fair 1.457)",
-   "-4.0% Alverca – Moreirense · Gólszám 2.75: Kevesebb @1.46 (fair 1.52)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 4,
-  "fixtures_both": 1,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 2,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-1.3% Alverca – Moreirense · Gólszám 3.5: Kevesebb @1.24 (fair 1.256)",
-   "-2.0% Alverca – Moreirense · Gólszám 2.75: Kevesebb @1.49 (fair 1.52)",
-   "-3.0% Alverca – Moreirense · Gólszám 2.25: Kevesebb @1.84 (fair 1.897)",
-   "-3.1% Alverca – Moreirense · Gólszám 2.5: Kevesebb @1.64 (fair 1.692)",
-   "-4.2% Alverca – Moreirense · Gólszám 2: Kevesebb @2.2 (fair 2.298)"
-  ],
-  "snapshots": 209,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 0,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-07T19:53:43.033521+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "soccer": 649,
-    "tennis": 152,
-    "paired": 0
-   },
-   "live_fixtures": 250
-  },
-  "top_ev": [
-   "-1.1% Alverca – Moreirense · Ázsiai hendikep: Alverca (+0.25) @1.32 (fair 1.335)",
-   "-1.5% Alverca – Moreirense · Ázsiai hendikep: Alverca (+0) @1.42 (fair 1.441)",
-   "-1.6% Alverca – Moreirense · Ázsiai hendikep: Alverca (+0.5) @1.25 (fair 1.27)",
-   "-2.6% Alverca – Moreirense · Gólszám 1.5: Több @1.42 (fair 1.457)",
-   "-3.7% Alverca – Moreirense · Ázsiai hendikep: Alverca (-0.25) @1.68 (fair 1.745)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 4,
-  "fixtures_both": 1,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 2,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-1.3% Alverca – Moreirense · Gólszám 3.5: Kevesebb @1.24 (fair 1.256)",
-   "-2.0% Alverca – Moreirense · Gólszám 2.75: Kevesebb @1.49 (fair 1.52)",
-   "-3.0% Alverca – Moreirense · Gólszám 2.25: Kevesebb @1.84 (fair 1.897)",
-   "-3.1% Alverca – Moreirense · Gólszám 2.5: Kevesebb @1.64 (fair 1.692)",
-   "-4.2% Alverca – Moreirense · Gólszám 2: Kevesebb @2.2 (fair 2.298)"
-  ],
-  "snapshots": 209,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 0,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-07T19:58:43.033504+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {
-    "pinnodds:Basketball": 187
-   },
-   "pinnfeed": {
-    "soccer": 648,
-    "tennis": 152,
-    "paired": 0
-   },
-   "live_fixtures": 248
-  },
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 3,
-  "fixtures_both": 0,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 1,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-8.5% L.J. Rodriguez – F. Coria · Játékszám 21.5: Több @1.78 (fair 1.946)",
-   "-11.5% L.J. Rodriguez – F. Coria · Játékszám 21.5: Kevesebb @1.82 (fair 2.058)"
-  ],
-  "snapshots": 209,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 0,
-  "free_calls": 0
- },
- {
   "time": "2026-12-07T20:03:43.033998+00:00",
   "mode": "hu",
   "settled": 0,
@@ -7148,6 +6855,294 @@
    "-3.7% Millonarios – Dep. Cali · Gólszám 3.5: Kevesebb @1.24 (fair 1.287)",
    "-3.8% Univ. de Deportes – Alianza Lima · Gólszám 2.75: Kevesebb @1.4 (fair 1.455)",
    "-3.8% Duke Blue Devils – Georgia Bulldogs · Győztes (hosszabbítással): Duke Blue Devils győz @1.09 (fair 1.133)"
+  ],
+  "replayed": 0,
+  "replay_due": 0,
+  "replay_bets": 0,
+  "snapshots": 0,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-08T20:21:18.536713+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnapi:Ice Hockey": 122,
+    "pinnodds:Basketball": 226
+   },
+   "pinnfeed": {
+    "soccer": 618,
+    "tennis": 177,
+    "paired": 0
+   },
+   "live_fixtures": 316
+  },
+  "top_ev": [
+   "-3.1% Isaac Becroft – Archie Stewart · Győztes: Isaac Becroft győz @1.02 (fair 1.052)",
+   "-3.5% Chen Dong – Lachlan Vickery · Győztes: Chen Dong győz @1.26 (fair 1.306)",
+   "-3.7% Toshiki Karigyo – Jack Loutit · Játékszám 19.5: Kevesebb @1.74 (fair 1.806)",
+   "-3.7% Mika Buchnik – Zayah Baker · Győztes: Mika Buchnik győz @1.13 (fair 1.173)",
+   "-4.4% Toshiki Karigyo – Jack Loutit · Győztes: Jack Loutit győz @1.18 (fair 1.234)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 1,
+  "fast": true,
+  "fixtures_checked": 12,
+  "fixtures_both": 10,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 0,
+  "classic_candidates": 0,
+  "top_ev_classic": [],
+  "snapshots": 12,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-08T20:26:18.536712+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "soccer": 618,
+    "tennis": 177,
+    "paired": 0
+   },
+   "live_fixtures": 316
+  },
+  "top_ev": [
+   "-3.1% Isaac Becroft – Archie Stewart · Győztes: Isaac Becroft győz @1.02 (fair 1.052)",
+   "-3.5% Chen Dong – Lachlan Vickery · Győztes: Chen Dong győz @1.26 (fair 1.306)",
+   "-3.7% Toshiki Karigyo – Jack Loutit · Játékszám 19.5: Kevesebb @1.74 (fair 1.806)",
+   "-3.7% Mika Buchnik – Zayah Baker · Győztes: Mika Buchnik győz @1.13 (fair 1.173)",
+   "-4.4% Toshiki Karigyo – Jack Loutit · Győztes: Jack Loutit győz @1.18 (fair 1.234)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 1,
+  "fast": true,
+  "fixtures_checked": 12,
+  "fixtures_both": 10,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 0,
+  "classic_candidates": 0,
+  "top_ev_classic": [],
+  "snapshots": 12,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-08T20:31:18.537557+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "soccer": 618,
+    "tennis": 173,
+    "paired": 0
+   },
+   "live_fixtures": 316
+  },
+  "top_ev": [
+   "-3.1% Isaac Becroft – Archie Stewart · Győztes: Isaac Becroft győz @1.02 (fair 1.052)",
+   "-3.7% Toshiki Karigyo – Jack Loutit · Játékszám 19.5: Kevesebb @1.74 (fair 1.806)",
+   "-3.7% Mika Buchnik – Zayah Baker · Győztes: Mika Buchnik győz @1.13 (fair 1.173)",
+   "-4.3% Chen Dong – Lachlan Vickery · Győztes: Chen Dong győz @1.25 (fair 1.306)",
+   "-4.4% Toshiki Karigyo – Jack Loutit · Győztes: Jack Loutit győz @1.18 (fair 1.234)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 1,
+  "fast": true,
+  "fixtures_checked": 13,
+  "fixtures_both": 10,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 0,
+  "classic_candidates": 0,
+  "top_ev_classic": [],
+  "snapshots": 13,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-08T20:36:18.537718+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "boosts": 0,
+  "kit_prefetch": {},
+  "classic": {
+   "events": 325,
+   "paired": 133,
+   "classic_only": 13
+  },
+  "tippmix_matches": 801,
+  "pinnacle_fixtures": 1142,
+  "paired": 325,
+  "by_sport": {
+   "Soccer": [
+    147,
+    93
+   ],
+   "Tennis": [
+    226,
+    47
+   ],
+   "Basketball": [
+    172,
+    141
+   ],
+   "Ice Hockey": [
+    28,
+    33
+   ],
+   "Handball": [
+    12,
+    8
+   ],
+   "Volleyball": [
+    49,
+    0
+   ],
+   "Table Tennis": [
+    24,
+    0
+   ],
+   "Cricket": [
+    22,
+    3
+   ],
+   "Badminton": [
+    20,
+    0
+   ],
+   "Darts": [
+    10,
+    0
+   ],
+   "Futsal": [
+    6,
+    0
+   ],
+   "Waterpolo": [
+    2,
+    0
+   ],
+   "ESport Counter-Strike": [
+    7,
+    0
+   ],
+   "ESport Dota": [
+    2,
+    0
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    62,
+    0
+   ],
+   "eBasketball": [
+    12,
+    0
+   ],
+   "American Football": [
+    0,
+    0
+   ],
+   "Boxing": [
+    0,
+    0
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    0
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    0,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    0,
+    0
+   ]
+  },
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "soccer": 618,
+    "tennis": 169,
+    "paired": 0
+   },
+   "live_fixtures": 317
+  },
+  "top_ev": [
+   "-1.7% Millonarios – Dep. Cali · Ázsiai hendikep: Dep. Cali (+2) @1.17 (fair 1.19)",
+   "-2.0% Abraham Asaba – Muhammad Talha Khan · Játékszám 18.5: Kevesebb @1.73 (fair 1.765)",
+   "-2.0% Maximus Zavier Wong – Uisung Park · Győztes: Uisung Park győz @1.01 (fair 1.03)",
+   "-2.2% América de Cali – Atl. Bucaramanga · Gólszám 1.5: Több @1.37 (fair 1.401)",
+   "-2.4% Kawasaki Frontale – Yokohama FM · Gólszám 1.5: Több @1.14 (fair 1.168)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 8,
+  "fast": false,
+  "fixtures_checked": 144,
+  "fixtures_both": 78,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 54,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-1.8% Osasco – Uniao Corinthians · Összpontszám (hosszabbítással) 158.5: Kevesebb @1.78 (fair 1.813)",
+   "-2.1% Kashiwa Reysol – Okayama · Gólszám 3.5: Kevesebb @1.4 (fair 1.431)",
+   "-2.2% Seoul E-Land – Gwangju · Gólszám 3.5: Kevesebb @1.33 (fair 1.36)",
+   "-2.4% Yokohama FC – FC Tokyo · Gólszám 3.5: Kevesebb @1.44 (fair 1.475)",
+   "-2.5% Kashiwa Reysol – Okayama · Gólszám 3: Kevesebb @1.6 (fair 1.64)"
   ],
   "replayed": 0,
   "replay_due": 0,
