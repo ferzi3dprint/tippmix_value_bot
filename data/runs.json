@@ -1,47 +1,5 @@
 [
  {
-  "time": "2026-12-07T08:37:26.895460+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 310
-  },
-  "top_ev": [
-   "-4.6% Yangon Royals – ISPE · Gólszám 4.5: Kevesebb @1.84 (fair 1.928)",
-   "-6.4% Araz Naxcivan – Qarabag Baku · Ázsiai hendikep: Araz Naxcivan (+2) @1.45 (fair 1.549)",
-   "-7.3% Juba Sangha FC – Northern Utd. · Gólszám 3: Kevesebb @1.56 (fair 1.683)",
-   "-7.3% Araz Naxcivan – Qarabag Baku · Ázsiai hendikep: Qarabag Baku (-1) @1.4 (fair 1.511)",
-   "-7.9% Araz Naxcivan – Qarabag Baku · Gólszám 3.5: Kevesebb @1.51 (fair 1.639)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 4,
-  "fast": true,
-  "fixtures_checked": 21,
-  "fixtures_both": 5,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 15,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-1.6% Tokyo Alvark – Altiri Chiba · Győztes (hosszabbítással): Tokyo Alvark győz @1.03 (fair 1.046)",
-   "-2.6% Hiroshima – Akita · Győztes (hosszabbítással): Hiroshima győz @1.05 (fair 1.078)",
-   "-3.0% Araz Naxcivan – Qarabag Baku · Gólszám 3.5: Kevesebb @1.59 (fair 1.639)",
-   "-3.4% Tokyo Alvark – Altiri Chiba · Hendikep (hosszabbítással): Tokyo Alvark (-17.5) @1.74 (fair 1.8)",
-   "-4.1% J. Fekete – M. Krajci · Győztes: M. Krajci győz @1.15 (fair 1.199)"
-  ],
-  "snapshots": 48,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 0,
-  "free_calls": 0
- },
- {
   "time": "2026-12-07T08:42:26.894990+00:00",
   "mode": "hu",
   "settled": 0,
@@ -14747,6 +14705,14 @@
  },
  {
   "time": "2026-12-08T09:10:35.714929+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
+  "api_calls": 1,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-08T09:15:35.715000+00:00",
   "mode": "hu",
   "settled": 0,
   "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
