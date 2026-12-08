@@ -1,307 +1,5 @@
 [
  {
-  "time": "2026-12-07T19:03:43.032220+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "boosts": 0,
-  "kit_prefetch": {},
-  "classic": {
-   "events": 243,
-   "paired": 98,
-   "classic_only": 29
-  },
-  "tippmix_matches": 562,
-  "pinnacle_fixtures": 1004,
-  "paired": 258,
-  "by_sport": {
-   "Soccer": [
-    152,
-    114
-   ],
-   "Tennis": [
-    85,
-    38
-   ],
-   "Basketball": [
-    108,
-    87
-   ],
-   "Ice Hockey": [
-    15,
-    15
-   ],
-   "Handball": [
-    14,
-    0
-   ],
-   "Volleyball": [
-    25,
-    0
-   ],
-   "Table Tennis": [
-    25,
-    0
-   ],
-   "Cricket": [
-    7,
-    3
-   ],
-   "Badminton": [
-    0,
-    0
-   ],
-   "Darts": [
-    15,
-    0
-   ],
-   "Futsal": [
-    2,
-    0
-   ],
-   "Waterpolo": [
-    7,
-    0
-   ],
-   "ESport Counter-Strike": [
-    12,
-    0
-   ],
-   "ESport Dota": [
-    0,
-    0
-   ],
-   "ESport League of Legends": [
-    0,
-    0
-   ],
-   "eSoccer": [
-    85,
-    0
-   ],
-   "eBasketball": [
-    10,
-    0
-   ],
-   "American Football": [
-    0,
-    1
-   ],
-   "Boxing": [
-    0,
-    0
-   ],
-   "MMA": [
-    0,
-    0
-   ],
-   "Snooker": [
-    0,
-    0
-   ],
-   "Rugby": [
-    0,
-    0
-   ],
-   "Aussie Rules": [
-    0,
-    0
-   ],
-   "Squash": [
-    0,
-    0
-   ],
-   "Baseball": [
-    0,
-    0
-   ],
-   "Beach Volley": [
-    0,
-    0
-   ],
-   "Bandy": [
-    0,
-    0
-   ],
-   "Floorball": [
-    0,
-    0
-   ]
-  },
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "soccer": 650,
-    "tennis": 158,
-    "paired": 0
-   },
-   "live_fixtures": 254
-  },
-  "top_ev": [
-   "+0.4% Fiorentina – Cagliari · 1X2: Fiorentina győz @1.74 (fair 1.733)",
-   "-1.1% Zaragoza – Aguilas FC · Ázsiai hendikep: Aguilas FC (+2) @1.39 (fair 1.405)",
-   "-1.1% Sevilla – Malaga · 1X2: Sevilla győz @1.47 (fair 1.486)",
-   "-1.5% Rodez Aveyron – Reims · Gólszám 1.5: Több @1.18 (fair 1.198)",
-   "-1.6% Rodez Aveyron – Reims · Gólszám 2.75: Kevesebb @2.07 (fair 2.104)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 3,
-  "fast": false,
-  "fixtures_checked": 76,
-  "fixtures_both": 31,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 46,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-2.0% Carlos Eduardo Lino – N. Kicker · Győztes: N. Kicker győz @1.01 (fair 1.03)",
-   "-2.1% Guiseley AFC – Notts County · Gólszám 4.5: Kevesebb @1.2 (fair 1.226)",
-   "-2.1% R. Dickerson – F. Agamenone · Győztes: F. Agamenone győz @1.16 (fair 1.185)",
-   "-2.5% Hibernian – Rangers · Gólszám 4.5: Kevesebb @1.19 (fair 1.22)",
-   "-2.7% Fiorentina – Cagliari · Gólszám 3.75: Kevesebb @1.28 (fair 1.315)"
-  ],
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-07T19:08:43.033361+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "soccer": 650,
-    "tennis": 156,
-    "paired": 0
-   },
-   "live_fixtures": 254
-  },
-  "top_ev": [
-   "+3.5% Rodez Aveyron – Reims · Gólszám 3: Több @2.08 (fair 2.01)",
-   "+1.0% Rodez Aveyron – Reims · Gólszám 1.5: Több @1.21 (fair 1.198)",
-   "+0.6% Fiorentina – Cagliari · 1X2: Fiorentina győz @1.77 (fair 1.759)",
-   "+0.3% Rodez Aveyron – Reims · Gólszám 3.5: Több @2.61 (fair 2.603)",
-   "+0.2% Rodez Aveyron – Reims · Gólszám 2.5: Több @1.64 (fair 1.636)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 15,
-  "fixtures_both": 12,
-  "rejected_mismatch": 0,
-  "candidates": 1,
-  "steam_fixtures": 0,
-  "classic_checked": 9,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-2.1% Guiseley AFC – Notts County · Gólszám 4.5: Kevesebb @1.2 (fair 1.226)",
-   "-2.3% Rodez Aveyron – Reims · Gólszám 1.5: Több @1.17 (fair 1.198)",
-   "-2.5% Hibernian – Rangers · Gólszám 4.5: Kevesebb @1.19 (fair 1.22)",
-   "-2.7% Fiorentina – Cagliari · Gólszám 3.75: Kevesebb @1.28 (fair 1.315)",
-   "-2.8% Rodez Aveyron – Reims · Gólszám 2.5: Több @1.59 (fair 1.636)"
-  ],
-  "snapshots": 209,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 0,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-07T19:13:43.032382+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {
-    "pinnapi:Basketball": 185
-   },
-   "pinnfeed": {
-    "soccer": 657,
-    "tennis": 158,
-    "paired": 0
-   },
-   "live_fixtures": 254
-  },
-  "top_ev": [
-   "+3.5% Rodez Aveyron – Reims · Gólszám 3: Több @2.08 (fair 2.01)",
-   "+1.0% Rodez Aveyron – Reims · Gólszám 1.5: Több @1.21 (fair 1.198)",
-   "+0.6% Fiorentina – Cagliari · 1X2: Fiorentina győz @1.77 (fair 1.759)",
-   "+0.3% Rodez Aveyron – Reims · Gólszám 3.5: Több @2.61 (fair 2.603)",
-   "+0.2% Rodez Aveyron – Reims · Gólszám 2.5: Több @1.64 (fair 1.636)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 12,
-  "fixtures_both": 9,
-  "rejected_mismatch": 0,
-  "candidates": 1,
-  "steam_fixtures": 0,
-  "classic_checked": 7,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-2.3% Rodez Aveyron – Reims · Gólszám 1.5: Több @1.17 (fair 1.198)",
-   "-2.5% Hibernian – Rangers · Gólszám 4.5: Kevesebb @1.19 (fair 1.22)",
-   "-2.7% Fiorentina – Cagliari · Gólszám 3.75: Kevesebb @1.28 (fair 1.315)",
-   "-2.7% Sevilla – Malaga · 1X2: Sevilla győz @1.44 (fair 1.48)",
-   "-2.8% Rodez Aveyron – Reims · Gólszám 2.5: Több @1.59 (fair 1.636)"
-  ],
-  "snapshots": 209,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 0,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-07T19:18:43.033180+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {
-    "pinnodds:American Football": 51
-   },
-   "pinnfeed": {
-    "soccer": 656,
-    "tennis": 156,
-    "paired": 0
-   },
-   "live_fixtures": 255
-  },
-  "top_ev": [
-   "+3.5% Rodez Aveyron – Reims · Gólszám 3: Több @2.08 (fair 2.01)",
-   "+1.0% Rodez Aveyron – Reims · Gólszám 1.5: Több @1.21 (fair 1.198)",
-   "+0.6% Fiorentina – Cagliari · 1X2: Fiorentina győz @1.77 (fair 1.759)",
-   "+0.3% Rodez Aveyron – Reims · Gólszám 3.5: Több @2.61 (fair 2.603)",
-   "+0.2% Rodez Aveyron – Reims · Gólszám 2.5: Több @1.64 (fair 1.636)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 12,
-  "fixtures_both": 9,
-  "rejected_mismatch": 0,
-  "candidates": 1,
-  "steam_fixtures": 0,
-  "classic_checked": 7,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-2.3% Rodez Aveyron – Reims · Gólszám 1.5: Több @1.17 (fair 1.198)",
-   "-2.4% Sevilla – Malaga · 1X2: Sevilla győz @1.44 (fair 1.475)",
-   "-2.5% Hibernian – Rangers · Gólszám 4.5: Kevesebb @1.19 (fair 1.22)",
-   "-2.7% Fiorentina – Cagliari · Gólszám 3.75: Kevesebb @1.28 (fair 1.315)",
-   "-2.8% Rodez Aveyron – Reims · Gólszám 2.5: Több @1.59 (fair 1.636)"
-  ],
-  "snapshots": 209,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 0,
-  "free_calls": 0
- },
- {
   "time": "2026-12-07T19:23:43.032663+00:00",
   "mode": "hu",
   "settled": 0,
@@ -7152,6 +6850,312 @@
    "+3.7% Osasco – Uniao Corinthians · Összpontszám (hosszabbítással) 159.5: Kevesebb @1.83 (fair 1.765)",
    "-0.3% Osasco – Uniao Corinthians · Hendikep (hosszabbítással): Uniao Corinthians (-3.5) @1.83 (fair 1.835)",
    "-0.3% Birmingham – Watford · Ázsiai hendikep: Birmingham (-0.75) @1.55 (fair 1.555)"
+  ],
+  "replayed": 0,
+  "replay_due": 0,
+  "replay_bets": 0,
+  "snapshots": 0,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-08T19:41:18.537320+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnapi:Soccer": 667,
+    "pinnodds:Basketball": 222
+   },
+   "pinnfeed": {
+    "soccer": 668,
+    "tennis": 185,
+    "paired": 0
+   },
+   "live_fixtures": 367
+  },
+  "top_ev": [
+   "-3.1% Isaac Becroft – Archie Stewart · Győztes: Isaac Becroft győz @1.02 (fair 1.053)",
+   "-3.6% Chen Dong – Lachlan Vickery · Győztes: Chen Dong győz @1.26 (fair 1.306)",
+   "-6.1% Azuma Visaya – Nikolas Baker · Győztes: Azuma Visaya győz @1.37 (fair 1.459)",
+   "-7.6% Isaac Becroft – Archie Stewart · Játékszám 17.5: Kevesebb @1.77 (fair 1.916)",
+   "-7.8% Azuma Visaya – Nikolas Baker · Játékszám 20.5: Kevesebb @1.81 (fair 1.964)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 6,
+  "fixtures_both": 4,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 1,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-5.7% A. Magadan – J.S. Gomez · Győztes: A. Magadan győz @1.23 (fair 1.304)",
+   "-7.9% A. Magadan – J.S. Gomez · Játékszám 19.5: Több @1.59 (fair 1.726)",
+   "-8.9% A. Magadan – J.S. Gomez · Játékszám 21.5: Kevesebb @1.64 (fair 1.8)",
+   "-10.0% A. Magadan – J.S. Gomez · Játékszám 20.5: Több @1.8 (fair 2.0)",
+   "-10.0% A. Magadan – J.S. Gomez · Játékszám 20.5: Kevesebb @1.8 (fair 2.0)"
+  ],
+  "snapshots": 6,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-08T19:46:18.535859+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "soccer": 620,
+    "tennis": 185,
+    "paired": 0
+   },
+   "live_fixtures": 367
+  },
+  "top_ev": [
+   "-3.1% Isaac Becroft – Archie Stewart · Győztes: Isaac Becroft győz @1.02 (fair 1.053)",
+   "-3.6% Chen Dong – Lachlan Vickery · Győztes: Chen Dong győz @1.26 (fair 1.306)",
+   "-6.1% Azuma Visaya – Nikolas Baker · Győztes: Azuma Visaya győz @1.37 (fair 1.459)",
+   "-7.6% Isaac Becroft – Archie Stewart · Játékszám 17.5: Kevesebb @1.77 (fair 1.916)",
+   "-7.8% Azuma Visaya – Nikolas Baker · Játékszám 20.5: Kevesebb @1.81 (fair 1.964)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 6,
+  "fixtures_both": 4,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 1,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-5.7% A. Magadan – J.S. Gomez · Győztes: A. Magadan győz @1.23 (fair 1.304)",
+   "-7.9% A. Magadan – J.S. Gomez · Játékszám 19.5: Több @1.59 (fair 1.726)",
+   "-8.9% A. Magadan – J.S. Gomez · Játékszám 21.5: Kevesebb @1.64 (fair 1.8)",
+   "-9.6% A. Magadan – J.S. Gomez · Játékszám 20.5: Kevesebb @1.8 (fair 1.991)",
+   "-10.4% A. Magadan – J.S. Gomez · Játékszám 20.5: Több @1.8 (fair 2.009)"
+  ],
+  "snapshots": 6,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-08T19:51:18.536822+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "soccer": 619,
+    "tennis": 183,
+    "paired": 0
+   },
+   "live_fixtures": 367
+  },
+  "top_ev": [
+   "-3.1% Isaac Becroft – Archie Stewart · Győztes: Isaac Becroft győz @1.02 (fair 1.053)",
+   "-3.6% Chen Dong – Lachlan Vickery · Győztes: Chen Dong győz @1.26 (fair 1.306)",
+   "-6.1% Azuma Visaya – Nikolas Baker · Győztes: Azuma Visaya győz @1.37 (fair 1.459)",
+   "-7.6% Isaac Becroft – Archie Stewart · Játékszám 17.5: Kevesebb @1.77 (fair 1.916)",
+   "-7.8% Azuma Visaya – Nikolas Baker · Játékszám 20.5: Kevesebb @1.81 (fair 1.964)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 6,
+  "fixtures_both": 4,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 1,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-5.7% A. Magadan – J.S. Gomez · Győztes: A. Magadan győz @1.23 (fair 1.304)",
+   "-7.9% A. Magadan – J.S. Gomez · Játékszám 19.5: Több @1.59 (fair 1.726)",
+   "-8.9% A. Magadan – J.S. Gomez · Játékszám 21.5: Kevesebb @1.64 (fair 1.8)",
+   "-9.6% A. Magadan – J.S. Gomez · Játékszám 20.5: Kevesebb @1.8 (fair 1.991)",
+   "-10.4% A. Magadan – J.S. Gomez · Játékszám 20.5: Több @1.8 (fair 2.009)"
+  ],
+  "snapshots": 6,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-08T19:56:18.536812+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "boosts": 0,
+  "kit_prefetch": {},
+  "classic": {
+   "events": 354,
+   "paired": 141,
+   "classic_only": 14
+  },
+  "tippmix_matches": 844,
+  "pinnacle_fixtures": 1136,
+  "paired": 327,
+  "by_sport": {
+   "Soccer": [
+    152,
+    97
+   ],
+   "Tennis": [
+    239,
+    44
+   ],
+   "Basketball": [
+    174,
+    143
+   ],
+   "Ice Hockey": [
+    28,
+    33
+   ],
+   "Handball": [
+    12,
+    8
+   ],
+   "Volleyball": [
+    50,
+    0
+   ],
+   "Table Tennis": [
+    25,
+    0
+   ],
+   "Cricket": [
+    22,
+    2
+   ],
+   "Badminton": [
+    20,
+    0
+   ],
+   "Darts": [
+    10,
+    0
+   ],
+   "Futsal": [
+    6,
+    0
+   ],
+   "Waterpolo": [
+    2,
+    0
+   ],
+   "ESport Counter-Strike": [
+    8,
+    0
+   ],
+   "ESport Dota": [
+    2,
+    0
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    81,
+    0
+   ],
+   "eBasketball": [
+    13,
+    0
+   ],
+   "American Football": [
+    0,
+    0
+   ],
+   "Boxing": [
+    0,
+    0
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    0
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    0,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    0,
+    0
+   ]
+  },
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "soccer": 619,
+    "tennis": 183,
+    "paired": 0
+   },
+   "live_fixtures": 317
+  },
+  "top_ev": [
+   "-1.7% Millonarios – Dep. Cali · Ázsiai hendikep: Dep. Cali (+2) @1.17 (fair 1.19)",
+   "-1.9% Maximus Zavier Wong – Uisung Park · Győztes: Uisung Park győz @1.01 (fair 1.029)",
+   "-2.2% América de Cali – Atl. Bucaramanga · Gólszám 1.5: Több @1.37 (fair 1.401)",
+   "-2.6% Thantub Suksumrarn – Michael Dylan Jimenez · Győztes: Thantub Suksumrarn győz @1.01 (fair 1.037)",
+   "-2.9% América de Cali – Atl. Bucaramanga · Gólszám 2: Több @1.61 (fair 1.657)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 4,
+  "fast": false,
+  "fixtures_checked": 81,
+  "fixtures_both": 39,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 32,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-1.4% Osasco – Uniao Corinthians · Összpontszám (hosszabbítással) 158.5: Kevesebb @1.78 (fair 1.806)",
+   "-3.1% Carolina – NY Rangers · Győztes (hosszabbítással): Carolina győz @1.25 (fair 1.29)",
+   "-3.7% Texas State Bobcats – Texas Rio Grand Valley Vaqueros · Győztes (hosszabbítással): Texas State Bobcats győz @1.07 (fair 1.111)",
+   "-3.8% Univ. de Deportes – Alianza Lima · Gólszám 2.75: Kevesebb @1.4 (fair 1.455)",
+   "-4.1% Syracuse Orange – Colgate Raiders · Győztes (hosszabbítással): Syracuse Orange győz @1.06 (fair 1.105)"
   ],
   "replayed": 0,
   "replay_due": 0,
