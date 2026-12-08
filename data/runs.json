@@ -1,47 +1,5 @@
 [
  {
-  "time": "2026-12-07T07:12:26.893030+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 298
-  },
-  "top_ev": [
-   "-3.7% Persiku Kudus – Sumsel Utd. · Gólszám 3.5: Kevesebb @1.64 (fair 1.702)",
-   "-4.9% RANS Nusantara – Barito Putera · Ázsiai hendikep: Barito Putera (-0) @1.71 (fair 1.798)",
-   "-7.6% Persiku Kudus – Sumsel Utd. · Gólszám 3: Kevesebb @2.05 (fair 2.217)",
-   "-8.7% Persiku Kudus – Sumsel Utd. · Ázsiai hendikep: Sumsel Utd. (-1.5) @1.73 (fair 1.894)",
-   "-8.8% RANS Nusantara – Barito Putera · Gólszám 2.5: Több @1.8 (fair 1.973)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 3,
-  "fast": true,
-  "fixtures_checked": 7,
-  "fixtures_both": 5,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 2,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-6.2% P. Delage – J. van Herzeele · Játékszám 21.5: Több @1.74 (fair 1.856)",
-   "-6.4% P. Delage – J. van Herzeele · Győztes: P. Delage győz @1.43 (fair 1.527)",
-   "-7.2% A. Deckers – N. Slavic · Győztes: A. Deckers győz @1.37 (fair 1.476)",
-   "-9.8% P. Delage – J. van Herzeele · Játékszám 22.5: Kevesebb @1.65 (fair 1.83)",
-   "-10.2% P. Delage – J. van Herzeele · Játékszám 22.5: Több @1.98 (fair 2.205)"
-  ],
-  "snapshots": 30,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 0,
-  "free_calls": 0
- },
- {
   "time": "2026-12-07T07:17:26.893128+00:00",
   "mode": "hu",
   "settled": 0,
@@ -15810,6 +15768,14 @@
  },
  {
   "time": "2026-12-08T07:45:35.713037+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
+  "api_calls": 1,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-08T07:50:35.713200+00:00",
   "mode": "hu",
   "settled": 0,
   "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
