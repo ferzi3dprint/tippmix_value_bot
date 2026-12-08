@@ -40,7 +40,13 @@ def cached(name, max_age_h, fetch, now):
     c = load_json(f"cache/{name}.json", None)
     if c and now - parse_time(c["time"]) < dt.timedelta(hours=max_age_h):
         return c["data"]
-    data = fetch()
+    try:
+        data = fetch()
+    except Exception as e:
+        if c and c.get("data"):        # elfogyott keret / hiba: a régi (lejárt) gyorsítótár is jó – ez szinte sosem változik
+            print(f"[gyorsítótár] {name}: frissítés nem sikerült ({e.__class__.__name__}), a régit használom")
+            return c["data"]
+        raise
     save_json(f"cache/{name}.json", {"time": now.isoformat(), "data": data})
     return data
 

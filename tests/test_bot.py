@@ -490,3 +490,14 @@ def test_kitfeed_ignores_corner_events():
     fx, books = kitfeed.events_and_books([main, corners], "Soccer", now)
     assert [f["fixtureId"] for f in fx] == ["pin:1"]
     assert books["pin:1"][("ou", 2.5)] == {"over": 1.9, "under": 1.95} and books["pin:1"][("main", 0.0)]["draw"] == 3.4
+
+
+def test_cached_falls_back_to_stale(tmp_path, monkeypatch):
+    monkeypatch.setenv("DATA_DIR", str(tmp_path))
+    import bot
+    now = dt.datetime(2026, 12, 8, 12, tzinfo=dt.timezone.utc)
+    bot.save_json("cache/x.json", {"time": (now - dt.timedelta(days=30)).isoformat(), "data": [1, 2]})
+
+    def boom():
+        raise RuntimeError("limit")
+    assert bot.cached("x", 24, boom, now) == [1, 2]
