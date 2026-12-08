@@ -1,49 +1,5 @@
 [
  {
-  "time": "2026-12-07T15:28:43.026965+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "soccer": 657,
-    "tennis": 168,
-    "paired": 0
-   },
-   "live_fixtures": 295
-  },
-  "top_ev": [
-   "-0.9% Ludogorec Razgrad – Cserno More Várna · Gólszám 4.5: Kevesebb @1.12 (fair 1.13)",
-   "-1.2% Kasimpasa – Göztepe Izmír · Gólszám 1.5: Több @1.28 (fair 1.296)",
-   "-1.4% Rijeka – Lokomotív Zágráb · Gólszám 4.5: Kevesebb @1.19 (fair 1.207)",
-   "-1.4% Kasimpasa – Göztepe Izmír · Gólszám 2: Több @1.43 (fair 1.451)",
-   "-2.2% Panetolikosz – Atromitosz Periszteri · 1X2: Atromitosz Periszteri győz @2.24 (fair 2.29)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 4,
-  "fast": true,
-  "fixtures_checked": 36,
-  "fixtures_both": 21,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 24,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-1.4% Rijeka – Lokomotív Zágráb · Gólszám 4.5: Kevesebb @1.19 (fair 1.207)",
-   "-1.7% OFK Belgrád – Cukaricki · Gólszám 3.25: Kevesebb @1.43 (fair 1.455)",
-   "-1.8% Ludogorec Razgrad – Cserno More Várna · Gólszám 3.5: Kevesebb @1.35 (fair 1.375)",
-   "-2.0% OFK Belgrád – Cukaricki · Gólszám 3: Kevesebb @1.53 (fair 1.561)",
-   "-2.1% Al-Quadisiyah – Al-Shamal · Gólszám 4.5: Kevesebb @1.36 (fair 1.39)"
-  ],
-  "snapshots": 159,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 0,
-  "free_calls": 0
- },
- {
   "time": "2026-12-07T15:33:43.028475+00:00",
   "mode": "hu",
   "settled": 0,
@@ -9255,6 +9211,14 @@
  },
  {
   "time": "2026-12-08T16:06:22.931819+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
+  "api_calls": 1,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-08T16:11:22.932160+00:00",
   "mode": "hu",
   "settled": 0,
   "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
