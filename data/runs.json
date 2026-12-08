@@ -1,50 +1,5 @@
 [
  {
-  "time": "2026-12-06T23:33:34.201149+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {
-    "pinnapi:Tennis": 78,
-    "pinnodds:Soccer": 614
-   },
-   "pinnfeed": {
-    "disabled": "ip_limit"
-   },
-   "live_fixtures": 268
-  },
-  "top_ev": [
-   "-0.6% Diriangen FC – Real Esteli · Gólszám 2: Több @1.44 (fair 1.449)",
-   "-4.1% Dep. Alajuelense – Cartagines · Gólszám 2.25: Kevesebb @1.65 (fair 1.721)",
-   "-4.3% Tristan Suarez – Colón · Gólszám 2.5: Kevesebb @1.24 (fair 1.296)",
-   "-4.5% Tristan Suarez – Colón · Gólszám 1: Több @1.31 (fair 1.372)",
-   "-4.7% Tristan Suarez – Colón · Gólszám 0.5: Több @1.17 (fair 1.227)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 1,
-  "fast": true,
-  "fixtures_checked": 20,
-  "fixtures_both": 8,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 13,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-2.5% Quimsa – San Lorenzo · Győztes (hosszabbítással): Quimsa győz @1.03 (fair 1.057)",
-   "-3.4% Rosario Central – Boca Juniors · Gólszám 0.5: Több @1.08 (fair 1.118)",
-   "-4.1% Rosario Central – Boca Juniors · Gólszám 3.5: Kevesebb @1.17 (fair 1.22)",
-   "-4.3% Quimsa – San Lorenzo · Hendikep (hosszabbítással): Quimsa (-16.5) @1.81 (fair 1.891)",
-   "-4.6% Coachella Valley – Bakersfield · Győztes (hosszabbítással): Coachella Valley győz @1.54 (fair 1.614)"
-  ],
-  "snapshots": 54,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 0,
-  "free_calls": 0
- },
- {
   "time": "2026-12-06T23:38:34.201128+00:00",
   "mode": "hu",
   "settled": 0,
@@ -21480,6 +21435,14 @@
  },
  {
   "time": "2026-12-08T00:19:20.912302+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
+  "api_calls": 1,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-08T00:24:20.911070+00:00",
   "mode": "hu",
   "settled": 0,
   "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
