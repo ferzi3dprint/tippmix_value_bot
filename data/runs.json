@@ -1,47 +1,5 @@
 [
  {
-  "time": "2026-12-07T11:32:56.041942+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 301
-  },
-  "top_ev": [
-   "-0.4% Radnicki Nis – IMT Novi Belgrád · Ázsiai hendikep: IMT Novi Belgrád (-0) @1.47 (fair 1.476)",
-   "-2.2% Nagaland United SC – Chanmari · Gólszám 2: Több @1.33 (fair 1.359)",
-   "-2.4% Radnicki Nis – IMT Novi Belgrád · Gólszám 1.5: Több @1.39 (fair 1.424)",
-   "-3.5% Al Zulfi FC – Damac · Gólszám 2: Több @1.47 (fair 1.523)",
-   "-4.1% Radnicki Nis – IMT Novi Belgrád · 1X2: IMT Novi Belgrád győz @2.1 (fair 2.19)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 15,
-  "fast": true,
-  "fixtures_checked": 31,
-  "fixtures_both": 25,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 11,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "+2.0% Radnicki Nis – IMT Novi Belgrád · 1X2: Döntetlen @3.2 (fair 3.136)",
-   "+0.8% Xinjiang Flying Tigers – Qingdao Eagles · Hendikep (hosszabbítással): Qingdao Eagles (+2.5) @1.75 (fair 1.737)",
-   "+0.6% Xinjiang Flying Tigers – Qingdao Eagles · Hendikep (hosszabbítással): Qingdao Eagles (+1.5) @1.85 (fair 1.838)",
-   "-1.4% Xinjiang Flying Tigers – Qingdao Eagles · Győztes (hosszabbítással): Qingdao Eagles győz @1.92 (fair 1.948)",
-   "-1.4% Nesztosz Chryszoupoli – Kalamaria · Gólszám 2.5: Kevesebb @1.59 (fair 1.613)"
-  ],
-  "snapshots": 96,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 0,
-  "free_calls": 0
- },
- {
   "time": "2026-12-07T11:37:56.042832+00:00",
   "mode": "hu",
   "settled": 0,
@@ -12401,6 +12359,14 @@
  },
  {
   "time": "2026-12-08T12:10:35.718700+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
+  "api_calls": 1,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-08T12:15:35.719068+00:00",
   "mode": "hu",
   "settled": 0,
   "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
