@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-12-08T10:20:35.716450+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
   "time": "2026-12-08T10:25:35.716696+00:00",
   "mode": "hu",
   "settled": 0,
@@ -15284,6 +15276,48 @@
   "placed": 2,
   "not_executable": 0,
   "api_calls": 4,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-09T11:03:35.786645+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 425
+  },
+  "top_ev": [
+   "-1.5% Mbarara City – Express FC · Gólszám 2: Több @1.63 (fair 1.655)",
+   "-1.9% U19Slovan Bratislava – U19Sahtar Doneck · Gólszám 3.5: Több @1.91 (fair 1.948)",
+   "-2.4% Esperance de Tunis – Hammam-Sousse · 1X2: Esperance de Tunis győz @1.12 (fair 1.147)",
+   "-2.5% Persebaya Surabaya – Dewa Utd. · Gólszám 1.5: Több @1.22 (fair 1.251)",
+   "-2.6% Mediorreal Arias Valentina – Gabriela Kawano Cho · Győztes: Mediorreal Arias Valentina győz @1.08 (fair 1.109)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 13,
+  "fast": true,
+  "fixtures_checked": 55,
+  "fixtures_both": 40,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 22,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "+1.9% Guangzhou Loong Lions – Xinjiang Flying Tigers · Hendikep (hosszabbítással): Guangzhou Loong Lions (+2.5) @1.75 (fair 1.718)",
+   "+1.5% Guangzhou Loong Lions – Xinjiang Flying Tigers · Hendikep (hosszabbítással): Guangzhou Loong Lions (+1.5) @1.84 (fair 1.814)",
+   "-0.5% Etoile Sportive Sahel – Club Africain · Gólszám 2.5: Kevesebb @1.37 (fair 1.376)",
+   "-1.0% Bhayangkara Lampung – Garudayaksa · Gólszám 3.5: Kevesebb @1.47 (fair 1.485)",
+   "-1.7% Guangzhou Loong Lions – Xinjiang Flying Tigers · Győztes (hosszabbítással): Guangzhou Loong Lions győz @1.91 (fair 1.944)"
+  ],
+  "snapshots": 55,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
   "free_calls": 0
  }
 ]
