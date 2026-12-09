@@ -1,37 +1,5 @@
 [
  {
-  "time": "2026-12-08T01:04:20.911661+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-08T01:09:20.911798+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-08T01:14:20.912478+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-08T01:19:20.912492+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
   "time": "2026-12-08T01:24:20.912391+00:00",
   "mode": "hu",
   "settled": 0,
@@ -8004,6 +7972,304 @@
    "-1.9% Machida Zelvia – Tokyo Verdy · Gólszám 3.5: Kevesebb @1.27 (fair 1.295)",
    "-2.0% Yokohama FC – FC Tokyo · Gólszám 3: Kevesebb @1.67 (fair 1.705)",
    "-2.1% Yokohama FC – FC Tokyo · Gólszám 3.25: Kevesebb @1.53 (fair 1.563)"
+  ],
+  "replayed": 0,
+  "replay_due": 0,
+  "replay_bets": 0,
+  "snapshots": 0,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-09T01:41:59.715390+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 407
+  },
+  "top_ev": [
+   "-3.2% Kamonwan Yodpetch – Sara Yoshida · Játékszám 19.5: Kevesebb @1.78 (fair 1.838)",
+   "-3.6% Hugo Car – Vignesh Gogineni · Győztes: Vignesh Gogineni győz @1.34 (fair 1.39)",
+   "-4.1% Kobe Leonessa – Albirex Niigata · Ázsiai hendikep: Kobe Leonessa (+0.5) @1.29 (fair 1.346)",
+   "-4.2% Kamonwan Yodpetch – Sara Yoshida · Győztes: Kamonwan Yodpetch győz @1.23 (fair 1.284)",
+   "-4.8% Cheapchandej Patcharin – Ru Xi Wu · Játékszám 19.5: Több @1.74 (fair 1.828)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 1,
+  "fast": true,
+  "fixtures_checked": 16,
+  "fixtures_both": 8,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 6,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-2.6% Kobe Leonessa – Albirex Niigata · Gólszám 3.25: Kevesebb @1.39 (fair 1.427)",
+   "-2.9% Kobe Leonessa – Albirex Niigata · Gólszám 3: Kevesebb @1.48 (fair 1.524)",
+   "-3.4% Kobe Leonessa – Albirex Niigata · Ázsiai hendikep: Kobe Leonessa (+0.25) @1.38 (fair 1.429)",
+   "-4.2% Kobe Leonessa – Albirex Niigata · Gólszám 2.75: Kevesebb @1.67 (fair 1.743)",
+   "-4.5% Memphis – San Antonio · Győztes (hosszabbítással): San Antonio győz @1.22 (fair 1.278)"
+  ],
+  "snapshots": 16,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-09T01:46:59.713848+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 407
+  },
+  "top_ev": [
+   "-3.2% Kamonwan Yodpetch – Sara Yoshida · Játékszám 19.5: Kevesebb @1.78 (fair 1.838)",
+   "-3.6% Hugo Car – Vignesh Gogineni · Győztes: Vignesh Gogineni győz @1.34 (fair 1.39)",
+   "-4.1% Kobe Leonessa – Albirex Niigata · Ázsiai hendikep: Kobe Leonessa (+0.5) @1.29 (fair 1.346)",
+   "-4.2% Kamonwan Yodpetch – Sara Yoshida · Győztes: Kamonwan Yodpetch győz @1.23 (fair 1.284)",
+   "-4.8% Cheapchandej Patcharin – Ru Xi Wu · Játékszám 19.5: Több @1.74 (fair 1.828)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 1,
+  "fast": true,
+  "fixtures_checked": 16,
+  "fixtures_both": 8,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 6,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-2.6% Kobe Leonessa – Albirex Niigata · Gólszám 3.25: Kevesebb @1.39 (fair 1.427)",
+   "-2.9% Kobe Leonessa – Albirex Niigata · Gólszám 3: Kevesebb @1.48 (fair 1.524)",
+   "-3.4% Kobe Leonessa – Albirex Niigata · Ázsiai hendikep: Kobe Leonessa (+0.25) @1.38 (fair 1.429)",
+   "-4.2% Kobe Leonessa – Albirex Niigata · Gólszám 2.75: Kevesebb @1.67 (fair 1.743)",
+   "-4.5% Memphis – San Antonio · Győztes (hosszabbítással): San Antonio győz @1.22 (fair 1.278)"
+  ],
+  "snapshots": 16,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-09T01:51:59.714045+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnapi:Tennis": 167,
+    "pinnodds:Cricket": 5
+   },
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 407
+  },
+  "top_ev": [
+   "-3.2% Kamonwan Yodpetch – Sara Yoshida · Játékszám 19.5: Kevesebb @1.78 (fair 1.838)",
+   "-3.6% Hugo Car – Vignesh Gogineni · Győztes: Vignesh Gogineni győz @1.34 (fair 1.39)",
+   "-4.1% Kobe Leonessa – Albirex Niigata · Ázsiai hendikep: Kobe Leonessa (+0.5) @1.29 (fair 1.346)",
+   "-4.2% Kamonwan Yodpetch – Sara Yoshida · Győztes: Kamonwan Yodpetch győz @1.23 (fair 1.284)",
+   "-4.8% Cheapchandej Patcharin – Ru Xi Wu · Játékszám 19.5: Több @1.74 (fair 1.828)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 1,
+  "fast": true,
+  "fixtures_checked": 16,
+  "fixtures_both": 8,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 6,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-2.6% Kobe Leonessa – Albirex Niigata · Gólszám 3.25: Kevesebb @1.39 (fair 1.427)",
+   "-2.9% Kobe Leonessa – Albirex Niigata · Gólszám 3: Kevesebb @1.48 (fair 1.524)",
+   "-3.4% Kobe Leonessa – Albirex Niigata · Ázsiai hendikep: Kobe Leonessa (+0.25) @1.38 (fair 1.429)",
+   "-4.2% Kobe Leonessa – Albirex Niigata · Gólszám 2.75: Kevesebb @1.67 (fair 1.743)",
+   "-4.5% Memphis – San Antonio · Győztes (hosszabbítással): San Antonio győz @1.22 (fair 1.278)"
+  ],
+  "snapshots": 16,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-09T01:56:59.713988+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "boosts": 0,
+  "kit_prefetch": {},
+  "classic": {
+   "events": 389,
+   "paired": 162,
+   "classic_only": 24
+  },
+  "tippmix_matches": 957,
+  "pinnacle_fixtures": 1238,
+  "paired": 416,
+  "by_sport": {
+   "Soccer": [
+    242,
+    168
+   ],
+   "Tennis": [
+    238,
+    64
+   ],
+   "Basketball": [
+    200,
+    133
+   ],
+   "Ice Hockey": [
+    34,
+    37
+   ],
+   "Handball": [
+    20,
+    9
+   ],
+   "Volleyball": [
+    47,
+    0
+   ],
+   "Table Tennis": [
+    21,
+    0
+   ],
+   "Cricket": [
+    32,
+    5
+   ],
+   "Badminton": [
+    49,
+    0
+   ],
+   "Darts": [
+    15,
+    0
+   ],
+   "Futsal": [
+    6,
+    0
+   ],
+   "Waterpolo": [
+    4,
+    0
+   ],
+   "ESport Counter-Strike": [
+    10,
+    0
+   ],
+   "ESport Dota": [
+    3,
+    0
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    29,
+    0
+   ],
+   "eBasketball": [
+    7,
+    0
+   ],
+   "American Football": [
+    0,
+    0
+   ],
+   "Boxing": [
+    0,
+    0
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    0
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    0,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    0,
+    0
+   ]
+  },
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 407
+  },
+  "top_ev": [
+   "+0.6% Ässät – Kookoo · Győztes (hosszabbítással): Ässät győz @1.39 (fair 1.382)",
+   "-1.7% ATK Mohun Bagan – Bengaluru · Gólszám 1.5: Több @1.25 (fair 1.271)",
+   "-1.7% Palmeiras SP – Dep. Toluca · Ázsiai hendikep: Palmeiras SP (+0.5) @1.33 (fair 1.353)",
+   "-1.7% Palmeiras SP – Dep. Toluca · Ázsiai hendikep: Palmeiras SP (+0.75) @1.22 (fair 1.242)",
+   "-2.1% Al-Nahda – Al-Faisaly (JOR) · Gólszám 2: Több @1.52 (fair 1.553)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 7,
+  "fast": false,
+  "fixtures_checked": 123,
+  "fixtures_both": 61,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 35,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-1.1% Palmeiras SP – Dep. Toluca · Gólszám 4.5: Kevesebb @1.13 (fair 1.143)",
+   "-1.5% Etoile Sportive Sahel – Club Africain · Gólszám 2.5: Kevesebb @1.36 (fair 1.381)",
+   "-1.6% Palmeiras SP – Dep. Toluca · Gólszám 3.5: Kevesebb @1.36 (fair 1.382)",
+   "-1.6% Ässät – Kookoo · Győztes (hosszabbítással): Ässät győz @1.36 (fair 1.382)",
+   "-1.9% Odisha FC – Goa · Gólszám 3.5: Kevesebb @1.35 (fair 1.376)"
   ],
   "replayed": 0,
   "replay_due": 0,
