@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-12-08T12:30:35.719433+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
   "time": "2026-12-08T12:35:35.719471+00:00",
   "mode": "hu",
   "settled": 0,
@@ -16993,6 +16985,50 @@
    "-0.4% ATK Mohun Bagan – Bengaluru · Gólszám 3.5: Kevesebb @1.44 (fair 1.447)",
    "-3.2% Gornik Zabrze – Avia Swidnik · Ázsiai hendikep: Gornik Zabrze (-1.25) @1.45 (fair 1.498)",
    "-3.6% ATK Mohun Bagan – Bengaluru · Gólszám 2.5: Kevesebb @2.07 (fair 2.148)"
+  ],
+  "snapshots": 23,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-09T13:10:27.656106+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "soccer": 630,
+    "tennis": 254,
+    "paired": 0
+   },
+   "live_fixtures": 395
+  },
+  "top_ev": [
+   "+17.0% Arkadag – Al-Jazeera (UAE) · Ázsiai hendikep: Arkadag (+0) @3.05 (fair 2.607)",
+   "+8.6% Arkadag – Al-Jazeera (UAE) · Ázsiai hendikep: Arkadag (+0.5) @1.94 (fair 1.786)",
+   "+6.9% Arkadag – Al-Jazeera (UAE) · Ázsiai hendikep: Arkadag (-0.5) @3.95 (fair 3.694)",
+   "+2.7% ATK Mohun Bagan – Bengaluru · Ázsiai hendikep: ATK Mohun Bagan (+0) @1.56 (fair 1.519)",
+   "+0.7% ATK Mohun Bagan – Bengaluru · Ázsiai hendikep: ATK Mohun Bagan (+0.5) @1.33 (fair 1.321)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 4,
+  "fast": true,
+  "fixtures_checked": 19,
+  "fixtures_both": 17,
+  "rejected_mismatch": 0,
+  "candidates": 3,
+  "steam_fixtures": 0,
+  "classic_checked": 7,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "+1.8% ATK Mohun Bagan – Bengaluru · Ázsiai hendikep: ATK Mohun Bagan (+0.25) @1.42 (fair 1.395)",
+   "-1.0% ATK Mohun Bagan – Bengaluru · Gólszám 3: Kevesebb @1.65 (fair 1.666)",
+   "-1.0% ATK Mohun Bagan – Bengaluru · Gólszám 3.25: Kevesebb @1.52 (fair 1.536)",
+   "-1.1% ATK Mohun Bagan – Bengaluru · Gólszám 3.5: Kevesebb @1.43 (fair 1.447)",
+   "-2.5% ATK Mohun Bagan – Bengaluru · Ázsiai hendikep: ATK Mohun Bagan (-0.5) @2.06 (fair 2.114)"
   ],
   "snapshots": 23,
   "placed": 0,
