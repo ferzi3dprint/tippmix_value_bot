@@ -8103,7 +8103,7 @@
   "closing_fair_prob": 0.35071,
   "closing_fair_odds": 2.851,
   "closing_sharp_odds": 2.61,
-  "closing_at": "2026-12-09T12:20:27.655099+00:00",
+  "closing_at": "2026-12-09T12:40:27.656512+00:00",
   "clv": -0.1092
  },
  {
@@ -8428,7 +8428,7 @@
   "closing_fair_prob": 0.81053,
   "closing_fair_odds": 1.234,
   "closing_sharp_odds": 1.1976,
-  "closing_at": "2026-12-09T12:35:27.656326+00:00",
+  "closing_at": "2026-12-09T12:40:27.656512+00:00",
   "clv": 0.02126
  },
  {
@@ -8450,7 +8450,7 @@
   "closing_fair_prob": 0.5512,
   "closing_fair_odds": 1.814,
   "closing_sharp_odds": 1.7299,
-  "closing_at": "2026-12-09T12:35:27.656326+00:00",
+  "closing_at": "2026-12-09T12:40:27.656512+00:00",
   "clv": 0.04177
  },
  {
@@ -8472,7 +8472,7 @@
   "closing_fair_prob": 0.44202,
   "closing_fair_odds": 2.262,
   "closing_sharp_odds": 2.1,
-  "closing_at": "2026-12-09T12:35:27.656326+00:00",
+  "closing_at": "2026-12-09T12:40:27.656512+00:00",
   "clv": 0.05643
  },
  {
@@ -8494,7 +8494,7 @@
   "closing_fair_prob": 0.46907,
   "closing_fair_odds": 2.132,
   "closing_sharp_odds": 2.01,
-  "closing_at": "2026-12-09T12:35:27.656326+00:00",
+  "closing_at": "2026-12-09T12:40:27.656512+00:00",
   "clv": -0.17444
  },
  {
@@ -8511,6 +8511,62 @@
   "fair_prob": 0.29518,
   "ev": 0.10693,
   "band": "2.50–5.00",
+  "trigger": "normál",
+  "bet": false,
+  "closing_fair_prob": 0.29518,
+  "closing_fair_odds": 3.388,
+  "closing_sharp_odds": 2.94,
+  "closing_at": "2026-12-09T12:40:27.656512+00:00",
+  "clv": 0.10693
+ },
+ {
+  "fixture_id": "pin:1641550136",
+  "market_id": 1072,
+  "outcome_id": 1072,
+  "first_at": "2026-12-09T12:40:27.656512+00:00",
+  "start": "2026-12-09T13:45:00Z",
+  "home": "Arkadag",
+  "away": "Al-Jazeera (UAE)",
+  "tournament": "Ázsiai BL 2, B csoport",
+  "label": "Ázsiai hendikep: Arkadag (+0)",
+  "odds": 2.95,
+  "fair_prob": 0.38362,
+  "ev": 0.13168,
+  "band": "2.50–5.00",
+  "trigger": "normál",
+  "bet": false
+ },
+ {
+  "fixture_id": "pin:1641550136",
+  "market_id": 1074,
+  "outcome_id": 1074,
+  "first_at": "2026-12-09T12:40:27.656512+00:00",
+  "start": "2026-12-09T13:45:00Z",
+  "home": "Arkadag",
+  "away": "Al-Jazeera (UAE)",
+  "tournament": "Ázsiai BL 2, B csoport",
+  "label": "Ázsiai hendikep: Arkadag (+0.25)",
+  "odds": 2.19,
+  "fair_prob": 0.48628,
+  "ev": 0.06494,
+  "band": "2.10–2.50",
+  "trigger": "normál",
+  "bet": false
+ },
+ {
+  "fixture_id": "pin:1641550136",
+  "market_id": 1076,
+  "outcome_id": 1076,
+  "first_at": "2026-12-09T12:40:27.656512+00:00",
+  "start": "2026-12-09T13:45:00Z",
+  "home": "Arkadag",
+  "away": "Al-Jazeera (UAE)",
+  "tournament": "Ázsiai BL 2, B csoport",
+  "label": "Ázsiai hendikep: Arkadag (+0.5)",
+  "odds": 1.89,
+  "fair_prob": 0.56001,
+  "ev": 0.05841,
+  "band": "1.80–2.10",
   "trigger": "normál",
   "bet": false
  }
