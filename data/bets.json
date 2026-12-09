@@ -9528,7 +9528,7 @@
   "closing_fair_prob": 0.51794,
   "closing_fair_odds": 1.931,
   "closing_sharp_odds": 1.813,
-  "closing_at": "2026-12-09T11:03:35.786645+00:00",
+  "closing_at": "2026-12-09T11:14:31.312759+00:00",
   "clv": -0.01074
  },
  {
@@ -9617,7 +9617,7 @@
   "closing_fair_prob": 0.47447,
   "closing_fair_odds": 2.108,
   "closing_sharp_odds": 1.9524,
-  "closing_at": "2026-12-09T11:03:35.786645+00:00",
+  "closing_at": "2026-12-09T11:14:31.312759+00:00",
   "clv": -0.07952
  },
  {
@@ -9661,11 +9661,11 @@
   "channel": "classic",
   "exec_checked_at": "2026-12-09T10:56:43.143307+00:00",
   "exec_odds": 3.05,
-  "closing_fair_prob": 0.29439,
-  "closing_fair_odds": 3.397,
-  "closing_sharp_odds": 3.23,
-  "closing_at": "2026-12-09T11:03:35.786645+00:00",
-  "clv": -0.10211
+  "closing_fair_prob": 0.26826,
+  "closing_fair_odds": 3.728,
+  "closing_sharp_odds": 3.53,
+  "closing_at": "2026-12-09T11:14:31.312759+00:00",
+  "clv": -0.1818
  },
  {
   "id": "2ed8fc076c",
@@ -9750,5 +9750,47 @@
   "channel": "classic",
   "exec_checked_at": "2026-12-09T11:03:27.686334+00:00",
   "exec_odds": 1.38
+ },
+ {
+  "id": "4aab3ca384",
+  "placed_at": "2026-12-09T11:14:31.312759+00:00",
+  "status": "open",
+  "exec_status": "moved",
+  "fixture_id": "pin:1641550101",
+  "sport": "Basketball",
+  "tournament": "Kínai bajnokság",
+  "home": "Guangzhou Loong Lions",
+  "away": "Xinjiang Flying Tigers",
+  "start": "2026-12-09T11:35:00Z",
+  "label": "Hendikep (hosszabbítással): Guangzhou Loong Lions (+1.5)",
+  "band": "1.80–2.10",
+  "stake": 1050,
+  "signal_odds": 1.88,
+  "signal_ev": 0.03662,
+  "link": "https://www.tippmix.hu/",
+  "tm_id": 5623468,
+  "tm_url": "https://www.tippmix.hu/",
+  "cl_id": 5623468,
+  "market_id": 11462,
+  "market": "Handicap (incl. overtime)",
+  "outcome_id": 11462,
+  "outcome": "1",
+  "odds": 1.84,
+  "sharp_odds": 1.7042,
+  "fair_prob": 0.55139,
+  "fair_odds": 1.814,
+  "ev": 0.01456,
+  "sharp_overround": 1.0746,
+  "line": 1.5,
+  "mtype": "spreads",
+  "ref": "Pinnacle",
+  "steam": null,
+  "trigger": "normál",
+  "tm_tip": "Hendikep 1,5 → Guangzhou +1,5 (esemény-kód 03970, tipp 1)",
+  "min_odds": 1.83,
+  "expected_profit": 15.29,
+  "channel": "classic",
+  "exec_checked_at": "2026-12-09T11:18:08.738452+00:00",
+  "exec_odds": 1.84
  }
 ]
