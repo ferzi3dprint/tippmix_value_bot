@@ -1,21 +1,5 @@
 [
  {
-  "time": "2026-12-08T08:00:35.713347+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-08T08:05:35.713676+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
   "time": "2026-12-08T08:10:35.713743+00:00",
   "mode": "hu",
   "settled": 0,
@@ -13430,6 +13414,90 @@
   "snapshots": 0,
   "placed": 0,
   "not_executable": 0,
+  "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-09T08:42:19.334698+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 452
+  },
+  "top_ev": [
+   "+7.8% Kashiwa Reysol – Okayama · 1X2: Okayama győz @5.75 (fair 5.333)",
+   "+1.2% Kashiwa Reysol – Okayama · Ázsiai hendikep: Okayama (+0.75) @2.13 (fair 2.105)",
+   "+1.0% Kashiwa Reysol – Okayama · Ázsiai hendikep: Okayama (+1) @1.82 (fair 1.802)",
+   "+0.3% Kashiwa Reysol – Okayama · Ázsiai hendikep: Okayama (+1.25) @1.62 (fair 1.616)",
+   "+0.2% Kyoto Purple Sanga – Sanfrecce Hiroshima · Gólszám 2: Több @1.44 (fair 1.437)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 2,
+  "fast": true,
+  "fixtures_checked": 37,
+  "fixtures_both": 15,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 17,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "+3.1% Kashiwa Reysol – Okayama · 1X2: Okayama győz @5.5 (fair 5.333)",
+   "+2.7% Kashiwa Reysol – Okayama · Ázsiai hendikep: Okayama (+1.25) @1.66 (fair 1.616)",
+   "+1.6% Kashiwa Reysol – Okayama · Ázsiai hendikep: Okayama (+1.75) @1.38 (fair 1.358)",
+   "+1.6% Kashiwa Reysol – Okayama · Ázsiai hendikep: Okayama (+1.5) @1.52 (fair 1.496)",
+   "-1.4% Kawasaki Frontale – Yokohama FM · 1X2: Yokohama FM győz @3.0 (fair 3.043)"
+  ],
+  "snapshots": 37,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-09T08:47:19.335749+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 1,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 452
+  },
+  "top_ev": [
+   "+15.2% Vissel Kobe – Shimizu SP · Ázsiai hendikep: Vissel Kobe (-1) @2.63 (fair 2.282)",
+   "+12.2% Vissel Kobe – Shimizu SP · 1X2: Vissel Kobe győz @1.9 (fair 1.694)",
+   "+7.8% Kashiwa Reysol – Okayama · 1X2: Okayama győz @5.75 (fair 5.333)",
+   "+6.7% Vissel Kobe – Shimizu SP · Ázsiai hendikep: Vissel Kobe (-0.5) @1.81 (fair 1.697)",
+   "+5.6% Vissel Kobe – Shimizu SP · Ázsiai hendikep: Vissel Kobe (-1.5) @3.3 (fair 3.126)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 3,
+  "fast": true,
+  "fixtures_checked": 38,
+  "fixtures_both": 16,
+  "rejected_mismatch": 0,
+  "candidates": 4,
+  "steam_fixtures": 0,
+  "classic_checked": 17,
+  "classic_candidates": 1,
+  "top_ev_classic": [
+   "+12.9% Vissel Kobe – Shimizu SP · Ázsiai hendikep: Vissel Kobe (-0.75) @2.15 (fair 1.905)",
+   "+3.1% Kashiwa Reysol – Okayama · 1X2: Okayama győz @5.5 (fair 5.333)",
+   "+2.7% Kashiwa Reysol – Okayama · Ázsiai hendikep: Okayama (+1.25) @1.66 (fair 1.616)",
+   "+1.6% Kashiwa Reysol – Okayama · Ázsiai hendikep: Okayama (+1.75) @1.38 (fair 1.358)",
+   "+1.6% Kashiwa Reysol – Okayama · Ázsiai hendikep: Okayama (+1.5) @1.52 (fair 1.496)"
+  ],
+  "snapshots": 38,
+  "placed": 1,
+  "not_executable": 1,
   "api_calls": 3,
   "free_calls": 0
  }
