@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-12-08T10:05:35.715998+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
   "time": "2026-12-08T10:10:35.716028+00:00",
   "mode": "hu",
   "settled": 0,
@@ -15052,6 +15044,48 @@
    "-0.3% Odisha FC – Goa · Ázsiai hendikep: Goa (-0.25) @1.8 (fair 1.806)"
   ],
   "snapshots": 31,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-09T10:48:18.756412+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 470
+  },
+  "top_ev": [
+   "+5.8% Persebaya Surabaya – Dewa Utd. · 1X2: Persebaya Surabaya győz @2.95 (fair 2.789)",
+   "+5.5% Persebaya Surabaya – Dewa Utd. · Ázsiai hendikep: Persebaya Surabaya (+0) @2.13 (fair 2.019)",
+   "+3.7% Odisha FC – Goa · 1X2: Goa győz @2.16 (fair 2.084)",
+   "+3.3% Persebaya Surabaya – Dewa Utd. · Ázsiai hendikep: Persebaya Surabaya (+0.25) @1.78 (fair 1.723)",
+   "+2.8% Persebaya Surabaya – Dewa Utd. · Ázsiai hendikep: Persebaya Surabaya (+0.5) @1.6 (fair 1.556)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 6,
+  "fast": true,
+  "fixtures_checked": 32,
+  "fixtures_both": 20,
+  "rejected_mismatch": 0,
+  "candidates": 3,
+  "steam_fixtures": 0,
+  "classic_checked": 16,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "+5.8% Persebaya Surabaya – Dewa Utd. · 1X2: Persebaya Surabaya győz @2.95 (fair 2.789)",
+   "+1.9% Shanghai Sharks – Shaanxi Loongs Brave Tigers · Összpontszám (hosszabbítással) 193.5: Több @1.82 (fair 1.786)",
+   "+1.2% Shanghai Sharks – Shaanxi Loongs Brave Tigers · Összpontszám (hosszabbítással) 194.5: Több @1.89 (fair 1.867)",
+   "-0.3% Sichuan Blue Whales – Guangdong Southern Tigers · Hendikep (hosszabbítással): Sichuan Blue Whales (+13.5) @1.85 (fair 1.856)",
+   "-0.3% Odisha FC – Goa · Ázsiai hendikep: Goa (-0.25) @1.8 (fair 1.806)"
+  ],
+  "snapshots": 32,
   "placed": 0,
   "not_executable": 0,
   "api_calls": 2,
