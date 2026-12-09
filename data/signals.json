@@ -8125,7 +8125,7 @@
   "closing_fair_prob": 0.4426,
   "closing_fair_odds": 2.259,
   "closing_sharp_odds": 2.07,
-  "closing_at": "2026-12-09T10:37:49.875093+00:00",
+  "closing_at": "2026-12-09T10:43:18.757153+00:00",
   "clv": -0.14135
  },
  {
@@ -8313,7 +8313,7 @@
   "closing_fair_prob": 0.60363,
   "closing_fair_odds": 1.657,
   "closing_sharp_odds": 1.5714,
-  "closing_at": "2026-12-09T10:37:49.875093+00:00",
+  "closing_at": "2026-12-09T10:43:18.757153+00:00",
   "clv": 0.07446
  },
  {
@@ -8331,7 +8331,12 @@
   "ev": 0.04011,
   "band": "1.80–2.10",
   "trigger": "normál",
-  "bet": false
+  "bet": false,
+  "closing_fair_prob": 0.49529,
+  "closing_fair_odds": 2.019,
+  "closing_sharp_odds": 1.9434,
+  "closing_at": "2026-12-09T10:43:18.757153+00:00",
+  "clv": 0.04011
  },
  {
   "fixture_id": "pin:1641544504",
@@ -8346,6 +8351,28 @@
   "odds": 1.79,
   "fair_prob": 0.58038,
   "ev": 0.03888,
+  "band": "1.50–1.80",
+  "trigger": "normál",
+  "bet": false,
+  "closing_fair_prob": 0.58038,
+  "closing_fair_odds": 1.723,
+  "closing_sharp_odds": 1.6667,
+  "closing_at": "2026-12-09T10:43:18.757153+00:00",
+  "clv": 0.03888
+ },
+ {
+  "fixture_id": "pin:1641544504",
+  "market_id": 1076,
+  "outcome_id": 1076,
+  "first_at": "2026-12-09T10:43:18.757153+00:00",
+  "start": "2026-12-09T12:00:00Z",
+  "home": "Persebaya Surabaya",
+  "away": "Dewa Utd.",
+  "tournament": "Indonéz bajnokság",
+  "label": "Ázsiai hendikep: Persebaya Surabaya (+0.5)",
+  "odds": 1.6,
+  "fair_prob": 0.64264,
+  "ev": 0.02822,
   "band": "1.50–1.80",
   "trigger": "normál",
   "bet": false
