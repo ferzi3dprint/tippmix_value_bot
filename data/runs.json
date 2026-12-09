@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-12-08T12:25:35.719231+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
   "time": "2026-12-08T12:30:35.719433+00:00",
   "mode": "hu",
   "settled": 0,
@@ -16962,6 +16954,50 @@
   "placed": 0,
   "not_executable": 0,
   "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-09T13:05:27.656391+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "soccer": 630,
+    "tennis": 248,
+    "paired": 0
+   },
+   "live_fixtures": 395
+  },
+  "top_ev": [
+   "+24.0% Gol Gohar Sirjan – Al-Muharraq · Ázsiai hendikep: Al-Muharraq (-0.5) @4.2 (fair 3.388)",
+   "+18.9% Arkadag – Al-Jazeera (UAE) · Ázsiai hendikep: Arkadag (+0) @3.1 (fair 2.607)",
+   "+9.2% Arkadag – Al-Jazeera (UAE) · Ázsiai hendikep: Arkadag (+0.5) @1.95 (fair 1.786)",
+   "+8.3% Arkadag – Al-Jazeera (UAE) · Ázsiai hendikep: Arkadag (-0.5) @4.0 (fair 3.694)",
+   "+5.5% Valenzana – Pro Patria · Gólszám 2.5: Több @1.99 (fair 1.886)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 4,
+  "fast": true,
+  "fixtures_checked": 23,
+  "fixtures_both": 21,
+  "rejected_mismatch": 0,
+  "candidates": 3,
+  "steam_fixtures": 0,
+  "classic_checked": 7,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-0.4% ATK Mohun Bagan – Bengaluru · Gólszám 3: Kevesebb @1.66 (fair 1.666)",
+   "-0.4% ATK Mohun Bagan – Bengaluru · Gólszám 3.25: Kevesebb @1.53 (fair 1.536)",
+   "-0.4% ATK Mohun Bagan – Bengaluru · Gólszám 3.5: Kevesebb @1.44 (fair 1.447)",
+   "-3.2% Gornik Zabrze – Avia Swidnik · Ázsiai hendikep: Gornik Zabrze (-1.25) @1.45 (fair 1.498)",
+   "-3.6% ATK Mohun Bagan – Bengaluru · Gólszám 2.5: Kevesebb @2.07 (fair 2.148)"
+  ],
+  "snapshots": 23,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
   "free_calls": 0
  }
 ]
