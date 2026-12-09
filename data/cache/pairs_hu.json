@@ -1,34 +1,4 @@
 {
- "pin:1641544544": {
-  "tm": {
-   "id": "322109466095984640",
-   "sport": "Labdarúgás",
-   "name": "U19PAOK - U19Hoffenheim",
-   "home": "U19PAOK",
-   "away": "U19Hoffenheim",
-   "home_pid": "6311803884552192",
-   "away_pid": "598685",
-   "tournament": "U19 BL, rájátszás",
-   "category": "Európa",
-   "tm_sport_id": "1",
-   "start": "2026-12-09T15:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641544544",
-   "startTime": "2026-12-09T15:30:00Z",
-   "participant1Name": "PAOK",
-   "participant2Name": "Hoffenheim",
-   "tournamentName": "UEFA - Youth League U19",
-   "tournamentId": 6619,
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5656288,
-   "name": "U19PAOK - U19Hoffenheim",
-   "score": 1.0
-  }
- },
  "pin:1641561676": {
   "tm": {
    "id": "322039904808804352",
@@ -3179,31 +3149,6 @@
   },
   "score": 1.0
  },
- "pin:1641870037": {
-  "tm": {
-   "id": "322074193033240576",
-   "sport": "Labdarúgás",
-   "name": "Shaab Hadramout FC - Neom SC",
-   "home": "Shaab Hadramout FC",
-   "away": "Neom SC",
-   "home_pid": "308351731382317056",
-   "away_pid": "229060632909352960",
-   "tournament": "Gulf Club Champions League",
-   "category": "Ázsia",
-   "tm_sport_id": "1",
-   "start": "2026-12-09T15:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641870037",
-   "startTime": "2026-12-09T15:30:00Z",
-   "participant1Name": "Shab Hadramaut",
-   "participant2Name": "Neom",
-   "tournamentName": "Gulf Club Champions League",
-   "tournamentId": 238578,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
  "pin:1641876530": {
   "tm": {
    "id": "322073347031638016",
@@ -4525,31 +4470,6 @@
    "participant2Name": "Isabela De Mattos Silva",
    "tournamentName": "ITF Women Mogi Das Cruzes - R1",
    "tournamentId": 233336,
-   "sportName": "Tennis"
-  },
-  "score": 1.0
- },
- "pin:1641919720": {
-  "tm": {
-   "id": "322128595769171968",
-   "sport": "Tenisz",
-   "name": "Moyano Luciana - Judith Hernandez Miranda",
-   "home": "Moyano Luciana",
-   "away": "Judith Hernandez Miranda",
-   "home_pid": "134473010248732672",
-   "away_pid": "285995953524346880",
-   "tournament": "Lima, női egyes",
-   "category": "ITF, női",
-   "tm_sport_id": "3",
-   "start": "2026-12-09T15:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641919720",
-   "startTime": "2026-12-09T15:30:00Z",
-   "participant1Name": "Luciana Moyano",
-   "participant2Name": "Judith Hernandez Miranda",
-   "tournamentName": "ITF Women Lima - R1",
-   "tournamentId": 216167,
    "sportName": "Tennis"
   },
   "score": 1.0
@@ -7808,6 +7728,96 @@
    "sportName": "Basketball"
   },
   "score": 1.0
+ },
+ "pin:1641583633": {
+  "tm": {
+   "id": "321075714923241472",
+   "sport": "Kosárlabda",
+   "name": "Illawarra Hawks - Tasmania Jackjumpers",
+   "home": "Illawarra Hawks",
+   "away": "Tasmania Jackjumpers",
+   "home_pid": "1170510",
+   "away_pid": "154662358496628736",
+   "tournament": "Ausztrál bajnokság",
+   "category": "Ausztrália",
+   "tm_sport_id": "8",
+   "start": "2026-12-10T08:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641583633",
+   "startTime": "2026-12-10T08:30:00Z",
+   "participant1Name": "Illawarra Hawks",
+   "participant2Name": "Tasmania Jackjumpers",
+   "tournamentName": "Australia - NBL",
+   "tournamentId": 280,
+   "sportName": "Basketball"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5632852,
+   "name": "Illawarra Hawks - Tasmania Jackjumpers",
+   "score": 1.0
+  }
+ },
+ "pin:1641587710": {
+  "tm": {
+   "id": "321075709874348032",
+   "sport": "Kosárlabda",
+   "name": "Beijing Ducks - Jilin Northeast Tigers",
+   "home": "Beijing Ducks",
+   "away": "Jilin Northeast Tigers",
+   "home_pid": "184121537924747264",
+   "away_pid": "184120022664269824",
+   "tournament": "Kínai bajnokság",
+   "category": "Kína",
+   "tm_sport_id": "8",
+   "start": "2026-12-10T11:35:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641587710",
+   "startTime": "2026-12-10T11:35:00Z",
+   "participant1Name": "Beijing Ducks",
+   "participant2Name": "Jilin Northeast Tigers",
+   "tournamentName": "China - CBA",
+   "tournamentId": 303,
+   "sportName": "Basketball"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5632854,
+   "name": "Beijing Ducks - Jilin",
+   "score": 1.0
+  }
+ },
+ "pin:1641583794": {
+  "tm": {
+   "id": "321075709790461952",
+   "sport": "Kosárlabda",
+   "name": "Tianjin Pioneers - Liaoning Flying Leopards",
+   "home": "Tianjin Pioneers",
+   "away": "Liaoning Flying Leopards",
+   "home_pid": "184123466845310976",
+   "away_pid": "184047203932753920",
+   "tournament": "Kínai bajnokság",
+   "category": "Kína",
+   "tm_sport_id": "8",
+   "start": "2026-12-10T11:35:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641583794",
+   "startTime": "2026-12-10T11:35:00Z",
+   "participant1Name": "Tianjin Pioneers",
+   "participant2Name": "Liaoning Flying Leopards",
+   "tournamentName": "China - CBA",
+   "tournamentId": 303,
+   "sportName": "Basketball"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5632853,
+   "name": "Tianjin - Liaoning",
+   "score": 1.0
+  }
  },
  "pin:1641727816": {
   "tm": {
