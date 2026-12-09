@@ -1,37 +1,5 @@
 [
  {
-  "time": "2026-12-08T09:00:35.714674+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-08T09:05:35.714871+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-08T09:10:35.714929+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-08T09:15:35.715000+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
   "time": "2026-12-08T09:20:35.715032+00:00",
   "mode": "hu",
   "settled": 0,
@@ -14226,6 +14194,301 @@
   "placed": 1,
   "not_executable": 0,
   "api_calls": 4,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-09T09:42:49.872759+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 458
+  },
+  "top_ev": [
+   "-1.1% U22North District – U22Kitchee · Ázsiai hendikep: U22Kitchee (-0) @1.62 (fair 1.638)",
+   "-2.6% Odisha FC – Goa · 1X2: Goa győz @2.03 (fair 2.084)",
+   "-2.9% Odisha FC – Goa · Gólszám 1.5: Több @1.28 (fair 1.318)",
+   "-3.2% Kolosz Kovalivka – Polisszja Zsitomir · 1X2: Polisszja Zsitomir győz @1.4 (fair 1.446)",
+   "-3.3% Odisha FC – Goa · Gólszám 2: Több @1.44 (fair 1.489)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 4,
+  "fast": true,
+  "fixtures_checked": 40,
+  "fixtures_both": 14,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 10,
+  "classic_candidates": 1,
+  "top_ev_classic": [
+   "+6.2% Sichuan Blue Whales – Guangdong Southern Tigers · Összpontszám (hosszabbítással) 172.5: Kevesebb @1.91 (fair 1.799)",
+   "-2.3% Zhejiang Golden Bulls – Ningbo Rockets · Győztes (hosszabbítással): Zhejiang Golden Bulls győz @1.04 (fair 1.065)",
+   "-2.5% Siarka Tarnobrzeg – Stal Rzeszow · Gólszám 3.75: Kevesebb @1.4 (fair 1.436)",
+   "-2.8% Beijing Royal Fighters – Fujian Sturgeons · Győztes (hosszabbítással): Beijing Royal Fighters győz @1.08 (fair 1.112)",
+   "-3.6% Kolosz Kovalivka – Polisszja Zsitomir · Gólszám 3.25: Kevesebb @1.39 (fair 1.441)"
+  ],
+  "snapshots": 40,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-09T09:47:49.893974+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 458
+  },
+  "top_ev": [
+   "-1.1% U22North District – U22Kitchee · Ázsiai hendikep: U22Kitchee (-0) @1.62 (fair 1.638)",
+   "-2.6% Odisha FC – Goa · 1X2: Goa győz @2.03 (fair 2.084)",
+   "-2.9% Odisha FC – Goa · Gólszám 1.5: Több @1.28 (fair 1.318)",
+   "-3.2% Kolosz Kovalivka – Polisszja Zsitomir · 1X2: Polisszja Zsitomir győz @1.4 (fair 1.446)",
+   "-3.3% Odisha FC – Goa · Gólszám 2: Több @1.44 (fair 1.489)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 4,
+  "fast": true,
+  "fixtures_checked": 29,
+  "fixtures_both": 14,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 10,
+  "classic_candidates": 1,
+  "top_ev_classic": [
+   "+6.2% Sichuan Blue Whales – Guangdong Southern Tigers · Összpontszám (hosszabbítással) 172.5: Kevesebb @1.91 (fair 1.799)",
+   "-2.3% Zhejiang Golden Bulls – Ningbo Rockets · Győztes (hosszabbítással): Zhejiang Golden Bulls győz @1.04 (fair 1.065)",
+   "-2.5% Siarka Tarnobrzeg – Stal Rzeszow · Gólszám 3.75: Kevesebb @1.4 (fair 1.436)",
+   "-2.8% Beijing Royal Fighters – Fujian Sturgeons · Győztes (hosszabbítással): Beijing Royal Fighters győz @1.08 (fair 1.112)",
+   "-3.6% Kolosz Kovalivka – Polisszja Zsitomir · Gólszám 3.25: Kevesebb @1.39 (fair 1.441)"
+  ],
+  "snapshots": 40,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-09T09:52:49.873140+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 458
+  },
+  "top_ev": [
+   "-1.1% U22North District – U22Kitchee · Ázsiai hendikep: U22Kitchee (-0) @1.62 (fair 1.638)",
+   "-2.6% Odisha FC – Goa · 1X2: Goa győz @2.03 (fair 2.084)",
+   "-2.9% Odisha FC – Goa · Gólszám 1.5: Több @1.28 (fair 1.318)",
+   "-3.2% Kolosz Kovalivka – Polisszja Zsitomir · 1X2: Polisszja Zsitomir győz @1.4 (fair 1.446)",
+   "-3.3% Odisha FC – Goa · Gólszám 2: Több @1.44 (fair 1.489)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 4,
+  "fast": true,
+  "fixtures_checked": 28,
+  "fixtures_both": 14,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 10,
+  "classic_candidates": 1,
+  "top_ev_classic": [
+   "+6.2% Sichuan Blue Whales – Guangdong Southern Tigers · Összpontszám (hosszabbítással) 172.5: Kevesebb @1.91 (fair 1.799)",
+   "-0.3% Beijing Royal Fighters – Fujian Sturgeons · Összpontszám (hosszabbítással) 185.5: Több @1.8 (fair 1.806)",
+   "-1.3% Beijing Royal Fighters – Fujian Sturgeons · Összpontszám (hosszabbítással) 186.5: Több @1.87 (fair 1.894)",
+   "-2.1% Shanghai Sharks – Shaanxi Loongs Brave Tigers · Összpontszám (hosszabbítással) 192.5: Kevesebb @1.73 (fair 1.768)",
+   "-2.3% Zhejiang Golden Bulls – Ningbo Rockets · Győztes (hosszabbítással): Zhejiang Golden Bulls győz @1.04 (fair 1.065)"
+  ],
+  "snapshots": 40,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-09T09:57:49.873233+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "boosts": 0,
+  "kit_prefetch": {},
+  "classic": {
+   "events": 591,
+   "paired": 245,
+   "classic_only": 31
+  },
+  "tippmix_matches": 1010,
+  "pinnacle_fixtures": 1348,
+  "paired": 498,
+  "by_sport": {
+   "Soccer": [
+    261,
+    207
+   ],
+   "Tennis": [
+    228,
+    49
+   ],
+   "Basketball": [
+    237,
+    171
+   ],
+   "Ice Hockey": [
+    38,
+    37
+   ],
+   "Handball": [
+    41,
+    29
+   ],
+   "Volleyball": [
+    54,
+    0
+   ],
+   "Table Tennis": [
+    29,
+    0
+   ],
+   "Cricket": [
+    16,
+    4
+   ],
+   "Badminton": [
+    25,
+    0
+   ],
+   "Darts": [
+    14,
+    0
+   ],
+   "Futsal": [
+    6,
+    0
+   ],
+   "Waterpolo": [
+    6,
+    0
+   ],
+   "ESport Counter-Strike": [
+    13,
+    0
+   ],
+   "ESport Dota": [
+    3,
+    0
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    35,
+    0
+   ],
+   "eBasketball": [
+    4,
+    0
+   ],
+   "American Football": [
+    0,
+    0
+   ],
+   "Boxing": [
+    0,
+    1
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    0
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    0,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    0,
+    0
+   ]
+  },
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 459
+  },
+  "top_ev": [
+   "+0.6% Montenegró – Norvégia · Hendikep (rendes játékidő): Norvégia (-8.5) @2.07 (fair 2.057)",
+   "+0.0% Bravos Maquis – Wiliete · Ázsiai hendikep: Wiliete (-0) @1.6 (fair 1.6)",
+   "-0.4% Universidad de Chile – Coquimbo Unido · Gólszám 2: Több @1.41 (fair 1.416)",
+   "-1.1% U22North District – U22Kitchee · Ázsiai hendikep: U22Kitchee (-0) @1.62 (fair 1.638)",
+   "-1.8% ATK Mohun Bagan – Bengaluru · Gólszám 1.5: Több @1.25 (fair 1.273)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 35,
+  "fast": false,
+  "fixtures_checked": 174,
+  "fixtures_both": 96,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 56,
+  "classic_candidates": 1,
+  "top_ev_classic": [
+   "+6.2% Sichuan Blue Whales – Guangdong Southern Tigers · Összpontszám (hosszabbítással) 172.5: Kevesebb @1.91 (fair 1.799)",
+   "+0.8% Beijing Royal Fighters – Fujian Sturgeons · Összpontszám (hosszabbítással) 185.5: Több @1.82 (fair 1.806)",
+   "-0.2% Beijing Royal Fighters – Fujian Sturgeons · Összpontszám (hosszabbítással) 186.5: Több @1.89 (fair 1.894)",
+   "-0.6% Etoile Sportive Sahel – Club Africain · Gólszám 2.5: Kevesebb @1.37 (fair 1.378)",
+   "-1.0% Bhayangkara Lampung – Garudayaksa · Gólszám 3.5: Kevesebb @1.47 (fair 1.485)"
+  ],
+  "replayed": 0,
+  "replay_due": 0,
+  "replay_bets": 0,
+  "snapshots": 0,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 3,
   "free_calls": 0
  }
 ]
