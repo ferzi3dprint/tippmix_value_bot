@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-12-08T07:30:35.712995+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
   "time": "2026-12-08T07:35:35.712925+00:00",
   "mode": "hu",
   "settled": 0,
@@ -12969,6 +12961,48 @@
   "snapshots": 46,
   "placed": 1,
   "not_executable": 1,
+  "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-09T08:12:19.333787+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 1,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 397
+  },
+  "top_ev": [
+   "-1.9% Seoul E-Land – Gwangju · Gólszám 1.5: Több @1.31 (fair 1.335)",
+   "-2.1% Kawasaki Frontale – Yokohama FM · Gólszám 1.5: Több @1.12 (fair 1.144)",
+   "-2.6% Yokohama FC – FC Tokyo · Gólszám 4.5: Kevesebb @1.15 (fair 1.181)",
+   "-2.7% Kashima Antlers – Cerezo Osaka · Gólszám 4.5: Kevesebb @1.23 (fair 1.264)",
+   "-2.7% Gamba Osaka – Urawa RD · Gólszám 1.5: Több @1.23 (fair 1.264)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 3,
+  "fast": true,
+  "fixtures_checked": 40,
+  "fixtures_both": 18,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 19,
+  "classic_candidates": 1,
+  "top_ev_classic": [
+   "+11.4% U19Kajrat Almati – U19Hradec Kralove · Ázsiai hendikep: U19Hradec Kralove (+0.5) @1.9 (fair 1.705)",
+   "-1.1% Kashima Antlers – Cerezo Osaka · Gólszám 4.5: Kevesebb @1.25 (fair 1.264)",
+   "-1.7% Bengaluru Utd. – Shilong Lajong · Gólszám 3.75: Kevesebb @1.4 (fair 1.425)",
+   "-2.3% Bengaluru Utd. – Shilong Lajong · Gólszám 3.5: Kevesebb @1.52 (fair 1.556)",
+   "-2.6% Kyoto Purple Sanga – Sanfrecce Hiroshima · Gólszám 3: Kevesebb @1.57 (fair 1.611)"
+  ],
+  "snapshots": 47,
+  "placed": 1,
+  "not_executable": 0,
   "api_calls": 3,
   "free_calls": 0
  }
