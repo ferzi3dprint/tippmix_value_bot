@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-12-08T10:15:35.716185+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
   "time": "2026-12-08T10:20:35.716450+00:00",
   "mode": "hu",
   "settled": 0,
@@ -15123,6 +15115,175 @@
   "placed": 1,
   "not_executable": 0,
   "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-09T10:58:18.757266+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 2,
+  "boosts": 0,
+  "kit_prefetch": {},
+  "classic": {
+   "events": 554,
+   "paired": 237,
+   "classic_only": 30
+  },
+  "tippmix_matches": 955,
+  "pinnacle_fixtures": 1350,
+  "paired": 472,
+  "by_sport": {
+   "Soccer": [
+    244,
+    197
+   ],
+   "Tennis": [
+    210,
+    42
+   ],
+   "Basketball": [
+    220,
+    153
+   ],
+   "Ice Hockey": [
+    38,
+    45
+   ],
+   "Handball": [
+    41,
+    30
+   ],
+   "Volleyball": [
+    52,
+    0
+   ],
+   "Table Tennis": [
+    29,
+    0
+   ],
+   "Cricket": [
+    16,
+    4
+   ],
+   "Badminton": [
+    22,
+    0
+   ],
+   "Darts": [
+    10,
+    0
+   ],
+   "Futsal": [
+    6,
+    0
+   ],
+   "Waterpolo": [
+    6,
+    0
+   ],
+   "ESport Counter-Strike": [
+    13,
+    0
+   ],
+   "ESport Dota": [
+    3,
+    0
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    39,
+    0
+   ],
+   "eBasketball": [
+    6,
+    0
+   ],
+   "American Football": [
+    0,
+    0
+   ],
+   "Boxing": [
+    0,
+    1
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    0
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    0,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    0,
+    0
+   ]
+  },
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 466
+  },
+  "top_ev": [
+   "+9.4% Persebaya Surabaya – Dewa Utd. · 1X2: Persebaya Surabaya győz @3.05 (fair 2.789)",
+   "+6.8% Persebaya Surabaya – Dewa Utd. · Ázsiai hendikep: Persebaya Surabaya (+0.25) @1.84 (fair 1.723)",
+   "+6.0% Persebaya Surabaya – Dewa Utd. · Ázsiai hendikep: Persebaya Surabaya (+0) @2.14 (fair 2.019)",
+   "+3.7% Odisha FC – Goa · 1X2: Goa győz @2.16 (fair 2.084)",
+   "+3.5% Persebaya Surabaya – Dewa Utd. · Ázsiai hendikep: Persebaya Surabaya (+0.5) @1.61 (fair 1.556)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 26,
+  "fast": false,
+  "fixtures_checked": 200,
+  "fixtures_both": 131,
+  "rejected_mismatch": 0,
+  "candidates": 4,
+  "steam_fixtures": 0,
+  "classic_checked": 91,
+  "classic_candidates": 3,
+  "top_ev_classic": [
+   "+9.4% Persebaya Surabaya – Dewa Utd. · 1X2: Persebaya Surabaya győz @3.05 (fair 2.789)",
+   "+3.3% Botafogo – Bauru SP · Győztes (hosszabbítással): Bauru SP győz @1.58 (fair 1.529)",
+   "+2.4% Liverpool – Porto · Gólszám 4: Kevesebb @1.38 (fair 1.348)",
+   "+2.0% Liverpool – Porto · Gólszám 3: Kevesebb @2.09 (fair 2.049)",
+   "+2.0% Liverpool – Porto · Gólszám 3.75: Kevesebb @1.53 (fair 1.5)"
+  ],
+  "replayed": 0,
+  "replay_due": 0,
+  "replay_bets": 0,
+  "snapshots": 0,
+  "placed": 2,
+  "not_executable": 0,
+  "api_calls": 4,
   "free_calls": 0
  }
 ]
