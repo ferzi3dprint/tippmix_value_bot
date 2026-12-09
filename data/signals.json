@@ -8428,7 +8428,7 @@
   "closing_fair_prob": 0.81053,
   "closing_fair_odds": 1.234,
   "closing_sharp_odds": 1.1976,
-  "closing_at": "2026-12-09T12:40:27.656512+00:00",
+  "closing_at": "2026-12-09T12:45:27.655546+00:00",
   "clv": 0.02126
  },
  {
@@ -8450,7 +8450,7 @@
   "closing_fair_prob": 0.5512,
   "closing_fair_odds": 1.814,
   "closing_sharp_odds": 1.7299,
-  "closing_at": "2026-12-09T12:40:27.656512+00:00",
+  "closing_at": "2026-12-09T12:45:27.655546+00:00",
   "clv": 0.04177
  },
  {
@@ -8472,7 +8472,7 @@
   "closing_fair_prob": 0.44202,
   "closing_fair_odds": 2.262,
   "closing_sharp_odds": 2.1,
-  "closing_at": "2026-12-09T12:40:27.656512+00:00",
+  "closing_at": "2026-12-09T12:45:27.655546+00:00",
   "clv": 0.05643
  },
  {
@@ -8491,11 +8491,11 @@
   "band": "1.50–1.80",
   "trigger": "normál",
   "bet": false,
-  "closing_fair_prob": 0.46907,
-  "closing_fair_odds": 2.132,
-  "closing_sharp_odds": 2.01,
-  "closing_at": "2026-12-09T12:40:27.656512+00:00",
-  "clv": -0.17444
+  "closing_fair_prob": 0.47609,
+  "closing_fair_odds": 2.1,
+  "closing_sharp_odds": 1.98,
+  "closing_at": "2026-12-09T12:45:27.655546+00:00",
+  "clv": -0.16209
  },
  {
   "fixture_id": "pin:1641550135",
@@ -8516,7 +8516,7 @@
   "closing_fair_prob": 0.29518,
   "closing_fair_odds": 3.388,
   "closing_sharp_odds": 2.94,
-  "closing_at": "2026-12-09T12:40:27.656512+00:00",
+  "closing_at": "2026-12-09T12:45:27.655546+00:00",
   "clv": 0.10693
  },
  {
@@ -8534,7 +8534,12 @@
   "ev": 0.13168,
   "band": "2.50–5.00",
   "trigger": "normál",
-  "bet": false
+  "bet": false,
+  "closing_fair_prob": 0.38362,
+  "closing_fair_odds": 2.607,
+  "closing_sharp_odds": 2.38,
+  "closing_at": "2026-12-09T12:45:27.655546+00:00",
+  "clv": 0.13168
  },
  {
   "fixture_id": "pin:1641550136",
@@ -8551,7 +8556,12 @@
   "ev": 0.06494,
   "band": "2.10–2.50",
   "trigger": "normál",
-  "bet": false
+  "bet": false,
+  "closing_fair_prob": 0.48628,
+  "closing_fair_odds": 2.056,
+  "closing_sharp_odds": 1.9434,
+  "closing_at": "2026-12-09T12:45:27.655546+00:00",
+  "clv": 0.06494
  },
  {
   "fixture_id": "pin:1641550136",
@@ -8567,6 +8577,28 @@
   "fair_prob": 0.56001,
   "ev": 0.05841,
   "band": "1.80–2.10",
+  "trigger": "normál",
+  "bet": false,
+  "closing_fair_prob": 0.56001,
+  "closing_fair_odds": 1.786,
+  "closing_sharp_odds": 1.6944,
+  "closing_at": "2026-12-09T12:45:27.655546+00:00",
+  "clv": 0.05841
+ },
+ {
+  "fixture_id": "pin:1641550136",
+  "market_id": 1068,
+  "outcome_id": 1068,
+  "first_at": "2026-12-09T12:45:27.655546+00:00",
+  "start": "2026-12-09T13:45:00Z",
+  "home": "Arkadag",
+  "away": "Al-Jazeera (UAE)",
+  "tournament": "Ázsiai BL 2, B csoport",
+  "label": "Ázsiai hendikep: Arkadag (-0.5)",
+  "odds": 4.05,
+  "fair_prob": 0.27074,
+  "ev": 0.09649,
+  "band": "2.50–5.00",
   "trigger": "normál",
   "bet": false
  }
