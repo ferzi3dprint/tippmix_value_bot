@@ -1,37 +1,5 @@
 [
  {
-  "time": "2026-12-08T18:17:01.948827+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-08T18:22:01.947879+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-08T18:27:01.948022+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-08T18:32:01.948135+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
   "time": "2026-12-08T18:37:01.948322+00:00",
   "mode": "hu",
   "settled": 0,
@@ -21823,6 +21791,304 @@
    "-0.7% Dortmund – Internazionale · Ázsiai hendikep: Internazionale (-0) @1.75 (fair 1.762)",
    "-0.7% Libertas Livorno – Broni · Győztes (hosszabbítással): Libertas Livorno győz @1.65 (fair 1.661)",
    "-0.9% Benfica – OFI · Gólszám 5.5: Kevesebb @1.22 (fair 1.231)"
+  ],
+  "replayed": 0,
+  "replay_due": 0,
+  "replay_bets": 0,
+  "snapshots": 0,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-09T19:16:33.952018+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "ip_limit"
+   },
+   "live_fixtures": 249
+  },
+  "top_ev": [
+   "+1.8% Arsenal – Real Madrid · 1X2: Arsenal győz @2.34 (fair 2.298)",
+   "+1.5% PSV – Atl. Madrid · 1X2: Döntetlen @4.05 (fair 3.988)",
+   "+0.6% Liverpool – Porto · Gólszám 2: Több @1.28 (fair 1.272)",
+   "+0.5% Liverpool – Porto · Gólszám 3: Több @1.99 (fair 1.981)",
+   "+0.3% Liverpool – Porto · Gólszám 2.5: Több @1.61 (fair 1.606)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 1,
+  "fast": true,
+  "fixtures_checked": 41,
+  "fixtures_both": 36,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 23,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-0.3% Liverpool – Porto · Gólszám 4: Kevesebb @1.33 (fair 1.334)",
+   "-0.7% Dortmund – Internazionale · Ázsiai hendikep: Internazionale (-0) @1.75 (fair 1.762)",
+   "-0.7% Libertas Livorno – Broni · Győztes (hosszabbítással): Libertas Livorno győz @1.65 (fair 1.661)",
+   "-1.1% Liverpool – Porto · Gólszám 3.5: Kevesebb @1.61 (fair 1.628)",
+   "-1.1% Dortmund – Internazionale · 1X2: Internazionale győz @2.35 (fair 2.376)"
+  ],
+  "snapshots": 41,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-09T19:21:33.953515+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnapi:Basketball": 199,
+    "pinnodds:Ice Hockey": 140
+   },
+   "pinnfeed": {
+    "disabled": "ip_limit"
+   },
+   "live_fixtures": 249
+  },
+  "top_ev": [
+   "+1.8% Arsenal – Real Madrid · 1X2: Arsenal győz @2.34 (fair 2.298)",
+   "+1.5% PSV – Atl. Madrid · 1X2: Döntetlen @4.05 (fair 3.988)",
+   "+1.0% Liverpool – Porto · Gólszám 3: Több @2.0 (fair 1.981)",
+   "+0.6% Liverpool – Porto · Gólszám 2: Több @1.28 (fair 1.272)",
+   "+0.3% Liverpool – Porto · Gólszám 2.5: Több @1.61 (fair 1.606)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 1,
+  "fast": true,
+  "fixtures_checked": 41,
+  "fixtures_both": 36,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 23,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-0.3% Liverpool – Porto · Gólszám 4: Kevesebb @1.33 (fair 1.334)",
+   "-0.7% Dortmund – Internazionale · Ázsiai hendikep: Internazionale (-0) @1.75 (fair 1.762)",
+   "-0.7% Libertas Livorno – Broni · Győztes (hosszabbítással): Libertas Livorno győz @1.65 (fair 1.661)",
+   "-1.1% Liverpool – Porto · Gólszám 3.5: Kevesebb @1.61 (fair 1.628)",
+   "-1.1% Dortmund – Internazionale · 1X2: Internazionale győz @2.35 (fair 2.376)"
+  ],
+  "snapshots": 41,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-09T19:26:33.952409+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "ip_limit"
+   },
+   "live_fixtures": 249
+  },
+  "top_ev": [
+   "+1.8% Arsenal – Real Madrid · 1X2: Arsenal győz @2.34 (fair 2.298)",
+   "+1.5% PSV – Atl. Madrid · 1X2: Döntetlen @4.05 (fair 3.988)",
+   "+1.0% Liverpool – Porto · Gólszám 3: Több @2.0 (fair 1.981)",
+   "+0.6% Liverpool – Porto · Gólszám 2: Több @1.28 (fair 1.272)",
+   "+0.3% Liverpool – Porto · Gólszám 2.5: Több @1.61 (fair 1.606)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 24,
+  "fixtures_both": 20,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 15,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-0.3% Liverpool – Porto · Gólszám 4: Kevesebb @1.33 (fair 1.334)",
+   "-0.7% Dortmund – Internazionale · Ázsiai hendikep: Internazionale (-0) @1.75 (fair 1.762)",
+   "-0.7% Libertas Livorno – Broni · Győztes (hosszabbítással): Libertas Livorno győz @1.65 (fair 1.661)",
+   "-1.1% Liverpool – Porto · Gólszám 3.5: Kevesebb @1.61 (fair 1.628)",
+   "-1.1% Dortmund – Internazionale · 1X2: Internazionale győz @2.35 (fair 2.376)"
+  ],
+  "snapshots": 41,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-09T19:31:33.953164+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "boosts": 0,
+  "kit_prefetch": {},
+  "classic": {
+   "events": 362,
+   "paired": 120,
+   "classic_only": 20
+  },
+  "tippmix_matches": 664,
+  "pinnacle_fixtures": 1078,
+  "paired": 242,
+  "by_sport": {
+   "Soccer": [
+    144,
+    103
+   ],
+   "Tennis": [
+    169,
+    26
+   ],
+   "Basketball": [
+    115,
+    81
+   ],
+   "Ice Hockey": [
+    19,
+    27
+   ],
+   "Handball": [
+    18,
+    0
+   ],
+   "Volleyball": [
+    23,
+    0
+   ],
+   "Table Tennis": [
+    34,
+    0
+   ],
+   "Cricket": [
+    16,
+    4
+   ],
+   "Badminton": [
+    33,
+    0
+   ],
+   "Darts": [
+    0,
+    0
+   ],
+   "Futsal": [
+    1,
+    0
+   ],
+   "Waterpolo": [
+    0,
+    0
+   ],
+   "ESport Counter-Strike": [
+    7,
+    0
+   ],
+   "ESport Dota": [
+    2,
+    0
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    69,
+    0
+   ],
+   "eBasketball": [
+    14,
+    0
+   ],
+   "American Football": [
+    0,
+    0
+   ],
+   "Boxing": [
+    0,
+    1
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    0
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    0,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    0,
+    0
+   ]
+  },
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "ip_limit"
+   },
+   "live_fixtures": 238
+  },
+  "top_ev": [
+   "+1.8% Arsenal – Real Madrid · 1X2: Arsenal győz @2.34 (fair 2.298)",
+   "+1.0% FC Andorra – Mallorca · 1X2: Mallorca győz @3.05 (fair 3.02)",
+   "+0.6% Liverpool – Porto · Gólszám 2: Több @1.28 (fair 1.272)",
+   "+0.6% PSV – Atl. Madrid · Gólszám 3: Több @1.76 (fair 1.75)",
+   "+0.5% Liverpool – Porto · Gólszám 3: Több @1.99 (fair 1.981)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 1,
+  "fast": false,
+  "fixtures_checked": 89,
+  "fixtures_both": 45,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 49,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-0.3% Liverpool – Porto · Gólszám 4: Kevesebb @1.33 (fair 1.334)",
+   "-0.7% Dortmund – Internazionale · Ázsiai hendikep: Internazionale (-0) @1.75 (fair 1.762)",
+   "-0.7% Libertas Livorno – Broni · Győztes (hosszabbítással): Libertas Livorno győz @1.65 (fair 1.661)",
+   "-1.1% Liverpool – Porto · Gólszám 3.5: Kevesebb @1.61 (fair 1.628)",
+   "-1.1% Dortmund – Internazionale · 1X2: Internazionale győz @2.35 (fair 2.376)"
   ],
   "replayed": 0,
   "replay_due": 0,
