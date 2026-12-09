@@ -1,308 +1,5 @@
 [
  {
-  "time": "2026-12-08T19:14:13.779018+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 2,
-  "boosts": 0,
-  "kit_prefetch": {},
-  "classic": {
-   "events": 381,
-   "paired": 157,
-   "classic_only": 15
-  },
-  "tippmix_matches": 919,
-  "pinnacle_fixtures": 1187,
-  "paired": 372,
-  "by_sport": {
-   "Soccer": [
-    195,
-    138
-   ],
-   "Tennis": [
-    251,
-    45
-   ],
-   "Basketball": [
-    178,
-    146
-   ],
-   "Ice Hockey": [
-    28,
-    31
-   ],
-   "Handball": [
-    15,
-    10
-   ],
-   "Volleyball": [
-    52,
-    0
-   ],
-   "Table Tennis": [
-    36,
-    0
-   ],
-   "Cricket": [
-    22,
-    2
-   ],
-   "Badminton": [
-    20,
-    0
-   ],
-   "Darts": [
-    10,
-    0
-   ],
-   "Futsal": [
-    6,
-    0
-   ],
-   "Waterpolo": [
-    2,
-    0
-   ],
-   "ESport Counter-Strike": [
-    8,
-    0
-   ],
-   "ESport Dota": [
-    3,
-    0
-   ],
-   "ESport League of Legends": [
-    0,
-    0
-   ],
-   "eSoccer": [
-    83,
-    0
-   ],
-   "eBasketball": [
-    10,
-    0
-   ],
-   "American Football": [
-    0,
-    0
-   ],
-   "Boxing": [
-    0,
-    0
-   ],
-   "MMA": [
-    0,
-    0
-   ],
-   "Snooker": [
-    0,
-    0
-   ],
-   "Rugby": [
-    0,
-    0
-   ],
-   "Aussie Rules": [
-    0,
-    0
-   ],
-   "Squash": [
-    0,
-    0
-   ],
-   "Baseball": [
-    0,
-    0
-   ],
-   "Beach Volley": [
-    0,
-    0
-   ],
-   "Bandy": [
-    0,
-    0
-   ],
-   "Floorball": [
-    0,
-    0
-   ]
-  },
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "soccer": 670,
-    "tennis": 163,
-    "paired": 0
-   },
-   "live_fixtures": 372
-  },
-  "top_ev": [
-   "+1.0% Nouakchott King's – Kaedi FC · Gólszám 2: Több @1.7 (fair 1.683)",
-   "+0.2% Napoli – FC Bruges · 1X2: Napoli győz @1.83 (fair 1.826)",
-   "+0.0% AEK Athén – Galatasaray · Gólszám 2: Több @1.34 (fair 1.339)",
-   "-0.2% Horsham – Torquay Utd. · Gólszám 2: Több @1.32 (fair 1.323)",
-   "-0.7% Bayern München – Slavia Praha · Ázsiai hendikep: Bayern München (-1.25) @1.31 (fair 1.319)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 6,
-  "fast": false,
-  "fixtures_checked": 200,
-  "fixtures_both": 94,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 79,
-  "classic_candidates": 2,
-  "top_ev_classic": [
-   "+3.7% Osasco – Uniao Corinthians · Összpontszám (hosszabbítással) 159.5: Kevesebb @1.83 (fair 1.765)",
-   "+3.5% Gornik Zabrze – Avia Swidnik · Gólszám 3.25: Kevesebb @2.06 (fair 1.991)",
-   "+3.4% Gornik Zabrze – Avia Swidnik · Gólszám 3: Kevesebb @2.42 (fair 2.341)",
-   "+2.7% Gornik Zabrze – Avia Swidnik · Gólszám 3.5: Kevesebb @1.84 (fair 1.791)",
-   "-0.9% Odisha FC – Goa · Gólszám 3: Kevesebb @1.53 (fair 1.543)"
-  ],
-  "replayed": 0,
-  "replay_due": 0,
-  "replay_bets": 0,
-  "snapshots": 0,
-  "placed": 2,
-  "not_executable": 0,
-  "api_calls": 4,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-08T19:21:18.535603+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 1,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "soccer": 670,
-    "tennis": 161,
-    "paired": 0
-   },
-   "live_fixtures": 372
-  },
-  "top_ev": [
-   "+1.0% Nouakchott King's – Kaedi FC · Gólszám 2: Több @1.7 (fair 1.683)",
-   "+0.8% Wrexham – Charlton · 1X2: Wrexham győz @1.7 (fair 1.687)",
-   "+0.0% AEK Athén – Galatasaray · Gólszám 2: Több @1.34 (fair 1.339)",
-   "-0.2% Horsham – Torquay Utd. · Gólszám 2: Több @1.32 (fair 1.323)",
-   "-0.7% Bayern München – Slavia Praha · Ázsiai hendikep: Bayern München (-1.25) @1.31 (fair 1.319)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 1,
-  "fast": true,
-  "fixtures_checked": 56,
-  "fixtures_both": 42,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 24,
-  "classic_candidates": 2,
-  "top_ev_classic": [
-   "+4.0% Tenerife – London Lions · Hendikep (hosszabbítással): Tenerife (-11.5) @1.69 (fair 1.625)",
-   "+3.1% Tenerife – London Lions · Hendikep (hosszabbítással): Tenerife (-12.5) @1.78 (fair 1.726)",
-   "+1.6% Tenerife – London Lions · Hendikep (hosszabbítással): Tenerife (-13.5) @1.89 (fair 1.86)",
-   "-1.0% Millwall – Sheffield Utd. · Gólszám 2.75: Kevesebb @1.61 (fair 1.626)",
-   "-1.2% Bayern München – Slavia Praha · Gólszám 5: Kevesebb @1.36 (fair 1.376)"
-  ],
-  "snapshots": 56,
-  "placed": 1,
-  "not_executable": 0,
-  "api_calls": 3,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-08T19:26:18.535402+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "soccer": 670,
-    "tennis": 159,
-    "paired": 0
-   },
-   "live_fixtures": 372
-  },
-  "top_ev": [
-   "+0.0% AEK Athén – Galatasaray · Gólszám 2: Több @1.34 (fair 1.339)",
-   "-1.0% Napoli – FC Bruges · Ázsiai hendikep: FC Bruges (+1.75) @1.34 (fair 1.353)",
-   "-1.1% Bayern München – Slavia Praha · Gólszám 3: Több @1.31 (fair 1.324)",
-   "-1.2% Manchester Utd. – RB Leipzig · Ázsiai hendikep: Manchester Utd. (+0.5) @1.38 (fair 1.397)",
-   "-1.3% Napoli – FC Bruges · 1X2: Napoli győz @1.77 (fair 1.793)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 1,
-  "fast": true,
-  "fixtures_checked": 17,
-  "fixtures_both": 13,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 11,
-  "classic_candidates": 2,
-  "top_ev_classic": [
-   "+5.2% Tenerife – London Lions · Hendikep (hosszabbítással): Tenerife (-11.5) @1.71 (fair 1.625)",
-   "+4.3% Tenerife – London Lions · Hendikep (hosszabbítással): Tenerife (-12.5) @1.8 (fair 1.726)",
-   "+2.7% Tenerife – London Lions · Hendikep (hosszabbítással): Tenerife (-13.5) @1.91 (fair 1.86)",
-   "-1.2% Bayern München – Slavia Praha · Gólszám 5: Kevesebb @1.36 (fair 1.376)",
-   "-1.6% Birmingham – Watford · Ázsiai hendikep: Birmingham (-0.75) @1.53 (fair 1.555)"
-  ],
-  "snapshots": 56,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-08T19:31:18.535382+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "soccer": 668,
-    "tennis": 157,
-    "paired": 0
-   },
-   "live_fixtures": 372
-  },
-  "top_ev": [
-   "+0.0% AEK Athén – Galatasaray · Gólszám 2: Több @1.34 (fair 1.339)",
-   "-0.9% Birmingham – Watford · Ázsiai hendikep: Birmingham (-1) @1.71 (fair 1.726)",
-   "-1.0% Napoli – FC Bruges · Ázsiai hendikep: FC Bruges (+1.75) @1.34 (fair 1.353)",
-   "-1.2% Manchester Utd. – RB Leipzig · Ázsiai hendikep: Manchester Utd. (+0.5) @1.38 (fair 1.397)",
-   "-1.3% Birmingham – Watford · Ázsiai hendikep: Birmingham (-0.5) @1.43 (fair 1.449)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 17,
-  "fixtures_both": 12,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 11,
-  "classic_candidates": 2,
-  "top_ev_classic": [
-   "+5.2% Tenerife – London Lions · Hendikep (hosszabbítással): Tenerife (-11.5) @1.71 (fair 1.625)",
-   "+4.3% Tenerife – London Lions · Hendikep (hosszabbítással): Tenerife (-12.5) @1.8 (fair 1.726)",
-   "+2.7% Tenerife – London Lions · Hendikep (hosszabbítással): Tenerife (-13.5) @1.91 (fair 1.86)",
-   "-0.3% Birmingham – Watford · Ázsiai hendikep: Birmingham (-0.75) @1.55 (fair 1.555)",
-   "-1.2% Bayern München – Slavia Praha · Gólszám 5: Kevesebb @1.36 (fair 1.376)"
-  ],
-  "snapshots": 57,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-08T19:36:18.535565+00:00",
   "mode": "hu",
   "settled": 0,
@@ -22340,6 +22037,304 @@
    "-1.4% Independiente Santa Fe – Independiente Medellin · Gólszám 3.5: Kevesebb @1.41 (fair 1.431)",
    "-2.0% Independiente Santa Fe – Independiente Medellin · Ázsiai hendikep: Independiente Santa Fe (+0.25) @1.35 (fair 1.377)",
    "-2.3% Independiente Santa Fe – Independiente Medellin · Gólszám 2.75: Kevesebb @1.82 (fair 1.863)"
+  ],
+  "replayed": 0,
+  "replay_due": 0,
+  "replay_bets": 0,
+  "snapshots": 0,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-09T20:16:33.953395+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "ip_limit"
+   },
+   "live_fixtures": 205
+  },
+  "top_ev": [
+   "-3.4% Oscar Brown – Haruto Ishikawa · Győztes: Oscar Brown győz @1.01 (fair 1.046)",
+   "-4.0% Harry Pugh – Fons Van Sambeek · Játékszám 19.5: Kevesebb @1.72 (fair 1.791)",
+   "-4.1% Cody Atkinson – Hayden Jones · Győztes: Hayden Jones győz @1.06 (fair 1.105)",
+   "-4.2% Chen Dong – Nick Beamish · Játékszám 19.5: Kevesebb @1.8 (fair 1.88)",
+   "-5.3% Nikolas Baker – Kai Milburn · Játékszám 21.5: Kevesebb @1.78 (fair 1.88)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 1,
+  "fast": true,
+  "fixtures_checked": 12,
+  "fixtures_both": 11,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 1,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-4.3% Sam Houston State Bearkats – Denver Pioneers · Győztes (hosszabbítással): Sam Houston State Bearkats győz @1.26 (fair 1.316)",
+   "-7.2% Sam Houston State Bearkats – Denver Pioneers · Hendikep (hosszabbítással): Sam Houston State Bearkats (-7.5) @1.83 (fair 1.972)",
+   "-9.2% Sam Houston State Bearkats – Denver Pioneers · Összpontszám (hosszabbítással) 147.5: Kevesebb @1.8 (fair 1.982)",
+   "-10.8% Sam Houston State Bearkats – Denver Pioneers · Összpontszám (hosszabbítással) 147.5: Több @1.8 (fair 2.019)",
+   "-12.8% Sam Houston State Bearkats – Denver Pioneers · Hendikep (hosszabbítással): Denver Pioneers (+7.5) @1.77 (fair 2.029)"
+  ],
+  "snapshots": 12,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-09T20:21:33.954749+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnapi:Tennis": 75,
+    "pinnodds:Soccer": 569
+   },
+   "pinnfeed": {
+    "disabled": "ip_limit"
+   },
+   "live_fixtures": 205
+  },
+  "top_ev": [
+   "-3.4% Oscar Brown – Haruto Ishikawa · Győztes: Oscar Brown győz @1.01 (fair 1.046)",
+   "-4.0% Harry Pugh – Fons Van Sambeek · Játékszám 19.5: Kevesebb @1.72 (fair 1.791)",
+   "-4.1% Cody Atkinson – Hayden Jones · Győztes: Hayden Jones győz @1.06 (fair 1.105)",
+   "-4.2% Chen Dong – Nick Beamish · Játékszám 19.5: Kevesebb @1.8 (fair 1.88)",
+   "-5.3% Nikolas Baker – Kai Milburn · Játékszám 21.5: Kevesebb @1.78 (fair 1.88)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 1,
+  "fast": true,
+  "fixtures_checked": 12,
+  "fixtures_both": 11,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 1,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-4.3% Sam Houston State Bearkats – Denver Pioneers · Győztes (hosszabbítással): Sam Houston State Bearkats győz @1.26 (fair 1.316)",
+   "-7.2% Sam Houston State Bearkats – Denver Pioneers · Hendikep (hosszabbítással): Sam Houston State Bearkats (-7.5) @1.83 (fair 1.972)",
+   "-9.2% Sam Houston State Bearkats – Denver Pioneers · Összpontszám (hosszabbítással) 147.5: Kevesebb @1.8 (fair 1.982)",
+   "-10.8% Sam Houston State Bearkats – Denver Pioneers · Összpontszám (hosszabbítással) 147.5: Több @1.8 (fair 2.019)",
+   "-12.8% Sam Houston State Bearkats – Denver Pioneers · Hendikep (hosszabbítással): Denver Pioneers (+7.5) @1.77 (fair 2.029)"
+  ],
+  "snapshots": 12,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-09T20:26:33.953748+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "ip_limit"
+   },
+   "live_fixtures": 205
+  },
+  "top_ev": [
+   "-3.4% Oscar Brown – Haruto Ishikawa · Győztes: Oscar Brown győz @1.01 (fair 1.046)",
+   "-4.0% Harry Pugh – Fons Van Sambeek · Játékszám 19.5: Kevesebb @1.72 (fair 1.791)",
+   "-4.1% Cody Atkinson – Hayden Jones · Győztes: Hayden Jones győz @1.06 (fair 1.105)",
+   "-4.2% Chen Dong – Nick Beamish · Játékszám 19.5: Kevesebb @1.8 (fair 1.88)",
+   "-5.3% Nikolas Baker – Kai Milburn · Játékszám 21.5: Kevesebb @1.78 (fair 1.88)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 1,
+  "fast": true,
+  "fixtures_checked": 12,
+  "fixtures_both": 11,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 1,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-4.3% Sam Houston State Bearkats – Denver Pioneers · Győztes (hosszabbítással): Sam Houston State Bearkats győz @1.26 (fair 1.316)",
+   "-7.2% Sam Houston State Bearkats – Denver Pioneers · Hendikep (hosszabbítással): Sam Houston State Bearkats (-7.5) @1.83 (fair 1.972)",
+   "-9.2% Sam Houston State Bearkats – Denver Pioneers · Összpontszám (hosszabbítással) 147.5: Kevesebb @1.8 (fair 1.982)",
+   "-10.8% Sam Houston State Bearkats – Denver Pioneers · Összpontszám (hosszabbítással) 147.5: Több @1.8 (fair 2.019)",
+   "-12.8% Sam Houston State Bearkats – Denver Pioneers · Hendikep (hosszabbítással): Denver Pioneers (+7.5) @1.77 (fair 2.029)"
+  ],
+  "snapshots": 12,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-09T20:31:33.954748+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "boosts": 0,
+  "kit_prefetch": {},
+  "classic": {
+   "events": 320,
+   "paired": 98,
+   "classic_only": 22
+  },
+  "tippmix_matches": 673,
+  "pinnacle_fixtures": 1075,
+  "paired": 212,
+  "by_sport": {
+   "Soccer": [
+    114,
+    74
+   ],
+   "Tennis": [
+    203,
+    29
+   ],
+   "Basketball": [
+    112,
+    77
+   ],
+   "Ice Hockey": [
+    19,
+    27
+   ],
+   "Handball": [
+    20,
+    0
+   ],
+   "Volleyball": [
+    27,
+    0
+   ],
+   "Table Tennis": [
+    55,
+    0
+   ],
+   "Cricket": [
+    17,
+    4
+   ],
+   "Badminton": [
+    38,
+    0
+   ],
+   "Darts": [
+    0,
+    0
+   ],
+   "Futsal": [
+    1,
+    0
+   ],
+   "Waterpolo": [
+    0,
+    0
+   ],
+   "ESport Counter-Strike": [
+    7,
+    0
+   ],
+   "ESport Dota": [
+    2,
+    0
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    46,
+    0
+   ],
+   "eBasketball": [
+    12,
+    0
+   ],
+   "American Football": [
+    0,
+    0
+   ],
+   "Boxing": [
+    0,
+    1
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    0
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    0,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    0,
+    0
+   ]
+  },
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "ip_limit"
+   },
+   "live_fixtures": 207
+  },
+  "top_ev": [
+   "+0.9% FC Köbenhavn – Lugano · Gólszám 1.5: Több @1.21 (fair 1.199)",
+   "+0.1% Kajrat Almati – CS Univ. Craiova · Gólszám 1.5: Több @1.38 (fair 1.378)",
+   "-0.1% Kajrat Almati – CS Univ. Craiova · Gólszám 2: Több @1.61 (fair 1.612)",
+   "-0.2% Kajrat Almati – CS Univ. Craiova · Ázsiai hendikep: CS Univ. Craiova (+0.5) @1.4 (fair 1.403)",
+   "-0.2% Getafe – Inter Club d'Escaldes · 1X2: Getafe győz @1.19 (fair 1.193)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 1,
+  "fast": false,
+  "fixtures_checked": 142,
+  "fixtures_both": 77,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 77,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-0.8% Hapoel Beer Sheva – Juventus · Gólszám 5.5: Kevesebb @1.12 (fair 1.129)",
+   "-1.3% Brann Bergen – Braga · Gólszám 4.5: Kevesebb @1.18 (fair 1.195)",
+   "-1.4% AS Marsa – CS Sfaxien · Gólszám 2.5: Kevesebb @1.32 (fair 1.339)",
+   "-1.5% Kuopio PS – CSZKA Szófia · Gólszám 4.5: Kevesebb @1.16 (fair 1.177)",
+   "-1.5% AZ Alkmaar – Sturm Graz · Gólszám 5.5: Kevesebb @1.1 (fair 1.117)"
   ],
   "replayed": 0,
   "replay_due": 0,
