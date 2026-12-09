@@ -1,29 +1,5 @@
 [
  {
-  "time": "2026-12-08T05:30:04.031804+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-08T05:35:04.032086+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-08T05:40:04.032081+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
   "time": "2026-12-08T05:45:04.032218+00:00",
   "mode": "hu",
   "settled": 0,
@@ -11358,6 +11334,250 @@
   "placed": 0,
   "not_executable": 0,
   "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-09T06:07:19.331599+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnapi:Basketball": 218,
+    "pinnodds:Soccer": 679
+   },
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 388
+  },
+  "top_ev": [
+   "-2.1% Abraham Asaba – Muhammad Talha Khan · Játékszám 18.5: Kevesebb @1.74 (fair 1.778)",
+   "-4.1% Abraham Asaba – Muhammad Talha Khan · Győztes: Abraham Asaba győz @1.15 (fair 1.199)",
+   "-5.9% Union Bank of India – Iron Born FC · Gólszám 4: Több @1.9 (fair 2.018)",
+   "-6.0% Aqeel Khan – Dominik Palan · Győztes: Dominik Palan győz @1.12 (fair 1.191)",
+   "-6.0% Cemil Tugra Duran – Adrian Arcon · Győztes: Cemil Tugra Duran győz @1.44 (fair 1.532)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 3,
+  "fast": true,
+  "fixtures_checked": 6,
+  "fixtures_both": 6,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 0,
+  "classic_candidates": 0,
+  "top_ev_classic": [],
+  "snapshots": 6,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-09T06:12:19.330962+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 388
+  },
+  "top_ev": [
+   "-2.1% Abraham Asaba – Muhammad Talha Khan · Játékszám 18.5: Kevesebb @1.74 (fair 1.778)",
+   "-4.1% Abraham Asaba – Muhammad Talha Khan · Győztes: Abraham Asaba győz @1.15 (fair 1.199)",
+   "-6.0% Aqeel Khan – Dominik Palan · Győztes: Dominik Palan győz @1.12 (fair 1.191)",
+   "-6.0% Cemil Tugra Duran – Adrian Arcon · Győztes: Cemil Tugra Duran győz @1.44 (fair 1.532)",
+   "-7.2% Garuda Yaksa – Dewa United · Ázsiai hendikep: Dewa United (-1.5) @1.98 (fair 2.133)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 2,
+  "fast": true,
+  "fixtures_checked": 5,
+  "fixtures_both": 5,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 0,
+  "classic_candidates": 0,
+  "top_ev_classic": [],
+  "snapshots": 6,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-09T06:17:19.331079+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "boosts": 0,
+  "kit_prefetch": {},
+  "classic": {
+   "events": 342,
+   "paired": 156,
+   "classic_only": 23
+  },
+  "tippmix_matches": 1017,
+  "pinnacle_fixtures": 1295,
+  "paired": 436,
+  "by_sport": {
+   "Soccer": [
+    251,
+    189
+   ],
+   "Tennis": [
+    269,
+    50
+   ],
+   "Basketball": [
+    205,
+    147
+   ],
+   "Ice Hockey": [
+    37,
+    37
+   ],
+   "Handball": [
+    23,
+    9
+   ],
+   "Volleyball": [
+    50,
+    0
+   ],
+   "Table Tennis": [
+    32,
+    0
+   ],
+   "Cricket": [
+    25,
+    4
+   ],
+   "Badminton": [
+    38,
+    0
+   ],
+   "Darts": [
+    15,
+    0
+   ],
+   "Futsal": [
+    6,
+    0
+   ],
+   "Waterpolo": [
+    4,
+    0
+   ],
+   "ESport Counter-Strike": [
+    13,
+    0
+   ],
+   "ESport Dota": [
+    4,
+    0
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    37,
+    0
+   ],
+   "eBasketball": [
+    8,
+    0
+   ],
+   "American Football": [
+    0,
+    0
+   ],
+   "Boxing": [
+    0,
+    0
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    0
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    0,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    0,
+    0
+   ]
+  },
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 386
+  },
+  "top_ev": [
+   "-1.7% Seoul E-Land – Gwangju · Gólszám 1.5: Több @1.31 (fair 1.333)",
+   "-2.1% Gamba Osaka – Urawa RD · Gólszám 1.5: Több @1.24 (fair 1.266)",
+   "-2.1% Kolosz Kovalivka – Polisszja Zsitomir · 1X2: Polisszja Zsitomir győz @1.4 (fair 1.43)",
+   "-2.1% Abraham Asaba – Muhammad Talha Khan · Játékszám 18.5: Kevesebb @1.74 (fair 1.778)",
+   "-2.3% Mediorreal Arias Valentina – Gabriela Kawano Cho · Győztes: Mediorreal Arias Valentina győz @1.08 (fair 1.106)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 12,
+  "fast": false,
+  "fixtures_checked": 107,
+  "fixtures_both": 67,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 28,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-2.3% Beijing Royal Fighters – Fujian Sturgeons · Győztes (hosszabbítással): Beijing Royal Fighters győz @1.08 (fair 1.106)",
+   "-2.6% Machida Zelvia – Tokyo Verdy · Gólszám 3.5: Kevesebb @1.27 (fair 1.303)",
+   "-2.6% Zhejiang Golden Bulls – Ningbo Rockets · Győztes (hosszabbítással): Zhejiang Golden Bulls győz @1.03 (fair 1.058)",
+   "-2.8% Kashima Antlers – Cerezo Osaka · Gólszám 4.5: Kevesebb @1.23 (fair 1.265)",
+   "-3.1% Kolosz Kovalivka – Polisszja Zsitomir · Ázsiai hendikep: Polisszja Zsitomir (-0.75) @1.48 (fair 1.527)"
+  ],
+  "replayed": 0,
+  "replay_due": 0,
+  "replay_bets": 0,
+  "snapshots": 0,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 3,
   "free_calls": 0
  }
 ]
