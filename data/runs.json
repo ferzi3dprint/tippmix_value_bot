@@ -1,37 +1,5 @@
 [
  {
-  "time": "2026-12-08T17:41:22.933955+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-08T17:46:22.934016+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-08T17:51:22.934301+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-08T17:56:22.934332+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
   "time": "2026-12-08T17:57:01.947598+00:00",
   "mode": "hu",
   "settled": 0,
@@ -21288,6 +21256,304 @@
    "+2.2% Liverpool – Porto · Gólszám 3.75: Kevesebb @1.53 (fair 1.498)",
    "+2.1% Liverpool – Porto · Gólszám 3.25: Kevesebb @1.84 (fair 1.802)",
    "+1.0% Liverpool – Porto · Gólszám 3.5: Kevesebb @1.67 (fair 1.653)"
+  ],
+  "replayed": 0,
+  "replay_due": 0,
+  "replay_bets": 0,
+  "snapshots": 0,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-09T18:36:33.952782+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "ip_limit"
+   },
+   "live_fixtures": 281
+  },
+  "top_ev": [
+   "+0.8% Empoli – Südtirol · Gólszám 2: Több @1.74 (fair 1.726)",
+   "+0.7% Empoli – Südtirol · Gólszám 1.5: Több @1.44 (fair 1.429)",
+   "+0.2% Derby County – Bristol City · 1X2: Bristol City győz @2.8 (fair 2.795)",
+   "+0.2% Arsenal – Real Madrid · 1X2: Arsenal győz @2.36 (fair 2.356)",
+   "-0.4% Lens – Bodö/Glimt · Ázsiai hendikep: Lens (+0.5) @1.5 (fair 1.506)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 2,
+  "fast": true,
+  "fixtures_checked": 80,
+  "fixtures_both": 48,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 48,
+  "classic_candidates": 2,
+  "top_ev_classic": [
+   "+2.7% Liverpool – Porto · Gólszám 4: Kevesebb @1.38 (fair 1.344)",
+   "+2.3% Derby County – Bristol City · 1X2: Bristol City győz @2.86 (fair 2.795)",
+   "+2.2% Liverpool – Porto · Gólszám 3: Kevesebb @2.09 (fair 2.044)",
+   "+2.2% Liverpool – Porto · Gólszám 3.75: Kevesebb @1.53 (fair 1.498)",
+   "+2.1% Liverpool – Porto · Gólszám 3.25: Kevesebb @1.84 (fair 1.802)"
+  ],
+  "snapshots": 80,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-09T18:41:33.951296+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnapi:Basketball": 207,
+    "pinnodds:Tennis": 73
+   },
+   "pinnfeed": {
+    "disabled": "ip_limit"
+   },
+   "live_fixtures": 281
+  },
+  "top_ev": [
+   "+0.2% Derby County – Bristol City · 1X2: Bristol City győz @2.8 (fair 2.795)",
+   "+0.2% Arsenal – Real Madrid · 1X2: Arsenal győz @2.36 (fair 2.356)",
+   "-0.2% VfB Stuttgart – Lille · Ázsiai hendikep: VfB Stuttgart (+0.5) @1.39 (fair 1.393)",
+   "-0.4% Lens – Bodö/Glimt · Ázsiai hendikep: Lens (+0.5) @1.5 (fair 1.506)",
+   "-1.4% Liverpool – Porto · Ázsiai hendikep: Porto (+2) @1.25 (fair 1.267)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 1,
+  "fast": true,
+  "fixtures_checked": 46,
+  "fixtures_both": 31,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 26,
+  "classic_candidates": 2,
+  "top_ev_classic": [
+   "+2.7% Liverpool – Porto · Gólszám 4: Kevesebb @1.38 (fair 1.344)",
+   "+2.3% Derby County – Bristol City · 1X2: Bristol City győz @2.86 (fair 2.795)",
+   "+2.2% Liverpool – Porto · Gólszám 3: Kevesebb @2.09 (fair 2.044)",
+   "+2.2% Liverpool – Porto · Gólszám 3.75: Kevesebb @1.53 (fair 1.498)",
+   "+2.1% Liverpool – Porto · Gólszám 3.25: Kevesebb @1.84 (fair 1.802)"
+  ],
+  "snapshots": 80,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-09T18:46:33.952441+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "ip_limit"
+   },
+   "live_fixtures": 281
+  },
+  "top_ev": [
+   "+0.4% Liverpool – Porto · Ázsiai hendikep: Liverpool (+0) @1.29 (fair 1.285)",
+   "+0.2% Derby County – Bristol City · 1X2: Bristol City győz @2.8 (fair 2.795)",
+   "+0.2% Arsenal – Real Madrid · 1X2: Arsenal győz @2.36 (fair 2.356)",
+   "-0.2% VfB Stuttgart – Lille · Ázsiai hendikep: VfB Stuttgart (+0.5) @1.39 (fair 1.393)",
+   "-0.4% Lens – Bodö/Glimt · Ázsiai hendikep: Lens (+0.5) @1.5 (fair 1.506)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 1,
+  "fast": true,
+  "fixtures_checked": 46,
+  "fixtures_both": 32,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 26,
+  "classic_candidates": 1,
+  "top_ev_classic": [
+   "+2.7% Liverpool – Porto · Gólszám 4: Kevesebb @1.38 (fair 1.344)",
+   "+2.3% Derby County – Bristol City · 1X2: Bristol City győz @2.86 (fair 2.795)",
+   "+1.8% Liverpool – Porto · Gólszám 3: Kevesebb @2.08 (fair 2.044)",
+   "+1.5% Liverpool – Porto · Gólszám 3.25: Kevesebb @1.83 (fair 1.802)",
+   "+1.5% Liverpool – Porto · Gólszám 3.75: Kevesebb @1.52 (fair 1.498)"
+  ],
+  "snapshots": 80,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-09T18:51:33.951622+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "boosts": 0,
+  "kit_prefetch": {},
+  "classic": {
+   "events": 411,
+   "paired": 144,
+   "classic_only": 21
+  },
+  "tippmix_matches": 775,
+  "pinnacle_fixtures": 1090,
+  "paired": 285,
+  "by_sport": {
+   "Soccer": [
+    161,
+    118
+   ],
+   "Tennis": [
+    189,
+    26
+   ],
+   "Basketball": [
+    149,
+    108
+   ],
+   "Ice Hockey": [
+    22,
+    28
+   ],
+   "Handball": [
+    22,
+    0
+   ],
+   "Volleyball": [
+    44,
+    0
+   ],
+   "Table Tennis": [
+    33,
+    0
+   ],
+   "Cricket": [
+    16,
+    4
+   ],
+   "Badminton": [
+    33,
+    0
+   ],
+   "Darts": [
+    0,
+    0
+   ],
+   "Futsal": [
+    1,
+    0
+   ],
+   "Waterpolo": [
+    0,
+    0
+   ],
+   "ESport Counter-Strike": [
+    7,
+    0
+   ],
+   "ESport Dota": [
+    3,
+    0
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    78,
+    0
+   ],
+   "eBasketball": [
+    17,
+    0
+   ],
+   "American Football": [
+    0,
+    0
+   ],
+   "Boxing": [
+    0,
+    1
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    0
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    0,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    0,
+    0
+   ]
+  },
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "ip_limit"
+   },
+   "live_fixtures": 280
+  },
+  "top_ev": [
+   "+3.6% Liverpool – Porto · 1X2: Liverpool győz @1.72 (fair 1.66)",
+   "+2.7% Liverpool – Porto · Ázsiai hendikep: Liverpool (+0) @1.32 (fair 1.285)",
+   "+2.1% Liverpool – Porto · Ázsiai hendikep: Liverpool (-1) @2.16 (fair 2.115)",
+   "+1.0% Liverpool – Porto · Ázsiai hendikep: Liverpool (-0.5) @1.68 (fair 1.664)",
+   "+0.9% FC Köbenhavn – Lugano · Gólszám 1.5: Több @1.21 (fair 1.2)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 2,
+  "fast": false,
+  "fixtures_checked": 164,
+  "fixtures_both": 98,
+  "rejected_mismatch": 0,
+  "candidates": 2,
+  "steam_fixtures": 0,
+  "classic_checked": 93,
+  "classic_candidates": 1,
+  "top_ev_classic": [
+   "+2.7% Liverpool – Porto · Gólszám 4: Kevesebb @1.38 (fair 1.344)",
+   "+2.3% Derby County – Bristol City · 1X2: Bristol City győz @2.86 (fair 2.795)",
+   "+1.8% Liverpool – Porto · Gólszám 3: Kevesebb @2.08 (fair 2.044)",
+   "+1.5% Liverpool – Porto · Gólszám 3.25: Kevesebb @1.83 (fair 1.802)",
+   "+1.5% Liverpool – Porto · Gólszám 3.75: Kevesebb @1.52 (fair 1.498)"
   ],
   "replayed": 0,
   "replay_due": 0,
