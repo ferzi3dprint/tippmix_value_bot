@@ -9209,7 +9209,7 @@
   "closing_fair_prob": 0.46801,
   "closing_fair_odds": 2.137,
   "closing_sharp_odds": 1.97,
-  "closing_at": "2026-12-09T11:39:31.313525+00:00",
+  "closing_at": "2026-12-09T12:00:27.655464+00:00",
   "clv": -0.0359
  },
  {
@@ -9308,7 +9308,7 @@
   "closing_fair_prob": 0.4665,
   "closing_fair_odds": 2.144,
   "closing_sharp_odds": 1.99,
-  "closing_at": "2026-12-09T11:39:31.313525+00:00",
+  "closing_at": "2026-12-09T12:00:27.655464+00:00",
   "clv": -0.08566
  },
  {
@@ -9356,7 +9356,7 @@
  {
   "id": "7fb032340f",
   "placed_at": "2026-12-09T08:12:19.333787+00:00",
-  "status": "open",
+  "status": "settled",
   "exec_status": "ok",
   "fixture_id": "pin:1641518532",
   "sport": "Soccer",
@@ -9398,7 +9398,12 @@
   "closing_fair_odds": 1.982,
   "closing_sharp_odds": 1.854,
   "closing_at": "2026-12-09T08:37:19.334254+00:00",
-  "clv": -0.04155
+  "clv": -0.04155,
+  "result": "LOSE",
+  "payout": 0.0,
+  "profit": -3100.0,
+  "settled_at": "2026-12-09T12:00:27.655464+00:00",
+  "settled_by": "tippmix"
  },
  {
   "id": "5a315a3a3f",
@@ -9838,6 +9843,11 @@
   "expected_profit": 195.9,
   "channel": "classic",
   "exec_checked_at": "2026-12-09T11:45:17.165416+00:00",
-  "exec_odds": 1.91
+  "exec_odds": 1.91,
+  "closing_fair_prob": 0.56721,
+  "closing_fair_odds": 1.763,
+  "closing_sharp_odds": 1.6579,
+  "closing_at": "2026-12-09T12:00:27.655464+00:00",
+  "clv": 0.08336
  }
 ]
