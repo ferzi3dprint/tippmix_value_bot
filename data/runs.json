@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-12-08T14:06:22.928700+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
   "time": "2026-12-08T14:11:22.928671+00:00",
   "mode": "hu",
   "settled": 0,
@@ -18357,6 +18349,50 @@
   "fixtures_both": 23,
   "rejected_mismatch": 0,
   "candidates": 3,
+  "steam_fixtures": 0,
+  "classic_checked": 22,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-1.2% U19PAOK – U19Hoffenheim · Gólszám 3.5: Kevesebb @1.53 (fair 1.549)",
+   "-1.2% U19PAOK – U19Hoffenheim · Gólszám 3.75: Kevesebb @1.4 (fair 1.417)",
+   "-2.2% J.P. Ficovich – V. Bini · Győztes: J.P. Ficovich győz @1.04 (fair 1.063)",
+   "-2.3% U19PAOK – U19Hoffenheim · Gólszám 3.25: Kevesebb @1.64 (fair 1.679)",
+   "-2.4% Kauhajoen Karhu – Kipina · Összpontszám (hosszabbítással) 173.5: Több @1.78 (fair 1.824)"
+  ],
+  "snapshots": 46,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-09T14:58:34.154397+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "soccer": 620,
+    "tennis": 222,
+    "paired": 0
+   },
+   "live_fixtures": 408
+  },
+  "top_ev": [
+   "+14.3% Al Khalidiyah – Al-Kuwait · Ázsiai hendikep: Al-Kuwait (-1) @3.55 (fair 3.105)",
+   "+11.0% Al Khalidiyah – Al-Kuwait · Ázsiai hendikep: Al-Kuwait (-0.5) @2.31 (fair 2.081)",
+   "-1.0% Jokerit – Kärpät · Győztes (hosszabbítással): Kärpät győz @1.97 (fair 1.99)",
+   "-1.1% Jokerit – Kärpät · Hendikep (rendes játékidő): Kärpät (+1) @1.41 (fair 1.425)",
+   "-1.2% Lahti Pelicans – Ilves · Hendikep (rendes játékidő): Lahti Pelicans (+1) @1.72 (fair 1.74)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 5,
+  "fast": true,
+  "fixtures_checked": 46,
+  "fixtures_both": 23,
+  "rejected_mismatch": 0,
+  "candidates": 2,
   "steam_fixtures": 0,
   "classic_checked": 22,
   "classic_candidates": 0,
