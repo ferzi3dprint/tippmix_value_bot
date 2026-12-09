@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-12-08T10:40:35.716856+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
   "time": "2026-12-08T10:45:35.716809+00:00",
   "mode": "hu",
   "settled": 0,
@@ -15424,6 +15416,180 @@
   ],
   "snapshots": 55,
   "placed": 1,
+  "not_executable": 0,
+  "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-09T11:19:31.311854+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "boosts": 0,
+  "kit_prefetch": {},
+  "classic": {
+   "events": 535,
+   "paired": 235,
+   "classic_only": 30
+  },
+  "tippmix_matches": 1072,
+  "pinnacle_fixtures": 1331,
+  "paired": 473,
+  "by_sport": {
+   "Soccer": [
+    236,
+    192
+   ],
+   "Tennis": [
+    269,
+    49
+   ],
+   "Basketball": [
+    220,
+    151
+   ],
+   "Ice Hockey": [
+    45,
+    45
+   ],
+   "Handball": [
+    41,
+    30
+   ],
+   "Volleyball": [
+    76,
+    0
+   ],
+   "Table Tennis": [
+    53,
+    0
+   ],
+   "Cricket": [
+    15,
+    5
+   ],
+   "Badminton": [
+    28,
+    0
+   ],
+   "Darts": [
+    8,
+    0
+   ],
+   "Futsal": [
+    6,
+    0
+   ],
+   "Waterpolo": [
+    5,
+    0
+   ],
+   "ESport Counter-Strike": [
+    13,
+    0
+   ],
+   "ESport Dota": [
+    2,
+    0
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    47,
+    0
+   ],
+   "eBasketball": [
+    8,
+    0
+   ],
+   "American Football": [
+    0,
+    0
+   ],
+   "Boxing": [
+    0,
+    1
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    0
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    0,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    0,
+    0
+   ]
+  },
+  "live_ref": {
+   "kit": {
+    "pinnapi:Tennis": 138,
+    "pinnodds:Ice Hockey": 157
+   },
+   "pinnfeed": {
+    "soccer": 679,
+    "tennis": 278,
+    "paired": 0
+   },
+   "live_fixtures": 470
+  },
+  "top_ev": [
+   "+1.4% Ässät – Kookoo · Győztes (hosszabbítással): Ässät győz @1.41 (fair 1.391)",
+   "+0.3% Getafe – Inter Club d'Escaldes · 1X2: Getafe győz @1.19 (fair 1.186)",
+   "+0.2% Kajrat Almati – CS Univ. Craiova · Gólszám 1.5: Több @1.38 (fair 1.378)",
+   "-0.1% Ässät – Kookoo · Hendikep (rendes játékidő): Ässät (+0) @1.32 (fair 1.321)",
+   "-0.5% Hapoel Beer Sheva – Juventus · 1X2: Juventus győz @1.27 (fair 1.276)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 33,
+  "fast": false,
+  "fixtures_checked": 200,
+  "fixtures_both": 143,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 97,
+  "classic_candidates": 1,
+  "top_ev_classic": [
+   "+7.4% Magyarország – Spanyolország · Hendikep (rendes játékidő): Magyarország (-3.5) @2.21 (fair 2.057)",
+   "+0.9% Lokomotív Plovdiv – Mykonosz · Győztes (hosszabbítással): Mykonosz győz @1.55 (fair 1.536)",
+   "-0.4% SPR Stal Mielec – Chrobry Glogow · Gólszám 58.5: Kevesebb @1.71 (fair 1.718)",
+   "-0.5% Etoile Sportive Sahel – Club Africain · Gólszám 2.5: Kevesebb @1.37 (fair 1.376)",
+   "-0.7% Brann Bergen – Braga · Gólszám 4.5: Kevesebb @1.16 (fair 1.168)"
+  ],
+  "replayed": 0,
+  "replay_due": 0,
+  "replay_bets": 0,
+  "snapshots": 0,
+  "placed": 0,
   "not_executable": 0,
   "api_calls": 3,
   "free_calls": 0
