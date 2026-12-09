@@ -1,29 +1,5 @@
 [
  {
-  "time": "2026-12-08T09:45:35.715561+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-08T09:50:35.715689+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-08T09:55:35.715998+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
   "time": "2026-12-08T10:00:35.716146+00:00",
   "mode": "hu",
   "settled": 0,
@@ -14792,6 +14768,259 @@
   "placed": 0,
   "not_executable": 0,
   "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-09T10:27:49.874668+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 471
+  },
+  "top_ev": [
+   "+2.6% U19Betis – U19Como · Gólszám 3.5: Több @1.7 (fair 1.657)",
+   "-2.6% Odisha FC – Goa · 1X2: Goa győz @2.03 (fair 2.084)",
+   "-2.9% Odisha FC – Goa · Gólszám 1.5: Több @1.28 (fair 1.318)",
+   "-3.1% Bhayangkara Lampung – Garudayaksa · Gólszám 4.5: Kevesebb @1.14 (fair 1.177)",
+   "-3.3% Odisha FC – Goa · Gólszám 2: Több @1.44 (fair 1.489)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 6,
+  "fast": true,
+  "fixtures_checked": 39,
+  "fixtures_both": 25,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 17,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-0.1% Beijing Royal Fighters – Fujian Sturgeons · Hendikep (hosszabbítással): Beijing Royal Fighters (-12.5) @1.74 (fair 1.743)",
+   "-0.6% Zhejiang Golden Bulls – Ningbo Rockets · Hendikep (hosszabbítással): Ningbo Rockets (+18.5) @1.74 (fair 1.751)",
+   "-1.0% Bhayangkara Lampung – Garudayaksa · Gólszám 3.5: Kevesebb @1.47 (fair 1.485)",
+   "-1.1% Beijing Royal Fighters – Fujian Sturgeons · Hendikep (hosszabbítással): Beijing Royal Fighters (-13.5) @1.85 (fair 1.871)",
+   "-1.2% Beijing Royal Fighters – Fujian Sturgeons · Győztes (hosszabbítással): Beijing Royal Fighters győz @1.1 (fair 1.113)"
+  ],
+  "snapshots": 40,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-09T10:32:49.874737+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 471
+  },
+  "top_ev": [
+   "+2.0% U19Betis – U19Como · Gólszám 3.5: Több @1.69 (fair 1.657)",
+   "-2.6% Odisha FC – Goa · 1X2: Goa győz @2.03 (fair 2.084)",
+   "-2.9% Odisha FC – Goa · Gólszám 1.5: Több @1.28 (fair 1.318)",
+   "-3.1% Bhayangkara Lampung – Garudayaksa · Gólszám 4.5: Kevesebb @1.14 (fair 1.177)",
+   "-3.3% Odisha FC – Goa · Gólszám 2: Több @1.44 (fair 1.489)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 9,
+  "fast": true,
+  "fixtures_checked": 43,
+  "fixtures_both": 29,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 18,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "+0.4% Beijing Royal Fighters – Fujian Sturgeons · Hendikep (hosszabbítással): Beijing Royal Fighters (-12.5) @1.75 (fair 1.743)",
+   "+0.3% Guangzhou Loong Lions – Xinjiang Flying Tigers · Hendikep (hosszabbítással): Xinjiang Flying Tigers (+1.5) @1.78 (fair 1.775)",
+   "+0.3% Beijing Royal Fighters – Fujian Sturgeons · Hendikep (hosszabbítással): Beijing Royal Fighters (-11.5) @1.65 (fair 1.646)",
+   "-0.6% Beijing Royal Fighters – Fujian Sturgeons · Hendikep (hosszabbítással): Beijing Royal Fighters (-13.5) @1.86 (fair 1.871)",
+   "-0.6% Zhejiang Golden Bulls – Ningbo Rockets · Hendikep (hosszabbítással): Ningbo Rockets (+18.5) @1.74 (fair 1.751)"
+  ],
+  "snapshots": 44,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-09T10:37:49.875093+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 1,
+  "boosts": 0,
+  "kit_prefetch": {},
+  "classic": {
+   "events": 557,
+   "paired": 237,
+   "classic_only": 30
+  },
+  "tippmix_matches": 953,
+  "pinnacle_fixtures": 1354,
+  "paired": 476,
+  "by_sport": {
+   "Soccer": [
+    245,
+    198
+   ],
+   "Tennis": [
+    210,
+    42
+   ],
+   "Basketball": [
+    221,
+    157
+   ],
+   "Ice Hockey": [
+    38,
+    45
+   ],
+   "Handball": [
+    41,
+    29
+   ],
+   "Volleyball": [
+    52,
+    0
+   ],
+   "Table Tennis": [
+    32,
+    0
+   ],
+   "Cricket": [
+    16,
+    4
+   ],
+   "Badminton": [
+    24,
+    0
+   ],
+   "Darts": [
+    11,
+    0
+   ],
+   "Futsal": [
+    6,
+    0
+   ],
+   "Waterpolo": [
+    6,
+    0
+   ],
+   "ESport Counter-Strike": [
+    13,
+    0
+   ],
+   "ESport Dota": [
+    3,
+    0
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    31,
+    0
+   ],
+   "eBasketball": [
+    4,
+    0
+   ],
+   "American Football": [
+    0,
+    0
+   ],
+   "Boxing": [
+    0,
+    1
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    0
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    0,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    0,
+    0
+   ]
+  },
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 474
+  },
+  "top_ev": [
+   "+5.8% Persebaya Surabaya – Dewa Utd. · 1X2: Persebaya Surabaya győz @2.95 (fair 2.789)",
+   "+4.0% Persebaya Surabaya – Dewa Utd. · Ázsiai hendikep: Persebaya Surabaya (+0) @2.1 (fair 2.019)",
+   "+3.9% Persebaya Surabaya – Dewa Utd. · Ázsiai hendikep: Persebaya Surabaya (+0.25) @1.79 (fair 1.723)",
+   "+2.2% Odisha FC – Goa · 1X2: Goa győz @2.13 (fair 2.084)",
+   "+2.0% U19Betis – U19Como · Gólszám 3.5: Több @1.69 (fair 1.657)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 33,
+  "fast": false,
+  "fixtures_checked": 200,
+  "fixtures_both": 122,
+  "rejected_mismatch": 0,
+  "candidates": 2,
+  "steam_fixtures": 0,
+  "classic_checked": 107,
+  "classic_candidates": 2,
+  "top_ev_classic": [
+   "+5.8% Persebaya Surabaya – Dewa Utd. · 1X2: Persebaya Surabaya győz @2.95 (fair 2.789)",
+   "+5.6% Shanghai Sharks – Shaanxi Loongs Brave Tigers · Hendikep (hosszabbítással): Shaanxi Loongs Brave Tigers (-5.5) @1.94 (fair 1.838)",
+   "+4.0% Shanghai Sharks – Shaanxi Loongs Brave Tigers · Hendikep (hosszabbítással): Shaanxi Loongs Brave Tigers (-4.5) @1.8 (fair 1.731)",
+   "+2.8% Bisons Loimaa – Joensuun Kataja · Hendikep (hosszabbítással): Bisons Loimaa (+13.5) @1.78 (fair 1.731)",
+   "+2.6% Guangzhou Loong Lions – Xinjiang Flying Tigers · Hendikep (hosszabbítással): Xinjiang Flying Tigers (+1.5) @1.82 (fair 1.775)"
+  ],
+  "replayed": 0,
+  "replay_due": 0,
+  "replay_bets": 0,
+  "snapshots": 0,
+  "placed": 1,
+  "not_executable": 0,
+  "api_calls": 4,
   "free_calls": 0
  }
 ]

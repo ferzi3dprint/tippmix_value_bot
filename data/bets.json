@@ -9209,7 +9209,7 @@
   "closing_fair_prob": 0.47102,
   "closing_fair_odds": 2.123,
   "closing_sharp_odds": 1.9709,
-  "closing_at": "2026-12-09T10:17:49.874531+00:00",
+  "closing_at": "2026-12-09T10:37:49.875093+00:00",
   "clv": -0.02969
  },
  {
@@ -9308,7 +9308,7 @@
   "closing_fair_prob": 0.46656,
   "closing_fair_odds": 2.143,
   "closing_sharp_odds": 1.9901,
-  "closing_at": "2026-12-09T10:17:49.874531+00:00",
+  "closing_at": "2026-12-09T10:37:49.875093+00:00",
   "clv": -0.08555
  },
  {
@@ -9528,7 +9528,7 @@
   "closing_fair_prob": 0.53579,
   "closing_fair_odds": 1.866,
   "closing_sharp_odds": 1.757,
-  "closing_at": "2026-12-09T10:22:49.873712+00:00",
+  "closing_at": "2026-12-09T10:37:49.875093+00:00",
   "clv": 0.02337
  },
  {
@@ -9572,5 +9572,47 @@
   "channel": "classic",
   "exec_checked_at": "2026-12-09T10:06:13.681767+00:00",
   "exec_odds": null
+ },
+ {
+  "id": "550c86a92a",
+  "placed_at": "2026-12-09T10:37:49.875093+00:00",
+  "status": "open",
+  "exec_status": "ok",
+  "fixture_id": "pin:1641550100",
+  "sport": "Basketball",
+  "tournament": "Kínai bajnokság",
+  "home": "Shanghai Sharks",
+  "away": "Shaanxi Loongs Brave Tigers",
+  "start": "2026-12-09T11:35:00Z",
+  "label": "Hendikep (hosszabbítással): Shaanxi Loongs Brave Tigers (-5.5)",
+  "band": "1.80–2.10",
+  "stake": 1500,
+  "signal_odds": 1.94,
+  "signal_ev": 0.05564,
+  "link": "https://www.tippmix.hu/",
+  "tm_id": 5623470,
+  "tm_url": "https://www.tippmix.hu/",
+  "cl_id": 5623470,
+  "market_id": 11478,
+  "market": "Handicap (incl. overtime)",
+  "outcome_id": 11479,
+  "outcome": "2",
+  "odds": 1.94,
+  "sharp_odds": 1.724,
+  "fair_prob": 0.54414,
+  "fair_odds": 1.838,
+  "ev": 0.05564,
+  "sharp_overround": 1.0751,
+  "line": 5.5,
+  "mtype": "spreads",
+  "ref": "Pinnacle",
+  "steam": null,
+  "trigger": "normál",
+  "tm_tip": "Hendikep 5,5 → Shanxi -5,5 (esemény-kód 00503, tipp 2)",
+  "min_odds": 1.86,
+  "expected_profit": 83.46,
+  "channel": "classic",
+  "exec_checked_at": "2026-12-09T10:43:11.403372+00:00",
+  "exec_odds": 2.0
  }
 ]
