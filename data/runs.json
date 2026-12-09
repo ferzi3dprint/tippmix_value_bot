@@ -1,21 +1,5 @@
 [
  {
-  "time": "2026-12-08T07:20:35.712594+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-08T07:25:35.712720+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
   "time": "2026-12-08T07:30:35.712995+00:00",
   "mode": "hu",
   "settled": 0,
@@ -12901,6 +12885,90 @@
   "snapshots": 0,
   "placed": 0,
   "not_executable": 0,
+  "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-09T08:02:19.334455+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 397
+  },
+  "top_ev": [
+   "-1.9% Seoul E-Land – Gwangju · Gólszám 1.5: Több @1.31 (fair 1.335)",
+   "-2.1% Kawasaki Frontale – Yokohama FM · Gólszám 1.5: Több @1.12 (fair 1.144)",
+   "-2.3% Gamba Osaka – Urawa RD · 1X2: Urawa RD győz @2.27 (fair 2.323)",
+   "-2.6% Yokohama FC – FC Tokyo · Gólszám 4.5: Kevesebb @1.15 (fair 1.181)",
+   "-2.7% Gamba Osaka – Urawa RD · Gólszám 1.5: Több @1.23 (fair 1.264)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 3,
+  "fast": true,
+  "fixtures_checked": 36,
+  "fixtures_both": 21,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 21,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-1.7% Bengaluru Utd. – Shilong Lajong · Gólszám 3.75: Kevesebb @1.4 (fair 1.425)",
+   "-1.9% Kashima Antlers – Cerezo Osaka · Gólszám 4.5: Kevesebb @1.24 (fair 1.264)",
+   "-2.3% Bengaluru Utd. – Shilong Lajong · Gólszám 3.5: Kevesebb @1.52 (fair 1.556)",
+   "-2.6% Kyoto Purple Sanga – Sanfrecce Hiroshima · Gólszám 3: Kevesebb @1.57 (fair 1.611)",
+   "-2.6% Bengaluru Utd. – Shilong Lajong · Gólszám 3.25: Kevesebb @1.64 (fair 1.684)"
+  ],
+  "snapshots": 36,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-09T08:07:19.333718+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 1,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 397
+  },
+  "top_ev": [
+   "-1.9% Seoul E-Land – Gwangju · Gólszám 1.5: Több @1.31 (fair 1.335)",
+   "-2.1% Kawasaki Frontale – Yokohama FM · Gólszám 1.5: Több @1.12 (fair 1.144)",
+   "-2.3% Gamba Osaka – Urawa RD · 1X2: Urawa RD győz @2.27 (fair 2.323)",
+   "-2.6% Yokohama FC – FC Tokyo · Gólszám 4.5: Kevesebb @1.15 (fair 1.181)",
+   "-2.7% Gamba Osaka – Urawa RD · Gólszám 1.5: Több @1.23 (fair 1.264)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 3,
+  "fast": true,
+  "fixtures_checked": 46,
+  "fixtures_both": 21,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 21,
+  "classic_candidates": 2,
+  "top_ev_classic": [
+   "+6.8% U19Kajrat Almati – U19Hradec Kralove · Ázsiai hendikep: U19Hradec Kralove (+0.25) @2.04 (fair 1.91)",
+   "+5.0% U19Kajrat Almati – U19Hradec Kralove · Ázsiai hendikep: U19Hradec Kralove (+0.5) @1.79 (fair 1.705)",
+   "-1.7% Bengaluru Utd. – Shilong Lajong · Gólszám 3.75: Kevesebb @1.4 (fair 1.425)",
+   "-1.9% Kashima Antlers – Cerezo Osaka · Gólszám 4.5: Kevesebb @1.24 (fair 1.264)",
+   "-2.3% Bengaluru Utd. – Shilong Lajong · Gólszám 3.5: Kevesebb @1.52 (fair 1.556)"
+  ],
+  "snapshots": 46,
+  "placed": 1,
+  "not_executable": 1,
   "api_calls": 3,
   "free_calls": 0
  }
