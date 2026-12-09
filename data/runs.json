@@ -1,37 +1,5 @@
 [
  {
-  "time": "2026-12-08T10:45:35.716809+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-08T10:50:35.718261+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-08T10:55:35.717116+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-08T11:00:35.717270+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
   "time": "2026-12-08T11:05:35.717557+00:00",
   "mode": "hu",
   "settled": 0,
@@ -15592,6 +15560,312 @@
   "placed": 0,
   "not_executable": 0,
   "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-09T11:24:31.312008+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "soccer": 679,
+    "tennis": 276,
+    "paired": 0
+   },
+   "live_fixtures": 470
+  },
+  "top_ev": [
+   "-2.2% Esperance de Tunis – Hammam-Sousse · 1X2: Esperance de Tunis győz @1.12 (fair 1.145)",
+   "-2.7% Mbarara City – Express FC · Gólszám 2: Több @1.61 (fair 1.655)",
+   "-2.9% Ratchaburi – Manila Digger FC · Ázsiai hendikep: Ratchaburi (-0.5) @1.71 (fair 1.76)",
+   "-3.0% Bhayangkara Lampung – Garudayaksa · 1X2: Bhayangkara Lampung győz @1.86 (fair 1.917)",
+   "-3.1% Persebaya Surabaya – Dewa Utd. · Ázsiai hendikep: Persebaya Surabaya (+1) @1.32 (fair 1.362)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 13,
+  "fast": true,
+  "fixtures_checked": 40,
+  "fixtures_both": 36,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 14,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-0.5% Etoile Sportive Sahel – Club Africain · Gólszám 2.5: Kevesebb @1.37 (fair 1.376)",
+   "-1.0% Bhayangkara Lampung – Garudayaksa · Gólszám 3.5: Kevesebb @1.47 (fair 1.485)",
+   "-2.2% Esperance de Tunis – Hammam-Sousse · 1X2: Esperance de Tunis győz @1.12 (fair 1.145)",
+   "-2.7% W. Leite – Gon. Villanueva · Játékszám 17.5: Több @1.54 (fair 1.583)",
+   "-3.4% U19Betis – U19Como · Gólszám 4.5: Kevesebb @1.46 (fair 1.512)"
+  ],
+  "snapshots": 40,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-09T11:29:31.312130+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "soccer": 679,
+    "tennis": 276,
+    "paired": 0
+   },
+   "live_fixtures": 470
+  },
+  "top_ev": [
+   "-2.2% Esperance de Tunis – Hammam-Sousse · 1X2: Esperance de Tunis győz @1.12 (fair 1.145)",
+   "-2.7% Mbarara City – Express FC · Gólszám 2: Több @1.61 (fair 1.655)",
+   "-2.8% Kiminini Combined – MOFA · Ázsiai hendikep: MOFA (-0.5) @1.91 (fair 1.965)",
+   "-3.0% Bhayangkara Lampung – Garudayaksa · 1X2: Bhayangkara Lampung győz @1.81 (fair 1.866)",
+   "-3.1% Persebaya Surabaya – Dewa Utd. · Ázsiai hendikep: Persebaya Surabaya (+1) @1.32 (fair 1.362)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 13,
+  "fast": true,
+  "fixtures_checked": 40,
+  "fixtures_both": 36,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 14,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-0.5% Etoile Sportive Sahel – Club Africain · Gólszám 2.5: Kevesebb @1.37 (fair 1.376)",
+   "-1.7% Bhayangkara Lampung – Garudayaksa · Gólszám 3.5: Kevesebb @1.46 (fair 1.485)",
+   "-2.2% Esperance de Tunis – Hammam-Sousse · 1X2: Esperance de Tunis győz @1.12 (fair 1.145)",
+   "-2.7% W. Leite – Gon. Villanueva · Játékszám 17.5: Több @1.54 (fair 1.583)",
+   "-2.8% U19Betis – U19Como · Gólszám 4.5: Kevesebb @1.47 (fair 1.512)"
+  ],
+  "snapshots": 40,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-09T11:34:31.312146+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "soccer": 674,
+    "tennis": 272,
+    "paired": 0
+   },
+   "live_fixtures": 470
+  },
+  "top_ev": [
+   "-2.2% Esperance de Tunis – Hammam-Sousse · 1X2: Esperance de Tunis győz @1.12 (fair 1.145)",
+   "-2.3% Bhayangkara Lampung – Garudayaksa · Gólszám 4.5: Kevesebb @1.15 (fair 1.178)",
+   "-2.5% Persebaya Surabaya – Dewa Utd. · Gólszám 1.5: Több @1.22 (fair 1.251)",
+   "-2.6% Bhayangkara Lampung – Garudayaksa · Ázsiai hendikep: Garudayaksa (+1) @1.46 (fair 1.499)",
+   "-2.6% Bhayangkara Lampung – Garudayaksa · Ázsiai hendikep: Garudayaksa (+1.5) @1.29 (fair 1.325)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 13,
+  "fast": true,
+  "fixtures_checked": 44,
+  "fixtures_both": 40,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 14,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-0.5% Etoile Sportive Sahel – Club Africain · Gólszám 2.5: Kevesebb @1.37 (fair 1.376)",
+   "-1.7% Bhayangkara Lampung – Garudayaksa · Gólszám 3.5: Kevesebb @1.46 (fair 1.485)",
+   "-2.2% Esperance de Tunis – Hammam-Sousse · 1X2: Esperance de Tunis győz @1.12 (fair 1.145)",
+   "-2.7% W. Leite – Gon. Villanueva · Játékszám 17.5: Több @1.54 (fair 1.583)",
+   "-2.8% U19Betis – U19Como · Gólszám 4.5: Kevesebb @1.47 (fair 1.512)"
+  ],
+  "snapshots": 44,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-09T11:39:31.313525+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 1,
+  "boosts": 0,
+  "kit_prefetch": {},
+  "classic": {
+   "events": 511,
+   "paired": 227,
+   "classic_only": 29
+  },
+  "tippmix_matches": 1040,
+  "pinnacle_fixtures": 1322,
+  "paired": 462,
+  "by_sport": {
+   "Soccer": [
+    231,
+    186
+   ],
+   "Tennis": [
+    255,
+    54
+   ],
+   "Basketball": [
+    207,
+    142
+   ],
+   "Ice Hockey": [
+    45,
+    44
+   ],
+   "Handball": [
+    41,
+    30
+   ],
+   "Volleyball": [
+    76,
+    0
+   ],
+   "Table Tennis": [
+    45,
+    0
+   ],
+   "Cricket": [
+    15,
+    5
+   ],
+   "Badminton": [
+    25,
+    0
+   ],
+   "Darts": [
+    8,
+    0
+   ],
+   "Futsal": [
+    6,
+    0
+   ],
+   "Waterpolo": [
+    5,
+    0
+   ],
+   "ESport Counter-Strike": [
+    13,
+    0
+   ],
+   "ESport Dota": [
+    2,
+    0
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    58,
+    0
+   ],
+   "eBasketball": [
+    8,
+    0
+   ],
+   "American Football": [
+    0,
+    0
+   ],
+   "Boxing": [
+    0,
+    1
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    0
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    0,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    0,
+    0
+   ]
+  },
+  "live_ref": {
+   "kit": {
+    "pinnapi:Basketball": 229,
+    "pinnodds:Soccer": 672
+   },
+   "pinnfeed": {
+    "soccer": 673,
+    "tennis": 272,
+    "paired": 0
+   },
+   "live_fixtures": 460
+  },
+  "top_ev": [
+   "+1.4% Ässät – Kookoo · Győztes (hosszabbítással): Ässät győz @1.41 (fair 1.391)",
+   "+0.4% Palmeiras SP – Dep. Toluca · Ázsiai hendikep: Palmeiras SP (+0.25) @1.35 (fair 1.345)",
+   "+0.1% Manchester Storm – Dundee Stars · Gólszám 5.5: Kevesebb @1.9 (fair 1.899)",
+   "-0.1% Ässät – Kookoo · Hendikep (rendes játékidő): Ässät (+0) @1.32 (fair 1.321)",
+   "-0.2% Palmeiras SP – Dep. Toluca · Ázsiai hendikep: Palmeiras SP (+0.5) @1.28 (fair 1.283)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 35,
+  "fast": false,
+  "fixtures_checked": 200,
+  "fixtures_both": 132,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 98,
+  "classic_candidates": 1,
+  "top_ev_classic": [
+   "+8.3% Csata TKK – BEAC · Hendikep (hosszabbítással): Csata TKK (-26.5) @1.91 (fair 1.763)",
+   "+0.1% SPR Stal Mielec – Chrobry Glogow · Gólszám 58.5: Kevesebb @1.72 (fair 1.718)",
+   "+0.1% Manchester Storm – Dundee Stars · Gólszám 5.5: Kevesebb @1.9 (fair 1.899)",
+   "-1.4% M. Kouame – P. Basile · Játékszám 22.5: Kevesebb @1.86 (fair 1.886)",
+   "-1.5% Etoile Sportive Sahel – Club Africain · Gólszám 2.5: Kevesebb @1.37 (fair 1.391)"
+  ],
+  "replayed": 0,
+  "replay_due": 0,
+  "replay_bets": 0,
+  "snapshots": 0,
+  "placed": 1,
+  "not_executable": 0,
+  "api_calls": 4,
   "free_calls": 0
  }
 ]
