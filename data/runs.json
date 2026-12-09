@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-12-08T09:20:35.715032+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
   "time": "2026-12-08T09:25:35.715137+00:00",
   "mode": "hu",
   "settled": 0,
@@ -14488,6 +14480,51 @@
   "snapshots": 0,
   "placed": 0,
   "not_executable": 0,
+  "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-09T10:02:49.873531+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 1,
+  "live_ref": {
+   "kit": {
+    "pinnapi:Ice Hockey": 158,
+    "pinnodds:Basketball": 245
+   },
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 496
+  },
+  "top_ev": [
+   "-1.1% U22North District – U22Kitchee · Ázsiai hendikep: U22Kitchee (-0) @1.62 (fair 1.638)",
+   "-2.6% Odisha FC – Goa · 1X2: Goa győz @2.03 (fair 2.084)",
+   "-2.9% Odisha FC – Goa · Gólszám 1.5: Több @1.28 (fair 1.318)",
+   "-3.1% Bhayangkara Lampung – Garudayaksa · Gólszám 4.5: Kevesebb @1.14 (fair 1.177)",
+   "-3.2% Kolosz Kovalivka – Polisszja Zsitomir · 1X2: Polisszja Zsitomir győz @1.4 (fair 1.446)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 7,
+  "fast": true,
+  "fixtures_checked": 39,
+  "fixtures_both": 25,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 16,
+  "classic_candidates": 3,
+  "top_ev_classic": [
+   "+3.7% Guangzhou Loong Lions – Xinjiang Flying Tigers · Hendikep (hosszabbítással): Xinjiang Flying Tigers (+1.5) @1.84 (fair 1.775)",
+   "+3.2% Sichuan Blue Whales – Guangdong Southern Tigers · Összpontszám (hosszabbítással) 173.5: Kevesebb @1.83 (fair 1.774)",
+   "+3.0% Sichuan Blue Whales – Guangdong Southern Tigers · Összpontszám (hosszabbítással) 174.5: Kevesebb @1.75 (fair 1.698)",
+   "+2.3% Sichuan Blue Whales – Guangdong Southern Tigers · Összpontszám (hosszabbítással) 172.5: Kevesebb @1.91 (fair 1.866)",
+   "-1.0% Bhayangkara Lampung – Garudayaksa · Gólszám 3.5: Kevesebb @1.47 (fair 1.485)"
+  ],
+  "snapshots": 39,
+  "placed": 1,
+  "not_executable": 1,
   "api_calls": 3,
   "free_calls": 0
  }
