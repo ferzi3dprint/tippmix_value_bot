@@ -1,37 +1,5 @@
 [
  {
-  "time": "2026-12-08T13:01:22.928132+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-08T13:06:22.927689+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-08T13:11:22.927839+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-08T13:16:22.927880+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
   "time": "2026-12-08T13:21:22.927897+00:00",
   "mode": "hu",
   "settled": 0,
@@ -17502,6 +17470,312 @@
    "-1.6% Palmeiras SP – Dep. Toluca · Gólszám 4.5: Kevesebb @1.13 (fair 1.148)",
    "-2.2% Eibar – Logrono · Gólszám 3: Kevesebb @1.36 (fair 1.39)",
    "-2.2% J.P. Ficovich – V. Bini · Győztes: J.P. Ficovich győz @1.04 (fair 1.063)"
+  ],
+  "replayed": 0,
+  "replay_due": 0,
+  "replay_bets": 0,
+  "snapshots": 0,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-09T13:45:27.656808+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "soccer": 625,
+    "tennis": 242,
+    "paired": 0
+   },
+   "live_fixtures": 387
+  },
+  "top_ev": [
+   "-0.3% U19PAOK – U19Hoffenheim · Gólszám 3.5: Több @2.37 (fair 2.378)",
+   "-0.4% Bravos Maquis – Wiliete · Ázsiai hendikep: Wiliete (-0.5) @2.1 (fair 2.108)",
+   "-2.7% Sporting Lagos FC – Enugu Rangers · Gólszám 2.5: Több @1.84 (fair 1.891)",
+   "-3.6% Sporting Lagos FC – Enugu Rangers · Ázsiai hendikep: Sporting Lagos FC (-0.5) @1.91 (fair 1.982)",
+   "-4.3% U23Rio Ave – U23Maritimo · 1X2: U23Rio Ave győz @1.36 (fair 1.42)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 3,
+  "fast": true,
+  "fixtures_checked": 11,
+  "fixtures_both": 9,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 3,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-2.6% U19PSV – U19Atl. Madrid · Gólszám 4.5: Kevesebb @1.54 (fair 1.582)",
+   "-3.1% U19PAOK – U19Hoffenheim · Gólszám 2.75: Kevesebb @2.06 (fair 2.126)",
+   "-3.3% U19PAOK – U19Hoffenheim · Gólszám 3: Több @1.78 (fair 1.841)",
+   "-4.3% U19PSV – U19Atl. Madrid · Gólszám 3.5: Kevesebb @2.21 (fair 2.309)",
+   "-5.7% U19PAOK – U19Hoffenheim · Gólszám 3.25: Több @1.99 (fair 2.109)"
+  ],
+  "snapshots": 11,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-09T13:50:27.657973+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "soccer": 625,
+    "tennis": 234,
+    "paired": 0
+   },
+   "live_fixtures": 387
+  },
+  "top_ev": [
+   "+0.1% U19PAOK – U19Hoffenheim · Gólszám 3.5: Több @2.38 (fair 2.378)",
+   "+0.1% Bravos Maquis – Wiliete · Ázsiai hendikep: Wiliete (-0.5) @2.11 (fair 2.108)",
+   "-3.8% Sporting Lagos FC – Enugu Rangers · Gólszám 2.5: Több @1.83 (fair 1.902)",
+   "-4.3% U23Rio Ave – U23Maritimo · 1X2: U23Rio Ave győz @1.36 (fair 1.42)",
+   "-4.3% Moyano Luciana – Judith Hernandez Miranda · Győztes: Moyano Luciana győz @1.06 (fair 1.108)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 3,
+  "fast": true,
+  "fixtures_checked": 11,
+  "fixtures_both": 9,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 3,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-2.6% U19PSV – U19Atl. Madrid · Gólszám 4.5: Kevesebb @1.54 (fair 1.582)",
+   "-3.1% U19PAOK – U19Hoffenheim · Gólszám 2.75: Kevesebb @2.06 (fair 2.126)",
+   "-3.3% U19PAOK – U19Hoffenheim · Gólszám 3: Több @1.78 (fair 1.841)",
+   "-4.3% U19PSV – U19Atl. Madrid · Gólszám 3.5: Kevesebb @2.21 (fair 2.309)",
+   "-5.7% U19PAOK – U19Hoffenheim · Gólszám 3.25: Több @1.99 (fair 2.109)"
+  ],
+  "snapshots": 11,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-09T13:55:27.657853+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnapi:Soccer": 624,
+    "pinnodds:Tennis": 117
+   },
+   "pinnfeed": {
+    "soccer": 625,
+    "tennis": 236,
+    "paired": 0
+   },
+   "live_fixtures": 387
+  },
+  "top_ev": [
+   "+0.1% Bravos Maquis – Wiliete · Ázsiai hendikep: Wiliete (-0.5) @2.11 (fair 2.108)",
+   "-2.8% U19PAOK – U19Hoffenheim · Gólszám 3.5: Kevesebb @1.49 (fair 1.533)",
+   "-4.3% U23Rio Ave – U23Maritimo · 1X2: U23Rio Ave győz @1.36 (fair 1.42)",
+   "-4.3% Moyano Luciana – Judith Hernandez Miranda · Győztes: Moyano Luciana győz @1.06 (fair 1.108)",
+   "-5.0% U19PSV – U19Atl. Madrid · Gólszám 4.5: Kevesebb @1.5 (fair 1.578)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 3,
+  "fast": true,
+  "fixtures_checked": 10,
+  "fixtures_both": 8,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 3,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-0.2% U19PAOK – U19Hoffenheim · Gólszám 3.5: Kevesebb @1.53 (fair 1.533)",
+   "-1.0% U19PAOK – U19Hoffenheim · Gólszám 3.25: Kevesebb @1.64 (fair 1.657)",
+   "-1.5% U19PAOK – U19Hoffenheim · Gólszám 3: Kevesebb @1.82 (fair 1.847)",
+   "-2.4% U19PSV – U19Atl. Madrid · Gólszám 4.5: Kevesebb @1.54 (fair 1.578)",
+   "-3.1% U19PAOK – U19Hoffenheim · Gólszám 2.75: Kevesebb @2.06 (fair 2.126)"
+  ],
+  "snapshots": 11,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-09T14:00:27.658035+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "boosts": 0,
+  "kit_prefetch": {},
+  "classic": {
+   "events": 528,
+   "paired": 204,
+   "classic_only": 27
+  },
+  "tippmix_matches": 894,
+  "pinnacle_fixtures": 1218,
+  "paired": 384,
+  "by_sport": {
+   "Soccer": [
+    188,
+    148
+   ],
+   "Tennis": [
+    200,
+    37
+   ],
+   "Basketball": [
+    203,
+    150
+   ],
+   "Ice Hockey": [
+    45,
+    43
+   ],
+   "Handball": [
+    44,
+    0
+   ],
+   "Volleyball": [
+    68,
+    0
+   ],
+   "Table Tennis": [
+    32,
+    0
+   ],
+   "Cricket": [
+    15,
+    5
+   ],
+   "Badminton": [
+    23,
+    0
+   ],
+   "Darts": [
+    0,
+    0
+   ],
+   "Futsal": [
+    6,
+    0
+   ],
+   "Waterpolo": [
+    4,
+    0
+   ],
+   "ESport Counter-Strike": [
+    9,
+    0
+   ],
+   "ESport Dota": [
+    2,
+    0
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    44,
+    0
+   ],
+   "eBasketball": [
+    11,
+    0
+   ],
+   "American Football": [
+    0,
+    0
+   ],
+   "Boxing": [
+    0,
+    1
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    0
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    0,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    0,
+    0
+   ]
+  },
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "soccer": 619,
+    "tennis": 214,
+    "paired": 0
+   },
+   "live_fixtures": 378
+  },
+  "top_ev": [
+   "+1.2% Arsenal – Real Madrid · 1X2: Arsenal győz @2.34 (fair 2.313)",
+   "-0.1% Lahti Pelicans – Ilves · Hendikep (rendes játékidő): Lahti Pelicans (+1) @1.72 (fair 1.721)",
+   "-0.4% Hellas Verona – Avellino · 1X2: Hellas Verona győz @1.73 (fair 1.736)",
+   "-0.4% Lens – Bodö/Glimt · Ázsiai hendikep: Lens (+0.5) @1.52 (fair 1.527)",
+   "-0.5% Arezzo – Cesena · Gólszám 1.5: Több @1.41 (fair 1.416)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 12,
+  "fast": false,
+  "fixtures_checked": 200,
+  "fixtures_both": 95,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 126,
+  "classic_candidates": 1,
+  "top_ev_classic": [
+   "+8.4% Csata TKK – BEAC · Hendikep (hosszabbítással): Csata TKK (-26.5) @1.91 (fair 1.762)",
+   "-0.2% U19PAOK – U19Hoffenheim · Gólszám 3.5: Kevesebb @1.53 (fair 1.533)",
+   "-0.6% Holywell – Llandudno · Gólszám 3.75: Kevesebb @1.42 (fair 1.429)",
+   "-0.7% Sopron – TFSE · Hendikep (hosszabbítással): Sopron (-26.5) @1.68 (fair 1.692)",
+   "-0.8% Liverpool – Porto · Gólszám 4: Kevesebb @1.38 (fair 1.392)"
   ],
   "replayed": 0,
   "replay_due": 0,
