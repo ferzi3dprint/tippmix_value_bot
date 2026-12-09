@@ -9497,7 +9497,7 @@
  {
   "id": "791920c870",
   "placed_at": "2026-12-09T09:37:27.049297+00:00",
-  "status": "open",
+  "status": "settled",
   "exec_status": "ok",
   "fixture_id": "pin:1641529931",
   "sport": "Basketball",
@@ -9539,7 +9539,12 @@
   "closing_fair_odds": 1.931,
   "closing_sharp_odds": 1.813,
   "closing_at": "2026-12-09T11:14:31.312759+00:00",
-  "clv": -0.01074
+  "clv": -0.01074,
+  "result": "WIN",
+  "payout": 3342.5,
+  "profit": 1592.5,
+  "settled_at": "2026-12-09T14:43:23.893215+00:00",
+  "settled_by": "tippmix"
  },
  {
   "id": "ffe9669fd9",
@@ -9586,7 +9591,7 @@
  {
   "id": "550c86a92a",
   "placed_at": "2026-12-09T10:37:49.875093+00:00",
-  "status": "open",
+  "status": "settled",
   "exec_status": "ok",
   "fixture_id": "pin:1641550100",
   "sport": "Basketball",
@@ -9628,7 +9633,12 @@
   "closing_fair_odds": 2.108,
   "closing_sharp_odds": 1.9524,
   "closing_at": "2026-12-09T11:14:31.312759+00:00",
-  "clv": -0.07952
+  "clv": -0.07952,
+  "result": "LOSE",
+  "payout": 0.0,
+  "profit": -1500.0,
+  "settled_at": "2026-12-09T14:43:23.893215+00:00",
+  "settled_by": "tippmix"
  },
  {
   "id": "8d90b9364d",
@@ -9765,16 +9775,16 @@
   "channel": "classic",
   "exec_checked_at": "2026-12-09T11:03:27.686334+00:00",
   "exec_odds": 1.38,
-  "closing_fair_prob": 0.71856,
-  "closing_fair_odds": 1.392,
-  "closing_sharp_odds": 1.3597,
-  "closing_at": "2026-12-09T14:00:27.658035+00:00",
-  "clv": -0.00839
+  "closing_fair_prob": 0.71982,
+  "closing_fair_odds": 1.389,
+  "closing_sharp_odds": 1.3571,
+  "closing_at": "2026-12-09T14:43:23.893215+00:00",
+  "clv": -0.00665
  },
  {
   "id": "4aab3ca384",
   "placed_at": "2026-12-09T11:14:31.312759+00:00",
-  "status": "open",
+  "status": "settled",
   "exec_status": "moved",
   "fixture_id": "pin:1641550101",
   "sport": "Basketball",
@@ -9811,7 +9821,12 @@
   "expected_profit": 15.29,
   "channel": "classic",
   "exec_checked_at": "2026-12-09T11:18:08.738452+00:00",
-  "exec_odds": 1.84
+  "exec_odds": 1.84,
+  "result": "LOSE",
+  "payout": 0.0,
+  "profit": -1050.0,
+  "settled_at": "2026-12-09T14:43:23.893215+00:00",
+  "settled_by": "tippmix"
  },
  {
   "id": "1a997a6c73",
@@ -9857,7 +9872,7 @@
   "closing_fair_prob": 0.55943,
   "closing_fair_odds": 1.788,
   "closing_sharp_odds": 1.6803,
-  "closing_at": "2026-12-09T14:38:23.893182+00:00",
+  "closing_at": "2026-12-09T14:43:23.893215+00:00",
   "clv": 0.06851
  }
 ]
