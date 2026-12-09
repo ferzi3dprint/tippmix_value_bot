@@ -1,21 +1,5 @@
 [
  {
-  "time": "2026-12-08T16:21:22.932161+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-08T16:26:22.932067+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
   "time": "2026-12-08T16:31:22.932222+00:00",
   "mode": "hu",
   "settled": 0,
@@ -20233,6 +20217,90 @@
   "replay_bets": 0,
   "snapshots": 0,
   "placed": 0,
+  "not_executable": 0,
+  "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-09T17:16:33.950934+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "ip_limit"
+   },
+   "live_fixtures": 335
+  },
+  "top_ev": [
+   "-0.9% Slovan Bratislava – Sahtar Doneck · 1X2: Sahtar Doneck győz @1.6 (fair 1.615)",
+   "-0.9% Arezzo – Cesena · Ázsiai hendikep: Cesena (+0.5) @1.38 (fair 1.393)",
+   "-1.1% Mannheim – München · Gólszám 5.5: Több @1.68 (fair 1.698)",
+   "-1.1% Slovan Bratislava – Sahtar Doneck · Gólszám 2: Több @1.42 (fair 1.436)",
+   "-1.2% Eisbären Berlin – Iserlohn · Hendikep (rendes játékidő): Iserlohn (+2) @1.91 (fair 1.933)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 3,
+  "fast": true,
+  "fixtures_checked": 77,
+  "fixtures_both": 33,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 56,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "+2.7% Ulm – Manresa · Hendikep (hosszabbítással): Ulm (+3.5) @1.95 (fair 1.9)",
+   "+2.1% Ulm – Manresa · Hendikep (hosszabbítással): Ulm (+4.5) @1.81 (fair 1.772)",
+   "+0.8% Toulouse – Villeneuve d'Ascq Lille · Hendikep (hosszabbítással): Villeneuve d'Ascq Lille (-6.5) @1.86 (fair 1.845)",
+   "+0.3% Betis – Como · Gólszám 3: Kevesebb @1.92 (fair 1.914)",
+   "-0.0% Betis – Como · Gólszám 3.25: Kevesebb @1.72 (fair 1.72)"
+  ],
+  "snapshots": 77,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-09T17:21:33.949578+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 1,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "ip_limit"
+   },
+   "live_fixtures": 335
+  },
+  "top_ev": [
+   "+0.9% Slovan Bratislava – Sahtar Doneck · Gólszám 2: Több @1.45 (fair 1.436)",
+   "-0.3% Slovan Bratislava – Sahtar Doneck · 1X2: Sahtar Doneck győz @1.61 (fair 1.615)",
+   "-0.5% Mannheim – München · Gólszám 5.5: Több @1.69 (fair 1.698)",
+   "-0.5% Slovan Bratislava – Sahtar Doneck · Gólszám 3: Több @2.57 (fair 2.582)",
+   "-0.5% Slovan Bratislava – Sahtar Doneck · Gólszám 2.5: Több @1.9 (fair 1.91)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 3,
+  "fast": true,
+  "fixtures_checked": 77,
+  "fixtures_both": 33,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 56,
+  "classic_candidates": 2,
+  "top_ev_classic": [
+   "+5.3% Ulm – Manresa · Hendikep (hosszabbítással): Ulm (+3.5) @2.0 (fair 1.9)",
+   "+5.0% Ulm – Manresa · Hendikep (hosszabbítással): Ulm (+4.5) @1.86 (fair 1.772)",
+   "+2.0% Ulm – Manresa · Győztes (hosszabbítással): Ulm győz @2.49 (fair 2.44)",
+   "+2.0% Szczecin – Keravnosz Nicosia · Összpontszám (hosszabbítással) 166.5: Kevesebb @1.81 (fair 1.775)",
+   "+1.4% Szczecin – Keravnosz Nicosia · Összpontszám (hosszabbítással) 165.5: Kevesebb @1.89 (fair 1.863)"
+  ],
+  "snapshots": 77,
+  "placed": 1,
   "not_executable": 0,
   "api_calls": 3,
   "free_calls": 0
