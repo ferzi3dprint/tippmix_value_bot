@@ -1,37 +1,5 @@
 [
  {
-  "time": "2026-12-08T04:20:04.030406+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-08T04:25:04.030371+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-08T04:30:04.030539+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-08T04:35:04.030802+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
   "time": "2026-12-08T04:40:04.030939+00:00",
   "mode": "hu",
   "settled": 0,
@@ -10550,6 +10518,286 @@
    "-2.5% Machida Zelvia – Tokyo Verdy · Gólszám 3.5: Kevesebb @1.27 (fair 1.302)",
    "-2.6% Yokohama FC – FC Tokyo · Gólszám 3.5: Kevesebb @1.42 (fair 1.458)",
    "-2.6% Yokohama FC – FC Tokyo · Gólszám 3.25: Kevesebb @1.51 (fair 1.551)"
+  ],
+  "replayed": 0,
+  "replay_due": 0,
+  "replay_bets": 0,
+  "snapshots": 0,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-09T05:01:59.718218+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 371
+  },
+  "top_ev": [
+   "-4.0% Erika Sema – Rada Zolotareva · Győztes: Rada Zolotareva győz @1.23 (fair 1.281)",
+   "-4.9% Jiaqi Wang – On Yu Choi · Győztes: Jiaqi Wang győz @1.03 (fair 1.083)",
+   "-5.8% Merel Hoedt – Xiran Lan · Győztes: Merel Hoedt győz @1.15 (fair 1.22)",
+   "-5.9% Union Bank of India – Iron Born FC · Gólszám 4: Több @1.9 (fair 2.018)",
+   "-6.4% Sun Min Ha – Gyeong Seo Lee · Győztes: Gyeong Seo Lee győz @1.14 (fair 1.218)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 1,
+  "fast": true,
+  "fixtures_checked": 7,
+  "fixtures_both": 7,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 0,
+  "classic_candidates": 0,
+  "top_ev_classic": [],
+  "snapshots": 7,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-09T05:06:59.719382+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 371
+  },
+  "top_ev": [
+   "-4.0% Erika Sema – Rada Zolotareva · Győztes: Rada Zolotareva győz @1.23 (fair 1.281)",
+   "-4.9% Jiaqi Wang – On Yu Choi · Győztes: Jiaqi Wang győz @1.03 (fair 1.083)",
+   "-5.8% Merel Hoedt – Xiran Lan · Győztes: Merel Hoedt győz @1.15 (fair 1.22)",
+   "-5.9% Union Bank of India – Iron Born FC · Gólszám 4: Több @1.9 (fair 2.018)",
+   "-6.4% Sun Min Ha – Gyeong Seo Lee · Győztes: Gyeong Seo Lee győz @1.14 (fair 1.218)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 1,
+  "fast": true,
+  "fixtures_checked": 7,
+  "fixtures_both": 7,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 0,
+  "classic_candidates": 0,
+  "top_ev_classic": [],
+  "snapshots": 7,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-09T05:11:59.718799+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnapi:Tennis": 190,
+    "pinnodds:Soccer": 675
+   },
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 371
+  },
+  "top_ev": [
+   "-4.0% Erika Sema – Rada Zolotareva · Győztes: Rada Zolotareva győz @1.23 (fair 1.281)",
+   "-4.9% Jiaqi Wang – On Yu Choi · Győztes: Jiaqi Wang győz @1.03 (fair 1.083)",
+   "-5.9% Union Bank of India – Iron Born FC · Gólszám 4: Több @1.9 (fair 2.018)",
+   "-6.4% Sun Min Ha – Gyeong Seo Lee · Győztes: Gyeong Seo Lee győz @1.14 (fair 1.218)",
+   "-6.6% Alana Subasic – Heerae Im · Győztes: Alana Subasic győz @1.35 (fair 1.446)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 1,
+  "fast": true,
+  "fixtures_checked": 7,
+  "fixtures_both": 7,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 0,
+  "classic_candidates": 0,
+  "top_ev_classic": [],
+  "snapshots": 7,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-09T05:16:59.719620+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "boosts": 0,
+  "kit_prefetch": {},
+  "classic": {
+   "events": 346,
+   "paired": 155,
+   "classic_only": 23
+  },
+  "tippmix_matches": 1062,
+  "pinnacle_fixtures": 1302,
+  "paired": 437,
+  "by_sport": {
+   "Soccer": [
+    250,
+    185
+   ],
+   "Tennis": [
+    288,
+    55
+   ],
+   "Basketball": [
+    204,
+    147
+   ],
+   "Ice Hockey": [
+    37,
+    37
+   ],
+   "Handball": [
+    23,
+    9
+   ],
+   "Volleyball": [
+    50,
+    0
+   ],
+   "Table Tennis": [
+    35,
+    0
+   ],
+   "Cricket": [
+    25,
+    4
+   ],
+   "Badminton": [
+    44,
+    0
+   ],
+   "Darts": [
+    15,
+    0
+   ],
+   "Futsal": [
+    6,
+    0
+   ],
+   "Waterpolo": [
+    4,
+    0
+   ],
+   "ESport Counter-Strike": [
+    11,
+    0
+   ],
+   "ESport Dota": [
+    4,
+    0
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    54,
+    0
+   ],
+   "eBasketball": [
+    12,
+    0
+   ],
+   "American Football": [
+    0,
+    0
+   ],
+   "Boxing": [
+    0,
+    0
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    0
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    0,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    0,
+    0
+   ]
+  },
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 387
+  },
+  "top_ev": [
+   "+2.4% Abraham Asaba – Muhammad Talha Khan · Játékszám 18.5: Kevesebb @1.82 (fair 1.778)",
+   "-1.3% Palmeiras SP – Dep. Toluca · Gólszám 1.5: Több @1.29 (fair 1.307)",
+   "-1.5% Al-Nahda – Al-Faisaly (JOR) · Gólszám 2: Több @1.53 (fair 1.553)",
+   "-1.7% ATK Mohun Bagan – Bengaluru · Gólszám 1.5: Több @1.25 (fair 1.271)",
+   "-2.0% Palmeiras SP – Dep. Toluca · Ázsiai hendikep: Palmeiras SP (+0.5) @1.33 (fair 1.356)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 15,
+  "fast": false,
+  "fixtures_checked": 176,
+  "fixtures_both": 75,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 44,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-0.7% Etoile Sportive Sahel – Club Africain · Gólszám 2.5: Kevesebb @1.37 (fair 1.38)",
+   "-1.8% Palmeiras SP – Dep. Toluca · Gólszám 4.5: Kevesebb @1.13 (fair 1.151)",
+   "-1.8% Odisha FC – Goa · Gólszám 3.5: Kevesebb @1.35 (fair 1.375)",
+   "-2.0% Esperance de Tunis – Hammam-Sousse · Gólszám 3.5: Kevesebb @1.42 (fair 1.449)",
+   "-2.3% Odisha FC – Goa · Gólszám 3: Kevesebb @1.51 (fair 1.545)"
   ],
   "replayed": 0,
   "replay_due": 0,
