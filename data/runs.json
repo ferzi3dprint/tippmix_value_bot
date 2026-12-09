@@ -1,21 +1,5 @@
 [
  {
-  "time": "2026-12-08T16:11:22.932160+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-08T16:16:22.932110+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
   "time": "2026-12-08T16:21:22.932161+00:00",
   "mode": "hu",
   "settled": 0,
@@ -20037,6 +20021,220 @@
   "placed": 0,
   "not_executable": 0,
   "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-09T17:06:33.949433+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnapi:Soccer": 602,
+    "pinnodds:Ice Hockey": 136
+   },
+   "pinnfeed": {
+    "disabled": "ip_limit"
+   },
+   "live_fixtures": 369
+  },
+  "top_ev": [
+   "+0.3% Slovan Bratislava – Sahtar Doneck · 1X2: Sahtar Doneck győz @1.62 (fair 1.615)",
+   "-0.3% Palermo – Cremonese · 1X2: Palermo győz @1.73 (fair 1.736)",
+   "-0.9% Arezzo – Cesena · Ázsiai hendikep: Cesena (+0.5) @1.38 (fair 1.393)",
+   "-1.1% Slovan Bratislava – Sahtar Doneck · Ázsiai hendikep: Sahtar Doneck (-0) @1.23 (fair 1.243)",
+   "-1.4% Empoli – Südtirol · Gólszám 1.5: Több @1.41 (fair 1.429)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 4,
+  "fast": true,
+  "fixtures_checked": 82,
+  "fixtures_both": 36,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 60,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "+0.8% Toulouse – Villeneuve d'Ascq Lille · Hendikep (hosszabbítással): Villeneuve d'Ascq Lille (-6.5) @1.86 (fair 1.845)",
+   "+0.3% Betis – Como · Gólszám 3: Kevesebb @1.92 (fair 1.914)",
+   "-0.0% Betis – Como · Gólszám 3.25: Kevesebb @1.72 (fair 1.72)",
+   "-0.2% TFT Szkopje – Podgorica · Győztes (hosszabbítással): Podgorica győz @1.7 (fair 1.704)",
+   "-0.3% Betis – Como · Gólszám 3.75: Kevesebb @1.45 (fair 1.455)"
+  ],
+  "snapshots": 82,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-09T17:11:33.949621+00:00",
+  "mode": "hu",
+  "settled": 1,
+  "rechecked": 0,
+  "boosts": 0,
+  "kit_prefetch": {},
+  "classic": {
+   "events": 494,
+   "paired": 180,
+   "classic_only": 24
+  },
+  "tippmix_matches": 783,
+  "pinnacle_fixtures": 1124,
+  "paired": 340,
+  "by_sport": {
+   "Soccer": [
+    168,
+    125
+   ],
+   "Tennis": [
+    180,
+    41
+   ],
+   "Basketball": [
+    172,
+    132
+   ],
+   "Ice Hockey": [
+    33,
+    37
+   ],
+   "Handball": [
+    38,
+    0
+   ],
+   "Volleyball": [
+    61,
+    0
+   ],
+   "Table Tennis": [
+    30,
+    0
+   ],
+   "Cricket": [
+    14,
+    4
+   ],
+   "Badminton": [
+    30,
+    0
+   ],
+   "Darts": [
+    0,
+    0
+   ],
+   "Futsal": [
+    3,
+    0
+   ],
+   "Waterpolo": [
+    1,
+    0
+   ],
+   "ESport Counter-Strike": [
+    8,
+    0
+   ],
+   "ESport Dota": [
+    3,
+    0
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    31,
+    0
+   ],
+   "eBasketball": [
+    11,
+    0
+   ],
+   "American Football": [
+    0,
+    0
+   ],
+   "Boxing": [
+    0,
+    1
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    0
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    0,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    0,
+    0
+   ]
+  },
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "ip_limit"
+   },
+   "live_fixtures": 335
+  },
+  "top_ev": [
+   "+1.5% Arsenal – Real Madrid · 1X2: Arsenal győz @2.36 (fair 2.325)",
+   "+1.0% Slovan Bratislava – Sahtar Doneck · 1X2: Sahtar Doneck győz @1.63 (fair 1.615)",
+   "+1.0% FC Köbenhavn – Lugano · Gólszám 1.5: Több @1.21 (fair 1.199)",
+   "+0.3% Getafe – Inter Club d'Escaldes · 1X2: Getafe győz @1.19 (fair 1.187)",
+   "+0.1% Kajrat Almati – CS Univ. Craiova · Gólszám 1.5: Több @1.38 (fair 1.379)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 4,
+  "fast": false,
+  "fixtures_checked": 200,
+  "fixtures_both": 121,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 126,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "+1.6% Liverpool – Porto · Gólszám 4: Kevesebb @1.38 (fair 1.358)",
+   "+0.9% Liverpool – Porto · Gólszám 4.25: Kevesebb @1.32 (fair 1.308)",
+   "+0.8% Toulouse – Villeneuve d'Ascq Lille · Hendikep (hosszabbítással): Villeneuve d'Ascq Lille (-6.5) @1.86 (fair 1.845)",
+   "+0.3% Liverpool – Porto · Gólszám 3.75: Kevesebb @1.52 (fair 1.515)",
+   "+0.3% Betis – Como · Gólszám 3: Kevesebb @1.92 (fair 1.914)"
+  ],
+  "replayed": 0,
+  "replay_due": 0,
+  "replay_bets": 0,
+  "snapshots": 0,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 3,
   "free_calls": 0
  }
 ]
