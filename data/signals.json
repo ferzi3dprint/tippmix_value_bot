@@ -8814,7 +8814,7 @@
   "closing_fair_prob": 0.56173,
   "closing_fair_odds": 1.78,
   "closing_sharp_odds": 1.7299,
-  "closing_at": "2026-12-09T16:56:33.949325+00:00",
+  "closing_at": "2026-12-09T17:01:33.949239+00:00",
   "clv": 0.05605
  },
  {
@@ -8836,7 +8836,7 @@
   "closing_fair_prob": 0.49519,
   "closing_fair_odds": 2.019,
   "closing_sharp_odds": 1.9709,
-  "closing_at": "2026-12-09T16:56:33.949325+00:00",
+  "closing_at": "2026-12-09T17:01:33.949239+00:00",
   "clv": 0.03494
  },
  {
@@ -8858,7 +8858,7 @@
   "closing_fair_prob": 0.44321,
   "closing_fair_odds": 2.256,
   "closing_sharp_odds": 2.17,
-  "closing_at": "2026-12-09T16:56:33.949325+00:00",
+  "closing_at": "2026-12-09T17:01:33.949239+00:00",
   "clv": 0.04597
  },
  {
@@ -8880,7 +8880,7 @@
   "closing_fair_prob": 0.31361,
   "closing_fair_odds": 3.189,
   "closing_sharp_odds": 2.97,
-  "closing_at": "2026-12-09T16:56:33.949325+00:00",
+  "closing_at": "2026-12-09T17:01:33.949239+00:00",
   "clv": 0.06628
  },
  {
@@ -8902,7 +8902,7 @@
   "closing_fair_prob": 0.65579,
   "closing_fair_odds": 1.525,
   "closing_sharp_odds": 1.4878,
-  "closing_at": "2026-12-09T16:56:33.949325+00:00",
+  "closing_at": "2026-12-09T17:01:33.949239+00:00",
   "clv": 0.02304
  },
  {
@@ -8924,7 +8924,7 @@
   "closing_fair_prob": 0.61426,
   "closing_fair_odds": 1.628,
   "closing_sharp_odds": 1.5882,
-  "closing_at": "2026-12-09T16:56:33.949325+00:00",
+  "closing_at": "2026-12-09T17:01:33.949239+00:00",
   "clv": 0.03195
  },
  {
@@ -8941,6 +8941,45 @@
   "fair_prob": 0.73172,
   "ev": 0.02441,
   "band": "1.30–1.50",
+  "trigger": "normál",
+  "bet": false,
+  "closing_fair_prob": 0.73172,
+  "closing_fair_odds": 1.367,
+  "closing_sharp_odds": 1.339,
+  "closing_at": "2026-12-09T17:01:33.949239+00:00",
+  "clv": 0.02441
+ },
+ {
+  "fixture_id": "pin:1641135999",
+  "market_id": 10178,
+  "outcome_id": 10178,
+  "first_at": "2026-12-09T17:01:33.949239+00:00",
+  "start": "2026-12-09T17:45:00Z",
+  "home": "Betis",
+  "away": "Como",
+  "tournament": "BL, csoportkör",
+  "label": "Gólszám 3.75: Több",
+  "odds": 2.8,
+  "fair_prob": 0.38501,
+  "ev": 0.07803,
+  "band": "2.50–5.00",
+  "trigger": "normál",
+  "bet": false
+ },
+ {
+  "fixture_id": "pin:1641135999",
+  "market_id": 10182,
+  "outcome_id": 10182,
+  "first_at": "2026-12-09T17:01:33.949239+00:00",
+  "start": "2026-12-09T17:45:00Z",
+  "home": "Betis",
+  "away": "Como",
+  "tournament": "BL, csoportkör",
+  "label": "Gólszám 4.25: Több",
+  "odds": 3.85,
+  "fair_prob": 0.28041,
+  "ev": 0.0796,
+  "band": "2.50–5.00",
   "trigger": "normál",
   "bet": false
  }

@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-12-08T16:06:22.931819+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
   "time": "2026-12-08T16:11:22.932160+00:00",
   "mode": "hu",
   "settled": 0,
@@ -20000,6 +19992,48 @@
    "-2.5% Nordsjaelland – Bröndby · Gólszám 3.25: Kevesebb @1.59 (fair 1.631)"
   ],
   "snapshots": 50,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-09T17:01:33.949239+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "ip_limit"
+   },
+   "live_fixtures": 369
+  },
+  "top_ev": [
+   "+14.5% Betis – Como · Gólszám 4: Több @3.65 (fair 3.189)",
+   "+9.5% Betis – Como · Gólszám 3: Több @1.95 (fair 1.78)",
+   "+9.0% Betis – Como · Gólszám 3.5: Több @2.46 (fair 2.256)",
+   "+8.0% Betis – Como · Gólszám 4.25: Több @3.85 (fair 3.566)",
+   "+7.8% Betis – Como · Gólszám 3.75: Több @2.8 (fair 2.597)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 4,
+  "fast": true,
+  "fixtures_checked": 82,
+  "fixtures_both": 36,
+  "rejected_mismatch": 0,
+  "candidates": 9,
+  "steam_fixtures": 0,
+  "classic_checked": 60,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "+0.8% Toulouse – Villeneuve d'Ascq Lille · Hendikep (hosszabbítással): Villeneuve d'Ascq Lille (-6.5) @1.86 (fair 1.845)",
+   "-0.2% TFT Szkopje – Podgorica · Győztes (hosszabbítással): Podgorica győz @1.7 (fair 1.704)",
+   "-1.5% Split – TBB Trier · Győztes (hosszabbítással): TBB Trier győz @1.07 (fair 1.086)",
+   "-1.5% ASVEL Lyon – Flammes Carolo Ardennes · Hendikep (hosszabbítással): Flammes Carolo Ardennes (-6.5) @1.73 (fair 1.757)",
+   "-1.6% Nordsjaelland – Bröndby · Gólszám 3.5: Kevesebb @1.49 (fair 1.515)"
+  ],
+  "snapshots": 82,
   "placed": 0,
   "not_executable": 0,
   "api_calls": 2,
