@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-12-08T15:06:22.930330+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "error": "QuotaExceeded: {\"error\":{\"message\":\"Request limit exceeded\",\"code\":\"REQUEST_LIMIT_EXCEEDED\",\"details\":\"You have exceeded your request limit of 250 requests.\"}}",
-  "api_calls": 1,
-  "free_calls": 0
- },
- {
   "time": "2026-12-08T15:11:22.930398+00:00",
   "mode": "hu",
   "settled": 0,
@@ -19190,6 +19182,50 @@
    "-2.8% Sopron – TFSE · Hendikep (hosszabbítással): Sopron (-26.5) @1.68 (fair 1.728)"
   ],
   "snapshots": 64,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-09T16:02:45.831708+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "soccer": 603,
+    "tennis": 170,
+    "paired": 0
+   },
+   "live_fixtures": 408
+  },
+  "top_ev": [
+   "+5.8% AEL Limasszol – Paralimni · Ázsiai hendikep: Paralimni (+1.5) @2.18 (fair 2.06)",
+   "-0.5% Palmeiras SP – Dep. Toluca · Ázsiai hendikep: Palmeiras SP (+0.5) @1.26 (fair 1.267)",
+   "-1.0% Palmeiras SP – Dep. Toluca · Ázsiai hendikep: Palmeiras SP (+0) @1.4 (fair 1.414)",
+   "-1.2% Jokerit – Kärpät · Hendikep (rendes játékidő): Jokerit (+1) @1.32 (fair 1.336)",
+   "-1.5% Palmeiras SP – Dep. Toluca · Gólszám 1.5: Több @1.29 (fair 1.309)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 4,
+  "fast": true,
+  "fixtures_checked": 92,
+  "fixtures_both": 37,
+  "rejected_mismatch": 0,
+  "candidates": 1,
+  "steam_fixtures": 0,
+  "classic_checked": 63,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-1.8% Palmeiras SP – Dep. Toluca · Gólszám 4.5: Kevesebb @1.13 (fair 1.15)",
+   "-2.1% MZT Szkopje – Würzburg · Győztes (hosszabbítással): Würzburg győz @1.06 (fair 1.082)",
+   "-2.2% Eibar – Logrono · Gólszám 3: Kevesebb @1.36 (fair 1.39)",
+   "-2.4% Nitra Blue Wings – Nancy · Győztes (hosszabbítással): Nancy győz @1.07 (fair 1.096)",
+   "-2.4% Hellas Verona – Avellino · 1X2: Hellas Verona győz @1.68 (fair 1.721)"
+  ],
+  "snapshots": 93,
   "placed": 0,
   "not_executable": 0,
   "api_calls": 2,
