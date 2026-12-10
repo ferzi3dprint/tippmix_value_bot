@@ -1,44 +1,5 @@
 [
  {
-  "time": "2026-12-09T04:31:59.718500+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {
-    "pinnapi:Tennis": 192,
-    "pinnodds:Soccer": 664
-   },
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 371
-  },
-  "top_ev": [
-   "-4.0% Erika Sema – Rada Zolotareva · Győztes: Rada Zolotareva győz @1.23 (fair 1.281)",
-   "-4.9% Jiaqi Wang – On Yu Choi · Győztes: Jiaqi Wang győz @1.03 (fair 1.083)",
-   "-5.8% Merel Hoedt – Xiran Lan · Győztes: Merel Hoedt győz @1.15 (fair 1.22)",
-   "-6.1% Ivan Iutkin – Muhammad Shoaib · Győztes: Muhammad Shoaib győz @1.27 (fair 1.353)",
-   "-6.4% Sun Min Ha – Gyeong Seo Lee · Győztes: Gyeong Seo Lee győz @1.14 (fair 1.218)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 2,
-  "fast": true,
-  "fixtures_checked": 9,
-  "fixtures_both": 9,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "snapshots": 9,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-09T04:36:59.718630+00:00",
   "mode": "hu",
   "settled": 0,
@@ -22105,6 +22066,42 @@
   "top_ev": [
    "+7.2% Tarun Sangha – Shastri · Ázsiai hendikep: Tarun Sangha (+0) @1.76 (fair 1.642)",
    "+1.6% Tarun Sangha – Shastri · Ázsiai hendikep: Tarun Sangha (-0.5) @2.29 (fair 2.254)",
+   "-4.1% Mohammad Alkotop – Niels Villard · Játékszám 21.5: Kevesebb @1.75 (fair 1.824)",
+   "-5.6% Mohammad Alkotop – Niels Villard · Győztes: Mohammad Alkotop győz @1.41 (fair 1.494)",
+   "-6.1% Yeongseok Jeong – Aaron Funk · Győztes: Aaron Funk győz @1.27 (fair 1.353)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 1,
+  "fast": true,
+  "fixtures_checked": 3,
+  "fixtures_both": 3,
+  "rejected_mismatch": 0,
+  "candidates": 1,
+  "steam_fixtures": 0,
+  "classic_checked": 0,
+  "classic_candidates": 0,
+  "top_ev_classic": [],
+  "snapshots": 3,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-10T05:31:34.051134+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 378
+  },
+  "top_ev": [
+   "+10.2% Tarun Sangha – Shastri · Ázsiai hendikep: Tarun Sangha (+0) @1.81 (fair 1.642)",
+   "+3.8% Tarun Sangha – Shastri · Ázsiai hendikep: Tarun Sangha (-0.5) @2.34 (fair 2.254)",
    "-4.1% Mohammad Alkotop – Niels Villard · Játékszám 21.5: Kevesebb @1.75 (fair 1.824)",
    "-5.6% Mohammad Alkotop – Niels Villard · Győztes: Mohammad Alkotop győz @1.41 (fair 1.494)",
    "-6.1% Yeongseok Jeong – Aaron Funk · Győztes: Aaron Funk győz @1.27 (fair 1.353)"
