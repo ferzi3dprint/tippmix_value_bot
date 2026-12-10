@@ -1,29 +1,4 @@
 {
- "pin:1641608613": {
-  "tm": {
-   "id": "322209999759679488",
-   "sport": "Labdarúgás",
-   "name": "Sao Paulo - Palmeiras SP",
-   "home": "Sao Paulo",
-   "away": "Palmeiras SP",
-   "home_pid": "9713739484368896",
-   "away_pid": "8456653125361664",
-   "tournament": "Brazil Paulista, női",
-   "category": "Brazília",
-   "tm_sport_id": "1",
-   "start": "2026-12-10T22:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641608613",
-   "startTime": "2026-12-10T22:00:00Z",
-   "participant1Name": "Sao Paulo",
-   "participant2Name": "Palmeiras",
-   "tournamentName": "Brazil - Paulista Women",
-   "tournamentId": 201915,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
  "pin:1641631013": {
   "tm": {
    "id": "321476413063503872",
@@ -2254,27 +2229,52 @@
   },
   "score": 1.0
  },
- "pin:1641925155": {
+ "pin:1641713712": {
   "tm": {
-   "id": "322193389496901632",
+   "id": "321843217922334720",
    "sport": "Labdarúgás",
-   "name": "Broki - PVV Paramaribo",
-   "home": "Broki",
-   "away": "PVV Paramaribo",
-   "home_pid": "260968713782943744",
-   "away_pid": "317753801814646784",
-   "tournament": "Suriname-i bajnokság",
-   "category": "Suriname",
+   "name": "The Strongest - Guabira Montero",
+   "home": "The Strongest",
+   "away": "Guabira Montero",
+   "home_pid": "1224",
+   "away_pid": "89769",
+   "tournament": "Bolíviai bajnokság",
+   "category": "Bolívia",
    "tm_sport_id": "1",
-   "start": "2026-12-10T22:00:00+00:00"
+   "start": "2026-12-11T22:30:00+00:00"
   },
   "fx": {
-   "fixtureId": "pin:1641925155",
-   "startTime": "2026-12-10T22:00:00Z",
-   "participant1Name": "Broki",
-   "participant2Name": "PVV",
-   "tournamentName": "Suriname - Major League",
-   "tournamentId": 296083,
+   "fixtureId": "pin:1641713712",
+   "startTime": "2026-12-11T22:30:00Z",
+   "participant1Name": "The Strongest",
+   "participant2Name": "Guabira",
+   "tournamentName": "Bolivia - Primera Division",
+   "tournamentId": 5595,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "pin:1641797896": {
+  "tm": {
+   "id": "321843218016706560",
+   "sport": "Labdarúgás",
+   "name": "Aurora Cochabamba - Blooming Santa Cruz",
+   "home": "Aurora Cochabamba",
+   "away": "Blooming Santa Cruz",
+   "home_pid": "22860",
+   "away_pid": "1398",
+   "tournament": "Bolíviai bajnokság",
+   "category": "Bolívia",
+   "tm_sport_id": "1",
+   "start": "2026-12-11T22:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641797896",
+   "startTime": "2026-12-11T22:30:00Z",
+   "participant1Name": "Aurora",
+   "participant2Name": "Blooming",
+   "tournamentName": "Bolivia - Primera Division",
+   "tournamentId": 5595,
    "sportName": "Soccer"
   },
   "score": 1.0
@@ -2325,6 +2325,31 @@
    "participant2Name": "Persiraja Banda Aceh",
    "tournamentName": "Indonesia - Championship",
    "tournamentId": 201493,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "pin:1641690779": {
+  "tm": {
+   "id": "322301986757222400",
+   "sport": "Labdarúgás",
+   "name": "Hearts - Spartans",
+   "home": "Hearts",
+   "away": "Spartans",
+   "home_pid": "1439995",
+   "away_pid": "1293244",
+   "tournament": "Skót bajnokság, női",
+   "category": "Skócia",
+   "tm_sport_id": "1",
+   "start": "2026-12-11T19:45:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641690779",
+   "startTime": "2026-12-11T19:45:00Z",
+   "participant1Name": "Hearts",
+   "participant2Name": "Spartans",
+   "tournamentName": "Scotland - Premier League Women",
+   "tournamentId": 197064,
    "sportName": "Soccer"
   },
   "score": 1.0
@@ -4404,6 +4429,31 @@
   },
   "score": 1.0
  },
+ "pin:1641690271": {
+  "tm": {
+   "id": "321166460377440256",
+   "sport": "Kosárlabda",
+   "name": "SK Zabovresky - MS Academy",
+   "home": "SK Zabovresky",
+   "away": "MS Academy",
+   "home_pid": "256454179581976576",
+   "away_pid": "281532483394211840",
+   "tournament": "Cseh 2.",
+   "category": "Csehország",
+   "tm_sport_id": "8",
+   "start": "2026-12-11T18:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641690271",
+   "startTime": "2026-12-11T18:00:00Z",
+   "participant1Name": "Sk Zabovresky",
+   "participant2Name": "MS Academy",
+   "tournamentName": "Czech Republic - 1. Liga",
+   "tournamentId": 210239,
+   "sportName": "Basketball"
+  },
+  "score": 1.0
+ },
  "pin:1641643968": {
   "tm": {
    "id": "321166457757048832",
@@ -5450,6 +5500,56 @@
    "participant2Name": "Urunday Universitario",
    "tournamentName": "Uruguay - Liga",
    "tournamentId": 5251,
+   "sportName": "Basketball"
+  },
+  "score": 1.0
+ },
+ "pin:1641631017": {
+  "tm": {
+   "id": "321166464440672256",
+   "sport": "Kosárlabda",
+   "name": "CA Penarol - Minas Tenis Clube",
+   "home": "CA Penarol",
+   "away": "Minas Tenis Clube",
+   "home_pid": "185261809529311232",
+   "away_pid": "43389",
+   "tournament": "Champions League Americas",
+   "category": "Világ",
+   "tm_sport_id": "8",
+   "start": "2026-12-11T00:10:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641631017",
+   "startTime": "2026-12-11T00:10:00Z",
+   "participant1Name": "CA Penarol",
+   "participant2Name": "Minas Tenis Clube MG",
+   "tournamentName": "FIBA - Champions League Americas",
+   "tournamentId": 212617,
+   "sportName": "Basketball"
+  },
+  "score": 1.0
+ },
+ "pin:1641619053": {
+  "tm": {
+   "id": "321166464536092672",
+   "sport": "Kosárlabda",
+   "name": "Franca SP - Aguada",
+   "home": "Franca SP",
+   "away": "Aguada",
+   "home_pid": "143607",
+   "away_pid": "184690751222894592",
+   "tournament": "Champions League Americas",
+   "category": "Világ",
+   "tm_sport_id": "8",
+   "start": "2026-12-11T01:10:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641619053",
+   "startTime": "2026-12-11T01:10:00Z",
+   "participant1Name": "Franca Basquetbol Clube",
+   "participant2Name": "Aguada",
+   "tournamentName": "FIBA - Champions League Americas",
+   "tournamentId": 212617,
    "sportName": "Basketball"
   },
   "score": 1.0
