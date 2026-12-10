@@ -9460,7 +9460,7 @@
  {
   "id": "0cd650250b",
   "placed_at": "2026-12-09T09:17:19.336131+00:00",
-  "status": "open",
+  "status": "settled",
   "exec_status": "ok",
   "fixture_id": "pin:1641916534",
   "sport": "Handball",
@@ -9502,7 +9502,12 @@
   "closing_fair_odds": 2.057,
   "closing_sharp_odds": 1.961,
   "closing_at": "2026-12-09T11:19:31.311854+00:00",
-  "clv": 0.05005
+  "clv": 0.05005,
+  "result": "WIN",
+  "payout": 2376.0,
+  "profit": 1276.0,
+  "settled_at": "2026-12-10T17:19:57.460053+00:00",
+  "settled_by": "tippmix"
  },
  {
   "id": "791920c870",
@@ -10092,11 +10097,11 @@
   "channel": "classic",
   "exec_checked_at": "2026-12-10T16:39:19.717156+00:00",
   "exec_odds": 1.65,
-  "closing_fair_prob": 0.57036,
-  "closing_fair_odds": 1.753,
-  "closing_sharp_odds": 1.699,
-  "closing_at": "2026-12-10T16:59:57.459087+00:00",
-  "clv": -0.0589
+  "closing_fair_prob": 0.55286,
+  "closing_fair_odds": 1.809,
+  "closing_sharp_odds": 1.751,
+  "closing_at": "2026-12-10T17:19:57.460053+00:00",
+  "clv": -0.08778
  },
  {
   "id": "c584b5e985",
@@ -10139,10 +10144,10 @@
   "channel": "classic",
   "exec_checked_at": "2026-12-10T16:48:49.358021+00:00",
   "exec_odds": 1.56,
-  "closing_fair_prob": 0.66566,
-  "closing_fair_odds": 1.502,
-  "closing_sharp_odds": 1.462,
-  "closing_at": "2026-12-10T16:59:57.459087+00:00",
-  "clv": 0.02512
+  "closing_fair_prob": 0.58747,
+  "closing_fair_odds": 1.702,
+  "closing_sharp_odds": 1.645,
+  "closing_at": "2026-12-10T17:19:57.460053+00:00",
+  "clv": -0.09529
  }
 ]
