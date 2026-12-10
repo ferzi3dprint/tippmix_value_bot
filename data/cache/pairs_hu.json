@@ -1,89 +1,4 @@
 {
- "pin:1641598474": {
-  "tm": {
-   "id": "321189158433398784",
-   "sport": "Labdarúgás",
-   "name": "Colo Colo - O'Higgins",
-   "home": "Colo Colo",
-   "away": "O'Higgins",
-   "home_pid": "1197",
-   "away_pid": "1434",
-   "tournament": "Chilei Kupa",
-   "category": "Chile",
-   "tm_sport_id": "1",
-   "start": "2026-12-10T21:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641598474",
-   "startTime": "2026-12-10T21:00:00Z",
-   "participant1Name": "Colo Colo",
-   "participant2Name": "O'Higgins",
-   "tournamentName": "Chile - Cup",
-   "tournamentId": 1856,
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5692364,
-   "name": "Colo Colo - O'Higgins",
-   "score": 1.0
-  }
- },
- "pin:1641598473": {
-  "tm": {
-   "id": "321189158531964928",
-   "sport": "Labdarúgás",
-   "name": "Universidad de Chile - Coquimbo Unido",
-   "home": "Universidad de Chile",
-   "away": "Coquimbo Unido",
-   "home_pid": "1198",
-   "away_pid": "359582",
-   "tournament": "Chilei Kupa",
-   "category": "Chile",
-   "tm_sport_id": "1",
-   "start": "2026-12-10T21:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641598473",
-   "startTime": "2026-12-10T21:00:00Z",
-   "participant1Name": "Universidad de Chile",
-   "participant2Name": "Coquimbo Unido",
-   "tournamentName": "Chile - Cup",
-   "tournamentId": 1856,
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5692363,
-   "name": "Universidad de Chile - Coquimbo Unido",
-   "score": 1.0
-  }
- },
- "pin:1641846056": {
-  "tm": {
-   "id": "322217506084298752",
-   "sport": "Labdarúgás",
-   "name": "Xelajú MC - Antigua GFC",
-   "home": "Xelajú MC",
-   "away": "Antigua GFC",
-   "home_pid": "576866",
-   "away_pid": "969938",
-   "tournament": "Guatemalai bajnokság, rájátszás",
-   "category": "Guatemala",
-   "tm_sport_id": "1",
-   "start": "2026-12-10T21:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641846056",
-   "startTime": "2026-12-10T21:00:00Z",
-   "participant1Name": "Xelaju MC",
-   "participant2Name": "Antigua GFC",
-   "tournamentName": "Guatemala - Liga Nacional",
-   "tournamentId": 2088,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
  "pin:1641608613": {
   "tm": {
    "id": "322209999759679488",
@@ -3053,36 +2968,6 @@
    "sportName": "Tennis"
   },
   "score": 1.0
- },
- "pin:1641837581": {
-  "tm": {
-   "id": "322229733764964352",
-   "sport": "Kosárlabda",
-   "name": "Portland Pilots - Lamar Cardinals",
-   "home": "Portland Pilots",
-   "away": "Lamar Cardinals",
-   "home_pid": "38235",
-   "away_pid": "187320754709254144",
-   "tournament": "NCAA",
-   "category": "USA",
-   "tm_sport_id": "8",
-   "start": "2026-12-10T21:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641837581",
-   "startTime": "2026-12-10T21:00:00Z",
-   "participant1Name": "Portland",
-   "participant2Name": "Lamar",
-   "tournamentName": "NCAA",
-   "tournamentId": 493,
-   "sportName": "Basketball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5633111,
-   "name": "Portland Pilots - Lamar Cardinals",
-   "score": 1.0
-  }
  },
  "pin:1641608622": {
   "tm": {
@@ -7340,6 +7225,31 @@
    "participant2Name": "Pakistan",
    "tournamentName": "Twenty20 International - Women",
    "tournamentId": 212283,
+   "sportName": "Cricket"
+  },
+  "score": 1.0
+ },
+ "pin:1642004228": {
+  "tm": {
+   "id": "322125505913495552",
+   "sport": "Krikett",
+   "name": "India - Anglia A",
+   "home": "India",
+   "away": "Anglia A",
+   "home_pid": "295287083159031808",
+   "away_pid": "306631864417480704",
+   "tournament": "ODI Series, női",
+   "category": "Világ",
+   "tm_sport_id": "26",
+   "start": "2026-12-11T08:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642004228",
+   "startTime": "2026-12-11T08:30:00Z",
+   "participant1Name": "India A",
+   "participant2Name": "England A",
+   "tournamentName": "One Day International - Women",
+   "tournamentId": 197072,
    "sportName": "Cricket"
   },
   "score": 1.0
