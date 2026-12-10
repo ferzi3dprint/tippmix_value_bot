@@ -1,49 +1,5 @@
 [
  {
-  "time": "2026-12-09T15:17:13.461225+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "soccer": 615,
-    "tennis": 204,
-    "paired": 0
-   },
-   "live_fixtures": 407
-  },
-  "top_ev": [
-   "+1.0% Jokerit – Kärpät · Hendikep (rendes játékidő): Kärpät (-0) @2.01 (fair 1.99)",
-   "-0.1% Palmeiras SP – Dep. Toluca · Ázsiai hendikep: Palmeiras SP (+0.25) @1.34 (fair 1.342)",
-   "-0.9% Palmeiras SP – Dep. Toluca · Ázsiai hendikep: Palmeiras SP (+0.5) @1.27 (fair 1.281)",
-   "-1.0% Jokerit – Kärpät · Győztes (hosszabbítással): Kärpät győz @1.97 (fair 1.99)",
-   "-1.1% Jokerit – Kärpät · Hendikep (rendes játékidő): Kärpät (+1) @1.41 (fair 1.425)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 5,
-  "fast": true,
-  "fixtures_checked": 77,
-  "fixtures_both": 33,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 44,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-0.3% U19Maccabi TA – U19Sheriff Tiraspol · Gólszám 4.75: Kevesebb @1.91 (fair 1.915)",
-   "-1.1% Kauhajoen Karhu – Kipina · Összpontszám (hosszabbítással) 173.5: Több @1.78 (fair 1.799)",
-   "-1.8% Palmeiras SP – Dep. Toluca · Gólszám 4.5: Kevesebb @1.13 (fair 1.15)",
-   "-2.2% J.P. Ficovich – V. Bini · Győztes: J.P. Ficovich győz @1.04 (fair 1.063)",
-   "-2.4% Nitra Blue Wings – Nancy · Győztes (hosszabbítással): Nancy győz @1.07 (fair 1.096)"
-  ],
-  "snapshots": 77,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-09T15:22:13.461335+00:00",
   "mode": "hu",
   "settled": 0,
@@ -22312,6 +22268,177 @@
   "placed": 1,
   "not_executable": 0,
   "api_calls": 4,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-10T16:39:57.458592+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "boosts": 0,
+  "kit_prefetch": {},
+  "classic": {
+   "events": 508,
+   "paired": 196,
+   "classic_only": 19
+  },
+  "tippmix_matches": 829,
+  "pinnacle_fixtures": 1453,
+  "paired": 363,
+  "by_sport": {
+   "Soccer": [
+    202,
+    148
+   ],
+   "Tennis": [
+    127,
+    15
+   ],
+   "Basketball": [
+    169,
+    131
+   ],
+   "Ice Hockey": [
+    68,
+    65
+   ],
+   "Handball": [
+    49,
+    0
+   ],
+   "Volleyball": [
+    34,
+    0
+   ],
+   "Table Tennis": [
+    38,
+    0
+   ],
+   "Cricket": [
+    35,
+    2
+   ],
+   "Badminton": [
+    17,
+    0
+   ],
+   "Darts": [
+    16,
+    0
+   ],
+   "Futsal": [
+    2,
+    0
+   ],
+   "Waterpolo": [
+    9,
+    0
+   ],
+   "ESport Counter-Strike": [
+    12,
+    0
+   ],
+   "ESport Dota": [
+    4,
+    0
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    33,
+    0
+   ],
+   "eBasketball": [
+    4,
+    0
+   ],
+   "American Football": [
+    0,
+    1
+   ],
+   "Boxing": [
+    0,
+    1
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    0
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    10,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    0,
+    0
+   ]
+  },
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "soccer": 942,
+    "tennis": 134,
+    "paired": 0
+   },
+   "live_fixtures": 296
+  },
+  "top_ev": [
+   "+0.4% Orleans – Caen · 1X2: Caen győz @2.04 (fair 2.032)",
+   "+0.3% Tottenham – Charlton · Gólszám 3: Több @1.4 (fair 1.396)",
+   "+0.1% Lyon – RU Saint-Gilloise · Gólszám 2: Több @1.42 (fair 1.419)",
+   "+0.0% Lyon – RU Saint-Gilloise · Gólszám 1.5: Több @1.28 (fair 1.28)",
+   "-0.3% Viseu – Arouca · 1X2: Döntetlen @3.3 (fair 3.309)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 8,
+  "fast": false,
+  "fixtures_checked": 169,
+  "fixtures_both": 94,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 95,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "+1.1% Thun – Gent · Gólszám 4.5: Kevesebb @1.23 (fair 1.217)",
+   "-0.2% Hottur Egilsstadir – UMFN Njardvik · Győztes (hosszabbítással): Hottur Egilsstadir győz @1.49 (fair 1.494)",
+   "-1.0% Real Sociedad – Torreense · Gólszám 5.5: Kevesebb @1.18 (fair 1.192)",
+   "-1.2% Thun – Gent · Gólszám 3.5: Kevesebb @1.57 (fair 1.59)",
+   "-1.3% Arbroath – Partick Thistle · Gólszám 3: Kevesebb @1.52 (fair 1.54)"
+  ],
+  "replayed": 0,
+  "replay_due": 0,
+  "replay_bets": 0,
+  "snapshots": 0,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 3,
   "free_calls": 0
  }
 ]
