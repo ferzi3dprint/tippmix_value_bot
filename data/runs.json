@@ -1,267 +1,5 @@
 [
  {
-  "time": "2026-12-09T16:02:45.831708+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "soccer": 603,
-    "tennis": 170,
-    "paired": 0
-   },
-   "live_fixtures": 408
-  },
-  "top_ev": [
-   "+5.8% AEL Limasszol – Paralimni · Ázsiai hendikep: Paralimni (+1.5) @2.18 (fair 2.06)",
-   "-0.5% Palmeiras SP – Dep. Toluca · Ázsiai hendikep: Palmeiras SP (+0.5) @1.26 (fair 1.267)",
-   "-1.0% Palmeiras SP – Dep. Toluca · Ázsiai hendikep: Palmeiras SP (+0) @1.4 (fair 1.414)",
-   "-1.2% Jokerit – Kärpät · Hendikep (rendes játékidő): Jokerit (+1) @1.32 (fair 1.336)",
-   "-1.5% Palmeiras SP – Dep. Toluca · Gólszám 1.5: Több @1.29 (fair 1.309)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 4,
-  "fast": true,
-  "fixtures_checked": 92,
-  "fixtures_both": 37,
-  "rejected_mismatch": 0,
-  "candidates": 1,
-  "steam_fixtures": 0,
-  "classic_checked": 63,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-1.8% Palmeiras SP – Dep. Toluca · Gólszám 4.5: Kevesebb @1.13 (fair 1.15)",
-   "-2.1% MZT Szkopje – Würzburg · Győztes (hosszabbítással): Würzburg győz @1.06 (fair 1.082)",
-   "-2.2% Eibar – Logrono · Gólszám 3: Kevesebb @1.36 (fair 1.39)",
-   "-2.4% Nitra Blue Wings – Nancy · Győztes (hosszabbítással): Nancy győz @1.07 (fair 1.096)",
-   "-2.4% Hellas Verona – Avellino · 1X2: Hellas Verona győz @1.68 (fair 1.721)"
-  ],
-  "snapshots": 93,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-09T16:07:45.830779+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "boosts": 0,
-  "kit_prefetch": {},
-  "classic": {
-   "events": 571,
-   "paired": 212,
-   "classic_only": 25
-  },
-  "tippmix_matches": 885,
-  "pinnacle_fixtures": 1189,
-  "paired": 394,
-  "by_sport": {
-   "Soccer": [
-    180,
-    135
-   ],
-   "Tennis": [
-    199,
-    48
-   ],
-   "Basketball": [
-    209,
-    164
-   ],
-   "Ice Hockey": [
-    45,
-    42
-   ],
-   "Handball": [
-    46,
-    0
-   ],
-   "Volleyball": [
-    71,
-    0
-   ],
-   "Table Tennis": [
-    40,
-    0
-   ],
-   "Cricket": [
-    14,
-    4
-   ],
-   "Badminton": [
-    30,
-    0
-   ],
-   "Darts": [
-    0,
-    0
-   ],
-   "Futsal": [
-    4,
-    0
-   ],
-   "Waterpolo": [
-    3,
-    0
-   ],
-   "ESport Counter-Strike": [
-    8,
-    0
-   ],
-   "ESport Dota": [
-    1,
-    0
-   ],
-   "ESport League of Legends": [
-    0,
-    0
-   ],
-   "eSoccer": [
-    31,
-    0
-   ],
-   "eBasketball": [
-    4,
-    0
-   ],
-   "American Football": [
-    0,
-    0
-   ],
-   "Boxing": [
-    0,
-    1
-   ],
-   "MMA": [
-    0,
-    0
-   ],
-   "Snooker": [
-    0,
-    0
-   ],
-   "Rugby": [
-    0,
-    0
-   ],
-   "Aussie Rules": [
-    0,
-    0
-   ],
-   "Squash": [
-    0,
-    0
-   ],
-   "Baseball": [
-    0,
-    0
-   ],
-   "Beach Volley": [
-    0,
-    0
-   ],
-   "Bandy": [
-    0,
-    0
-   ],
-   "Floorball": [
-    0,
-    0
-   ]
-  },
-  "live_ref": {
-   "kit": {
-    "pinnapi:Basketball": 254,
-    "pinnodds:Ice Hockey": 144
-   },
-   "pinnfeed": {
-    "soccer": 603,
-    "tennis": 170,
-    "paired": 0
-   },
-   "live_fixtures": 388
-  },
-  "top_ev": [
-   "+3.9% AEL Limasszol – Paralimni · Ázsiai hendikep: Paralimni (+1.5) @2.14 (fair 2.06)",
-   "+1.1% Arsenal – Real Madrid · 1X2: Arsenal győz @2.34 (fair 2.315)",
-   "-0.5% Frankfurt Löwen – Augsburg · 1X2 (rendes játékidő): Döntetlen @4.25 (fair 4.271)",
-   "-0.5% Palmeiras SP – Dep. Toluca · Ázsiai hendikep: Palmeiras SP (+0.5) @1.26 (fair 1.267)",
-   "-0.7% Liverpool – Porto · 1X2: Liverpool győz @1.56 (fair 1.571)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 8,
-  "fast": false,
-  "fixtures_checked": 200,
-  "fixtures_both": 103,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 122,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-0.7% Szolnok – Levice · Összpontszám (hosszabbítással) 164.5: Több @1.72 (fair 1.731)",
-   "-0.7% Libertas Livorno – Broni · Győztes (hosszabbítással): Libertas Livorno győz @1.65 (fair 1.661)",
-   "-0.8% Liverpool – Porto · Gólszám 4: Kevesebb @1.38 (fair 1.392)",
-   "-0.9% Szolnok – Levice · Összpontszám (hosszabbítással) 165.5: Több @1.8 (fair 1.817)",
-   "-1.1% Liverpool – Porto · Gólszám 4.25: Kevesebb @1.32 (fair 1.335)"
-  ],
-  "replayed": 0,
-  "replay_due": 0,
-  "replay_bets": 0,
-  "snapshots": 0,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 3,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-09T16:12:45.830926+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "soccer": 603,
-    "tennis": 170,
-    "paired": 0
-   },
-   "live_fixtures": 388
-  },
-  "top_ev": [
-   "+3.9% AEL Limasszol – Paralimni · Ázsiai hendikep: Paralimni (+1.5) @2.14 (fair 2.06)",
-   "-0.5% Palmeiras SP – Dep. Toluca · Ázsiai hendikep: Palmeiras SP (+0.5) @1.26 (fair 1.267)",
-   "-1.0% Palmeiras SP – Dep. Toluca · Ázsiai hendikep: Palmeiras SP (+0) @1.4 (fair 1.414)",
-   "-1.5% Palmeiras SP – Dep. Toluca · Gólszám 1.5: Több @1.29 (fair 1.309)",
-   "-1.6% Betis – Como · Ázsiai hendikep: Como (+0.5) @1.52 (fair 1.545)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 3,
-  "fast": true,
-  "fixtures_checked": 74,
-  "fixtures_both": 29,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 53,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-1.8% Palmeiras SP – Dep. Toluca · Gólszám 4.5: Kevesebb @1.13 (fair 1.15)",
-   "-2.1% MZT Szkopje – Würzburg · Győztes (hosszabbítással): Würzburg győz @1.06 (fair 1.083)",
-   "-2.2% Eibar – Logrono · Gólszám 3: Kevesebb @1.36 (fair 1.39)",
-   "-2.3% Nitra Blue Wings – Nancy · Győztes (hosszabbítással): Nancy győz @1.07 (fair 1.095)",
-   "-2.4% Hellas Verona – Avellino · 1X2: Hellas Verona győz @1.68 (fair 1.721)"
-  ],
-  "snapshots": 74,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-09T16:17:45.831229+00:00",
   "mode": "hu",
   "settled": 0,
@@ -22439,6 +22177,141 @@
   "placed": 0,
   "not_executable": 0,
   "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-10T17:24:57.460504+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnapi:Boxing": 31,
+    "pinnodds:Cricket": 3
+   },
+   "pinnfeed": {
+    "soccer": 942,
+    "tennis": 117,
+    "paired": 0
+   },
+   "live_fixtures": 286
+  },
+  "top_ev": [
+   "+1.5% Iberia 1999 – Crvena zvezda · 1X2: Crvena zvezda győz @1.35 (fair 1.33)",
+   "+0.6% Ararat-Armenia – Nijmegen · Ázsiai hendikep: Ararat-Armenia (+2) @1.33 (fair 1.322)",
+   "-0.3% Trabzonspor – Jablonec · Gólszám 4.5: Kevesebb @1.26 (fair 1.264)",
+   "-0.7% Kuopio PS – CSZKA Szófia · Gólszám 4.5: Kevesebb @1.16 (fair 1.168)",
+   "-0.9% Hapoel Beer Sheva – Juventus · Gólszám 2.75: Több @1.63 (fair 1.644)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 42,
+  "fixtures_both": 21,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 35,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-0.3% Trabzonspor – Jablonec · Gólszám 4.5: Kevesebb @1.26 (fair 1.264)",
+   "-0.9% FC Köbenhavn – Lugano · Gólszám 3.5: Kevesebb @1.46 (fair 1.474)",
+   "-0.9% FC Köbenhavn – Lugano · Gólszám 4.5: Kevesebb @1.17 (fair 1.181)",
+   "-1.1% Ararat-Armenia – Nijmegen · Gólszám 5.5: Kevesebb @1.11 (fair 1.122)",
+   "-1.1% FC Köbenhavn – Lugano · Gólszám 3.25: Kevesebb @1.56 (fair 1.577)"
+  ],
+  "snapshots": 42,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-10T17:29:57.460243+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "soccer": 938,
+    "tennis": 113,
+    "paired": 0
+   },
+   "live_fixtures": 285
+  },
+  "top_ev": [
+   "-2.8% Abu Qir Semad – Smouha · Gólszám 1.5: Több @1.68 (fair 1.728)",
+   "-3.1% Ghazl El Mahallah – Al-Ahly (EGY) · Gólszám 1.5: Több @1.35 (fair 1.394)",
+   "-3.1% Abu Qir Semad – Smouha · 1X2: Döntetlen @2.8 (fair 2.891)",
+   "-3.3% Abu Qir Semad – Smouha · Ázsiai hendikep: Smouha (+0.5) @1.23 (fair 1.272)",
+   "-3.6% Abu Qir Semad – Smouha · Gólszám 0.5: Több @1.13 (fair 1.172)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 23,
+  "fixtures_both": 3,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 16,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-1.8% Breogan Lugo – Bilbao · Összpontszám (hosszabbítással) 200.5: Kevesebb @1.71 (fair 1.742)",
+   "-1.9% MC Alger – ES Setif · Gólszám 2.75: Kevesebb @1.35 (fair 1.376)",
+   "-2.0% Keflavik – Valur Reykjavik · Győztes (hosszabbítással): Keflavik győz @1.48 (fair 1.511)",
+   "-2.2% MC Alger – ES Setif · Gólszám 2.5: Kevesebb @1.49 (fair 1.523)",
+   "-2.2% MC Alger – ES Setif · Gólszám 2.25: Kevesebb @1.63 (fair 1.666)"
+  ],
+  "snapshots": 42,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-10T17:34:57.460373+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "soccer": 939,
+    "tennis": 112,
+    "paired": 0
+   },
+   "live_fixtures": 155
+  },
+  "top_ev": [
+   "+7.8% Birkirkara – Swieqi United · Gólszám 3: Kevesebb @2.05 (fair 1.902)",
+   "-4.6% MC Alger – ES Setif · 1X2: MC Alger győz @1.42 (fair 1.488)",
+   "-4.7% Ghazl El Mahallah – Al-Ahly (EGY) · 1X2: Al-Ahly (EGY) győz @1.46 (fair 1.533)",
+   "-5.0% Abu Qir Semad – Smouha · 1X2: Döntetlen @2.75 (fair 2.896)",
+   "-5.6% Ghazl El Mahallah – Al-Ahly (EGY) · Gólszám 2.25: Kevesebb @1.87 (fair 1.981)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 1,
+  "fast": true,
+  "fixtures_checked": 27,
+  "fixtures_both": 4,
+  "rejected_mismatch": 0,
+  "candidates": 1,
+  "steam_fixtures": 0,
+  "classic_checked": 4,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-4.0% MC Alger – ES Setif · Gólszám 2: Kevesebb @1.85 (fair 1.928)",
+   "-7.3% Ghazl El Mahallah – Al-Ahly (EGY) · 1X2: Al-Ahly (EGY) győz @1.42 (fair 1.533)",
+   "-8.1% Ghazl El Mahallah – Al-Ahly (EGY) · Gólszám 2.25: Kevesebb @1.82 (fair 1.981)",
+   "-8.3% Abu Qir Semad – Smouha · Gólszám 1.75: Kevesebb @1.74 (fair 1.898)",
+   "-9.3% MC Alger – ES Setif · 1X2: MC Alger győz @1.35 (fair 1.488)"
+  ],
+  "snapshots": 46,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
   "free_calls": 0
  }
 ]
