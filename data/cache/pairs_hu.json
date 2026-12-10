@@ -3634,6 +3634,31 @@
    "score": 1.0
   }
  },
+ "pin:1641979945": {
+  "tm": {
+   "id": "322250353115471872",
+   "sport": "Tenisz",
+   "name": "Carel Aubriel Ngounoue - Noah Zamora",
+   "home": "Carel Aubriel Ngounoue",
+   "away": "Noah Zamora",
+   "home_pid": "272493837118738432",
+   "away_pid": "171673064295157760",
+   "tournament": "San Diego, férfi egyes",
+   "category": "ITF",
+   "tm_sport_id": "3",
+   "start": "2026-12-10T18:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641979945",
+   "startTime": "2026-12-10T18:00:00Z",
+   "participant1Name": "Carel Aubriel Ngounoue",
+   "participant2Name": "Noah Zamora",
+   "tournamentName": "ITF Men San Diego - R16",
+   "tournamentId": 220037,
+   "sportName": "Tennis"
+  },
+  "score": 1.0
+ },
  "pin:1641978843": {
   "tm": {
    "id": "322238717039288320",
@@ -4805,56 +4830,6 @@
    "participant2Name": "Weronika Ewald",
    "tournamentName": "ITF Women Sharm El Sheikh - R16",
    "tournamentId": 6994,
-   "sportName": "Tennis"
-  },
-  "score": 1.0
- },
- "pin:1641956101": {
-  "tm": {
-   "id": "322193301286494208",
-   "sport": "Tenisz",
-   "name": "Yuki Naito - Mayuka Aikawa",
-   "home": "Yuki Naito",
-   "away": "Mayuka Aikawa",
-   "home_pid": "1456533",
-   "away_pid": "1511930",
-   "tournament": "Szingapúr, női egyes",
-   "category": "ITF, női",
-   "tm_sport_id": "3",
-   "start": "2026-12-10T02:50:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641956101",
-   "startTime": "2026-12-10T03:00:00Z",
-   "participant1Name": "Yuki Naito",
-   "participant2Name": "Mayuka Aikawa",
-   "tournamentName": "ITF Women Singapore - R16",
-   "tournamentId": 201687,
-   "sportName": "Tennis"
-  },
-  "score": 1.0
- },
- "pin:1641956099": {
-  "tm": {
-   "id": "322201206885785600",
-   "sport": "Tenisz",
-   "name": "Jia-Jing Lu - Heerae Im",
-   "home": "Jia-Jing Lu",
-   "away": "Heerae Im",
-   "home_pid": "461299",
-   "away_pid": "172256278710636800",
-   "tournament": "Szingapúr, női egyes",
-   "category": "ITF, női",
-   "tm_sport_id": "3",
-   "start": "2026-12-10T02:50:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641956099",
-   "startTime": "2026-12-10T03:00:00Z",
-   "participant1Name": "Jia-Jing Lu",
-   "participant2Name": "Heerae Im",
-   "tournamentName": "ITF Women Singapore - R16",
-   "tournamentId": 201687,
    "sportName": "Tennis"
   },
   "score": 1.0
@@ -6288,6 +6263,56 @@
    "startTime": "2026-12-11T03:10:00Z",
    "participant1Name": "Golden State Warriors",
    "participant2Name": "Denver Nuggets",
+   "tournamentName": "NBA",
+   "tournamentId": 487,
+   "sportName": "Basketball"
+  },
+  "score": 1.0
+ },
+ "pin:1641427431": {
+  "tm": {
+   "id": "321198509098344448",
+   "sport": "Kosárlabda",
+   "name": "Sacramento - Minnesota",
+   "home": "Sacramento",
+   "away": "Minnesota",
+   "home_pid": "2203",
+   "away_pid": "2186",
+   "tournament": "NBA",
+   "category": "USA",
+   "tm_sport_id": "8",
+   "start": "2026-12-11T03:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641427431",
+   "startTime": "2026-12-11T03:10:00Z",
+   "participant1Name": "Sacramento Kings",
+   "participant2Name": "Minnesota Timberwolves",
+   "tournamentName": "NBA",
+   "tournamentId": 487,
+   "sportName": "Basketball"
+  },
+  "score": 1.0
+ },
+ "pin:1641427432": {
+  "tm": {
+   "id": "321198509014458368",
+   "sport": "Kosárlabda",
+   "name": "LA Lakers - Utah",
+   "home": "LA Lakers",
+   "away": "Utah",
+   "home_pid": "2200",
+   "away_pid": "2188",
+   "tournament": "NBA",
+   "category": "USA",
+   "tm_sport_id": "8",
+   "start": "2026-12-11T03:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641427432",
+   "startTime": "2026-12-11T03:10:00Z",
+   "participant1Name": "Los Angeles Lakers",
+   "participant2Name": "Utah Jazz",
    "tournamentName": "NBA",
    "tournamentId": 487,
    "sportName": "Basketball"
