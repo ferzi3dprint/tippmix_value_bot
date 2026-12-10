@@ -25,7 +25,7 @@ pinnfeed:
 kit:                           # élő Pinnacle-ár: pinnapi / PinnOdds (kit/v1) – sportáganként forgatva
   daily_budget: {pinnapi: 95, pinnodds: 95}   # napi kérés-keret forrásonként (ingyenes: 100)
   per_run: 1                   # körönként ennyi lekérés forrásonként (a keret egyenletesen oszlik el)
-  max_age_minutes: 60          # ennél régebbi ár nem számít élőnek
+  max_age_minutes: 25          # ennél régebbi Pinnacle-ár nem számít élőnek (régebbi árral hamis value-k jönnek)
   lookahead_hours: 6           # csak olyan sportág, ahol ennyi órán belül kezdődik párosított meccs
 classic:                       # klasszikus (lottózós) Tippmix: külön tőke, külön kimutatás; ugyanazok a szűrők
   enabled: true

@@ -212,6 +212,12 @@ def steam_moves(hist, fid, mid, now, cfg):
     return {i: round(c / b - 1, 4) for i, (b, c) in enumerate(zip(base, cur)) if b > 0 and c / b - 1 >= sc["min_move"]}
 
 
+def _prematch(fx, now, cfg):
+    """Megtehető-e még (meccs előtt, a minimális idő-határon belül) – a rangsorban se szerepeljen elkezdődött meccs."""
+    mins = (parse_time(fx["startTime"]) - now).total_seconds() / 60
+    return cfg["scan"]["min_minutes_before_start"] <= mins <= cfg["scan"]["lookahead_hours"] * 60
+
+
 def evaluate(fx, so, ho, meta, hist, now, cfg, steam_fn=None):
     """Egy meccs value-jelöltjei, steam-jelöléssel. Visszaad: (jelöltek, van-e steam a meccsen).
     steam_fn(market_id, outcome_ids) -> {index: mozgás}; alapból a saját előzményből (fizetős mód)."""
@@ -654,7 +660,7 @@ def scan_hu_pairs(client, bets, cfg, now, stats, signals, meta, pairs, fast=Fals
             fxc = {**fx, "tm_url": classicfeed.HOME, "tm_id": fx.get("cl_id")}
             cs2, _ = evaluate(fxc, cb, ho, meta, hist, now, cfg, steam_fn)
             cl_cands += [(fxc, cb, c) for c in cs2]
-            for c in find_values(fxc, cb, ho, meta, LOOSE):
+            for c in (find_values(fxc, cb, ho, meta, LOOSE) if _prematch(fx, now, cfg) else []):
                 cl_miss.append((c["ev"], f"{fx['participant1Name']} – {fx['participant2Name']} · {outcome_label(fx, c)} @{c['odds']} (fair {c['fair_odds']})"))
         if not so or not ho or not so.get("markets"):
             continue
@@ -676,7 +682,7 @@ def scan_hu_pairs(client, bets, cfg, now, stats, signals, meta, pairs, fast=Fals
         cands += [(fx, so, c) for c in cs]
         if steamy and len(ledger.active_on_fixture(bets, fid)) < cfg["filters"]["max_bets_per_fixture"]:
             hot.append(fid)
-        for c in find_values(fx, so, ho, meta, LOOSE):          # átláthatóság: a legjobb EV-k küszöbtől függetlenül
+        for c in (find_values(fx, so, ho, meta, LOOSE) if _prematch(fx, now, cfg) else []):   # átláthatóság: legjobb EV-k
             near_miss.append((c["ev"], f"{fx['participant1Name']} – {fx['participant2Name']} · {outcome_label(fx, c)} @{c['odds']} (fair {c['fair_odds']})"))
     save_json("cache/checked.json", checked)
     if hist is not None:
@@ -772,7 +778,7 @@ def scan_free(client, bets, cfg, now, stats, signals):
         cands += [(fx, so, c) for c in cs]
         if steamy and len(ledger.active_on_fixture(bets, fid)) < cfg["filters"]["max_bets_per_fixture"]:
             hot.append(fid)
-        for c in find_values(fx, so, ho, meta, LOOSE):          # átláthatóság: a legjobb EV-k küszöbtől függetlenül
+        for c in (find_values(fx, so, ho, meta, LOOSE) if _prematch(fx, now, cfg) else []):   # átláthatóság: legjobb EV-k
             near_miss.append((c["ev"], f"{fx['participant1Name']} – {fx['participant2Name']} · {outcome_label(fx, c)} @{c['odds']} (fair {c['fair_odds']})"))
     save_json("cache/checked.json", checked)
     stats["top_ev"] = [f"{ev * 100:+.1f}% {txt}" for ev, txt in sorted(near_miss, reverse=True)[:5]]

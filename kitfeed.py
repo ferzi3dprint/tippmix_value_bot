@@ -179,7 +179,9 @@ def refresh(state, pairs, now, cfg):
             if u["n"] >= budget or not want:
                 break
             # egyenletes elosztás: két lekérés között legalább 24 óra / keret (kivéve a még hiányzó meccslistákat)
-            gap = dt.timedelta(minutes=24 * 60 / budget)
+            # a nap hátralévő részére egyenletesen: ha éjjel nincs közeli meccs, a meg nem használt keret estére marad
+            left_min = ((now.replace(hour=0, minute=0, second=0, microsecond=0) + dt.timedelta(days=1)) - now).total_seconds() / 60
+            gap = dt.timedelta(minutes=left_min / max(1, budget - u["n"]))
             if not (want[0] in urgent) and (i >= kc.get("per_run", 1) or (u.get("at") and now - parse_time(u["at"]) < gap)):
                 break
             sid = want.pop(0)
