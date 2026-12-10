@@ -1,485 +1,5 @@
 [
  {
-  "time": "2026-12-09T11:19:31.311854+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "boosts": 0,
-  "kit_prefetch": {},
-  "classic": {
-   "events": 535,
-   "paired": 235,
-   "classic_only": 30
-  },
-  "tippmix_matches": 1072,
-  "pinnacle_fixtures": 1331,
-  "paired": 473,
-  "by_sport": {
-   "Soccer": [
-    236,
-    192
-   ],
-   "Tennis": [
-    269,
-    49
-   ],
-   "Basketball": [
-    220,
-    151
-   ],
-   "Ice Hockey": [
-    45,
-    45
-   ],
-   "Handball": [
-    41,
-    30
-   ],
-   "Volleyball": [
-    76,
-    0
-   ],
-   "Table Tennis": [
-    53,
-    0
-   ],
-   "Cricket": [
-    15,
-    5
-   ],
-   "Badminton": [
-    28,
-    0
-   ],
-   "Darts": [
-    8,
-    0
-   ],
-   "Futsal": [
-    6,
-    0
-   ],
-   "Waterpolo": [
-    5,
-    0
-   ],
-   "ESport Counter-Strike": [
-    13,
-    0
-   ],
-   "ESport Dota": [
-    2,
-    0
-   ],
-   "ESport League of Legends": [
-    0,
-    0
-   ],
-   "eSoccer": [
-    47,
-    0
-   ],
-   "eBasketball": [
-    8,
-    0
-   ],
-   "American Football": [
-    0,
-    0
-   ],
-   "Boxing": [
-    0,
-    1
-   ],
-   "MMA": [
-    0,
-    0
-   ],
-   "Snooker": [
-    0,
-    0
-   ],
-   "Rugby": [
-    0,
-    0
-   ],
-   "Aussie Rules": [
-    0,
-    0
-   ],
-   "Squash": [
-    0,
-    0
-   ],
-   "Baseball": [
-    0,
-    0
-   ],
-   "Beach Volley": [
-    0,
-    0
-   ],
-   "Bandy": [
-    0,
-    0
-   ],
-   "Floorball": [
-    0,
-    0
-   ]
-  },
-  "live_ref": {
-   "kit": {
-    "pinnapi:Tennis": 138,
-    "pinnodds:Ice Hockey": 157
-   },
-   "pinnfeed": {
-    "soccer": 679,
-    "tennis": 278,
-    "paired": 0
-   },
-   "live_fixtures": 470
-  },
-  "top_ev": [
-   "+1.4% Ässät – Kookoo · Győztes (hosszabbítással): Ässät győz @1.41 (fair 1.391)",
-   "+0.3% Getafe – Inter Club d'Escaldes · 1X2: Getafe győz @1.19 (fair 1.186)",
-   "+0.2% Kajrat Almati – CS Univ. Craiova · Gólszám 1.5: Több @1.38 (fair 1.378)",
-   "-0.1% Ässät – Kookoo · Hendikep (rendes játékidő): Ässät (+0) @1.32 (fair 1.321)",
-   "-0.5% Hapoel Beer Sheva – Juventus · 1X2: Juventus győz @1.27 (fair 1.276)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 33,
-  "fast": false,
-  "fixtures_checked": 200,
-  "fixtures_both": 143,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 97,
-  "classic_candidates": 1,
-  "top_ev_classic": [
-   "+7.4% Magyarország – Spanyolország · Hendikep (rendes játékidő): Magyarország (-3.5) @2.21 (fair 2.057)",
-   "+0.9% Lokomotív Plovdiv – Mykonosz · Győztes (hosszabbítással): Mykonosz győz @1.55 (fair 1.536)",
-   "-0.4% SPR Stal Mielec – Chrobry Glogow · Gólszám 58.5: Kevesebb @1.71 (fair 1.718)",
-   "-0.5% Etoile Sportive Sahel – Club Africain · Gólszám 2.5: Kevesebb @1.37 (fair 1.376)",
-   "-0.7% Brann Bergen – Braga · Gólszám 4.5: Kevesebb @1.16 (fair 1.168)"
-  ],
-  "replayed": 0,
-  "replay_due": 0,
-  "replay_bets": 0,
-  "snapshots": 0,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 3,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-09T11:24:31.312008+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "soccer": 679,
-    "tennis": 276,
-    "paired": 0
-   },
-   "live_fixtures": 470
-  },
-  "top_ev": [
-   "-2.2% Esperance de Tunis – Hammam-Sousse · 1X2: Esperance de Tunis győz @1.12 (fair 1.145)",
-   "-2.7% Mbarara City – Express FC · Gólszám 2: Több @1.61 (fair 1.655)",
-   "-2.9% Ratchaburi – Manila Digger FC · Ázsiai hendikep: Ratchaburi (-0.5) @1.71 (fair 1.76)",
-   "-3.0% Bhayangkara Lampung – Garudayaksa · 1X2: Bhayangkara Lampung győz @1.86 (fair 1.917)",
-   "-3.1% Persebaya Surabaya – Dewa Utd. · Ázsiai hendikep: Persebaya Surabaya (+1) @1.32 (fair 1.362)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 13,
-  "fast": true,
-  "fixtures_checked": 40,
-  "fixtures_both": 36,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 14,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-0.5% Etoile Sportive Sahel – Club Africain · Gólszám 2.5: Kevesebb @1.37 (fair 1.376)",
-   "-1.0% Bhayangkara Lampung – Garudayaksa · Gólszám 3.5: Kevesebb @1.47 (fair 1.485)",
-   "-2.2% Esperance de Tunis – Hammam-Sousse · 1X2: Esperance de Tunis győz @1.12 (fair 1.145)",
-   "-2.7% W. Leite – Gon. Villanueva · Játékszám 17.5: Több @1.54 (fair 1.583)",
-   "-3.4% U19Betis – U19Como · Gólszám 4.5: Kevesebb @1.46 (fair 1.512)"
-  ],
-  "snapshots": 40,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-09T11:29:31.312130+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "soccer": 679,
-    "tennis": 276,
-    "paired": 0
-   },
-   "live_fixtures": 470
-  },
-  "top_ev": [
-   "-2.2% Esperance de Tunis – Hammam-Sousse · 1X2: Esperance de Tunis győz @1.12 (fair 1.145)",
-   "-2.7% Mbarara City – Express FC · Gólszám 2: Több @1.61 (fair 1.655)",
-   "-2.8% Kiminini Combined – MOFA · Ázsiai hendikep: MOFA (-0.5) @1.91 (fair 1.965)",
-   "-3.0% Bhayangkara Lampung – Garudayaksa · 1X2: Bhayangkara Lampung győz @1.81 (fair 1.866)",
-   "-3.1% Persebaya Surabaya – Dewa Utd. · Ázsiai hendikep: Persebaya Surabaya (+1) @1.32 (fair 1.362)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 13,
-  "fast": true,
-  "fixtures_checked": 40,
-  "fixtures_both": 36,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 14,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-0.5% Etoile Sportive Sahel – Club Africain · Gólszám 2.5: Kevesebb @1.37 (fair 1.376)",
-   "-1.7% Bhayangkara Lampung – Garudayaksa · Gólszám 3.5: Kevesebb @1.46 (fair 1.485)",
-   "-2.2% Esperance de Tunis – Hammam-Sousse · 1X2: Esperance de Tunis győz @1.12 (fair 1.145)",
-   "-2.7% W. Leite – Gon. Villanueva · Játékszám 17.5: Több @1.54 (fair 1.583)",
-   "-2.8% U19Betis – U19Como · Gólszám 4.5: Kevesebb @1.47 (fair 1.512)"
-  ],
-  "snapshots": 40,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-09T11:34:31.312146+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "soccer": 674,
-    "tennis": 272,
-    "paired": 0
-   },
-   "live_fixtures": 470
-  },
-  "top_ev": [
-   "-2.2% Esperance de Tunis – Hammam-Sousse · 1X2: Esperance de Tunis győz @1.12 (fair 1.145)",
-   "-2.3% Bhayangkara Lampung – Garudayaksa · Gólszám 4.5: Kevesebb @1.15 (fair 1.178)",
-   "-2.5% Persebaya Surabaya – Dewa Utd. · Gólszám 1.5: Több @1.22 (fair 1.251)",
-   "-2.6% Bhayangkara Lampung – Garudayaksa · Ázsiai hendikep: Garudayaksa (+1) @1.46 (fair 1.499)",
-   "-2.6% Bhayangkara Lampung – Garudayaksa · Ázsiai hendikep: Garudayaksa (+1.5) @1.29 (fair 1.325)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 13,
-  "fast": true,
-  "fixtures_checked": 44,
-  "fixtures_both": 40,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 14,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-0.5% Etoile Sportive Sahel – Club Africain · Gólszám 2.5: Kevesebb @1.37 (fair 1.376)",
-   "-1.7% Bhayangkara Lampung – Garudayaksa · Gólszám 3.5: Kevesebb @1.46 (fair 1.485)",
-   "-2.2% Esperance de Tunis – Hammam-Sousse · 1X2: Esperance de Tunis győz @1.12 (fair 1.145)",
-   "-2.7% W. Leite – Gon. Villanueva · Játékszám 17.5: Több @1.54 (fair 1.583)",
-   "-2.8% U19Betis – U19Como · Gólszám 4.5: Kevesebb @1.47 (fair 1.512)"
-  ],
-  "snapshots": 44,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-09T11:39:31.313525+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 1,
-  "boosts": 0,
-  "kit_prefetch": {},
-  "classic": {
-   "events": 511,
-   "paired": 227,
-   "classic_only": 29
-  },
-  "tippmix_matches": 1040,
-  "pinnacle_fixtures": 1322,
-  "paired": 462,
-  "by_sport": {
-   "Soccer": [
-    231,
-    186
-   ],
-   "Tennis": [
-    255,
-    54
-   ],
-   "Basketball": [
-    207,
-    142
-   ],
-   "Ice Hockey": [
-    45,
-    44
-   ],
-   "Handball": [
-    41,
-    30
-   ],
-   "Volleyball": [
-    76,
-    0
-   ],
-   "Table Tennis": [
-    45,
-    0
-   ],
-   "Cricket": [
-    15,
-    5
-   ],
-   "Badminton": [
-    25,
-    0
-   ],
-   "Darts": [
-    8,
-    0
-   ],
-   "Futsal": [
-    6,
-    0
-   ],
-   "Waterpolo": [
-    5,
-    0
-   ],
-   "ESport Counter-Strike": [
-    13,
-    0
-   ],
-   "ESport Dota": [
-    2,
-    0
-   ],
-   "ESport League of Legends": [
-    0,
-    0
-   ],
-   "eSoccer": [
-    58,
-    0
-   ],
-   "eBasketball": [
-    8,
-    0
-   ],
-   "American Football": [
-    0,
-    0
-   ],
-   "Boxing": [
-    0,
-    1
-   ],
-   "MMA": [
-    0,
-    0
-   ],
-   "Snooker": [
-    0,
-    0
-   ],
-   "Rugby": [
-    0,
-    0
-   ],
-   "Aussie Rules": [
-    0,
-    0
-   ],
-   "Squash": [
-    0,
-    0
-   ],
-   "Baseball": [
-    0,
-    0
-   ],
-   "Beach Volley": [
-    0,
-    0
-   ],
-   "Bandy": [
-    0,
-    0
-   ],
-   "Floorball": [
-    0,
-    0
-   ]
-  },
-  "live_ref": {
-   "kit": {
-    "pinnapi:Basketball": 229,
-    "pinnodds:Soccer": 672
-   },
-   "pinnfeed": {
-    "soccer": 673,
-    "tennis": 272,
-    "paired": 0
-   },
-   "live_fixtures": 460
-  },
-  "top_ev": [
-   "+1.4% Ässät – Kookoo · Győztes (hosszabbítással): Ässät győz @1.41 (fair 1.391)",
-   "+0.4% Palmeiras SP – Dep. Toluca · Ázsiai hendikep: Palmeiras SP (+0.25) @1.35 (fair 1.345)",
-   "+0.1% Manchester Storm – Dundee Stars · Gólszám 5.5: Kevesebb @1.9 (fair 1.899)",
-   "-0.1% Ässät – Kookoo · Hendikep (rendes játékidő): Ässät (+0) @1.32 (fair 1.321)",
-   "-0.2% Palmeiras SP – Dep. Toluca · Ázsiai hendikep: Palmeiras SP (+0.5) @1.28 (fair 1.283)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 35,
-  "fast": false,
-  "fixtures_checked": 200,
-  "fixtures_both": 132,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 98,
-  "classic_candidates": 1,
-  "top_ev_classic": [
-   "+8.3% Csata TKK – BEAC · Hendikep (hosszabbítással): Csata TKK (-26.5) @1.91 (fair 1.763)",
-   "+0.1% SPR Stal Mielec – Chrobry Glogow · Gólszám 58.5: Kevesebb @1.72 (fair 1.718)",
-   "+0.1% Manchester Storm – Dundee Stars · Gólszám 5.5: Kevesebb @1.9 (fair 1.899)",
-   "-1.4% M. Kouame – P. Basile · Játékszám 22.5: Kevesebb @1.86 (fair 1.886)",
-   "-1.5% Etoile Sportive Sahel – Club Africain · Gólszám 2.5: Kevesebb @1.37 (fair 1.391)"
-  ],
-  "replayed": 0,
-  "replay_due": 0,
-  "replay_bets": 0,
-  "snapshots": 0,
-  "placed": 1,
-  "not_executable": 0,
-  "api_calls": 4,
-  "free_calls": 0
- },
- {
   "time": "2026-12-09T11:45:27.655569+00:00",
   "mode": "hu",
   "settled": 0,
@@ -22431,6 +21951,356 @@
    "-0.4% Kfar Qasem – Hapoel Kfar Shelem · Gólszám 3.5: Kevesebb @1.47 (fair 1.475)",
    "-0.4% SDE HF – Farjestad · Hendikep (rendes játékidő): SDE HF (-1.5) @2.01 (fair 2.018)",
    "-0.8% Podbeskidzie Bielsko-Biala – Miedz Legnica · Gólszám 3.5: Kevesebb @1.49 (fair 1.502)"
+  ],
+  "replayed": 0,
+  "replay_due": 0,
+  "replay_bets": 0,
+  "snapshots": 0,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-10T12:39:48.605599+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "soccer": 946,
+    "tennis": 210,
+    "paired": 0
+   },
+   "live_fixtures": 373
+  },
+  "top_ev": [
+   "-1.6% Navbahor Namangan – Lokomotív Taskent · 1X2: Navbahor Namangan győz @1.81 (fair 1.839)",
+   "-2.2% Kickstart Karnataka – Nongkseh SCC · Ázsiai hendikep: Nongkseh SCC (-1) @1.86 (fair 1.902)",
+   "-2.4% Ivan Dreycopp – Santiago Giamichelle · Játékszám 21.5: Kevesebb @1.75 (fair 1.794)",
+   "-2.6% Navbahor Namangan – Lokomotív Taskent · Ázsiai hendikep: Navbahor Namangan (+0) @1.32 (fair 1.355)",
+   "-3.1% Sol Ailin Larraya Guidi – Antonella Azambuja Werner · Győztes: Sol Ailin Larraya Guidi győz @1.06 (fair 1.094)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 5,
+  "fast": true,
+  "fixtures_checked": 30,
+  "fixtures_both": 27,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 8,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-3.1% Chennaiyin – Churchill Brothers · Gólszám 4.5: Kevesebb @1.19 (fair 1.228)",
+   "-3.7% AS Marsa – CS Sfaxien · Gólszám 2.5: Kevesebb @1.32 (fair 1.371)",
+   "-4.0% Jezero Plav – Mornar Bar · Gólszám 2.5: Kevesebb @1.65 (fair 1.718)",
+   "-4.3% Navbahor Namangan – Lokomotív Taskent · 1X2: Navbahor Namangan győz @1.76 (fair 1.839)",
+   "-4.3% Decic Tuzi – Arsenal Tivat · Gólszám 3.5: Kevesebb @1.38 (fair 1.442)"
+  ],
+  "snapshots": 30,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-10T12:44:48.606359+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "soccer": 961,
+    "tennis": 211,
+    "paired": 0
+   },
+   "live_fixtures": 306
+  },
+  "top_ev": [
+   "-3.3% Chennaiyin – Churchill Brothers · 1X2: Chennaiyin győz @1.49 (fair 1.541)",
+   "-3.9% Chennaiyin – Churchill Brothers · Gólszám 4.5: Kevesebb @1.18 (fair 1.228)",
+   "-4.2% Chennaiyin – Churchill Brothers · Gólszám 1.5: Több @1.17 (fair 1.221)",
+   "-4.5% Kickstart Karnataka – Nongkseh SCC · Ázsiai hendikep: Nongkseh SCC (-1) @1.86 (fair 1.948)",
+   "-5.0% Chennaiyin – Churchill Brothers · Ázsiai hendikep: Chennaiyin (+0) @1.15 (fair 1.211)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 10,
+  "fast": true,
+  "fixtures_checked": 14,
+  "fixtures_both": 13,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 2,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-3.1% Chennaiyin – Churchill Brothers · Gólszám 4.5: Kevesebb @1.19 (fair 1.228)",
+   "-4.9% Chennaiyin – Churchill Brothers · Gólszám 3.5: Kevesebb @1.49 (fair 1.567)",
+   "-5.0% Al-Golan – Karbalaa · Gólszám 2.5: Kevesebb @1.78 (fair 1.875)",
+   "-5.5% Chennaiyin – Churchill Brothers · Gólszám 3.25: Kevesebb @1.6 (fair 1.692)",
+   "-5.7% Chennaiyin – Churchill Brothers · Ázsiai hendikep: Churchill Brothers (+1.75) @1.38 (fair 1.463)"
+  ],
+  "snapshots": 30,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-10T12:49:48.605931+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnapi:Cricket": 4,
+    "pinnodds:Tennis": 104
+   },
+   "pinnfeed": {
+    "soccer": 963,
+    "tennis": 209,
+    "paired": 0
+   },
+   "live_fixtures": 311
+  },
+  "top_ev": [
+   "-2.9% Al-Faisaly (KSA) – Al-Khaleej Saihat · Gólszám 1.5: Több @1.2 (fair 1.236)",
+   "-3.2% Bautista de La Pena – Jeremy Gschwendtner · Játékszám 20.5: Kevesebb @1.7 (fair 1.757)",
+   "-3.2% Leticia Garcia Vidal – Gabriela Carvalho Bettoni · Győztes: Leticia Garcia Vidal győz @1.03 (fair 1.065)",
+   "-3.3% Chennaiyin – Churchill Brothers · 1X2: Chennaiyin győz @1.49 (fair 1.541)",
+   "-3.9% Chennaiyin – Churchill Brothers · Gólszám 4.5: Kevesebb @1.18 (fair 1.228)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 4,
+  "fast": true,
+  "fixtures_checked": 16,
+  "fixtures_both": 14,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 4,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-2.7% Al-Faisaly (KSA) – Al-Khaleej Saihat · Gólszám 4.5: Kevesebb @1.17 (fair 1.202)",
+   "-3.1% Al-Faisaly (KSA) – Al-Khaleej Saihat · Gólszám 3.5: Kevesebb @1.46 (fair 1.506)",
+   "-3.1% Chennaiyin – Churchill Brothers · Gólszám 4.5: Kevesebb @1.19 (fair 1.228)",
+   "-4.2% Al-Faisaly (KSA) – Al-Khaleej Saihat · Gólszám 3.25: Kevesebb @1.55 (fair 1.618)",
+   "-4.9% Al-Faisaly (KSA) – Al-Khaleej Saihat · Gólszám 3: Kevesebb @1.7 (fair 1.787)"
+  ],
+  "snapshots": 32,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-10T12:54:48.605821+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "soccer": 963,
+    "tennis": 209,
+    "paired": 0
+   },
+   "live_fixtures": 311
+  },
+  "top_ev": [
+   "-2.9% Al-Faisaly (KSA) – Al-Khaleej Saihat · Gólszám 1.5: Több @1.2 (fair 1.236)",
+   "-3.2% Bautista de La Pena – Jeremy Gschwendtner · Játékszám 20.5: Kevesebb @1.7 (fair 1.757)",
+   "-3.2% Leticia Garcia Vidal – Gabriela Carvalho Bettoni · Győztes: Leticia Garcia Vidal győz @1.03 (fair 1.065)",
+   "-3.3% Chennaiyin – Churchill Brothers · 1X2: Chennaiyin győz @1.49 (fair 1.541)",
+   "-3.9% Chennaiyin – Churchill Brothers · Gólszám 4.5: Kevesebb @1.18 (fair 1.228)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 4,
+  "fast": true,
+  "fixtures_checked": 16,
+  "fixtures_both": 14,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 4,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-2.7% Al-Faisaly (KSA) – Al-Khaleej Saihat · Gólszám 4.5: Kevesebb @1.17 (fair 1.202)",
+   "-3.1% Al-Faisaly (KSA) – Al-Khaleej Saihat · Gólszám 3.5: Kevesebb @1.46 (fair 1.506)",
+   "-3.1% Chennaiyin – Churchill Brothers · Gólszám 4.5: Kevesebb @1.19 (fair 1.228)",
+   "-4.2% Al-Faisaly (KSA) – Al-Khaleej Saihat · Gólszám 3.25: Kevesebb @1.55 (fair 1.618)",
+   "-4.9% Al-Faisaly (KSA) – Al-Khaleej Saihat · Gólszám 3: Kevesebb @1.7 (fair 1.787)"
+  ],
+  "snapshots": 32,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-10T12:59:48.606662+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "boosts": 0,
+  "kit_prefetch": {},
+  "classic": {
+   "events": 414,
+   "paired": 178,
+   "classic_only": 22
+  },
+  "tippmix_matches": 919,
+  "pinnacle_fixtures": 1422,
+  "paired": 383,
+  "by_sport": {
+   "Soccer": [
+    223,
+    157
+   ],
+   "Tennis": [
+    171,
+    42
+   ],
+   "Basketball": [
+    160,
+    113
+   ],
+   "Ice Hockey": [
+    69,
+    66
+   ],
+   "Handball": [
+    53,
+    0
+   ],
+   "Volleyball": [
+    30,
+    0
+   ],
+   "Table Tennis": [
+    31,
+    0
+   ],
+   "Cricket": [
+    36,
+    4
+   ],
+   "Badminton": [
+    1,
+    0
+   ],
+   "Darts": [
+    29,
+    0
+   ],
+   "Futsal": [
+    2,
+    0
+   ],
+   "Waterpolo": [
+    9,
+    0
+   ],
+   "ESport Counter-Strike": [
+    15,
+    0
+   ],
+   "ESport Dota": [
+    7,
+    0
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    64,
+    0
+   ],
+   "eBasketball": [
+    11,
+    0
+   ],
+   "American Football": [
+    0,
+    1
+   ],
+   "Boxing": [
+    0,
+    0
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    0
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    8,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    0,
+    0
+   ]
+  },
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "soccer": 955,
+    "tennis": 193,
+    "paired": 0
+   },
+   "live_fixtures": 197
+  },
+  "top_ev": [
+   "-0.6% Kuopio PS – CSZKA Szófia · 1X2: CSZKA Szófia győz @1.85 (fair 1.861)",
+   "-0.8% Tottenham – Charlton · 1X2: Tottenham győz @1.09 (fair 1.098)",
+   "-1.0% AZ Alkmaar – Sturm Graz · 1X2: AZ Alkmaar győz @1.44 (fair 1.455)",
+   "-1.1% Getafe – Inter Club d'Escaldes · 1X2: Getafe győz @1.2 (fair 1.214)",
+   "-1.6% Viseu – Arouca · 1X2: Döntetlen @3.3 (fair 3.353)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 11,
+  "fast": false,
+  "fixtures_checked": 200,
+  "fixtures_both": 98,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 60,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "+1.6% N. Hollender – Mateus Alves · Győztes: Mateus Alves győz @1.05 (fair 1.034)",
+   "-2.6% F. Cina – J.J. Schwarzler · Győztes: F. Cina győz @1.55 (fair 1.592)",
+   "-3.1% Viseu – Arouca · 1X2: Döntetlen @3.25 (fair 3.353)",
+   "-3.1% Arbroath – Partick Thistle · Gólszám 2.5: Kevesebb @1.92 (fair 1.982)",
+   "-3.3% Salernitana – Audace Cerignola · 1X2: Audace Cerignola győz @3.9 (fair 4.032)"
   ],
   "replayed": 0,
   "replay_due": 0,
