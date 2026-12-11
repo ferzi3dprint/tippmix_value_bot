@@ -1,52 +1,5 @@
 [
  {
-  "time": "2026-12-10T22:33:21.980711+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {
-    "pinnapi:Soccer": 753,
-    "pinnodds:Ice Hockey": 193
-   },
-   "pinnfeed": {
-    "soccer": 916,
-    "tennis": 82,
-    "paired": 0
-   },
-   "live_fixtures": 287
-  },
-  "top_ev": [
-   "+0.1% North Bay Battalion – Kingston Frontenacs · Hendikep (rendes játékidő): Kingston Frontenacs (-0) @1.85 (fair 1.848)",
-   "-1.9% Independiente del Valle – Universidad Catolica · Ázsiai hendikep: Independiente del Valle (+0) @1.46 (fair 1.488)",
-   "-2.1% North Bay Battalion – Kingston Frontenacs · Hendikep (rendes játékidő): Kingston Frontenacs (-0.5) @2.29 (fair 2.339)",
-   "-3.4% North Bay Battalion – Kingston Frontenacs · Győztes (hosszabbítással): Kingston Frontenacs győz @1.8 (fair 1.863)",
-   "-3.8% Independiente del Valle – Universidad Catolica · 1X2: Independiente del Valle győz @2.01 (fair 2.089)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 1,
-  "fast": true,
-  "fixtures_checked": 42,
-  "fixtures_both": 11,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 23,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "+0.4% Independiente del Valle – Universidad Catolica · Gólszám 2.5: Kevesebb @1.95 (fair 1.942)",
-   "-3.1% McNeese State Cowboys – Southern Mississippi Gold · Győztes (hosszabbítással): McNeese State Cowboys győz @1.1 (fair 1.135)",
-   "-3.2% Mogi Das Cruzes – Flamengo RJ · Győztes (hosszabbítással): Mogi Das Cruzes győz @1.45 (fair 1.497)",
-   "-3.4% Fordham Rams – Bryant Bulldogs · Győztes (hosszabbítással): Fordham Rams győz @1.07 (fair 1.107)",
-   "-3.6% Illinois State Redbirds – Long Beach State 49Er · Győztes (hosszabbítással): Illinois State Redbirds győz @1.05 (fair 1.089)"
-  ],
-  "snapshots": 42,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-10T22:38:21.981004+00:00",
   "mode": "hu",
   "settled": 0,
@@ -20818,6 +20771,51 @@
    "-4.8% Columbia Lions – Army Black Knights · Győztes (hosszabbítással): Columbia Lions győz @1.12 (fair 1.176)",
    "-5.0% Northern Kentucky Norse – South Carolina State University Bulldogs · Győztes (hosszabbítással): Northern Kentucky Norse győz @1.2 (fair 1.263)",
    "-5.2% Lehigh Valley – Hershey · Győztes (hosszabbítással): Hershey győz @1.43 (fair 1.509)"
+  ],
+  "snapshots": 44,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-11T23:22:35.517674+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnapi:Basketball": 491,
+    "pinnodds:Ice Hockey": 164
+   },
+   "pinnfeed": {
+    "disabled": "ip_limit"
+   },
+   "live_fixtures": 952
+  },
+  "top_ev": [
+   "+8.3% Val-d'Or Foreurs – Chicoutimi Sagueneens · 1X2 (rendes játékidő): Chicoutimi Sagueneens győz @4.8 (fair 4.432)",
+   "+5.3% Lethbridge Hurricanes – Swift Current Broncos · Hendikep (rendes játékidő): Lethbridge Hurricanes (+0) @1.64 (fair 1.558)",
+   "+4.4% Lethbridge Hurricanes – Swift Current Broncos · 1X2 (rendes játékidő): Lethbridge Hurricanes győz @2.04 (fair 1.954)",
+   "+4.1% Val-d'Or Foreurs – Chicoutimi Sagueneens · Hendikep (rendes játékidő): Chicoutimi Sagueneens (+1) @2.27 (fair 2.18)",
+   "+4.1% Baie-Comeau Drakkar – Quebec Remparts · 1X2 (rendes játékidő): Baie-Comeau Drakkar győz @8.0 (fair 7.688)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 3,
+  "fast": true,
+  "fixtures_checked": 44,
+  "fixtures_both": 21,
+  "rejected_mismatch": 0,
+  "candidates": 6,
+  "steam_fixtures": 0,
+  "classic_checked": 19,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-4.0% Providence – Springfield · Győztes (hosszabbítással): Providence győz @1.43 (fair 1.489)",
+   "-4.4% Colorado State Rams – Wyoming Cowboys · Összpontszám (hosszabbítással) 148.5: Több @1.8 (fair 1.883)",
+   "-4.8% Western Illinois Leathernecks – Tennessee State Tigers · Győztes (hosszabbítással): Tennessee State Tigers győz @1.1 (fair 1.156)",
+   "-4.8% Columbia Lions – Army Black Knights · Győztes (hosszabbítással): Columbia Lions győz @1.12 (fair 1.177)",
+   "-5.0% Northern Kentucky Norse – South Carolina State University Bulldogs · Győztes (hosszabbítással): Northern Kentucky Norse győz @1.2 (fair 1.264)"
   ],
   "snapshots": 44,
   "placed": 0,
