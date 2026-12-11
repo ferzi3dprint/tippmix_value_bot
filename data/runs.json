@@ -1,311 +1,5 @@
 [
  {
-  "time": "2026-12-10T13:29:48.606560+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "soccer": 960,
-    "tennis": 179,
-    "paired": 0
-   },
-   "live_fixtures": 369
-  },
-  "top_ev": [
-   "-2.3% Chennaiyin – Churchill Brothers · 1X2: Chennaiyin győz @1.49 (fair 1.525)",
-   "-2.4% Petrojet – Pyramids FC · Gólszám 4.5: Kevesebb @1.13 (fair 1.158)",
-   "-2.4% Allegra Korpanec Davies – Lan Mi · Játékszám 20.5: Kevesebb @1.8 (fair 1.845)",
-   "-2.5% Asyut Petroleum – ZED FC · Gólszám 3.5: Kevesebb @1.1 (fair 1.128)",
-   "-2.6% Petrojet – Pyramids FC · 1X2: Pyramids FC győz @1.39 (fair 1.427)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 3,
-  "fast": true,
-  "fixtures_checked": 21,
-  "fixtures_both": 17,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 6,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-0.3% Al-Faisaly (KSA) – Al-Khaleej Saihat · Gólszám 3.5: Kevesebb @1.5 (fair 1.505)",
-   "-0.9% Al-Faisaly (KSA) – Al-Khaleej Saihat · Gólszám 3.25: Kevesebb @1.6 (fair 1.614)",
-   "-0.9% Al-Faisaly (KSA) – Al-Khaleej Saihat · Gólszám 4.5: Kevesebb @1.19 (fair 1.201)",
-   "-3.0% Al-Faisaly (KSA) – Al-Khaleej Saihat · Gólszám 2.75: Kevesebb @1.99 (fair 2.053)",
-   "-3.1% Chennaiyin – Churchill Brothers · Gólszám 4.5: Kevesebb @1.19 (fair 1.228)"
-  ],
-  "snapshots": 21,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-10T13:34:48.606670+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {
-    "pinnapi:Soccer": 806,
-    "pinnodds:Cricket": 4
-   },
-   "pinnfeed": {
-    "soccer": 959,
-    "tennis": 179,
-    "paired": 0
-   },
-   "live_fixtures": 305
-  },
-  "top_ev": [
-   "-0.7% Chennaiyin – Churchill Brothers · 1X2: Chennaiyin győz @1.49 (fair 1.501)",
-   "-1.8% Kajrat Almati – CS Univ. Craiova · Ázsiai hendikep: CS Univ. Craiova (+0.5) @1.29 (fair 1.314)",
-   "-2.1% Al-Faisaly (KSA) – Al-Khaleej Saihat · Gólszám 1.5: Több @1.19 (fair 1.216)",
-   "-2.4% Petrojet – Pyramids FC · Gólszám 4.5: Kevesebb @1.13 (fair 1.158)",
-   "-2.4% Allegra Korpanec Davies – Lan Mi · Játékszám 20.5: Kevesebb @1.8 (fair 1.845)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 3,
-  "fast": true,
-  "fixtures_checked": 23,
-  "fixtures_both": 19,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 7,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-2.7% Al-Faisaly (KSA) – Al-Khaleej Saihat · Gólszám 4.5: Kevesebb @1.19 (fair 1.223)",
-   "-3.1% Kajrat Almati – CS Univ. Craiova · Gólszám 3.5: Kevesebb @1.25 (fair 1.29)",
-   "-3.4% Kajrat Almati – CS Univ. Craiova · Ázsiai hendikep: CS Univ. Craiova (+0.25) @1.35 (fair 1.397)",
-   "-3.4% Asyut Petroleum – ZED FC · Gólszám 3.5: Kevesebb @1.09 (fair 1.128)",
-   "-3.4% Al-Faisaly (KSA) – Al-Khaleej Saihat · Gólszám 3.5: Kevesebb @1.5 (fair 1.553)"
-  ],
-  "snapshots": 23,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-10T13:39:48.606925+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "boosts": 0,
-  "kit_prefetch": {},
-  "classic": {
-   "events": 458,
-   "paired": 190,
-   "classic_only": 21
-  },
-  "tippmix_matches": 880,
-  "pinnacle_fixtures": 1431,
-  "paired": 380,
-  "by_sport": {
-   "Soccer": [
-    216,
-    157
-   ],
-   "Tennis": [
-    152,
-    33
-   ],
-   "Basketball": [
-    161,
-    118
-   ],
-   "Ice Hockey": [
-    69,
-    66
-   ],
-   "Handball": [
-    52,
-    0
-   ],
-   "Volleyball": [
-    29,
-    0
-   ],
-   "Table Tennis": [
-    30,
-    0
-   ],
-   "Cricket": [
-    36,
-    4
-   ],
-   "Badminton": [
-    1,
-    0
-   ],
-   "Darts": [
-    27,
-    0
-   ],
-   "Futsal": [
-    2,
-    0
-   ],
-   "Waterpolo": [
-    9,
-    0
-   ],
-   "ESport Counter-Strike": [
-    14,
-    0
-   ],
-   "ESport Dota": [
-    6,
-    0
-   ],
-   "ESport League of Legends": [
-    0,
-    0
-   ],
-   "eSoccer": [
-    57,
-    0
-   ],
-   "eBasketball": [
-    11,
-    0
-   ],
-   "American Football": [
-    0,
-    1
-   ],
-   "Boxing": [
-    0,
-    1
-   ],
-   "MMA": [
-    0,
-    0
-   ],
-   "Snooker": [
-    0,
-    0
-   ],
-   "Rugby": [
-    0,
-    0
-   ],
-   "Aussie Rules": [
-    0,
-    0
-   ],
-   "Squash": [
-    0,
-    0
-   ],
-   "Baseball": [
-    0,
-    0
-   ],
-   "Beach Volley": [
-    8,
-    0
-   ],
-   "Bandy": [
-    0,
-    0
-   ],
-   "Floorball": [
-    0,
-    0
-   ]
-  },
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "soccer": 959,
-    "tennis": 179,
-    "paired": 0
-   },
-   "live_fixtures": 312
-  },
-  "top_ev": [
-   "+0.5% FC Köbenhavn – Lugano · Gólszám 1.5: Több @1.25 (fair 1.244)",
-   "-0.1% Chennaiyin – Churchill Brothers · 1X2: Chennaiyin győz @1.5 (fair 1.501)",
-   "-0.2% Lyon – RU Saint-Gilloise · Gólszám 1.5: Több @1.28 (fair 1.283)",
-   "-0.2% Lyon – RU Saint-Gilloise · Gólszám 2: Több @1.42 (fair 1.423)",
-   "-0.3% Kajrat Almati – CS Univ. Craiova · Ázsiai hendikep: CS Univ. Craiova (+0.5) @1.31 (fair 1.314)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 12,
-  "fast": false,
-  "fixtures_checked": 174,
-  "fixtures_both": 99,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 89,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "+1.6% N. Hollender – Mateus Alves · Győztes: Mateus Alves győz @1.05 (fair 1.034)",
-   "-0.1% Thun – Gent · Gólszám 4.5: Kevesebb @1.23 (fair 1.231)",
-   "-1.1% Bournemouth – Plzen · Gólszám 4.5: Kevesebb @1.28 (fair 1.294)",
-   "-1.4% St. Truiden – Ajax · Gólszám 4.5: Kevesebb @1.22 (fair 1.238)",
-   "-1.5% Lincoln Red Imps – Midtjylland · Gólszám 5.5: Kevesebb @1.12 (fair 1.137)"
-  ],
-  "replayed": 0,
-  "replay_due": 0,
-  "replay_bets": 0,
-  "snapshots": 0,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 3,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-10T13:44:48.607852+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "soccer": 964,
-    "tennis": 179,
-    "paired": 0
-   },
-   "live_fixtures": 193
-  },
-  "top_ev": [
-   "-0.3% Kajrat Almati – CS Univ. Craiova · Ázsiai hendikep: CS Univ. Craiova (+0.5) @1.31 (fair 1.314)",
-   "-1.3% Kajrat Almati – CS Univ. Craiova · Ázsiai hendikep: CS Univ. Craiova (-0) @1.51 (fair 1.531)",
-   "-2.1% Kajrat Almati – CS Univ. Craiova · Gólszám 1.5: Több @1.38 (fair 1.41)",
-   "-2.1% Al-Faisaly (KSA) – Al-Khaleej Saihat · Gólszám 1.5: Több @1.19 (fair 1.216)",
-   "-2.1% Kajrat Almati – CS Univ. Craiova · 1X2: CS Univ. Craiova győz @2.13 (fair 2.177)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 12,
-  "fast": true,
-  "fixtures_checked": 23,
-  "fixtures_both": 19,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 6,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-2.7% Al-Faisaly (KSA) – Al-Khaleej Saihat · Gólszám 4.5: Kevesebb @1.19 (fair 1.223)",
-   "-3.1% Kajrat Almati – CS Univ. Craiova · Gólszám 3.5: Kevesebb @1.25 (fair 1.29)",
-   "-3.4% Kajrat Almati – CS Univ. Craiova · Ázsiai hendikep: CS Univ. Craiova (+0.25) @1.35 (fair 1.397)",
-   "-3.4% Asyut Petroleum – ZED FC · Gólszám 3.5: Kevesebb @1.09 (fair 1.128)",
-   "-3.4% Al-Faisaly (KSA) – Al-Khaleej Saihat · Gólszám 3.5: Kevesebb @1.5 (fair 1.553)"
-  ],
-  "snapshots": 23,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-10T13:49:48.607824+00:00",
   "mode": "hu",
   "settled": 0,
@@ -20982,6 +20676,315 @@
    "-0.8% Al-Kholood – Al-Hilal (KSA) · Gólszám 4.5: Kevesebb @1.38 (fair 1.391)",
    "-0.9% Arbroath – Partick Thistle · Gólszám 3: Kevesebb @1.52 (fair 1.534)",
    "-1.0% Everton – Arsenal · Gólszám 3.25: Kevesebb @1.64 (fair 1.656)"
+  ],
+  "replayed": 0,
+  "replay_due": 0,
+  "replay_bets": 0,
+  "snapshots": 0,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-11T14:33:33.491849+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "soccer": 1311,
+    "tennis": 69,
+    "paired": 0
+   },
+   "live_fixtures": 763
+  },
+  "top_ev": [
+   "+0.1% Vaasan Sport – Jukurit · Hendikep (rendes játékidő): Jukurit (+1) @1.34 (fair 1.338)",
+   "-0.7% A'Ali FC – Al-Ahli Manama · Ázsiai hendikep: Al-Ahli Manama (-0) @1.3 (fair 1.309)",
+   "-1.0% SaiPa – KalPa · Győztes (hosszabbítással): SaiPa győz @1.42 (fair 1.434)",
+   "-1.4% Vaasan Sport – Jukurit · Győztes (hosszabbítással): Jukurit győz @1.88 (fair 1.907)",
+   "-1.6% Norvégia – Lettország · Győztes (hosszabbítással): Norvégia győz @1.47 (fair 1.494)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 4,
+  "fast": true,
+  "fixtures_checked": 42,
+  "fixtures_both": 30,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 20,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-2.7% Djurgarden – Frölunda · Hendikep (rendes játékidő): Frölunda (-1.5) @1.77 (fair 1.82)",
+   "-3.0% Norvégia – Lettország · Győztes (hosszabbítással): Norvégia győz @1.45 (fair 1.494)",
+   "-3.2% Vaasan Sport – Jukurit · Hendikep (rendes játékidő): Jukurit (+0.5) @1.48 (fair 1.529)",
+   "-3.3% F. de Dios – L.E. Ambrogi · Győztes: L.E. Ambrogi győz @1.07 (fair 1.107)",
+   "-3.7% Jokipojat – RoKi · Hendikep (rendes játékidő): Jokipojat (-1.5) @1.9 (fair 1.974)"
+  ],
+  "snapshots": 42,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-11T14:38:33.492516+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnapi:Soccer": 860,
+    "pinnodds:Ice Hockey": 195
+   },
+   "pinnfeed": {
+    "soccer": 1310,
+    "tennis": 69,
+    "paired": 0
+   },
+   "live_fixtures": 763
+  },
+  "top_ev": [
+   "+0.8% Vaasan Sport – Jukurit · Hendikep (rendes játékidő): Jukurit (+1) @1.34 (fair 1.33)",
+   "-0.6% Vaasan Sport – Jukurit · Győztes (hosszabbítással): Jukurit győz @1.88 (fair 1.891)",
+   "-1.0% SaiPa – KalPa · Győztes (hosszabbítással): SaiPa győz @1.42 (fair 1.434)",
+   "-1.6% Norvégia – Lettország · Győztes (hosszabbítással): Norvégia győz @1.47 (fair 1.494)",
+   "-1.8% Vaasan Sport – Jukurit · Hendikep (rendes játékidő): Jukurit (+0.5) @1.49 (fair 1.517)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 4,
+  "fast": true,
+  "fixtures_checked": 42,
+  "fixtures_both": 32,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 20,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-2.4% Vaasan Sport – Jukurit · Hendikep (rendes játékidő): Jukurit (+0.5) @1.48 (fair 1.517)",
+   "-2.7% Kouvot Kouvola – Kauhajoen Karhu · Hendikep (hosszabbítással): Kauhajoen Karhu (+2.5) @1.86 (fair 1.912)",
+   "-2.7% Djurgarden – Frölunda · Hendikep (rendes játékidő): Frölunda (-1.5) @1.77 (fair 1.82)",
+   "-3.0% Norvégia – Lettország · Győztes (hosszabbítással): Norvégia győz @1.45 (fair 1.494)",
+   "-3.3% F. de Dios – L.E. Ambrogi · Győztes: L.E. Ambrogi győz @1.07 (fair 1.107)"
+  ],
+  "snapshots": 42,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-11T14:43:33.491806+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "soccer": 1312,
+    "tennis": 69,
+    "paired": 0
+   },
+   "live_fixtures": 761
+  },
+  "top_ev": [
+   "+1.3% U20HIFK – U20JYP · Hendikep (rendes játékidő): U20HIFK (-2) @1.83 (fair 1.806)",
+   "+0.8% Vaasan Sport – Jukurit · Hendikep (rendes játékidő): Jukurit (+1) @1.34 (fair 1.33)",
+   "-0.6% Vaasan Sport – Jukurit · Győztes (hosszabbítással): Jukurit győz @1.88 (fair 1.891)",
+   "-1.0% SaiPa – KalPa · Győztes (hosszabbítással): SaiPa győz @1.42 (fair 1.434)",
+   "-1.6% Norvégia – Lettország · Győztes (hosszabbítással): Norvégia győz @1.47 (fair 1.494)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 1,
+  "fast": true,
+  "fixtures_checked": 31,
+  "fixtures_both": 24,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 16,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-2.4% Vaasan Sport – Jukurit · Hendikep (rendes játékidő): Jukurit (+0.5) @1.48 (fair 1.517)",
+   "-2.7% Kouvot Kouvola – Kauhajoen Karhu · Hendikep (hosszabbítással): Kauhajoen Karhu (+2.5) @1.86 (fair 1.912)",
+   "-2.7% Djurgarden – Frölunda · Hendikep (rendes játékidő): Frölunda (-1.5) @1.77 (fair 1.82)",
+   "-3.0% Norvégia – Lettország · Győztes (hosszabbítással): Norvégia győz @1.45 (fair 1.494)",
+   "-3.3% F. de Dios – L.E. Ambrogi · Győztes: L.E. Ambrogi győz @1.07 (fair 1.107)"
+  ],
+  "snapshots": 42,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-11T14:48:33.493247+00:00",
+  "mode": "hu",
+  "settled": 1,
+  "rechecked": 0,
+  "boosts": 0,
+  "kit_prefetch": {},
+  "classic": {
+   "events": 714,
+   "paired": 404,
+   "classic_only": 32
+  },
+  "tippmix_matches": 1534,
+  "pinnacle_fixtures": 1595,
+  "paired": 763,
+  "by_sport": {
+   "Soccer": [
+    566,
+    395
+   ],
+   "Tennis": [
+    113,
+    12
+   ],
+   "Basketball": [
+    331,
+    254
+   ],
+   "Ice Hockey": [
+    119,
+    102
+   ],
+   "Handball": [
+    80,
+    0
+   ],
+   "Volleyball": [
+    115,
+    0
+   ],
+   "Table Tennis": [
+    40,
+    0
+   ],
+   "Cricket": [
+    35,
+    0
+   ],
+   "Badminton": [
+    8,
+    0
+   ],
+   "Darts": [
+    27,
+    0
+   ],
+   "Futsal": [
+    19,
+    0
+   ],
+   "Waterpolo": [
+    31,
+    0
+   ],
+   "ESport Counter-Strike": [
+    9,
+    0
+   ],
+   "ESport Dota": [
+    3,
+    0
+   ],
+   "ESport League of Legends": [
+    1,
+    0
+   ],
+   "eSoccer": [
+    26,
+    0
+   ],
+   "eBasketball": [
+    4,
+    0
+   ],
+   "American Football": [
+    0,
+    0
+   ],
+   "Boxing": [
+    1,
+    0
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    0
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    6,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    0,
+    0
+   ]
+  },
+  "live_ref": {
+   "kit": {
+    "pinnapi:Basketball": 457,
+    "pinnodds:Soccer": 862
+   },
+   "pinnfeed": {
+    "soccer": 1312,
+    "tennis": 69,
+    "paired": 0
+   },
+   "live_fixtures": 763
+  },
+  "top_ev": [
+   "+0.8% Vaasan Sport – Jukurit · Hendikep (rendes játékidő): Jukurit (+1) @1.34 (fair 1.33)",
+   "+0.0% Brynas – HV 71 · Hendikep (rendes játékidő): Brynas (-3) @2.21 (fair 2.21)",
+   "-0.2% Guingamp – Dijon · Gólszám 1.5: Több @1.23 (fair 1.233)",
+   "-0.5% Wisla Plock – Rakow Czestochowa · Gólszám 1.5: Több @1.2 (fair 1.206)",
+   "-0.6% Vaasan Sport – Jukurit · Győztes (hosszabbítással): Jukurit győz @1.88 (fair 1.891)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 8,
+  "fast": false,
+  "fixtures_checked": 200,
+  "fixtures_both": 134,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 127,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-0.4% Brynas – HV 71 · Gólszám 5.5: Több @2.22 (fair 2.228)",
+   "-0.4% Norrköping – Umea · Hendikep (hosszabbítással): Norrköping (-23.5) @1.82 (fair 1.828)",
+   "-0.9% Arbroath – Partick Thistle · Gólszám 3: Kevesebb @1.52 (fair 1.534)",
+   "-1.0% Everton – Arsenal · Gólszám 3.25: Kevesebb @1.64 (fair 1.656)",
+   "-1.0% Viseu – Arouca · 1X2: Döntetlen @3.25 (fair 3.284)"
   ],
   "replayed": 0,
   "replay_due": 0,

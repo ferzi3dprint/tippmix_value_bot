@@ -1,59 +1,4 @@
 {
- "pin:1641804923": {
-  "tm": {
-   "id": "322127126676447232",
-   "sport": "Labdarúgás",
-   "name": "Stade Renard - Canon Yaounde",
-   "home": "Stade Renard",
-   "away": "Canon Yaounde",
-   "home_pid": "1418387",
-   "away_pid": "821775",
-   "tournament": "Kameruni bajnokság",
-   "category": "Kamerun",
-   "tm_sport_id": "1",
-   "start": "2026-12-11T14:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641804923",
-   "startTime": "2026-12-11T14:30:00Z",
-   "participant1Name": "Stade Renard",
-   "participant2Name": "Canon Yaounde",
-   "tournamentName": "Cameroon - Elite One",
-   "tournamentId": 1849,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
- "pin:1641805443": {
-  "tm": {
-   "id": "322298234756210688",
-   "sport": "Labdarúgás",
-   "name": "Hajer Al-Ahsa - Al-Orubah",
-   "home": "Hajer Al-Ahsa",
-   "away": "Al-Orubah",
-   "home_pid": "134609",
-   "away_pid": "189678060678729728",
-   "tournament": "Szaúdi 2.",
-   "category": "Szaúd-Arábia",
-   "tm_sport_id": "1",
-   "start": "2026-12-11T14:35:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641805443",
-   "startTime": "2026-12-11T14:35:00Z",
-   "participant1Name": "Hajer Club",
-   "participant2Name": "Al Orubah",
-   "tournamentName": "Saudi Arabia - Division 1",
-   "tournamentId": 10600,
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5666311,
-   "name": "Hajer Al-Ahsa - Al-Orubah",
-   "score": 1.0
-  }
- },
  "pin:1641619049": {
   "tm": {
    "id": "321135600384155648",
@@ -11394,36 +11339,6 @@
    "score": 1.0
   }
  },
- "pin:1641855770": {
-  "tm": {
-   "id": "322321206142377984",
-   "sport": "Kosárlabda",
-   "name": "Texas-San Antonio Roadrunners - Denver Pioneers",
-   "home": "Texas-San Antonio Roadrunners",
-   "away": "Denver Pioneers",
-   "home_pid": "187320875049078784",
-   "away_pid": "38019",
-   "tournament": "NCAA",
-   "category": "USA",
-   "tm_sport_id": "8",
-   "start": "2026-12-11T17:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641855770",
-   "startTime": "2026-12-11T17:00:00Z",
-   "participant1Name": "Texas San Antonio",
-   "participant2Name": "Denver",
-   "tournamentName": "NCAA",
-   "tournamentId": 493,
-   "sportName": "Basketball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5633590,
-   "name": "UTSA Roadrunners - Denver Pioneers",
-   "score": 0.736
-  }
- },
  "pin:1641690717": {
   "tm": {
    "id": "321166460814696448",
@@ -13196,6 +13111,96 @@
   "cl": {
    "id": 5634142,
    "name": "Hiroshima - Mikawa Seahorses",
+   "score": 1.0
+  }
+ },
+ "pin:1641729567": {
+  "tm": {
+   "id": "321257051373248512",
+   "sport": "Kosárlabda",
+   "name": "Beijing Ducks - Tianjin Pioneers",
+   "home": "Beijing Ducks",
+   "away": "Tianjin Pioneers",
+   "home_pid": "184121537924747264",
+   "away_pid": "184123466845310976",
+   "tournament": "Kínai bajnokság",
+   "category": "Kína",
+   "tm_sport_id": "8",
+   "start": "2026-12-12T11:35:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641729567",
+   "startTime": "2026-12-12T11:35:00Z",
+   "participant1Name": "Beijing Ducks",
+   "participant2Name": "Tianjin Pioneers",
+   "tournamentName": "China - CBA",
+   "tournamentId": 303,
+   "sportName": "Basketball"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5634140,
+   "name": "Beijing Ducks - Tianjin",
+   "score": 1.0
+  }
+ },
+ "pin:1641729566": {
+  "tm": {
+   "id": "321257051522146304",
+   "sport": "Kosárlabda",
+   "name": "Zhejiang Golden Bulls - Liaoning Flying Leopards",
+   "home": "Zhejiang Golden Bulls",
+   "away": "Liaoning Flying Leopards",
+   "home_pid": "184120041709555712",
+   "away_pid": "184047203932753920",
+   "tournament": "Kínai bajnokság",
+   "category": "Kína",
+   "tm_sport_id": "8",
+   "start": "2026-12-12T11:35:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641729566",
+   "startTime": "2026-12-12T11:35:00Z",
+   "participant1Name": "Zhejiang Golden Bulls",
+   "participant2Name": "Liaoning Flying Leopards",
+   "tournamentName": "China - CBA",
+   "tournamentId": 303,
+   "sportName": "Basketball"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5634138,
+   "name": "Zhejiang Golden Bulls - Liaoning",
+   "score": 1.0
+  }
+ },
+ "pin:1641727863": {
+  "tm": {
+   "id": "321257051443503104",
+   "sport": "Kosárlabda",
+   "name": "Jilin Northeast Tigers - Fujian Sturgeons",
+   "home": "Jilin Northeast Tigers",
+   "away": "Fujian Sturgeons",
+   "home_pid": "184120022664269824",
+   "away_pid": "184123103796842496",
+   "tournament": "Kínai bajnokság",
+   "category": "Kína",
+   "tm_sport_id": "8",
+   "start": "2026-12-12T11:35:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641727863",
+   "startTime": "2026-12-12T11:35:00Z",
+   "participant1Name": "Jilin Northeast Tigers",
+   "participant2Name": "Fujian Sturgeons",
+   "tournamentName": "China - CBA",
+   "tournamentId": 303,
+   "sportName": "Basketball"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5634139,
+   "name": "Jilin - Fujian",
    "score": 1.0
   }
  },
@@ -15650,31 +15655,6 @@
    "participant2Name": "Pogradeci",
    "tournamentName": "Albania - Superleague",
    "tournamentId": 216824,
-   "sportName": "Basketball"
-  },
-  "score": 1.0
- },
- "pin:1641644367": {
-  "tm": {
-   "id": "322296192182591488",
-   "sport": "Kosárlabda",
-   "name": "Chabab Mordjan Oran - US Setif",
-   "home": "Chabab Mordjan Oran",
-   "away": "US Setif",
-   "home_pid": "286882422640119808",
-   "away_pid": "156242475763318784",
-   "tournament": "Algériai bajnokság",
-   "category": "Algéria",
-   "tm_sport_id": "8",
-   "start": "2026-12-11T14:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641644367",
-   "startTime": "2026-12-11T14:30:00Z",
-   "participant1Name": "Chabab Mordjan Oran",
-   "participant2Name": "US Setif",
-   "tournamentName": "Algeria - Super Division",
-   "tournamentId": 280567,
    "sportName": "Basketball"
   },
   "score": 1.0
