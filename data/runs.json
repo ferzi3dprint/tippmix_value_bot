@@ -1,267 +1,5 @@
 [
  {
-  "time": "2026-12-10T15:34:50.961321+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {
-    "pinnapi:Boxing": 31,
-    "pinnodds:Soccer": 802
-   },
-   "pinnfeed": {
-    "soccer": 951,
-    "tennis": 146,
-    "paired": 0
-   },
-   "live_fixtures": 370
-  },
-  "top_ev": [
-   "-2.6% Diriyah – Al-Fayha · Gólszám 4.5: Kevesebb @1.1 (fair 1.129)",
-   "-2.9% Diriyah – Al-Fayha · Gólszám 3.5: Kevesebb @1.32 (fair 1.359)",
-   "-3.4% Diriyah – Al-Fayha · Gólszám 3: Kevesebb @1.47 (fair 1.521)",
-   "-3.9% Szlovákia – Norvégia · Gólszám 6: Kevesebb @1.53 (fair 1.592)",
-   "-4.4% Diriyah – Al-Fayha · 1X2: Diriyah győz @1.8 (fair 1.882)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 12,
-  "fast": true,
-  "fixtures_checked": 41,
-  "fixtures_both": 26,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 9,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-2.0% Diriyah – Al-Fayha · Gólszám 3: Kevesebb @1.49 (fair 1.521)",
-   "-2.1% Diriyah – Al-Fayha · Gólszám 3.5: Kevesebb @1.33 (fair 1.359)",
-   "-3.4% Diriyah – Al-Fayha · Gólszám 2.75: Kevesebb @1.68 (fair 1.739)",
-   "-4.6% Szlovákia – Norvégia · Hendikep (rendes játékidő): Norvégia (+2.5) @1.54 (fair 1.614)",
-   "-4.8% Diriyah – Al-Fayha · Gólszám 2.5: Kevesebb @1.86 (fair 1.954)"
-  ],
-  "snapshots": 41,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-10T15:39:50.962117+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "boosts": 0,
-  "kit_prefetch": {},
-  "classic": {
-   "events": 410,
-   "paired": 189,
-   "classic_only": 20
-  },
-  "tippmix_matches": 884,
-  "pinnacle_fixtures": 1458,
-  "paired": 379,
-  "by_sport": {
-   "Soccer": [
-    212,
-    157
-   ],
-   "Tennis": [
-    150,
-    20
-   ],
-   "Basketball": [
-    185,
-    131
-   ],
-   "Ice Hockey": [
-    69,
-    66
-   ],
-   "Handball": [
-    52,
-    0
-   ],
-   "Volleyball": [
-    36,
-    0
-   ],
-   "Table Tennis": [
-    35,
-    0
-   ],
-   "Cricket": [
-    36,
-    3
-   ],
-   "Badminton": [
-    17,
-    0
-   ],
-   "Darts": [
-    19,
-    0
-   ],
-   "Futsal": [
-    2,
-    0
-   ],
-   "Waterpolo": [
-    10,
-    0
-   ],
-   "ESport Counter-Strike": [
-    13,
-    0
-   ],
-   "ESport Dota": [
-    5,
-    0
-   ],
-   "ESport League of Legends": [
-    0,
-    0
-   ],
-   "eSoccer": [
-    27,
-    0
-   ],
-   "eBasketball": [
-    6,
-    0
-   ],
-   "American Football": [
-    0,
-    1
-   ],
-   "Boxing": [
-    0,
-    1
-   ],
-   "MMA": [
-    0,
-    0
-   ],
-   "Snooker": [
-    0,
-    0
-   ],
-   "Rugby": [
-    0,
-    0
-   ],
-   "Aussie Rules": [
-    0,
-    0
-   ],
-   "Squash": [
-    0,
-    0
-   ],
-   "Baseball": [
-    0,
-    0
-   ],
-   "Beach Volley": [
-    10,
-    0
-   ],
-   "Bandy": [
-    0,
-    0
-   ],
-   "Floorball": [
-    0,
-    0
-   ]
-  },
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "soccer": 951,
-    "tennis": 148,
-    "paired": 0
-   },
-   "live_fixtures": 373
-  },
-  "top_ev": [
-   "-0.2% Lyon – RU Saint-Gilloise · Gólszám 1.5: Több @1.28 (fair 1.282)",
-   "-0.2% Trabzonspor – Jablonec · Gólszám 4.5: Kevesebb @1.25 (fair 1.252)",
-   "-0.2% Lyon – RU Saint-Gilloise · Gólszám 2: Több @1.42 (fair 1.423)",
-   "-0.3% Mjällby – Pafosz · Gólszám 1.5: Több @1.31 (fair 1.314)",
-   "-0.3% FC Köbenhavn – Lugano · Gólszám 1.5: Több @1.24 (fair 1.244)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 17,
-  "fast": false,
-  "fixtures_checked": 127,
-  "fixtures_both": 82,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 76,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "+0.6% Thun – Gent · Gólszám 4.5: Kevesebb @1.23 (fair 1.223)",
-   "-0.2% Hottur Egilsstadir – UMFN Njardvik · Győztes (hosszabbítással): Hottur Egilsstadir győz @1.49 (fair 1.493)",
-   "-1.0% Real Sociedad – Torreense · Gólszám 5.5: Kevesebb @1.18 (fair 1.192)",
-   "-1.4% Kuopio PS – CSZKA Szófia · Gólszám 4.5: Kevesebb @1.16 (fair 1.177)",
-   "-1.5% Mjällby – Pafosz · Gólszám 4.5: Kevesebb @1.12 (fair 1.137)"
-  ],
-  "replayed": 0,
-  "replay_due": 0,
-  "replay_bets": 0,
-  "snapshots": 0,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 3,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-10T15:44:50.961493+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "soccer": 951,
-    "tennis": 148,
-    "paired": 0
-   },
-   "live_fixtures": 177
-  },
-  "top_ev": [
-   "-2.6% Diriyah – Al-Fayha · Gólszám 4.5: Kevesebb @1.1 (fair 1.129)",
-   "-4.3% Diriyah – Al-Fayha · Gólszám 3.5: Kevesebb @1.3 (fair 1.359)",
-   "-4.3% Diriyah – Al-Fayha · Gólszám 1.5: Több @1.28 (fair 1.338)",
-   "-4.7% Diriyah – Al-Fayha · Gólszám 3: Kevesebb @1.45 (fair 1.521)",
-   "-4.9% Diriyah – Al-Fayha · 1X2: Diriyah győz @1.79 (fair 1.882)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 5,
-  "fast": true,
-  "fixtures_checked": 24,
-  "fixtures_both": 12,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 1,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-2.0% Diriyah – Al-Fayha · Gólszám 3: Kevesebb @1.49 (fair 1.521)",
-   "-2.1% Diriyah – Al-Fayha · Gólszám 3.5: Kevesebb @1.33 (fair 1.359)",
-   "-3.4% Diriyah – Al-Fayha · Gólszám 2.75: Kevesebb @1.68 (fair 1.739)",
-   "-4.8% Diriyah – Al-Fayha · Gólszám 2.5: Kevesebb @1.86 (fair 1.954)",
-   "-5.7% Diriyah – Al-Fayha · Gólszám 2.25: Kevesebb @2.15 (fair 2.281)"
-  ],
-  "snapshots": 24,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-10T15:49:50.962071+00:00",
   "mode": "hu",
   "settled": 0,
@@ -21012,6 +20750,271 @@
   "placed": 0,
   "not_executable": 0,
   "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-11T16:38:53.365420+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnodds:Tennis": 16
+   },
+   "pinnfeed": {
+    "soccer": 1368,
+    "tennis": 33,
+    "paired": 0
+   },
+   "live_fixtures": 749
+  },
+  "top_ev": [
+   "-0.8% Brynas – HV 71 · Gólszám 5.5: Több @1.95 (fair 1.965)",
+   "-1.2% Antalyaspor – Manisa FK · 1X2: Antalyaspor győz @1.81 (fair 1.832)",
+   "-1.2% FC Vienna – Rapid Wien 2 · 1X2: FC Vienna győz @1.4 (fair 1.417)",
+   "-1.3% Wisla Plock – Rakow Czestochowa · Gólszám 1.5: Több @1.19 (fair 1.205)",
+   "-1.3% Podbeskidzie Bielsko-Biala – Miedz Legnica · Gólszám 1.5: Több @1.22 (fair 1.236)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 3,
+  "fast": true,
+  "fixtures_checked": 67,
+  "fixtures_both": 50,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 48,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "+5.5% Brynas – HV 71 · Hendikep (rendes játékidő): Brynas (-3.5) @2.69 (fair 2.55)",
+   "-0.3% Brynas – HV 71 · Gólszám 5.5: Több @1.96 (fair 1.965)",
+   "-2.1% Rungsted – Herlev Eagles · Győztes (hosszabbítással): Rungsted győz @1.55 (fair 1.584)",
+   "-2.3% Antalyaspor – Manisa FK · Ázsiai hendikep: Antalyaspor (-0.25) @1.56 (fair 1.597)",
+   "-2.6% Corum – Amedspor · Gólszám 3.5: Kevesebb @1.38 (fair 1.416)"
+  ],
+  "snapshots": 67,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-11T16:43:53.365111+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnapi:Ice Hockey": 170
+   },
+   "pinnfeed": {
+    "soccer": 1372,
+    "tennis": 33,
+    "paired": 0
+   },
+   "live_fixtures": 741
+  },
+  "top_ev": [
+   "+0.0% FC Vienna – Rapid Wien 2 · 1X2: FC Vienna győz @1.38 (fair 1.38)",
+   "-0.1% MODO – Kalmar · Hendikep (rendes játékidő): Kalmar (-1) @2.68 (fair 2.683)",
+   "-1.1% MODO – Kalmar · Hendikep (rendes játékidő): Kalmar (-0.5) @2.11 (fair 2.133)",
+   "-1.4% Bielefeld – Kaiserslautern · Gólszám 1.5: Több @1.29 (fair 1.309)",
+   "-2.2% MODO – Kalmar · Hendikep (rendes játékidő): Kalmar (-0) @1.66 (fair 1.697)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 2,
+  "fast": true,
+  "fixtures_checked": 49,
+  "fixtures_both": 34,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 40,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-2.1% Rungsted – Herlev Eagles · Győztes (hosszabbítással): Rungsted győz @1.55 (fair 1.584)",
+   "-2.7% Viktoria Köln – Düsseldorf · Gólszám 4.5: Kevesebb @1.26 (fair 1.294)",
+   "-3.0% Austria Lustenau – Hartberg · Gólszám 4.5: Kevesebb @1.21 (fair 1.248)",
+   "-3.0% FC Vienna – Rapid Wien 2 · Gólszám 4.5: Kevesebb @1.23 (fair 1.269)",
+   "-3.4% Karlskoga – Almtuna · Hendikep (rendes játékidő): Karlskoga (-1.5) @1.89 (fair 1.956)"
+  ],
+  "snapshots": 67,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-11T16:48:53.365350+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "boosts": 0,
+  "kit_prefetch": {},
+  "classic": {
+   "events": 697,
+   "paired": 393,
+   "classic_only": 27
+  },
+  "tippmix_matches": 1444,
+  "pinnacle_fixtures": 1639,
+  "paired": 740,
+  "by_sport": {
+   "Soccer": [
+    550,
+    393
+   ],
+   "Tennis": [
+    82,
+    3
+   ],
+   "Basketball": [
+    330,
+    256
+   ],
+   "Ice Hockey": [
+    103,
+    88
+   ],
+   "Handball": [
+    79,
+    0
+   ],
+   "Volleyball": [
+    104,
+    0
+   ],
+   "Table Tennis": [
+    42,
+    0
+   ],
+   "Cricket": [
+    35,
+    0
+   ],
+   "Badminton": [
+    5,
+    0
+   ],
+   "Darts": [
+    20,
+    0
+   ],
+   "Futsal": [
+    19,
+    0
+   ],
+   "Waterpolo": [
+    27,
+    0
+   ],
+   "ESport Counter-Strike": [
+    8,
+    0
+   ],
+   "ESport Dota": [
+    2,
+    0
+   ],
+   "ESport League of Legends": [
+    1,
+    0
+   ],
+   "eSoccer": [
+    31,
+    0
+   ],
+   "eBasketball": [
+    3,
+    0
+   ],
+   "American Football": [
+    0,
+    0
+   ],
+   "Boxing": [
+    1,
+    0
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    0
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    2,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    0,
+    0
+   ]
+  },
+  "live_ref": {
+   "kit": {
+    "pinnodds:Basketball": 503
+   },
+   "pinnfeed": {
+    "soccer": 1372,
+    "tennis": 32,
+    "paired": 0
+   },
+   "live_fixtures": 740
+  },
+  "top_ev": [
+   "+0.1% Guingamp – Dijon · Gólszám 1.5: Több @1.22 (fair 1.219)",
+   "+0.0% FC Vienna – Rapid Wien 2 · 1X2: FC Vienna győz @1.38 (fair 1.38)",
+   "-0.0% Hamburg – Schalke · Ázsiai hendikep: Hamburg (+0.5) @1.41 (fair 1.41)",
+   "-0.3% Cape Breton Eagles – Charlottetown Islanders · 1X2 (rendes játékidő): Charlottetown Islanders győz @5.75 (fair 5.769)",
+   "-0.4% Elche – Sevilla · 1X2: Sevilla győz @1.95 (fair 1.957)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 7,
+  "fast": false,
+  "fixtures_checked": 200,
+  "fixtures_both": 118,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 125,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-0.0% Toyama – Yokohama B-Corsairs · Összpontszám (hosszabbítással) 168.5: Kevesebb @1.81 (fair 1.811)",
+   "-0.8% Everton – Arsenal · Gólszám 3.25: Kevesebb @1.58 (fair 1.592)",
+   "-1.0% Toyama – Yokohama B-Corsairs · Összpontszám (hosszabbítással) 167.5: Kevesebb @1.89 (fair 1.909)",
+   "-1.1% Panathinaikosz – Olympiakosz · Győztes (hosszabbítással): Panathinaikosz győz @1.29 (fair 1.304)",
+   "-1.1% Everton – Arsenal · Gólszám 3: Kevesebb @1.73 (fair 1.749)"
+  ],
+  "replayed": 0,
+  "replay_due": 0,
+  "replay_bets": 0,
+  "snapshots": 0,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 3,
   "free_calls": 0
  }
 ]
