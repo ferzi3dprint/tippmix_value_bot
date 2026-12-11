@@ -10465,7 +10465,7 @@
  {
   "id": "b08788271a",
   "placed_at": "2026-12-11T17:08:53.366125+00:00",
-  "status": "open",
+  "status": "settled",
   "exec_status": "ok",
   "fixture_id": "pin:1641690286",
   "sport": "Basketball",
@@ -10507,6 +10507,11 @@
   "closing_fair_odds": 2.168,
   "closing_sharp_odds": 2.0,
   "closing_at": "2026-12-11T19:06:44.508440+00:00",
-  "clv": -0.16522
+  "clv": -0.16522,
+  "result": "WIN",
+  "payout": 2081.5,
+  "profit": 931.5,
+  "settled_at": "2026-12-11T22:32:15.844599+00:00",
+  "settled_by": "tippmix"
  }
 ]
