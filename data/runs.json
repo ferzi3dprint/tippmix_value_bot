@@ -1,49 +1,5 @@
 [
  {
-  "time": "2026-12-10T15:24:50.961871+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "soccer": 954,
-    "tennis": 146,
-    "paired": 0
-   },
-   "live_fixtures": 374
-  },
-  "top_ev": [
-   "-3.3% Bnot Netanya – Maccabi Kishronot Hadera · 1X2: Maccabi Kishronot Hadera győz @1.09 (fair 1.128)",
-   "-3.9% Szlovákia – Norvégia · Gólszám 6: Kevesebb @1.53 (fair 1.592)",
-   "-4.8% Szlovákia – Norvégia · Gólszám 5: Kevesebb @2.18 (fair 2.289)",
-   "-4.8% Szlovákia – Norvégia · Gólszám 5.5: Kevesebb @1.8 (fair 1.891)",
-   "-4.9% Szlovákia – Norvégia · Győztes (hosszabbítással): Szlovákia győz @1.24 (fair 1.304)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 11,
-  "fast": true,
-  "fixtures_checked": 38,
-  "fixtures_both": 23,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 8,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-4.6% Szlovákia – Norvégia · Hendikep (rendes játékidő): Norvégia (+2.5) @1.54 (fair 1.614)",
-   "-5.1% Skelleftea – Linköping · Győztes (hosszabbítással): Skelleftea győz @1.54 (fair 1.623)",
-   "-5.8% Lulea – MODO · Hendikep (rendes játékidő): Lulea (-0.5) @1.63 (fair 1.731)",
-   "-6.0% Kokkolan Hermes – IPK · Gólszám 5.5: Több @1.72 (fair 1.83)",
-   "-6.4% Szlovákia – Norvégia · Hendikep (rendes játékidő): Norvégia (+1.5) @2.0 (fair 2.138)"
-  ],
-  "snapshots": 38,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-10T15:29:50.961718+00:00",
   "mode": "hu",
   "settled": 0,
@@ -20881,6 +20837,179 @@
   "placed": 0,
   "not_executable": 0,
   "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-11T16:28:53.364564+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "boosts": 0,
+  "kit_prefetch": {},
+  "classic": {
+   "events": 722,
+   "paired": 402,
+   "classic_only": 27
+  },
+  "tippmix_matches": 1468,
+  "pinnacle_fixtures": 1644,
+  "paired": 753,
+  "by_sport": {
+   "Soccer": [
+    551,
+    394
+   ],
+   "Tennis": [
+    90,
+    5
+   ],
+   "Basketball": [
+    331,
+    258
+   ],
+   "Ice Hockey": [
+    114,
+    96
+   ],
+   "Handball": [
+    82,
+    0
+   ],
+   "Volleyball": [
+    107,
+    0
+   ],
+   "Table Tennis": [
+    42,
+    0
+   ],
+   "Cricket": [
+    35,
+    0
+   ],
+   "Badminton": [
+    5,
+    0
+   ],
+   "Darts": [
+    21,
+    0
+   ],
+   "Futsal": [
+    19,
+    0
+   ],
+   "Waterpolo": [
+    29,
+    0
+   ],
+   "ESport Counter-Strike": [
+    6,
+    0
+   ],
+   "ESport Dota": [
+    3,
+    0
+   ],
+   "ESport League of Legends": [
+    1,
+    0
+   ],
+   "eSoccer": [
+    26,
+    0
+   ],
+   "eBasketball": [
+    3,
+    0
+   ],
+   "American Football": [
+    0,
+    0
+   ],
+   "Boxing": [
+    1,
+    0
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    0
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    2,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    0,
+    0
+   ]
+  },
+  "live_ref": {
+   "kit": {
+    "pinnodds:Basketball": 500
+   },
+   "pinnfeed": {
+    "soccer": 1369,
+    "tennis": 37,
+    "paired": 0
+   },
+   "live_fixtures": 753
+  },
+  "top_ev": [
+   "+0.1% Guingamp – Dijon · Gólszám 1.5: Több @1.22 (fair 1.219)",
+   "-0.0% Hamburg – Schalke · Ázsiai hendikep: Hamburg (+0.5) @1.41 (fair 1.41)",
+   "-0.2% Auxerre – Toulouse · 1X2: Toulouse győz @1.88 (fair 1.885)",
+   "-0.3% Udinese – Frosinone · Gólszám 2: Több @1.28 (fair 1.284)",
+   "-0.5% Corum – Amedspor · Gólszám 1.5: Több @1.26 (fair 1.266)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 8,
+  "fast": false,
+  "fixtures_checked": 200,
+  "fixtures_both": 130,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 130,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "+5.5% Brynas – HV 71 · Hendikep (rendes játékidő): Brynas (-3.5) @2.69 (fair 2.55)",
+   "-0.3% Brynas – HV 71 · Gólszám 5.5: Több @1.96 (fair 1.965)",
+   "-0.8% Everton – Arsenal · Gólszám 3.25: Kevesebb @1.58 (fair 1.592)",
+   "-1.1% Everton – Arsenal · Gólszám 3: Kevesebb @1.73 (fair 1.749)",
+   "-1.2% Everton – Arsenal · Gólszám 3.5: Kevesebb @1.47 (fair 1.487)"
+  ],
+  "replayed": 0,
+  "replay_due": 0,
+  "replay_bets": 0,
+  "snapshots": 0,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 3,
   "free_calls": 0
  }
 ]
