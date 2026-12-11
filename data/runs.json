@@ -1,52 +1,5 @@
 [
  {
-  "time": "2026-12-10T16:04:50.961993+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {
-    "pinnapi:Soccer": 795,
-    "pinnodds:Ice Hockey": 193
-   },
-   "pinnfeed": {
-    "soccer": 944,
-    "tennis": 130,
-    "paired": 0
-   },
-   "live_fixtures": 367
-  },
-  "top_ev": [
-   "-0.2% Trabzonspor – Jablonec · Gólszám 4.5: Kevesebb @1.25 (fair 1.253)",
-   "-0.3% FC Köbenhavn – Lugano · Gólszám 1.5: Több @1.24 (fair 1.244)",
-   "-0.4% Getafe – Inter Club d'Escaldes · Ázsiai hendikep: Getafe (-0.75) @1.23 (fair 1.236)",
-   "-0.6% Hapoel Beer Sheva – Juventus · 1X2: Juventus győz @1.25 (fair 1.258)",
-   "-0.7% Iberia 1999 – Crvena zvezda · Ázsiai hendikep: Iberia 1999 (+2) @1.46 (fair 1.47)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 5,
-  "fast": true,
-  "fixtures_checked": 52,
-  "fixtures_both": 40,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 34,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-1.5% Kuopio PS – CSZKA Szófia · Gólszám 4.5: Kevesebb @1.16 (fair 1.177)",
-   "-1.7% Lincoln Red Imps – Midtjylland · Gólszám 5.5: Kevesebb @1.12 (fair 1.139)",
-   "-1.7% Freiburg – Panathinaikosz · Gólszám 4.5: Kevesebb @1.18 (fair 1.201)",
-   "-1.8% Ararat-Armenia – Nijmegen · Gólszám 5.5: Kevesebb @1.11 (fair 1.13)",
-   "-1.8% Trabzonspor – Jablonec · Gólszám 4.5: Kevesebb @1.23 (fair 1.253)"
-  ],
-  "snapshots": 52,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-10T16:09:50.962108+00:00",
   "mode": "hu",
   "settled": 0,
@@ -20891,6 +20844,177 @@
   "placed": 1,
   "not_executable": 0,
   "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-11T17:08:53.366125+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 1,
+  "boosts": 0,
+  "kit_prefetch": {},
+  "classic": {
+   "events": 663,
+   "paired": 386,
+   "classic_only": 27
+  },
+  "tippmix_matches": 1570,
+  "pinnacle_fixtures": 1628,
+  "paired": 754,
+  "by_sport": {
+   "Soccer": [
+    552,
+    387
+   ],
+   "Tennis": [
+    124,
+    3
+   ],
+   "Basketball": [
+    388,
+    283
+   ],
+   "Ice Hockey": [
+    96,
+    81
+   ],
+   "Handball": [
+    74,
+    0
+   ],
+   "Volleyball": [
+    130,
+    0
+   ],
+   "Table Tennis": [
+    50,
+    0
+   ],
+   "Cricket": [
+    37,
+    0
+   ],
+   "Badminton": [
+    9,
+    0
+   ],
+   "Darts": [
+    23,
+    0
+   ],
+   "Futsal": [
+    21,
+    0
+   ],
+   "Waterpolo": [
+    22,
+    0
+   ],
+   "ESport Counter-Strike": [
+    7,
+    0
+   ],
+   "ESport Dota": [
+    2,
+    0
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    31,
+    0
+   ],
+   "eBasketball": [
+    3,
+    0
+   ],
+   "American Football": [
+    0,
+    0
+   ],
+   "Boxing": [
+    1,
+    0
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    0
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    0,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    0,
+    0
+   ]
+  },
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "soccer": 1358,
+    "tennis": 33,
+    "paired": 0
+   },
+   "live_fixtures": 754
+  },
+  "top_ev": [
+   "+1.6% ASA Aarhus – Köge · 1X2: Köge győz @1.09 (fair 1.073)",
+   "+1.1% Lamphun Warrior – Prachuap · Gólszám 2: Több @1.53 (fair 1.513)",
+   "+0.1% Guingamp – Dijon · Gólszám 1.5: Több @1.22 (fair 1.219)",
+   "-0.3% ASA Aarhus – Köge · Gólszám 3: Több @1.42 (fair 1.425)",
+   "-0.5% Crimmitschau – Rosenheim · Hendikep (rendes játékidő): Rosenheim (-0) @1.69 (fair 1.699)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 9,
+  "fast": false,
+  "fixtures_checked": 200,
+  "fixtures_both": 130,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 123,
+  "classic_candidates": 2,
+  "top_ev_classic": [
+   "+4.8% Norrköping – Umea · Hendikep (hosszabbítással): Norrköping (-23.5) @1.82 (fair 1.737)",
+   "+3.7% Tindastoll – KR Reykjavik · Hendikep (hosszabbítással): KR Reykjavik (-2.5) @1.81 (fair 1.746)",
+   "+1.7% FC Copenhagen – AGF Aarhus · Gólszám 3.25: Kevesebb @1.8 (fair 1.77)",
+   "+1.6% FC Copenhagen – AGF Aarhus · Gólszám 3.75: Kevesebb @1.5 (fair 1.476)",
+   "+1.6% FC Copenhagen – AGF Aarhus · Gólszám 3.5: Kevesebb @1.65 (fair 1.625)"
+  ],
+  "replayed": 0,
+  "replay_due": 0,
+  "replay_bets": 0,
+  "snapshots": 0,
+  "placed": 1,
+  "not_executable": 0,
+  "api_calls": 4,
   "free_calls": 0
  }
 ]
