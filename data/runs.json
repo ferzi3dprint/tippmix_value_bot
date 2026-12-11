@@ -1,303 +1,5 @@
 [
  {
-  "time": "2026-12-10T01:29:12.853856+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "ip_limit"
-   },
-   "live_fixtures": 380
-  },
-  "top_ev": [
-   "-3.2% Dep. Alajuelense – Dep. Saprissa · Gólszám 1.5: Több @1.42 (fair 1.467)",
-   "-3.8% Dep. Alajuelense – Dep. Saprissa · Gólszám 2: Több @1.74 (fair 1.809)",
-   "-4.2% Jia-Jing Lu – Heerae Im · Győztes: Jia-Jing Lu győz @1.03 (fair 1.075)",
-   "-4.5% Dep. Alajuelense – Dep. Saprissa · 1X2: Döntetlen @2.85 (fair 2.986)",
-   "-4.8% Chivas Guadalajara – Monterrey · Gólszám 2: Több @1.32 (fair 1.387)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 19,
-  "fixtures_both": 7,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 10,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-2.8% Henderson – Bakersfield · Győztes (hosszabbítással): Henderson győz @1.33 (fair 1.368)",
-   "-3.5% Boston College Eagles – Northeastern Huskies · Győztes (hosszabbítással): Boston College Eagles győz @1.04 (fair 1.078)",
-   "-3.7% Nevada Wolf Pack – Loyola-Marymount Lions · Győztes (hosszabbítással): Nevada Wolf Pack győz @1.07 (fair 1.111)",
-   "-4.5% Utah Runnin' Utes – California Baptist Lancers · Győztes (hosszabbítással): Utah Runnin' Utes győz @1.05 (fair 1.099)",
-   "-4.9% Los Angeles – San Jose · Hendikep (rendes játékidő): Los Angeles (+0.5) @1.3 (fair 1.367)"
-  ],
-  "snapshots": 19,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-10T01:34:12.853931+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "boosts": 0,
-  "kit_prefetch": {},
-  "classic": {
-   "events": 353,
-   "paired": 122,
-   "classic_only": 31
-  },
-  "tippmix_matches": 836,
-  "pinnacle_fixtures": 1139,
-  "paired": 375,
-  "by_sport": {
-   "Soccer": [
-    189,
-    130
-   ],
-   "Tennis": [
-    175,
-    73
-   ],
-   "Basketball": [
-    153,
-    96
-   ],
-   "Ice Hockey": [
-    69,
-    69
-   ],
-   "Handball": [
-    38,
-    0
-   ],
-   "Volleyball": [
-    25,
-    0
-   ],
-   "Table Tennis": [
-    23,
-    0
-   ],
-   "Cricket": [
-    46,
-    5
-   ],
-   "Badminton": [
-    39,
-    0
-   ],
-   "Darts": [
-    29,
-    0
-   ],
-   "Futsal": [
-    1,
-    0
-   ],
-   "Waterpolo": [
-    1,
-    0
-   ],
-   "ESport Counter-Strike": [
-    9,
-    0
-   ],
-   "ESport Dota": [
-    4,
-    0
-   ],
-   "ESport League of Legends": [
-    0,
-    0
-   ],
-   "eSoccer": [
-    28,
-    0
-   ],
-   "eBasketball": [
-    7,
-    0
-   ],
-   "American Football": [
-    0,
-    1
-   ],
-   "Boxing": [
-    0,
-    1
-   ],
-   "MMA": [
-    0,
-    0
-   ],
-   "Snooker": [
-    0,
-    0
-   ],
-   "Rugby": [
-    0,
-    0
-   ],
-   "Aussie Rules": [
-    0,
-    0
-   ],
-   "Squash": [
-    0,
-    0
-   ],
-   "Baseball": [
-    0,
-    0
-   ],
-   "Beach Volley": [
-    0,
-    0
-   ],
-   "Bandy": [
-    0,
-    0
-   ],
-   "Floorball": [
-    0,
-    0
-   ]
-  },
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "ip_limit"
-   },
-   "live_fixtures": 373
-  },
-  "top_ev": [
-   "+0.8% FC Köbenhavn – Lugano · Gólszám 1.5: Több @1.21 (fair 1.2)",
-   "-0.2% Getafe – Inter Club d'Escaldes · 1X2: Getafe győz @1.19 (fair 1.193)",
-   "-0.5% Anderlecht – Hoffenheim · Gólszám 1.5: Több @1.16 (fair 1.166)",
-   "-0.6% Hapoel Beer Sheva – Juventus · Gólszám 4.5: Kevesebb @1.32 (fair 1.328)",
-   "-0.8% Getafe – Inter Club d'Escaldes · Ázsiai hendikep: Getafe (-0.75) @1.21 (fair 1.22)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 3,
-  "fast": false,
-  "fixtures_checked": 113,
-  "fixtures_both": 74,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 56,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-0.8% Brann Bergen – Braga · Gólszám 4.5: Kevesebb @1.19 (fair 1.199)",
-   "-1.4% Lincoln Red Imps – Midtjylland · Gólszám 5.5: Kevesebb @1.12 (fair 1.136)",
-   "-1.4% AS Marsa – CS Sfaxien · Gólszám 2.5: Kevesebb @1.32 (fair 1.339)",
-   "-1.5% Kuopio PS – CSZKA Szófia · Gólszám 4.5: Kevesebb @1.16 (fair 1.177)",
-   "-1.6% Hapoel Beer Sheva – Juventus · Gólszám 5.5: Kevesebb @1.11 (fair 1.128)"
-  ],
-  "replayed": 0,
-  "replay_due": 0,
-  "replay_bets": 0,
-  "snapshots": 0,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 3,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-10T01:39:12.853897+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {
-    "pinnapi:Ice Hockey": 184,
-    "pinnodds:Basketball": 175
-   },
-   "pinnfeed": {
-    "disabled": "ip_limit"
-   },
-   "live_fixtures": 373
-  },
-  "top_ev": [
-   "-3.2% Dep. Alajuelense – Dep. Saprissa · Gólszám 1.5: Több @1.42 (fair 1.467)",
-   "-3.8% Dep. Alajuelense – Dep. Saprissa · Gólszám 2: Több @1.74 (fair 1.809)",
-   "-4.2% Jia-Jing Lu – Heerae Im · Győztes: Jia-Jing Lu győz @1.03 (fair 1.075)",
-   "-4.5% Dep. Alajuelense – Dep. Saprissa · 1X2: Döntetlen @2.85 (fair 2.986)",
-   "-4.8% Chivas Guadalajara – Monterrey · Gólszám 2: Több @1.32 (fair 1.387)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 1,
-  "fast": true,
-  "fixtures_checked": 20,
-  "fixtures_both": 8,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 10,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-2.8% Henderson – Bakersfield · Győztes (hosszabbítással): Henderson győz @1.33 (fair 1.369)",
-   "-3.5% Boston College Eagles – Northeastern Huskies · Győztes (hosszabbítással): Boston College Eagles győz @1.04 (fair 1.077)",
-   "-3.7% Nevada Wolf Pack – Loyola-Marymount Lions · Győztes (hosszabbítással): Nevada Wolf Pack győz @1.07 (fair 1.111)",
-   "-4.4% Fresno State Bulldogs – California State Northridge Matadors · Összpontszám (hosszabbítással) 165.5: Több @1.82 (fair 1.904)",
-   "-4.4% Utah Runnin' Utes – California Baptist Lancers · Győztes (hosszabbítással): Utah Runnin' Utes győz @1.05 (fair 1.099)"
-  ],
-  "snapshots": 20,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-10T01:44:12.854123+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "ip_limit"
-   },
-   "live_fixtures": 373
-  },
-  "top_ev": [
-   "-4.2% Jia-Jing Lu – Heerae Im · Győztes: Jia-Jing Lu győz @1.03 (fair 1.075)",
-   "-4.8% Chivas Guadalajara – Monterrey · Gólszám 2: Több @1.32 (fair 1.387)",
-   "-4.9% Yuki Naito – Mayuka Aikawa · Győztes: Yuki Naito győz @1.31 (fair 1.378)",
-   "-5.3% Chivas Guadalajara – Monterrey · Ázsiai hendikep: Chivas Guadalajara (+1) @1.25 (fair 1.32)",
-   "-6.8% Chivas Guadalajara – Monterrey · 1X2: Döntetlen @3.35 (fair 3.593)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 1,
-  "fast": true,
-  "fixtures_checked": 15,
-  "fixtures_both": 7,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 7,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-2.8% Henderson – Bakersfield · Győztes (hosszabbítással): Henderson győz @1.33 (fair 1.369)",
-   "-3.7% Nevada Wolf Pack – Loyola-Marymount Lions · Győztes (hosszabbítással): Nevada Wolf Pack győz @1.07 (fair 1.111)",
-   "-4.7% Los Angeles – San Jose · Hendikep (rendes játékidő): Los Angeles (+0.5) @1.3 (fair 1.364)",
-   "-5.0% Henderson – Bakersfield · 1X2 (rendes játékidő): Henderson győz @1.55 (fair 1.632)",
-   "-5.2% Ontario Reign – San Jose Barracuda · Hendikep (rendes játékidő): San Jose Barracuda (+0.5) @1.57 (fair 1.657)"
-  ],
-  "snapshots": 20,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-10T01:49:12.854611+00:00",
   "mode": "hu",
   "settled": 0,
@@ -22098,6 +21800,262 @@
   "classic_checked": 0,
   "classic_candidates": 0,
   "top_ev_classic": [],
+  "replayed": 0,
+  "replay_due": 0,
+  "replay_bets": 0,
+  "snapshots": 0,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-11T02:49:12.045039+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnapi:Cricket": 3
+   },
+   "pinnfeed": {
+    "disabled": "ip_limit"
+   },
+   "live_fixtures": 3
+  },
+  "top_ev": [],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 0,
+  "fixtures_both": 0,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 0,
+  "classic_candidates": 0,
+  "top_ev_classic": [],
+  "snapshots": 0,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-11T02:54:12.044748+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnodds:Cricket": 3
+   },
+   "pinnfeed": {
+    "disabled": "ip_limit"
+   },
+   "live_fixtures": 3
+  },
+  "top_ev": [],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 0,
+  "fixtures_both": 0,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 0,
+  "classic_candidates": 0,
+  "top_ev_classic": [],
+  "snapshots": 0,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-11T02:59:12.045264+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "ip_limit"
+   },
+   "live_fixtures": 3
+  },
+  "top_ev": [],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 0,
+  "fixtures_both": 0,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 0,
+  "classic_candidates": 0,
+  "top_ev_classic": [],
+  "snapshots": 0,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-11T03:04:12.045344+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "boosts": 0,
+  "kit_prefetch": {},
+  "classic": {
+   "events": 465,
+   "paired": 1,
+   "classic_only": 0
+  },
+  "tippmix_matches": 1422,
+  "pinnacle_fixtures": 28,
+  "paired": 3,
+  "by_sport": {
+   "Soccer": [
+    548,
+    0
+   ],
+   "Tennis": [
+    149,
+    0
+   ],
+   "Basketball": [
+    291,
+    0
+   ],
+   "Ice Hockey": [
+    98,
+    0
+   ],
+   "Handball": [
+    60,
+    0
+   ],
+   "Volleyball": [
+    39,
+    0
+   ],
+   "Table Tennis": [
+    14,
+    0
+   ],
+   "Cricket": [
+    59,
+    3
+   ],
+   "Badminton": [
+    33,
+    0
+   ],
+   "Darts": [
+    27,
+    0
+   ],
+   "Futsal": [
+    6,
+    0
+   ],
+   "Waterpolo": [
+    18,
+    0
+   ],
+   "ESport Counter-Strike": [
+    13,
+    0
+   ],
+   "ESport Dota": [
+    4,
+    0
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    56,
+    0
+   ],
+   "eBasketball": [
+    6,
+    0
+   ],
+   "American Football": [
+    0,
+    0
+   ],
+   "Boxing": [
+    1,
+    0
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    0
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    0,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    0,
+    0
+   ]
+  },
+  "live_ref": {
+   "kit": {
+    "pinnapi:Cricket": 3
+   },
+   "pinnfeed": {
+    "disabled": "ip_limit"
+   },
+   "live_fixtures": 3
+  },
+  "top_ev": [],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": false,
+  "fixtures_checked": 2,
+  "fixtures_both": 0,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 1,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-6.8% Sharjah – MI Emirates · Győztes (incl. super over): MI Emirates győz @1.62 (fair 1.739)",
+   "-13.7% Sharjah – MI Emirates · Győztes (incl. super over): Sharjah győz @2.03 (fair 2.353)"
+  ],
   "replayed": 0,
   "replay_due": 0,
   "replay_bets": 0,
