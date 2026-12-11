@@ -9684,7 +9684,7 @@
   "closing_fair_prob": 0.70179,
   "closing_fair_odds": 1.425,
   "closing_sharp_odds": 1.367,
-  "closing_at": "2026-12-11T17:08:53.366125+00:00",
+  "closing_at": "2026-12-11T18:51:44.507452+00:00",
   "clv": -0.00346
  },
  {
@@ -9943,7 +9943,7 @@
   "closing_fair_prob": 0.39157,
   "closing_fair_odds": 2.554,
   "closing_sharp_odds": 2.19,
-  "closing_at": "2026-12-11T18:46:44.507437+00:00",
+  "closing_at": "2026-12-11T18:51:44.507452+00:00",
   "clv": -0.20512
  },
  {
@@ -9960,6 +9960,28 @@
   "fair_prob": 0.62795,
   "ev": 0.10519,
   "band": "1.50–1.80",
+  "trigger": "normál",
+  "bet": false,
+  "closing_fair_prob": 0.62795,
+  "closing_fair_odds": 1.592,
+  "closing_sharp_odds": 1.5128,
+  "closing_at": "2026-12-11T18:51:44.507452+00:00",
+  "clv": 0.10519
+ },
+ {
+  "fixture_id": "pin:1641689061",
+  "market_id": 151,
+  "outcome_id": 152,
+  "first_at": "2026-12-11T18:51:44.507452+00:00",
+  "start": "2026-12-11T19:30:00Z",
+  "home": "Gherdeina/Gröden",
+  "away": "Merano",
+  "tournament": "Alpok Liga",
+  "label": "Győztes (hosszabbítással): Merano győz",
+  "odds": 2.01,
+  "fair_prob": 0.53122,
+  "ev": 0.06775,
+  "band": "1.80–2.10",
   "trigger": "normál",
   "bet": false
  }
