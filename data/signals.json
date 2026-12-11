@@ -9659,11 +9659,11 @@
   "band": "1.50–1.80",
   "trigger": "normál",
   "bet": false,
-  "closing_fair_prob": 0.67943,
-  "closing_fair_odds": 1.472,
-  "closing_sharp_odds": 1.4425,
-  "closing_at": "2026-12-11T16:07:44.847197+00:00",
-  "clv": 0.02594
+  "closing_fair_prob": 0.67791,
+  "closing_fair_odds": 1.475,
+  "closing_sharp_odds": 1.4444,
+  "closing_at": "2026-12-11T16:23:53.365044+00:00",
+  "clv": 0.02364
  },
  {
   "fixture_id": "pin:1641749638",
@@ -9720,5 +9720,22 @@
   "closing_sharp_odds": 2.08,
   "closing_at": "2026-12-11T14:38:33.492516+00:00",
   "clv": 0.05081
+ },
+ {
+  "fixture_id": "pin:1641883292",
+  "market_id": 1012,
+  "outcome_id": 1012,
+  "first_at": "2026-12-11T16:23:53.365044+00:00",
+  "start": "2026-12-11T18:00:00Z",
+  "home": "Excelsior",
+  "away": "Hera Utd.",
+  "tournament": "Holland Kupa, női",
+  "label": "Gólszám 3.5: Több",
+  "odds": 2.02,
+  "fair_prob": 0.52776,
+  "ev": 0.06607,
+  "band": "1.80–2.10",
+  "trigger": "normál",
+  "bet": false
  }
 ]
