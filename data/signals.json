@@ -10009,7 +10009,7 @@
   "closing_fair_prob": 0.45346,
   "closing_fair_odds": 2.205,
   "closing_sharp_odds": 2.04,
-  "closing_at": "2026-12-11T22:17:15.844360+00:00",
+  "closing_at": "2026-12-11T22:22:15.845746+00:00",
   "clv": -0.08401
  },
  {
@@ -10116,6 +10116,28 @@
   "fair_prob": 0.45875,
   "ev": 0.04136,
   "band": "2.10–2.50",
+  "trigger": "normál",
+  "bet": false,
+  "closing_fair_prob": 0.45875,
+  "closing_fair_odds": 2.18,
+  "closing_sharp_odds": 2.02,
+  "closing_at": "2026-12-11T22:22:15.845746+00:00",
+  "clv": 0.04136
+ },
+ {
+  "fixture_id": "pin:1641717590",
+  "market_id": 153,
+  "outcome_id": 155,
+  "first_at": "2026-12-11T22:22:15.845746+00:00",
+  "start": "2026-12-12T00:00:00Z",
+  "home": "Val-d'Or Foreurs",
+  "away": "Chicoutimi Sagueneens",
+  "tournament": "QMJHL",
+  "label": "1X2 (rendes játékidő): Chicoutimi Sagueneens győz",
+  "odds": 4.75,
+  "fair_prob": 0.22564,
+  "ev": 0.07177,
+  "band": "2.50–5.00",
   "trigger": "normál",
   "bet": false
  }
