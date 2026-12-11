@@ -1,52 +1,5 @@
 [
  {
-  "time": "2026-12-10T17:24:57.460504+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {
-    "pinnapi:Boxing": 31,
-    "pinnodds:Cricket": 3
-   },
-   "pinnfeed": {
-    "soccer": 942,
-    "tennis": 117,
-    "paired": 0
-   },
-   "live_fixtures": 286
-  },
-  "top_ev": [
-   "+1.5% Iberia 1999 – Crvena zvezda · 1X2: Crvena zvezda győz @1.35 (fair 1.33)",
-   "+0.6% Ararat-Armenia – Nijmegen · Ázsiai hendikep: Ararat-Armenia (+2) @1.33 (fair 1.322)",
-   "-0.3% Trabzonspor – Jablonec · Gólszám 4.5: Kevesebb @1.26 (fair 1.264)",
-   "-0.7% Kuopio PS – CSZKA Szófia · Gólszám 4.5: Kevesebb @1.16 (fair 1.168)",
-   "-0.9% Hapoel Beer Sheva – Juventus · Gólszám 2.75: Több @1.63 (fair 1.644)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 42,
-  "fixtures_both": 21,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 35,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-0.3% Trabzonspor – Jablonec · Gólszám 4.5: Kevesebb @1.26 (fair 1.264)",
-   "-0.9% FC Köbenhavn – Lugano · Gólszám 3.5: Kevesebb @1.46 (fair 1.474)",
-   "-0.9% FC Köbenhavn – Lugano · Gólszám 4.5: Kevesebb @1.17 (fair 1.181)",
-   "-1.1% Ararat-Armenia – Nijmegen · Gólszám 5.5: Kevesebb @1.11 (fair 1.122)",
-   "-1.1% FC Köbenhavn – Lugano · Gólszám 3.25: Kevesebb @1.56 (fair 1.577)"
-  ],
-  "snapshots": 42,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-10T17:29:57.460243+00:00",
   "mode": "hu",
   "settled": 0,
@@ -20894,6 +20847,53 @@
   "placed": 0,
   "not_executable": 0,
   "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-11T18:16:44.507862+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnapi:Basketball": 488,
+    "pinnodds:Tennis": 14
+   },
+   "pinnfeed": {
+    "soccer": 1351,
+    "tennis": 30,
+    "paired": 0
+   },
+   "live_fixtures": 721
+  },
+  "top_ev": [
+   "+8.7% U21Derby County – U21Brentford · Ázsiai hendikep: U21Brentford (-0) @2.6 (fair 2.392)",
+   "+6.5% U21Derby County – U21Brentford · Ázsiai hendikep: U21Derby County (-1) @2.17 (fair 2.037)",
+   "+4.3% U21Derby County – U21Brentford · Ázsiai hendikep: U21Brentford (+0.5) @1.9 (fair 1.821)",
+   "+3.2% U21Derby County – U21Brentford · Ázsiai hendikep: U21Brentford (-0.5) @3.2 (fair 3.102)",
+   "+2.4% Tottenham – Charlton · Gólszám 3.5: Több @1.58 (fair 1.542)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 4,
+  "fast": true,
+  "fixtures_checked": 98,
+  "fixtures_both": 56,
+  "rejected_mismatch": 0,
+  "candidates": 4,
+  "steam_fixtures": 0,
+  "classic_checked": 62,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "+0.5% Etoile Carouge – Stade Nyonnais · Ázsiai hendikep: Etoile Carouge (-0.5) @1.57 (fair 1.562)",
+   "-0.5% Everton – Arsenal · Gólszám 3: Kevesebb @1.74 (fair 1.749)",
+   "-0.8% Everton – Arsenal · Gólszám 3.25: Kevesebb @1.58 (fair 1.592)",
+   "-1.1% Everton – Arsenal · Gólszám 3.5: Kevesebb @1.47 (fair 1.487)",
+   "-1.4% Stade Ouchy – Aarau · Gólszám 4.5: Kevesebb @1.22 (fair 1.237)"
+  ],
+  "snapshots": 98,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
   "free_calls": 0
  }
 ]
