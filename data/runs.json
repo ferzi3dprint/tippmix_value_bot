@@ -1,285 +1,5 @@
 [
  {
-  "time": "2026-12-10T03:51:34.048342+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 372
-  },
-  "top_ev": [
-   "-2.5% Violet Apisah – Aoi Ito · Játékszám 19.5: Kevesebb @1.74 (fair 1.784)",
-   "-3.4% Yu Jun Lin – Mio Mushika · Játékszám 19.5: Kevesebb @1.73 (fair 1.791)",
-   "-3.9% Kristjan Tamm – Abraham Asaba · Győztes: Kristjan Tamm győz @1.06 (fair 1.103)",
-   "-4.7% Violet Apisah – Aoi Ito · Győztes: Aoi Ito győz @1.17 (fair 1.228)",
-   "-4.8% Essa Qabazard – Kerem Yilmaz · Győztes: Kerem Yilmaz győz @1.05 (fair 1.103)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 1,
-  "fast": true,
-  "fixtures_checked": 8,
-  "fixtures_both": 8,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "snapshots": 8,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-10T03:56:34.048641+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "boosts": 0,
-  "kit_prefetch": {},
-  "classic": {
-   "events": 326,
-   "paired": 118,
-   "classic_only": 30
-  },
-  "tippmix_matches": 898,
-  "pinnacle_fixtures": 1180,
-  "paired": 378,
-  "by_sport": {
-   "Soccer": [
-    195,
-    136
-   ],
-   "Tennis": [
-    221,
-    76
-   ],
-   "Basketball": [
-    147,
-    99
-   ],
-   "Ice Hockey": [
-    66,
-    63
-   ],
-   "Handball": [
-    38,
-    0
-   ],
-   "Volleyball": [
-    29,
-    0
-   ],
-   "Table Tennis": [
-    24,
-    0
-   ],
-   "Cricket": [
-    4,
-    2
-   ],
-   "Badminton": [
-    39,
-    0
-   ],
-   "Darts": [
-    29,
-    0
-   ],
-   "Futsal": [
-    1,
-    0
-   ],
-   "Waterpolo": [
-    2,
-    0
-   ],
-   "ESport Counter-Strike": [
-    8,
-    0
-   ],
-   "ESport Dota": [
-    10,
-    0
-   ],
-   "ESport League of Legends": [
-    0,
-    0
-   ],
-   "eSoccer": [
-    73,
-    0
-   ],
-   "eBasketball": [
-    12,
-    0
-   ],
-   "American Football": [
-    0,
-    1
-   ],
-   "Boxing": [
-    0,
-    1
-   ],
-   "MMA": [
-    0,
-    0
-   ],
-   "Snooker": [
-    0,
-    0
-   ],
-   "Rugby": [
-    0,
-    0
-   ],
-   "Aussie Rules": [
-    0,
-    0
-   ],
-   "Squash": [
-    0,
-    0
-   ],
-   "Baseball": [
-    0,
-    0
-   ],
-   "Beach Volley": [
-    0,
-    0
-   ],
-   "Bandy": [
-    0,
-    0
-   ],
-   "Floorball": [
-    0,
-    0
-   ]
-  },
-  "live_ref": {
-   "kit": {
-    "pinnapi:Basketball": 177,
-    "pinnodds:Tennis": 138
-   },
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 374
-  },
-  "top_ev": [
-   "+0.5% Eleejah Inisan – Sapfo Sakellaridi  · Játékszám 20.5: Kevesebb @1.82 (fair 1.811)",
-   "-1.2% Beatrice Ricci – Victoria Milovanova · Játékszám 20.5: Több @1.77 (fair 1.792)",
-   "-1.9% Kamilla Bartone – Lamis Alhussein Abdel Aziz · Játékszám 20.5: Több @1.78 (fair 1.814)",
-   "-2.5% Violet Apisah – Aoi Ito · Játékszám 19.5: Kevesebb @1.74 (fair 1.784)",
-   "-2.7% Leyton Rivera – Tyler Zink · Játékszám 18.5: Több @1.75 (fair 1.799)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 5,
-  "fast": false,
-  "fixtures_checked": 48,
-  "fixtures_both": 44,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 3,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-6.2% Rei Sakamoto – P. Basile · Győztes: Rei Sakamoto győz @1.25 (fair 1.333)",
-   "-6.4% Illawarra Hawks – Tasmania Jackjumpers · Összpontszám (hosszabbítással) 190.5: Több @1.7 (fair 1.817)",
-   "-6.6% Rei Sakamoto – P. Basile · Játékszám 21.5: Több @1.8 (fair 1.928)",
-   "-6.9% Illawarra Hawks – Tasmania Jackjumpers · Győztes (hosszabbítással): Tasmania Jackjumpers győz @1.61 (fair 1.729)",
-   "-7.0% F. Cina – J.J. Schwarzler · Győztes: F. Cina győz @1.55 (fair 1.666)"
-  ],
-  "replayed": 0,
-  "replay_due": 0,
-  "replay_bets": 0,
-  "snapshots": 0,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 3,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-10T04:01:34.048813+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 311
-  },
-  "top_ev": [
-   "-2.5% Violet Apisah – Aoi Ito · Játékszám 19.5: Kevesebb @1.74 (fair 1.784)",
-   "-3.9% Kristjan Tamm – Abraham Asaba · Győztes: Kristjan Tamm győz @1.06 (fair 1.103)",
-   "-4.5% Yu Jun Lin – Mio Mushika · Játékszám 19.5: Kevesebb @1.71 (fair 1.791)",
-   "-4.7% Violet Apisah – Aoi Ito · Győztes: Aoi Ito győz @1.17 (fair 1.228)",
-   "-4.8% Essa Qabazard – Kerem Yilmaz · Győztes: Kerem Yilmaz győz @1.05 (fair 1.103)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 1,
-  "fast": true,
-  "fixtures_checked": 8,
-  "fixtures_both": 8,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "snapshots": 8,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-10T04:06:34.048994+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 311
-  },
-  "top_ev": [
-   "-2.5% Violet Apisah – Aoi Ito · Játékszám 19.5: Kevesebb @1.74 (fair 1.784)",
-   "-3.9% Kristjan Tamm – Abraham Asaba · Győztes: Kristjan Tamm győz @1.06 (fair 1.103)",
-   "-4.7% Violet Apisah – Aoi Ito · Győztes: Aoi Ito győz @1.17 (fair 1.228)",
-   "-4.8% Essa Qabazard – Kerem Yilmaz · Győztes: Kerem Yilmaz győz @1.05 (fair 1.103)",
-   "-4.9% Yu Jun Lin – Mio Mushika · Győztes: Yu Jun Lin győz @1.21 (fair 1.273)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 1,
-  "fast": true,
-  "fixtures_checked": 8,
-  "fixtures_both": 8,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "snapshots": 8,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-10T04:11:34.050139+00:00",
   "mode": "hu",
   "settled": 0,
@@ -21704,6 +21424,253 @@
    ],
    "eBasketball": [
     0,
+    0
+   ],
+   "American Football": [
+    0,
+    0
+   ],
+   "Boxing": [
+    1,
+    0
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    0
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    0,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    0,
+    0
+   ]
+  },
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 0
+  },
+  "top_ev": [],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": false,
+  "fixtures_checked": 0,
+  "fixtures_both": 0,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 0,
+  "classic_candidates": 0,
+  "top_ev_classic": [],
+  "replayed": 0,
+  "replay_due": 0,
+  "replay_bets": 0,
+  "snapshots": 0,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-11T05:10:00.305413+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 0
+  },
+  "top_ev": [],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 0,
+  "fixtures_both": 0,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 0,
+  "classic_candidates": 0,
+  "top_ev_classic": [],
+  "snapshots": 0,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-11T05:15:00.305554+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 0
+  },
+  "top_ev": [],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 0,
+  "fixtures_both": 0,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 0,
+  "classic_candidates": 0,
+  "top_ev_classic": [],
+  "snapshots": 0,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-11T05:20:00.305839+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 0
+  },
+  "top_ev": [],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 0,
+  "fixtures_both": 0,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 0,
+  "classic_candidates": 0,
+  "top_ev_classic": [],
+  "snapshots": 0,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-11T05:25:00.305856+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "boosts": 0,
+  "kit_prefetch": {},
+  "classic": {
+   "events": 450,
+   "paired": 0,
+   "classic_only": 0
+  },
+  "tippmix_matches": 1446,
+  "pinnacle_fixtures": 24,
+  "paired": 0,
+  "by_sport": {
+   "Soccer": [
+    566,
+    0
+   ],
+   "Tennis": [
+    147,
+    0
+   ],
+   "Basketball": [
+    299,
+    0
+   ],
+   "Ice Hockey": [
+    112,
+    0
+   ],
+   "Handball": [
+    61,
+    0
+   ],
+   "Volleyball": [
+    39,
+    0
+   ],
+   "Table Tennis": [
+    22,
+    0
+   ],
+   "Cricket": [
+    40,
+    0
+   ],
+   "Badminton": [
+    35,
+    0
+   ],
+   "Darts": [
+    27,
+    0
+   ],
+   "Futsal": [
+    10,
+    0
+   ],
+   "Waterpolo": [
+    18,
+    0
+   ],
+   "ESport Counter-Strike": [
+    13,
+    0
+   ],
+   "ESport Dota": [
+    4,
+    0
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    44,
+    0
+   ],
+   "eBasketball": [
+    8,
     0
    ],
    "American Football": [
