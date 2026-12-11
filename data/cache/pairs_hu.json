@@ -1,29 +1,4 @@
 {
- "pin:1641644390": {
-  "tm": {
-   "id": "322164378518495232",
-   "sport": "Labdarúgás",
-   "name": "Al Mesaimeer SC - Al-Khoor",
-   "home": "Al Mesaimeer SC",
-   "away": "Al-Khoor",
-   "home_pid": "1269475",
-   "away_pid": "58514",
-   "tournament": "Katari 2.",
-   "category": "Katar",
-   "tm_sport_id": "1",
-   "start": "2026-12-11T15:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641644390",
-   "startTime": "2026-12-11T15:30:00Z",
-   "participant1Name": "Al Mesaimeer",
-   "participant2Name": "Al Khor",
-   "tournamentName": "Qatar - Stars League 2",
-   "tournamentId": 202606,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
  "pin:1641643967": {
   "tm": {
    "id": "321140022749241344",
@@ -10084,31 +10059,6 @@
   },
   "score": 1.0
  },
- "pin:1641855754": {
-  "tm": {
-   "id": "322304021411995648",
-   "sport": "Labdarúgás",
-   "name": "AS Sonabel - CFFEB",
-   "home": "AS Sonabel",
-   "away": "CFFEB",
-   "home_pid": "166578933274427392",
-   "away_pid": "283543963965886464",
-   "tournament": "Burkina Faso-i bajnokság",
-   "category": "Burkina Faso",
-   "tm_sport_id": "1",
-   "start": "2026-12-11T15:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641855754",
-   "startTime": "2026-12-11T15:30:00Z",
-   "participant1Name": "AS Sonabel",
-   "participant2Name": "CFFEB FC",
-   "tournamentName": "Burkina Faso - Ligue 1",
-   "tournamentId": 211118,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
  "pin:1641729576": {
   "tm": {
    "id": "321215374176624640",
@@ -10788,6 +10738,31 @@
    "name": "Rapid Wien - Ried",
    "score": 1.0
   }
+ },
+ "pin:1641795281": {
+  "tm": {
+   "id": "322402760791236608",
+   "sport": "Labdarúgás",
+   "name": "Carabobo FC - DVO Tachira",
+   "home": "Carabobo FC",
+   "away": "DVO Tachira",
+   "home_pid": "3768",
+   "away_pid": "1304",
+   "tournament": "Venezuelai bajnokság",
+   "category": "Venezuela",
+   "tm_sport_id": "1",
+   "start": "2026-12-12T21:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641795281",
+   "startTime": "2026-12-12T21:30:00Z",
+   "participant1Name": "Carabobo",
+   "participant2Name": "Deportivo Tachira",
+   "tournamentName": "Venezuela - Primera Division",
+   "tournamentId": 5596,
+   "sportName": "Soccer"
+  },
+  "score": 0.85
  },
  "pin:1641608540": {
   "tm": {
@@ -16825,6 +16800,56 @@
    "participant2Name": "Mazeikiai M Basket",
    "tournamentName": "Lithuania - National Basketball League",
    "tournamentId": 208618,
+   "sportName": "Basketball"
+  },
+  "score": 1.0
+ },
+ "pin:1641771116": {
+  "tm": {
+   "id": "321257068042461184",
+   "sport": "Kosárlabda",
+   "name": "Alvik - Visby",
+   "home": "Alvik",
+   "away": "Visby",
+   "home_pid": "1198941",
+   "away_pid": "1082832",
+   "tournament": "Svéd bajnokság, női",
+   "category": "Svédország",
+   "tm_sport_id": "8",
+   "start": "2026-12-12T15:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641771116",
+   "startTime": "2026-12-12T15:00:00Z",
+   "participant1Name": "Alvik Basket",
+   "participant2Name": "Visby",
+   "tournamentName": "Sweden - Basketligan Women",
+   "tournamentId": 210233,
+   "sportName": "Basketball"
+  },
+  "score": 1.0
+ },
+ "pin:1641771130": {
+  "tm": {
+   "id": "321257048328183808",
+   "sport": "Kosárlabda",
+   "name": "U23Fribourg - Villars",
+   "home": "U23Fribourg",
+   "away": "Villars",
+   "home_pid": "154529792098619392",
+   "away_pid": "156714645171785728",
+   "tournament": "Svájci 2.",
+   "category": "Svájc",
+   "tm_sport_id": "8",
+   "start": "2026-12-12T15:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641771130",
+   "startTime": "2026-12-12T15:30:00Z",
+   "participant1Name": "Fribourg U23",
+   "participant2Name": "Villars",
+   "tournamentName": "Switzerland - NLB",
+   "tournamentId": 216738,
    "sportName": "Basketball"
   },
   "score": 1.0
