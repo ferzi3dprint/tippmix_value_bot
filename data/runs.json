@@ -1,35 +1,5 @@
 [
  {
-  "time": "2026-12-11T01:09:12.043414+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "ip_limit"
-   },
-   "live_fixtures": 0
-  },
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 0,
-  "fixtures_both": 0,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "snapshots": 0,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-11T01:14:12.043132+00:00",
   "mode": "hu",
   "settled": 0,
@@ -21036,6 +21006,51 @@
    "-5.0% Auckland FC – Sydney FC · 1X2: Döntetlen @3.35 (fair 3.528)"
   ],
   "snapshots": 15,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-12T02:05:06.546583+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnapi:Basketball": 477,
+    "pinnodds:Tennis": 15
+   },
+   "pinnfeed": {
+    "disabled": "ip_limit"
+   },
+   "live_fixtures": 923
+  },
+  "top_ev": [
+   "+5.7% Everett Silvertips – Spokane Chiefs · Hendikep (rendes játékidő): Spokane Chiefs (-0) @1.81 (fair 1.712)",
+   "+3.4% Everett Silvertips – Spokane Chiefs · Hendikep (rendes játékidő): Spokane Chiefs (-0.5) @2.28 (fair 2.205)",
+   "+1.2% Everett Silvertips – Spokane Chiefs · Győztes (hosszabbítással): Spokane Chiefs győz @1.77 (fair 1.748)",
+   "+0.1% Everett Silvertips – Spokane Chiefs · 1X2 (rendes játékidő): Spokane Chiefs győz @2.2 (fair 2.198)",
+   "-1.7% Auckland FC – Sydney FC · Gólszám 1.5: Több @1.28 (fair 1.302)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 16,
+  "fixtures_both": 7,
+  "rejected_mismatch": 0,
+  "candidates": 1,
+  "steam_fixtures": 0,
+  "classic_checked": 8,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "+1.5% Bendigo Braves – Geelong Supercats · Hendikep (hosszabbítással): Geelong Supercats (+14.5) @1.73 (fair 1.705)",
+   "+0.7% Bendigo Braves – Geelong Supercats · Hendikep (hosszabbítással): Geelong Supercats (+13.5) @1.83 (fair 1.817)",
+   "-2.0% Bendigo Braves – Geelong Supercats · Hendikep (hosszabbítással): Geelong Supercats (+12.5) @1.93 (fair 1.969)",
+   "-2.2% Auckland FC – Sydney FC · Gólszám 4.5: Kevesebb @1.13 (fair 1.155)",
+   "-2.2% Nagoya Dolphins – Saga Ballooners · Győztes (hosszabbítással): Nagoya Dolphins győz @1.05 (fair 1.074)"
+  ],
+  "snapshots": 16,
   "placed": 0,
   "not_executable": 0,
   "api_calls": 2,
