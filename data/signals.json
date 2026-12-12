@@ -9681,11 +9681,11 @@
   "band": "1.30–1.50",
   "trigger": "normál",
   "bet": false,
-  "closing_fair_prob": 0.70158,
+  "closing_fair_prob": 0.70179,
   "closing_fair_odds": 1.425,
-  "closing_sharp_odds": 1.3676,
-  "closing_at": "2026-12-12T03:16:15.621794+00:00",
-  "clv": -0.00375
+  "closing_sharp_odds": 1.367,
+  "closing_at": "2026-12-12T04:57:10.126925+00:00",
+  "clv": -0.00346
  },
  {
   "fixture_id": "pin:1641956145",
@@ -10247,7 +10247,12 @@
   "ev": 0.05729,
   "band": "1.50–1.80",
   "trigger": "normál",
-  "bet": false
+  "bet": false,
+  "closing_fair_prob": 0.59734,
+  "closing_fair_odds": 1.674,
+  "closing_sharp_odds": 1.591,
+  "closing_at": "2026-12-12T04:57:10.126925+00:00",
+  "clv": 0.05729
  },
  {
   "fixture_id": "pin:1641812267",
@@ -10264,7 +10269,12 @@
   "ev": 0.03951,
   "band": "1.80–2.10",
   "trigger": "normál",
-  "bet": false
+  "bet": false,
+  "closing_fair_prob": 0.50218,
+  "closing_fair_odds": 1.991,
+  "closing_sharp_odds": 1.877,
+  "closing_at": "2026-12-12T04:57:10.126925+00:00",
+  "clv": 0.03951
  },
  {
   "fixture_id": "pin:1641812267",
@@ -10281,7 +10291,12 @@
   "ev": 0.05441,
   "band": "1.80–2.10",
   "trigger": "normál",
-  "bet": false
+  "bet": false,
+  "closing_fair_prob": 0.55789,
+  "closing_fair_odds": 1.792,
+  "closing_sharp_odds": 1.694,
+  "closing_at": "2026-12-12T04:57:10.126925+00:00",
+  "clv": 0.05441
  },
  {
   "fixture_id": "pin:1641812267",
@@ -10298,7 +10313,12 @@
   "ev": 0.06875,
   "band": "1.50–1.80",
   "trigger": "normál",
-  "bet": false
+  "bet": false,
+  "closing_fair_prob": 0.62868,
+  "closing_fair_odds": 1.591,
+  "closing_sharp_odds": 1.51,
+  "closing_at": "2026-12-12T04:57:10.126925+00:00",
+  "clv": 0.06875
  },
  {
   "fixture_id": "pin:1641797886",
@@ -10349,7 +10369,12 @@
   "ev": 0.03562,
   "band": "1.50–1.80",
   "trigger": "normál",
-  "bet": false
+  "bet": false,
+  "closing_fair_prob": 0.6861,
+  "closing_fair_odds": 1.458,
+  "closing_sharp_odds": 1.396,
+  "closing_at": "2026-12-12T04:57:10.126925+00:00",
+  "clv": 0.03601
  },
  {
   "fixture_id": "pin:1641755138",
@@ -10366,7 +10391,12 @@
   "ev": 0.09123,
   "band": "1.80–2.10",
   "trigger": "normál",
-  "bet": false
+  "bet": false,
+  "closing_fair_prob": 0.59308,
+  "closing_fair_odds": 1.686,
+  "closing_sharp_odds": 1.606,
+  "closing_at": "2026-12-12T04:57:10.126925+00:00",
+  "clv": 0.09127
  },
  {
   "fixture_id": "pin:1641755138",
@@ -10383,7 +10413,12 @@
   "ev": 0.0572,
   "band": "2.10–2.50",
   "trigger": "normál",
-  "bet": false
+  "bet": false,
+  "closing_fair_prob": 0.45949,
+  "closing_fair_odds": 2.176,
+  "closing_sharp_odds": 2.03,
+  "closing_at": "2026-12-12T04:57:10.126925+00:00",
+  "clv": 0.05684
  },
  {
   "fixture_id": "pin:1641755138",
@@ -10400,7 +10435,12 @@
   "ev": 0.08299,
   "band": "2.50–5.00",
   "trigger": "normál",
-  "bet": false
+  "bet": false,
+  "closing_fair_prob": 0.32796,
+  "closing_fair_odds": 3.049,
+  "closing_sharp_odds": 2.69,
+  "closing_at": "2026-12-12T04:57:10.126925+00:00",
+  "clv": 0.08228
  },
  {
   "fixture_id": "pin:1641725657",
@@ -10450,6 +10490,40 @@
   "fair_prob": 0.51253,
   "ev": 0.05069,
   "band": "1.80–2.10",
+  "trigger": "normál",
+  "bet": false
+ },
+ {
+  "fixture_id": "pin:1641812267",
+  "market_id": 1052,
+  "outcome_id": 1053,
+  "first_at": "2026-12-12T04:57:10.126925+00:00",
+  "start": "2026-12-13T13:00:00Z",
+  "home": "1. Union Berlin",
+  "away": "Mainz",
+  "tournament": "Német bajnokság, női",
+  "label": "Ázsiai hendikep: Mainz (+2.5)",
+  "odds": 1.49,
+  "fair_prob": 0.68786,
+  "ev": 0.02491,
+  "band": "1.30–1.50",
+  "trigger": "normál",
+  "bet": false
+ },
+ {
+  "fixture_id": "pin:1641812267",
+  "market_id": 10174,
+  "outcome_id": 10175,
+  "first_at": "2026-12-12T04:57:10.126925+00:00",
+  "start": "2026-12-13T13:00:00Z",
+  "home": "1. Union Berlin",
+  "away": "Mainz",
+  "tournament": "Német bajnokság, női",
+  "label": "Gólszám 3: Kevesebb",
+  "odds": 3.1,
+  "fair_prob": 0.35472,
+  "ev": 0.09964,
+  "band": "2.50–5.00",
   "trigger": "normál",
   "bet": false
  }
