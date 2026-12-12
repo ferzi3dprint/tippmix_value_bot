@@ -1,52 +1,5 @@
 [
  {
-  "time": "2026-12-11T11:38:07.399400+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {
-    "pinnapi:Basketball": 380,
-    "pinnodds:Soccer": 267
-   },
-   "pinnfeed": {
-    "soccer": 957,
-    "tennis": 82,
-    "paired": 0
-   },
-   "live_fixtures": 511
-  },
-  "top_ev": [
-   "-1.1% Gabala – Kapaz · Gólszám 2: Több @1.6 (fair 1.618)",
-   "-1.2% Gabala – Kapaz · Gólszám 1.5: Több @1.36 (fair 1.377)",
-   "-2.0% Al-Anwar – Al-Akhdood · Ázsiai hendikep: Al-Anwar (+0) @1.46 (fair 1.489)",
-   "-2.1% Tanta – Baladiyet El Mahallah · Gólszám 1.5: Több @1.77 (fair 1.807)",
-   "-2.1% Hapoel Petah Tikva – Ironi Tiberias · Gólszám 2: Több @1.47 (fair 1.502)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 6,
-  "fast": true,
-  "fixtures_checked": 39,
-  "fixtures_both": 35,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 18,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-1.8% Ashdod – Hapoel Afula · Gólszám 3.5: Kevesebb @1.53 (fair 1.557)",
-   "-2.0% Terengganu – Kelantan Red Warrior FC · Gólszám 4.5: Kevesebb @1.5 (fair 1.53)",
-   "-2.8% Kiryat Yam – Maccabi Jaffa · Gólszám 3.5: Kevesebb @1.56 (fair 1.604)",
-   "-2.9% Guangdong Southern Tigers – Xinjiang Flying Tigers · Hendikep (hosszabbítással): Guangdong Southern Tigers (+3.5) @1.62 (fair 1.668)",
-   "-2.9% Guangdong Southern Tigers – Xinjiang Flying Tigers · Hendikep (hosszabbítással): Guangdong Southern Tigers (+2.5) @1.72 (fair 1.772)"
-  ],
-  "snapshots": 39,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-11T11:43:07.399392+00:00",
   "mode": "hu",
   "settled": 0,
@@ -22557,6 +22510,178 @@
   "placed": 0,
   "not_executable": 0,
   "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-12T12:59:34.991084+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "boosts": 0,
+  "kit_prefetch": {},
+  "classic": {
+   "events": 1012,
+   "paired": 487,
+   "classic_only": 33
+  },
+  "tippmix_matches": 2194,
+  "pinnacle_fixtures": 1313,
+  "paired": 851,
+  "by_sport": {
+   "Soccer": [
+    870,
+    494
+   ],
+   "Tennis": [
+    90,
+    0
+   ],
+   "Basketball": [
+    548,
+    288
+   ],
+   "Ice Hockey": [
+    122,
+    57
+   ],
+   "Handball": [
+    114,
+    0
+   ],
+   "Volleyball": [
+    210,
+    0
+   ],
+   "Table Tennis": [
+    30,
+    0
+   ],
+   "Cricket": [
+    40,
+    0
+   ],
+   "Badminton": [
+    4,
+    0
+   ],
+   "Darts": [
+    17,
+    0
+   ],
+   "Futsal": [
+    26,
+    0
+   ],
+   "Waterpolo": [
+    24,
+    0
+   ],
+   "ESport Counter-Strike": [
+    4,
+    0
+   ],
+   "ESport Dota": [
+    4,
+    0
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    79,
+    0
+   ],
+   "eBasketball": [
+    6,
+    0
+   ],
+   "American Football": [
+    0,
+    12
+   ],
+   "Boxing": [
+    0,
+    0
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    0
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    6,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    0,
+    0
+   ]
+  },
+  "live_ref": {
+   "kit": {
+    "pinnapi:Basketball": 413,
+    "pinnodds:Soccer": 734
+   },
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 839
+  },
+  "top_ev": [
+   "+14.4% Trnava – Ruzomberok · 1X2: Ruzomberok győz @5.5 (fair 4.81)",
+   "+12.5% Peterhead – Hamilton · Ázsiai hendikep: Hamilton (-1) @2.47 (fair 2.196)",
+   "+11.5% Sturm Graz 2 – SV Austria Salzburg · Gólszám 3: Több @2.19 (fair 1.964)",
+   "+9.0% Inter Kashi FC – Northeast Utd. · 1X2: Inter Kashi FC győz @8.0 (fair 7.338)",
+   "+7.9% Paks – Nyíregyháza · Gólszám 4: Több @3.0 (fair 2.779)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 1,
+  "fast": false,
+  "fixtures_checked": 200,
+  "fixtures_both": 163,
+  "rejected_mismatch": 0,
+  "candidates": 29,
+  "steam_fixtures": 0,
+  "classic_checked": 121,
+  "classic_candidates": 12,
+  "top_ev_classic": [
+   "+19.5% Trnava – Ruzomberok · 1X2: Ruzomberok győz @5.75 (fair 4.81)",
+   "+9.5% Salford City – Colchester · Gólszám 3: Kevesebb @1.87 (fair 1.707)",
+   "+9.0% Inter Kashi FC – Northeast Utd. · 1X2: Inter Kashi FC győz @8.0 (fair 7.338)",
+   "+7.6% Salford City – Colchester · Gólszám 3.25: Kevesebb @1.68 (fair 1.561)",
+   "+7.5% Salford City – Colchester · Gólszám 2.75: Kevesebb @2.11 (fair 1.963)"
+  ],
+  "replayed": 0,
+  "replay_due": 0,
+  "replay_bets": 0,
+  "snapshots": 0,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 3,
   "free_calls": 0
  }
 ]
