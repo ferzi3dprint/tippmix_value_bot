@@ -10960,7 +10960,7 @@
  {
   "id": "6c01b51255",
   "placed_at": "2026-12-12T05:40:12.390291+00:00",
-  "status": "open",
+  "status": "settled",
   "exec_status": "ok",
   "fixture_id": "pin:1641755122",
   "sport": "Soccer",
@@ -11002,7 +11002,12 @@
   "closing_fair_odds": 1.447,
   "closing_sharp_odds": 1.4016,
   "closing_at": "2026-12-12T13:38:03.309483+00:00",
-  "clv": 0.03006
+  "clv": 0.03006,
+  "result": "WIN",
+  "payout": 2458.5,
+  "profit": 808.5,
+  "settled_at": "2026-12-12T17:10:39.427620+00:00",
+  "settled_by": "tippmix"
  },
  {
   "id": "9fee4cc6fc",
@@ -11601,7 +11606,7 @@
  {
   "id": "2e37671557",
   "placed_at": "2026-12-12T09:09:41.373778+00:00",
-  "status": "open",
+  "status": "settled",
   "exec_status": "ok",
   "fixture_id": "pin:1641749721",
   "sport": "Soccer",
@@ -11643,7 +11648,12 @@
   "closing_fair_odds": 1.896,
   "closing_sharp_odds": 1.8,
   "closing_at": "2026-12-12T13:38:03.309483+00:00",
-  "clv": 0.07042
+  "clv": 0.07042,
+  "result": "LOSE",
+  "payout": 0.0,
+  "profit": -1850.0,
+  "settled_at": "2026-12-12T17:10:39.427620+00:00",
+  "settled_by": "tippmix"
  },
  {
   "id": "ca352b0954",
