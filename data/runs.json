@@ -1,49 +1,5 @@
 [
  {
-  "time": "2026-12-11T12:13:07.399626+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "soccer": 977,
-    "tennis": 85,
-    "paired": 0
-   },
-   "live_fixtures": 540
-  },
-  "top_ev": [
-   "-0.7% Bidiyah Club – Al Suwaiq · Ázsiai hendikep: Al Suwaiq (-0) @1.69 (fair 1.702)",
-   "-3.3% U21Al Dhaid – U21Al Wasl Dubai · Gólszám 3.5: Kevesebb @1.9 (fair 1.965)",
-   "-3.5% Lengyelország – Ukrajna · Győztes (hosszabbítással): Lengyelország győz @1.43 (fair 1.482)",
-   "-3.5% Oman FC – Sohar · Ázsiai hendikep: Oman FC (+0) @1.29 (fair 1.337)",
-   "-3.5% Hawassa City – Ethio Electric SC · Ázsiai hendikep: Ethio Electric SC (+0.5) @1.29 (fair 1.337)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 8,
-  "fast": true,
-  "fixtures_checked": 31,
-  "fixtures_both": 25,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 11,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-1.7% Kfar Qasem – Hapoel Kfar Shelem · Gólszám 3.5: Kevesebb @1.54 (fair 1.566)",
-   "-2.0% Terengganu – Kelantan Red Warrior FC · Gólszám 4.5: Kevesebb @1.5 (fair 1.531)",
-   "-2.8% Kiryat Yam – Maccabi Jaffa · Gólszám 3.5: Kevesebb @1.56 (fair 1.605)",
-   "-3.5% Hapoel Kfar Saba – Ironi Rishon Lezion · Gólszám 3.5: Kevesebb @1.56 (fair 1.616)",
-   "-3.8% Ashdod – Hapoel Afula · Gólszám 3.5: Kevesebb @1.51 (fair 1.569)"
-  ],
-  "snapshots": 31,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-11T12:18:07.399876+00:00",
   "mode": "hu",
   "settled": 0,
@@ -22539,6 +22495,53 @@
    "+5.6% Salford City – Colchester · Gólszám 2.5: Kevesebb @2.35 (fair 2.225)"
   ],
   "snapshots": 187,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-12T13:33:03.308583+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnapi:Soccer": 703,
+    "pinnodds:Ice Hockey": 105
+   },
+   "pinnfeed": {
+    "soccer": 1371,
+    "tennis": 35,
+    "paired": 0
+   },
+   "live_fixtures": 815
+  },
+  "top_ev": [
+   "+19.7% Sturm Graz 2 – SV Austria Salzburg · Gólszám 3: Több @2.35 (fair 1.964)",
+   "+17.4% Mijas Las Lagunas – Linares · Gólszám 3: Több @2.38 (fair 2.028)",
+   "+16.6% Peterhead – Hamilton · Ázsiai hendikep: Hamilton (-1) @2.56 (fair 2.195)",
+   "+14.3% Sturm Graz 2 – SV Austria Salzburg · Gólszám 3.5: Több @2.9 (fair 2.536)",
+   "+11.3% Peterhead – Hamilton · Ázsiai hendikep: Hamilton (-1.5) @3.2 (fair 2.875)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 2,
+  "fast": true,
+  "fixtures_checked": 200,
+  "fixtures_both": 162,
+  "rejected_mismatch": 0,
+  "candidates": 23,
+  "steam_fixtures": 0,
+  "classic_checked": 119,
+  "classic_candidates": 17,
+  "top_ev_classic": [
+   "+7.6% Salford City – Colchester · Gólszám 3.25: Kevesebb @1.68 (fair 1.561)",
+   "+7.5% Salford City – Colchester · Gólszám 2.75: Kevesebb @2.11 (fair 1.963)",
+   "+6.6% Salford City – Colchester · Gólszám 2.25: Kevesebb @2.83 (fair 2.654)",
+   "+6.0% Salford City – Colchester · Gólszám 3.5: Kevesebb @1.55 (fair 1.463)",
+   "+5.6% Salford City – Colchester · Gólszám 2.5: Kevesebb @2.35 (fair 2.225)"
+  ],
+  "snapshots": 200,
   "placed": 0,
   "not_executable": 0,
   "api_calls": 2,
