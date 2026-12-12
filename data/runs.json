@@ -1,316 +1,5 @@
 [
  {
-  "time": "2026-12-11T16:28:53.364564+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "boosts": 0,
-  "kit_prefetch": {},
-  "classic": {
-   "events": 722,
-   "paired": 402,
-   "classic_only": 27
-  },
-  "tippmix_matches": 1468,
-  "pinnacle_fixtures": 1644,
-  "paired": 753,
-  "by_sport": {
-   "Soccer": [
-    551,
-    394
-   ],
-   "Tennis": [
-    90,
-    5
-   ],
-   "Basketball": [
-    331,
-    258
-   ],
-   "Ice Hockey": [
-    114,
-    96
-   ],
-   "Handball": [
-    82,
-    0
-   ],
-   "Volleyball": [
-    107,
-    0
-   ],
-   "Table Tennis": [
-    42,
-    0
-   ],
-   "Cricket": [
-    35,
-    0
-   ],
-   "Badminton": [
-    5,
-    0
-   ],
-   "Darts": [
-    21,
-    0
-   ],
-   "Futsal": [
-    19,
-    0
-   ],
-   "Waterpolo": [
-    29,
-    0
-   ],
-   "ESport Counter-Strike": [
-    6,
-    0
-   ],
-   "ESport Dota": [
-    3,
-    0
-   ],
-   "ESport League of Legends": [
-    1,
-    0
-   ],
-   "eSoccer": [
-    26,
-    0
-   ],
-   "eBasketball": [
-    3,
-    0
-   ],
-   "American Football": [
-    0,
-    0
-   ],
-   "Boxing": [
-    1,
-    0
-   ],
-   "MMA": [
-    0,
-    0
-   ],
-   "Snooker": [
-    0,
-    0
-   ],
-   "Rugby": [
-    0,
-    0
-   ],
-   "Aussie Rules": [
-    0,
-    0
-   ],
-   "Squash": [
-    0,
-    0
-   ],
-   "Baseball": [
-    0,
-    0
-   ],
-   "Beach Volley": [
-    2,
-    0
-   ],
-   "Bandy": [
-    0,
-    0
-   ],
-   "Floorball": [
-    0,
-    0
-   ]
-  },
-  "live_ref": {
-   "kit": {
-    "pinnodds:Basketball": 500
-   },
-   "pinnfeed": {
-    "soccer": 1369,
-    "tennis": 37,
-    "paired": 0
-   },
-   "live_fixtures": 753
-  },
-  "top_ev": [
-   "+0.1% Guingamp – Dijon · Gólszám 1.5: Több @1.22 (fair 1.219)",
-   "-0.0% Hamburg – Schalke · Ázsiai hendikep: Hamburg (+0.5) @1.41 (fair 1.41)",
-   "-0.2% Auxerre – Toulouse · 1X2: Toulouse győz @1.88 (fair 1.885)",
-   "-0.3% Udinese – Frosinone · Gólszám 2: Több @1.28 (fair 1.284)",
-   "-0.5% Corum – Amedspor · Gólszám 1.5: Több @1.26 (fair 1.266)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 8,
-  "fast": false,
-  "fixtures_checked": 200,
-  "fixtures_both": 130,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 130,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "+5.5% Brynas – HV 71 · Hendikep (rendes játékidő): Brynas (-3.5) @2.69 (fair 2.55)",
-   "-0.3% Brynas – HV 71 · Gólszám 5.5: Több @1.96 (fair 1.965)",
-   "-0.8% Everton – Arsenal · Gólszám 3.25: Kevesebb @1.58 (fair 1.592)",
-   "-1.1% Everton – Arsenal · Gólszám 3: Kevesebb @1.73 (fair 1.749)",
-   "-1.2% Everton – Arsenal · Gólszám 3.5: Kevesebb @1.47 (fair 1.487)"
-  ],
-  "replayed": 0,
-  "replay_due": 0,
-  "replay_bets": 0,
-  "snapshots": 0,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 3,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-11T16:33:53.366080+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {
-    "pinnapi:Soccer": 904
-   },
-   "pinnfeed": {
-    "soccer": 1369,
-    "tennis": 33,
-    "paired": 0
-   },
-   "live_fixtures": 750
-  },
-  "top_ev": [
-   "+4.4% Mosta FC – Gzira · Ázsiai hendikep: Gzira (-0) @1.67 (fair 1.599)",
-   "+4.1% Mosta FC – Gzira · Ázsiai hendikep: Gzira (-1) @3.55 (fair 3.409)",
-   "+0.9% Mosta FC – Gzira · Ázsiai hendikep: Gzira (-0.5) @2.21 (fair 2.191)",
-   "+0.7% Mosta FC – Gzira · Ázsiai hendikep: Gzira (+0.5) @1.38 (fair 1.37)",
-   "-0.1% Antalyaspor – Manisa FK · 1X2: Antalyaspor győz @1.83 (fair 1.832)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 3,
-  "fast": true,
-  "fixtures_checked": 67,
-  "fixtures_both": 50,
-  "rejected_mismatch": 0,
-  "candidates": 1,
-  "steam_fixtures": 0,
-  "classic_checked": 48,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "+5.5% Brynas – HV 71 · Hendikep (rendes játékidő): Brynas (-3.5) @2.69 (fair 2.55)",
-   "-0.3% Brynas – HV 71 · Gólszám 5.5: Több @1.96 (fair 1.965)",
-   "-2.1% Rungsted – Herlev Eagles · Győztes (hosszabbítással): Rungsted győz @1.55 (fair 1.584)",
-   "-2.3% Antalyaspor – Manisa FK · Ázsiai hendikep: Antalyaspor (-0.25) @1.56 (fair 1.597)",
-   "-2.4% Bayern München – Nürnberg · Gólszám 4.25: Kevesebb @1.91 (fair 1.957)"
-  ],
-  "snapshots": 67,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-11T16:38:53.365420+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {
-    "pinnodds:Tennis": 16
-   },
-   "pinnfeed": {
-    "soccer": 1368,
-    "tennis": 33,
-    "paired": 0
-   },
-   "live_fixtures": 749
-  },
-  "top_ev": [
-   "-0.8% Brynas – HV 71 · Gólszám 5.5: Több @1.95 (fair 1.965)",
-   "-1.2% Antalyaspor – Manisa FK · 1X2: Antalyaspor győz @1.81 (fair 1.832)",
-   "-1.2% FC Vienna – Rapid Wien 2 · 1X2: FC Vienna győz @1.4 (fair 1.417)",
-   "-1.3% Wisla Plock – Rakow Czestochowa · Gólszám 1.5: Több @1.19 (fair 1.205)",
-   "-1.3% Podbeskidzie Bielsko-Biala – Miedz Legnica · Gólszám 1.5: Több @1.22 (fair 1.236)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 3,
-  "fast": true,
-  "fixtures_checked": 67,
-  "fixtures_both": 50,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 48,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "+5.5% Brynas – HV 71 · Hendikep (rendes játékidő): Brynas (-3.5) @2.69 (fair 2.55)",
-   "-0.3% Brynas – HV 71 · Gólszám 5.5: Több @1.96 (fair 1.965)",
-   "-2.1% Rungsted – Herlev Eagles · Győztes (hosszabbítással): Rungsted győz @1.55 (fair 1.584)",
-   "-2.3% Antalyaspor – Manisa FK · Ázsiai hendikep: Antalyaspor (-0.25) @1.56 (fair 1.597)",
-   "-2.6% Corum – Amedspor · Gólszám 3.5: Kevesebb @1.38 (fair 1.416)"
-  ],
-  "snapshots": 67,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-11T16:43:53.365111+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {
-    "pinnapi:Ice Hockey": 170
-   },
-   "pinnfeed": {
-    "soccer": 1372,
-    "tennis": 33,
-    "paired": 0
-   },
-   "live_fixtures": 741
-  },
-  "top_ev": [
-   "+0.0% FC Vienna – Rapid Wien 2 · 1X2: FC Vienna győz @1.38 (fair 1.38)",
-   "-0.1% MODO – Kalmar · Hendikep (rendes játékidő): Kalmar (-1) @2.68 (fair 2.683)",
-   "-1.1% MODO – Kalmar · Hendikep (rendes játékidő): Kalmar (-0.5) @2.11 (fair 2.133)",
-   "-1.4% Bielefeld – Kaiserslautern · Gólszám 1.5: Több @1.29 (fair 1.309)",
-   "-2.2% MODO – Kalmar · Hendikep (rendes játékidő): Kalmar (-0) @1.66 (fair 1.697)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 2,
-  "fast": true,
-  "fixtures_checked": 49,
-  "fixtures_both": 34,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 40,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-2.1% Rungsted – Herlev Eagles · Győztes (hosszabbítással): Rungsted győz @1.55 (fair 1.584)",
-   "-2.7% Viktoria Köln – Düsseldorf · Gólszám 4.5: Kevesebb @1.26 (fair 1.294)",
-   "-3.0% Austria Lustenau – Hartberg · Gólszám 4.5: Kevesebb @1.21 (fair 1.248)",
-   "-3.0% FC Vienna – Rapid Wien 2 · Gólszám 4.5: Kevesebb @1.23 (fair 1.269)",
-   "-3.4% Karlskoga – Almtuna · Hendikep (rendes játékidő): Karlskoga (-1.5) @1.89 (fair 1.956)"
-  ],
-  "snapshots": 67,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-11T16:48:53.365350+00:00",
   "mode": "hu",
   "settled": 0,
@@ -22413,6 +22102,261 @@
   "no_main_market": 0,
   "fast": false,
   "fixtures_checked": 12,
+  "fixtures_both": 0,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 0,
+  "classic_candidates": 0,
+  "top_ev_classic": [],
+  "replayed": 0,
+  "replay_due": 0,
+  "replay_bets": 0,
+  "snapshots": 0,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-12T17:55:39.429234+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "soccer": 706,
+    "tennis": 14,
+    "paired": 0
+   },
+   "live_fixtures": 0
+  },
+  "top_ev": [],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 0,
+  "fixtures_both": 0,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 0,
+  "classic_candidates": 0,
+  "top_ev_classic": [],
+  "snapshots": 0,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-12T18:00:39.428636+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "soccer": 692,
+    "tennis": 13,
+    "paired": 0
+   },
+   "live_fixtures": 0
+  },
+  "top_ev": [],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 0,
+  "fixtures_both": 0,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 0,
+  "classic_candidates": 0,
+  "top_ev_classic": [],
+  "snapshots": 0,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-12T18:05:39.429190+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "soccer": 692,
+    "tennis": 13,
+    "paired": 0
+   },
+   "live_fixtures": 0
+  },
+  "top_ev": [],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 0,
+  "fixtures_both": 0,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 0,
+  "classic_candidates": 0,
+  "top_ev_classic": [],
+  "snapshots": 0,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-12T18:10:39.429156+00:00",
+  "mode": "hu",
+  "settled": 5,
+  "rechecked": 0,
+  "boosts": 0,
+  "kit_prefetch": {},
+  "classic": {
+   "events": 689,
+   "paired": 0,
+   "classic_only": 12
+  },
+  "tippmix_matches": 1412,
+  "pinnacle_fixtures": 54,
+  "paired": 12,
+  "by_sport": {
+   "Soccer": [
+    485,
+    0
+   ],
+   "Tennis": [
+    87,
+    0
+   ],
+   "Basketball": [
+    396,
+    0
+   ],
+   "Ice Hockey": [
+    90,
+    0
+   ],
+   "Handball": [
+    39,
+    0
+   ],
+   "Volleyball": [
+    116,
+    0
+   ],
+   "Table Tennis": [
+    41,
+    0
+   ],
+   "Cricket": [
+    47,
+    0
+   ],
+   "Badminton": [
+    9,
+    0
+   ],
+   "Darts": [
+    18,
+    0
+   ],
+   "Futsal": [
+    20,
+    0
+   ],
+   "Waterpolo": [
+    5,
+    0
+   ],
+   "ESport Counter-Strike": [
+    6,
+    0
+   ],
+   "ESport Dota": [
+    1,
+    0
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    48,
+    0
+   ],
+   "eBasketball": [
+    4,
+    0
+   ],
+   "American Football": [
+    0,
+    12
+   ],
+   "Boxing": [
+    0,
+    0
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    0
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    0,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    0,
+    0
+   ]
+  },
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "soccer": 692,
+    "tennis": 13,
+    "paired": 0
+   },
+   "live_fixtures": 0
+  },
+  "top_ev": [],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": false,
+  "fixtures_checked": 0,
   "fixtures_both": 0,
   "rejected_mismatch": 0,
   "candidates": 0,
