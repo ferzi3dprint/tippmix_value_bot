@@ -1,40 +1,5 @@
 [
  {
-  "time": "2026-12-10T23:54:12.041355+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {
-    "pinnapi:American Football": 0
-   },
-   "pinnfeed": {
-    "disabled": "ip_limit"
-   },
-   "live_fixtures": 1
-  },
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 1,
-  "fixtures_both": 0,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 1,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-7.0% New England – Minnesota · Győztes (hosszabbítással): Minnesota győz @1.36 (fair 1.462)",
-   "-16.2% New England – Minnesota · Győztes (hosszabbítással): New England győz @2.65 (fair 3.163)"
-  ],
-  "snapshots": 1,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-10T23:59:12.041628+00:00",
   "mode": "hu",
   "settled": 0,
@@ -20855,6 +20820,51 @@
    "-2.7% Boston – San Antonio · Hendikep (hosszabbítással): Boston (+4.5) @1.63 (fair 1.676)",
    "-3.8% Boston – San Antonio · Hendikep (hosszabbítással): Boston (+3.5) @1.71 (fair 1.777)",
    "-3.9% Oregon State Beavers – Lamar Cardinals · Győztes (hosszabbítással): Oregon State Beavers győz @1.04 (fair 1.082)",
+   "-4.5% Colorado Eagles – San Jose Barracuda · Hendikep (rendes játékidő): Colorado Eagles (+0.5) @1.61 (fair 1.686)"
+  ],
+  "snapshots": 23,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-12T00:48:46.139438+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnapi:Tennis": 19,
+    "pinnodds:Soccer": 839
+   },
+   "pinnfeed": {
+    "disabled": "ip_limit"
+   },
+   "live_fixtures": 921
+  },
+  "top_ev": [
+   "+4.9% Penticton Vees – Victoria Royals · Hendikep (rendes játékidő): Victoria Royals (-0) @2.34 (fair 2.23)",
+   "+3.6% Penticton Vees – Victoria Royals · 1X2 (rendes játékidő): Victoria Royals győz @2.9 (fair 2.8)",
+   "+2.3% Penticton Vees – Victoria Royals · Győztes (hosszabbítással): Victoria Royals győz @2.25 (fair 2.199)",
+   "+0.5% Penticton Vees – Victoria Royals · Hendikep (rendes játékidő): Victoria Royals (+0.5) @1.78 (fair 1.771)",
+   "-2.9% Kelowna Rockets – Vancouver Giants · Hendikep (rendes játékidő): Vancouver Giants (-0) @1.67 (fair 1.719)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 14,
+  "fixtures_both": 7,
+  "rejected_mismatch": 0,
+  "candidates": 1,
+  "steam_fixtures": 0,
+  "classic_checked": 6,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-1.4% Oregon State Beavers – Lamar Cardinals · Összpontszám (hosszabbítással) 168.5: Kevesebb @1.83 (fair 1.856)",
+   "-3.3% Boston – San Antonio · Hendikep (hosszabbítással): Boston (+4.5) @1.62 (fair 1.676)",
+   "-3.9% Oregon State Beavers – Lamar Cardinals · Győztes (hosszabbítással): Oregon State Beavers győz @1.04 (fair 1.082)",
+   "-4.3% Boston – San Antonio · Hendikep (hosszabbítással): Boston (+3.5) @1.7 (fair 1.777)",
    "-4.5% Colorado Eagles – San Jose Barracuda · Hendikep (rendes játékidő): Colorado Eagles (+0.5) @1.61 (fair 1.686)"
   ],
   "snapshots": 23,
