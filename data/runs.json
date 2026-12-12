@@ -1,35 +1,5 @@
 [
  {
-  "time": "2026-12-11T00:34:12.042227+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "ip_limit"
-   },
-   "live_fixtures": 0
-  },
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 0,
-  "fixtures_both": 0,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "snapshots": 0,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-11T00:39:12.042603+00:00",
   "mode": "hu",
   "settled": 0,
@@ -20932,6 +20902,50 @@
   "fast": true,
   "fixtures_checked": 21,
   "fixtures_both": 7,
+  "rejected_mismatch": 0,
+  "candidates": 1,
+  "steam_fixtures": 0,
+  "classic_checked": 7,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-2.9% Oregon State Beavers – Lamar Cardinals · Győztes (hosszabbítással): Oregon State Beavers győz @1.05 (fair 1.082)",
+   "-3.7% San Diego State Aztecs – Montana State Bobcats · Győztes (hosszabbítással): San Diego State Aztecs győz @1.06 (fair 1.101)",
+   "-4.3% UC Irvine – Northern Iowa Panthers · Összpontszám (hosszabbítással) 147.5: Kevesebb @1.78 (fair 1.86)",
+   "-4.6% Colorado Eagles – San Jose Barracuda · Hendikep (rendes játékidő): Colorado Eagles (+0.5) @1.61 (fair 1.687)",
+   "-5.0% UC Irvine – Northern Iowa Panthers · Győztes (hosszabbítással): UC Irvine győz @1.1 (fair 1.158)"
+  ],
+  "snapshots": 21,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-12T01:28:46.139135+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnapi:Tennis": 19
+   },
+   "pinnfeed": {
+    "disabled": "ip_limit"
+   },
+   "live_fixtures": 915
+  },
+  "top_ev": [
+   "+5.7% Everett Silvertips – Spokane Chiefs · Hendikep (rendes játékidő): Spokane Chiefs (-0) @1.81 (fair 1.712)",
+   "+3.4% Everett Silvertips – Spokane Chiefs · Hendikep (rendes játékidő): Spokane Chiefs (-0.5) @2.28 (fair 2.205)",
+   "-1.6% Everett Silvertips – Spokane Chiefs · Győztes (hosszabbítással): Spokane Chiefs győz @1.72 (fair 1.748)",
+   "-2.4% Tri-City Americans – Calgary Hitmen · Hendikep (rendes játékidő): Calgary Hitmen (-0) @1.57 (fair 1.609)",
+   "-2.7% Everett Silvertips – Spokane Chiefs · 1X2 (rendes játékidő): Spokane Chiefs győz @2.14 (fair 2.198)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 21,
+  "fixtures_both": 12,
   "rejected_mismatch": 0,
   "candidates": 1,
   "steam_fixtures": 0,
