@@ -1,37 +1,5 @@
 [
  {
-  "time": "2026-12-11T10:10:47.404104+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "soccer": 1302,
-    "tennis": 118,
-    "paired": 0
-   },
-   "live_fixtures": 0
-  },
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 0,
-  "fixtures_both": 0,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "snapshots": 0,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-11T10:15:47.403851+00:00",
   "mode": "hu",
   "settled": 0,
@@ -22423,6 +22391,50 @@
   "fixtures_both": 51,
   "rejected_mismatch": 0,
   "candidates": 14,
+  "steam_fixtures": 0,
+  "classic_checked": 46,
+  "classic_candidates": 10,
+  "top_ev_classic": [
+   "+6.3% ASA Aarhus – Köge · Ázsiai hendikep: Köge (-1.75) @1.49 (fair 1.401)",
+   "+5.3% Chelsea – London City Lionesses · 1X2: London City Lionesses győz @5.75 (fair 5.459)",
+   "+4.2% ASA Aarhus – Köge · Ázsiai hendikep: Köge (-2.25) @1.81 (fair 1.738)",
+   "+4.0% Holstein Kiel – Hannover · 1X2: Hannover győz @3.0 (fair 2.884)",
+   "+3.7% Port FC – Ratchaburi · Gólszám 2.5: Kevesebb @2.38 (fair 2.295)"
+  ],
+  "snapshots": 71,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-12T11:29:18.036152+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnapi:Basketball": 428
+   },
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 832
+  },
+  "top_ev": [
+   "+11.8% Persija Jakarta – Bali Utd. · Ázsiai hendikep: Persija Jakarta (-2) @3.55 (fair 3.175)",
+   "+11.0% Persija Jakarta – Bali Utd. · Ázsiai hendikep: Persija Jakarta (-1.5) @2.39 (fair 2.153)",
+   "+7.6% Persija Jakarta – Bali Utd. · Ázsiai hendikep: Persija Jakarta (-0.5) @1.51 (fair 1.403)",
+   "+7.1% Stoke – West Bromwich · Gólszám 2: Több @1.81 (fair 1.69)",
+   "+6.9% Pau – St-Etienne · Gólszám 3: Több @2.8 (fair 2.619)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 2,
+  "fast": true,
+  "fixtures_checked": 71,
+  "fixtures_both": 51,
+  "rejected_mismatch": 0,
+  "candidates": 17,
   "steam_fixtures": 0,
   "classic_checked": 46,
   "classic_candidates": 10,
