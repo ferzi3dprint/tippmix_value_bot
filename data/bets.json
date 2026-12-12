@@ -10845,7 +10845,7 @@
   "closing_fair_prob": 0.73624,
   "closing_fair_odds": 1.358,
   "closing_sharp_odds": 1.33,
-  "closing_at": "2026-12-12T14:40:44.571775+00:00",
+  "closing_at": "2026-12-12T14:45:44.572754+00:00",
   "clv": 0.02338
  },
  {
@@ -11283,7 +11283,7 @@
   "closing_fair_prob": 0.64267,
   "closing_fair_odds": 1.556,
   "closing_sharp_odds": 1.5076,
-  "closing_at": "2026-12-12T13:43:03.309373+00:00",
+  "closing_at": "2026-12-12T14:45:44.572754+00:00",
   "clv": 0.04755
  },
  {
@@ -11529,7 +11529,7 @@
  {
   "id": "93e4f2ac13",
   "placed_at": "2026-12-12T08:48:40.442272+00:00",
-  "status": "open",
+  "status": "settled",
   "exec_status": "ok",
   "fixture_id": "pin:1641729566",
   "sport": "Basketball",
@@ -11571,7 +11571,12 @@
   "closing_fair_odds": 1.291,
   "closing_sharp_odds": 1.2506,
   "closing_at": "2026-12-12T11:14:18.034964+00:00",
-  "clv": 0.03037
+  "clv": 0.03037,
+  "result": "WIN",
+  "payout": 3258.5,
+  "profit": 808.5,
+  "settled_at": "2026-12-12T14:45:44.572754+00:00",
+  "settled_by": "tippmix"
  },
  {
   "id": "2e37671557",
@@ -12229,6 +12234,48 @@
   "expected_profit": 10.29,
   "channel": "classic",
   "exec_checked_at": "2026-12-12T14:10:33.817010+00:00",
+  "exec_odds": 1.6
+ },
+ {
+  "id": "a0329827f1",
+  "placed_at": "2026-12-12T14:45:44.572754+00:00",
+  "status": "open",
+  "exec_status": "ok",
+  "fixture_id": "pin:1641392679",
+  "sport": "Soccer",
+  "tournament": "Osztrák bajnokság",
+  "home": "Rapid Wien",
+  "away": "Ried",
+  "start": "2026-12-12T18:30:00Z",
+  "label": "Gólszám 4: Kevesebb",
+  "band": "1.50–1.80",
+  "stake": 2750,
+  "signal_odds": 1.6,
+  "signal_ev": 0.0649,
+  "link": "https://www.tippmix.hu/",
+  "tm_id": 5635099,
+  "tm_url": "https://www.tippmix.hu/",
+  "cl_id": 5635099,
+  "market_id": 10180,
+  "market": "Over Under Full Time 4",
+  "outcome_id": 10181,
+  "outcome": "Under",
+  "odds": 1.6,
+  "sharp_odds": 1.4545,
+  "fair_prob": 0.66556,
+  "fair_odds": 1.502,
+  "ev": 0.0649,
+  "sharp_overround": 1.0525,
+  "line": 4.0,
+  "mtype": "totals",
+  "ref": "Pinnacle",
+  "steam": null,
+  "trigger": "normál",
+  "tm_tip": "Ázsiai Gólszám 4 → Kevesebb, mint 4 (esemény-kód 38847, tipp 1)",
+  "min_odds": 1.52,
+  "expected_profit": 178.47,
+  "channel": "classic",
+  "exec_checked_at": "2026-12-12T14:53:54.023346+00:00",
   "exec_odds": 1.6
  }
 ]
