@@ -6,7 +6,7 @@
   "4": "2026-12-12T15:55:39.426962+00:00",
   "5": "2026-12-12T12:07:34.671637+00:00",
   "7": "2026-12-12T14:10:33.817010+00:00",
-  "9": "2026-12-12T08:54:35.954911+00:00",
+  "9": "2026-12-12T20:56:01.056049+00:00",
   "13": "2026-12-12T16:30:39.427154+00:00",
   "14": "2026-12-12T19:26:01.053281+00:00",
   "15": "2026-12-12T12:12:34.671800+00:00"
@@ -14,8 +14,8 @@
  "usage": {
   "pinnapi": {
    "day": "2026-12-12",
-   "n": 68,
-   "at": "2026-12-12T19:26:01.053281+00:00"
+   "n": 69,
+   "at": "2026-12-12T20:56:01.056049+00:00"
   },
   "pinnodds": {
    "day": "2026-12-12",
@@ -536,8 +536,72 @@
    "data": []
   },
   "Boxing": {
-   "t": "2026-12-12T08:54:35.954911+00:00",
-   "data": []
+   "t": "2026-12-12T20:56:01.056049+00:00",
+   "data": [
+    {
+     "fixtureId": "pin:1624410600",
+     "startTime": "2027-01-02T04:00:00Z",
+     "participant1Name": "Floyd Mayweather Jr",
+     "participant2Name": "Mike Tyson",
+     "tournamentName": "Boxing Matches",
+     "tournamentId": 197047,
+     "sportName": "Boxing"
+    },
+    {
+     "fixtureId": "pin:1639821454",
+     "startTime": "2026-12-25T04:00:00Z",
+     "participant1Name": "Cedric Doumbe",
+     "participant2Name": "Jake Paul",
+     "tournamentName": "Boxing Matches",
+     "tournamentId": 197047,
+     "sportName": "Boxing"
+    },
+    {
+     "fixtureId": "pin:1641824973",
+     "startTime": "2026-12-13T01:30:00Z",
+     "participant1Name": "Elnur Samedov",
+     "participant2Name": "Liam Wilson",
+     "tournamentName": "Boxing Matches",
+     "tournamentId": 197047,
+     "sportName": "Boxing"
+    },
+    {
+     "fixtureId": "pin:1641826429",
+     "startTime": "2026-12-13T07:00:00Z",
+     "participant1Name": "Erislandy Lara",
+     "participant2Name": "Tim Tszyu",
+     "tournamentName": "Boxing Matches",
+     "tournamentId": 197047,
+     "sportName": "Boxing"
+    },
+    {
+     "fixtureId": "pin:1641883330",
+     "startTime": "2026-12-13T02:00:00Z",
+     "participant1Name": "Brock Jarvis",
+     "participant2Name": "Jermell Charlo",
+     "tournamentName": "Boxing Matches",
+     "tournamentId": 197047,
+     "sportName": "Boxing"
+    },
+    {
+     "fixtureId": "pin:1641886169",
+     "startTime": "2026-12-12T22:00:00Z",
+     "participant1Name": "Jed Morris",
+     "participant2Name": "Koen Mazoudier",
+     "tournamentName": "Boxing Matches",
+     "tournamentId": 197047,
+     "sportName": "Boxing"
+    },
+    {
+     "fixtureId": "pin:1641897709",
+     "startTime": "2026-12-13T01:00:00Z",
+     "participant1Name": "Hebert Da Conceicao Sousa",
+     "participant2Name": "Isaias Lucero",
+     "tournamentName": "Boxing Matches",
+     "tournamentId": 197047,
+     "sportName": "Boxing"
+    }
+   ]
   },
   "Cricket": {
    "t": "2026-12-12T16:30:39.427154+00:00",
@@ -553,5 +617,104 @@
   }
  },
  "v": 2,
- "books": {}
+ "books": {
+  "pin:1624410600": {
+   "t": "2026-12-12T20:56:01.056049+00:00",
+   "src": "pinnapi",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.1295,
+      "away": 6.15
+     }
+    ]
+   ]
+  },
+  "pin:1639821454": {
+   "t": "2026-12-12T20:56:01.056049+00:00",
+   "src": "pinnapi",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 3.43,
+      "away": 1.3311
+     }
+    ]
+   ]
+  },
+  "pin:1641824973": {
+   "t": "2026-12-12T20:56:01.056049+00:00",
+   "src": "pinnapi",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 2.04,
+      "away": 1.813
+     }
+    ]
+   ]
+  },
+  "pin:1641826429": {
+   "t": "2026-12-12T20:56:01.056049+00:00",
+   "src": "pinnapi",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 2.13,
+      "away": 1.7463
+     }
+    ]
+   ]
+  },
+  "pin:1641883330": {
+   "t": "2026-12-12T20:56:01.056049+00:00",
+   "src": "pinnapi",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 11.03,
+      "away": 1.0505
+     }
+    ]
+   ]
+  },
+  "pin:1641886169": {
+   "t": "2026-12-12T20:56:01.056049+00:00",
+   "src": "pinnapi",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 5.26,
+      "away": 1.1724
+     }
+    ]
+   ]
+  },
+  "pin:1641897709": {
+   "t": "2026-12-12T20:56:01.056049+00:00",
+   "src": "pinnapi",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.0565,
+      "away": 10.33
+     }
+    ]
+   ]
+  }
+ }
 }
