@@ -1,35 +1,5 @@
 [
  {
-  "time": "2026-12-11T06:15:00.307002+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 0
-  },
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 0,
-  "fixtures_both": 0,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "snapshots": 0,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-11T06:20:00.307226+00:00",
   "mode": "hu",
   "settled": 0,
@@ -21821,6 +21791,48 @@
   "placed": 1,
   "not_executable": 0,
   "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-12T07:17:13.731641+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 625
+  },
+  "top_ev": [
+   "+11.9% Perth Glory – Melbourne City · 1X2: Perth Glory győz @6.25 (fair 5.585)",
+   "+9.4% Perth Glory – Melbourne City · Ázsiai hendikep: Perth Glory (+1) @1.9 (fair 1.737)",
+   "+7.9% Perth Glory – Melbourne City · Ázsiai hendikep: Perth Glory (+0) @4.8 (fair 4.45)",
+   "+5.7% Perth Glory – Melbourne City · Ázsiai hendikep: Perth Glory (+0.75) @2.18 (fair 2.062)",
+   "+5.3% Perth Glory – Melbourne City · Ázsiai hendikep: Perth Glory (+0.5) @2.52 (fair 2.394)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 14,
+  "fixtures_both": 9,
+  "rejected_mismatch": 0,
+  "candidates": 4,
+  "steam_fixtures": 0,
+  "classic_checked": 2,
+  "classic_candidates": 2,
+  "top_ev_classic": [
+   "+3.1% Perth Glory – Melbourne City · Ázsiai hendikep: Perth Glory (+1.25) @1.6 (fair 1.552)",
+   "+2.9% Perth Glory – Melbourne City · 1X2: Perth Glory győz @5.75 (fair 5.585)",
+   "+2.1% Perth Glory – Melbourne City · Ázsiai hendikep: Perth Glory (+1.5) @1.47 (fair 1.44)",
+   "+1.4% Perth Glory – Melbourne City · Ázsiai hendikep: Perth Glory (+0.75) @2.09 (fair 2.062)",
+   "-0.9% Melbourne Victory – Newcastle Jets · Gólszám 4.5: Kevesebb @1.29 (fair 1.302)"
+  ],
+  "snapshots": 16,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
   "free_calls": 0
  }
 ]
