@@ -1,35 +1,5 @@
 [
  {
-  "time": "2026-12-11T06:20:00.307226+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 0
-  },
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 0,
-  "fixtures_both": 0,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "snapshots": 0,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-11T06:25:00.307461+00:00",
   "mode": "hu",
   "settled": 0,
@@ -21833,6 +21803,177 @@
   "placed": 0,
   "not_executable": 0,
   "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-12T07:22:13.730962+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 1,
+  "boosts": 0,
+  "kit_prefetch": {
+   "pinnapi:Volleyball": 0
+  },
+  "classic": {
+   "events": 577,
+   "paired": 381,
+   "classic_only": 30
+  },
+  "tippmix_matches": 2120,
+  "pinnacle_fixtures": 1440,
+  "paired": 942,
+  "by_sport": {
+   "Soccer": [
+    944,
+    563
+   ],
+   "Tennis": [
+    102,
+    0
+   ],
+   "Basketball": [
+    545,
+    305
+   ],
+   "Ice Hockey": [
+    110,
+    62
+   ],
+   "Handball": [
+    81,
+    0
+   ],
+   "Volleyball": [
+    162,
+    0
+   ],
+   "Table Tennis": [
+    28,
+    0
+   ],
+   "Cricket": [
+    23,
+    0
+   ],
+   "Badminton": [
+    22,
+    0
+   ],
+   "Darts": [
+    16,
+    0
+   ],
+   "Futsal": [
+    11,
+    0
+   ],
+   "Waterpolo": [
+    21,
+    0
+   ],
+   "ESport Counter-Strike": [
+    7,
+    0
+   ],
+   "ESport Dota": [
+    5,
+    0
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    37,
+    0
+   ],
+   "eBasketball": [
+    6,
+    0
+   ],
+   "American Football": [
+    0,
+    12
+   ],
+   "Boxing": [
+    0,
+    0
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    0
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    0,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    0,
+    0
+   ]
+  },
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 625
+  },
+  "top_ev": [
+   "+20.9% Perth Glory – Melbourne City · 1X2: Perth Glory győz @6.75 (fair 5.585)",
+   "+13.0% Al-Arabi Irbid – Ramtha · Gólszám 3: Több @3.75 (fair 3.32)",
+   "+9.4% Perth Glory – Melbourne City · Ázsiai hendikep: Perth Glory (+1) @1.9 (fair 1.737)",
+   "+8.6% Inter Kashi FC – Northeast Utd. · Gólszám 3: Több @2.85 (fair 2.624)",
+   "+8.5% Al-Arabi Irbid – Ramtha · Gólszám 2.5: Több @2.4 (fair 2.212)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 4,
+  "fast": false,
+  "fixtures_checked": 200,
+  "fixtures_both": 200,
+  "rejected_mismatch": 0,
+  "candidates": 29,
+  "steam_fixtures": 0,
+  "classic_checked": 115,
+  "classic_candidates": 17,
+  "top_ev_classic": [
+   "+7.4% Perth Glory – Melbourne City · 1X2: Perth Glory győz @6.0 (fair 5.585)",
+   "+6.4% Al-Ettifaq – Al-Hazem · Gólszám 3: Kevesebb @1.79 (fair 1.683)",
+   "+5.5% Csíkszereda – Farul Constanta · Gólszám 2.75: Több @2.23 (fair 2.113)",
+   "+5.4% Csíkszereda – Farul Constanta · Gólszám 2.25: Több @1.73 (fair 1.642)",
+   "+4.8% Malaga – Barcelona · Ázsiai hendikep: Barcelona (-2) @1.63 (fair 1.556)"
+  ],
+  "replayed": 0,
+  "replay_due": 0,
+  "replay_bets": 0,
+  "snapshots": 0,
+  "placed": 1,
+  "not_executable": 0,
+  "api_calls": 4,
   "free_calls": 0
  }
 ]

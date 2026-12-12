@@ -10694,7 +10694,7 @@
   "closing_fair_prob": 0.59425,
   "closing_fair_odds": 1.683,
   "closing_sharp_odds": 1.617,
-  "closing_at": "2026-12-12T05:40:12.390291+00:00",
+  "closing_at": "2026-12-12T07:22:13.730962+00:00",
   "clv": 0.03994
  },
  {
@@ -10741,7 +10741,7 @@
   "closing_fair_prob": 0.64912,
   "closing_fair_odds": 1.541,
   "closing_sharp_odds": 1.495,
-  "closing_at": "2026-12-12T07:02:13.731274+00:00",
+  "closing_at": "2026-12-12T07:22:13.730962+00:00",
   "clv": 0.03859
  },
  {
@@ -10788,7 +10788,7 @@
   "closing_fair_prob": 0.64266,
   "closing_fair_odds": 1.556,
   "closing_sharp_odds": 1.52,
-  "closing_at": "2026-12-12T07:02:13.731274+00:00",
+  "closing_at": "2026-12-12T07:22:13.730962+00:00",
   "clv": 0.02826
  },
  {
@@ -10967,7 +10967,12 @@
   "expected_profit": 50.06,
   "channel": "classic",
   "exec_checked_at": "2026-12-12T05:45:51.437369+00:00",
-  "exec_odds": 1.49
+  "exec_odds": 1.49,
+  "closing_fair_prob": 0.69151,
+  "closing_fair_odds": 1.446,
+  "closing_sharp_odds": 1.401,
+  "closing_at": "2026-12-12T07:22:13.730962+00:00",
+  "clv": 0.03034
  },
  {
   "id": "9fee4cc6fc",
@@ -11060,7 +11065,7 @@
   "closing_fair_prob": 0.39568,
   "closing_fair_odds": 2.527,
   "closing_sharp_odds": 2.37,
-  "closing_at": "2026-12-12T07:02:13.731274+00:00",
+  "closing_at": "2026-12-12T07:22:13.730962+00:00",
   "clv": 0.07626
  },
  {
@@ -11191,7 +11196,49 @@
   "closing_fair_prob": 0.64413,
   "closing_fair_odds": 1.552,
   "closing_sharp_odds": 1.502,
-  "closing_at": "2026-12-12T07:17:13.731641+00:00",
+  "closing_at": "2026-12-12T07:22:13.730962+00:00",
   "clv": 0.0306
+ },
+ {
+  "id": "451279cae2",
+  "placed_at": "2026-12-12T07:22:13.730962+00:00",
+  "status": "open",
+  "exec_status": "ok",
+  "fixture_id": "pin:1641364780",
+  "sport": "Soccer",
+  "tournament": "Spanyol bajnokság",
+  "home": "Malaga",
+  "away": "Barcelona",
+  "start": "2026-12-12T17:30:00Z",
+  "label": "Ázsiai hendikep: Barcelona (-2)",
+  "band": "1.50–1.80",
+  "stake": 2050,
+  "signal_odds": 1.63,
+  "signal_ev": 0.0478,
+  "link": "https://www.tippmix.hu/",
+  "tm_id": 5636649,
+  "tm_url": "https://www.tippmix.hu/",
+  "cl_id": 5636649,
+  "market_id": 1088,
+  "market": "Asian Handicap",
+  "outcome_id": 1089,
+  "outcome": "2",
+  "odds": 1.63,
+  "sharp_odds": 1.507,
+  "fair_prob": 0.64282,
+  "fair_odds": 1.556,
+  "ev": 0.0478,
+  "sharp_overround": 1.0482,
+  "line": 2.0,
+  "mtype": "spreads",
+  "ref": "Pinnacle",
+  "steam": null,
+  "trigger": "normál",
+  "tm_tip": "Ázsiai Hendikep 2 → Barcelona -2 (esemény-kód 52135, tipp 2)",
+  "min_odds": 1.57,
+  "expected_profit": 97.99,
+  "channel": "classic",
+  "exec_checked_at": "2026-12-12T07:28:11.298521+00:00",
+  "exec_odds": 1.63
  }
 ]
