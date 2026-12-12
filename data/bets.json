@@ -10699,7 +10699,7 @@
   "closing_fair_prob": 0.59425,
   "closing_fair_odds": 1.683,
   "closing_sharp_odds": 1.617,
-  "closing_at": "2026-12-12T09:09:41.373778+00:00",
+  "closing_at": "2026-12-12T09:30:49.181510+00:00",
   "clv": 0.03994
  },
  {
@@ -10746,7 +10746,7 @@
   "closing_fair_prob": 0.64912,
   "closing_fair_odds": 1.541,
   "closing_sharp_odds": 1.495,
-  "closing_at": "2026-12-12T09:09:41.373778+00:00",
+  "closing_at": "2026-12-12T09:30:49.181510+00:00",
   "clv": 0.03859
  },
  {
@@ -10793,7 +10793,7 @@
   "closing_fair_prob": 0.64266,
   "closing_fair_odds": 1.556,
   "closing_sharp_odds": 1.52,
-  "closing_at": "2026-12-12T09:09:41.373778+00:00",
+  "closing_at": "2026-12-12T09:30:49.181510+00:00",
   "clv": 0.02826
  },
  {
@@ -10893,7 +10893,7 @@
  {
   "id": "874bd10627",
   "placed_at": "2026-12-12T05:35:12.389479+00:00",
-  "status": "open",
+  "status": "settled",
   "exec_status": "moved",
   "fixture_id": "pin:1641718265",
   "sport": "Basketball",
@@ -10935,7 +10935,12 @@
   "closing_fair_odds": 1.47,
   "closing_sharp_odds": 1.421,
   "closing_at": "2026-12-12T06:06:40.534619+00:00",
-  "clv": 0.02048
+  "clv": 0.02048,
+  "result": "LOSE",
+  "payout": 0.0,
+  "profit": -1400.0,
+  "settled_at": "2026-12-12T09:30:49.181510+00:00",
+  "settled_by": "tippmix"
  },
  {
   "id": "6c01b51255",
@@ -10981,7 +10986,7 @@
   "closing_fair_prob": 0.69151,
   "closing_fair_odds": 1.446,
   "closing_sharp_odds": 1.401,
-  "closing_at": "2026-12-12T09:09:41.373778+00:00",
+  "closing_at": "2026-12-12T09:30:49.181510+00:00",
   "clv": 0.03034
  },
  {
@@ -11075,7 +11080,7 @@
   "closing_fair_prob": 0.39568,
   "closing_fair_odds": 2.527,
   "closing_sharp_odds": 2.37,
-  "closing_at": "2026-12-12T09:09:41.373778+00:00",
+  "closing_at": "2026-12-12T09:30:49.181510+00:00",
   "clv": 0.07626
  },
  {
@@ -11300,7 +11305,7 @@
   "closing_fair_prob": 0.6603,
   "closing_fair_odds": 1.514,
   "closing_sharp_odds": 1.446,
-  "closing_at": "2026-12-12T09:09:41.373778+00:00",
+  "closing_at": "2026-12-12T09:30:49.181510+00:00",
   "clv": 0.03007
  },
  {
@@ -11347,7 +11352,7 @@
   "closing_fair_prob": 0.66682,
   "closing_fair_odds": 1.5,
   "closing_sharp_odds": 1.454,
-  "closing_at": "2026-12-12T09:09:41.373778+00:00",
+  "closing_at": "2026-12-12T09:30:49.181510+00:00",
   "clv": 0.02024
  },
  {
@@ -11441,7 +11446,7 @@
   "closing_fair_prob": 0.69704,
   "closing_fair_odds": 1.435,
   "closing_sharp_odds": 1.398,
-  "closing_at": "2026-12-12T09:09:41.373778+00:00",
+  "closing_at": "2026-12-12T09:30:49.181510+00:00",
   "clv": 0.03859
  },
  {
@@ -11530,7 +11535,7 @@
   "closing_fair_prob": 0.77471,
   "closing_fair_odds": 1.291,
   "closing_sharp_odds": 1.2506,
-  "closing_at": "2026-12-12T09:09:41.373778+00:00",
+  "closing_at": "2026-12-12T09:30:49.181510+00:00",
   "clv": 0.03037
  },
  {
@@ -11573,7 +11578,12 @@
   "expected_profit": 130.24,
   "channel": "classic",
   "exec_checked_at": "2026-12-12T09:15:43.927154+00:00",
-  "exec_odds": 2.03
+  "exec_odds": 2.03,
+  "closing_fair_prob": 0.52729,
+  "closing_fair_odds": 1.896,
+  "closing_sharp_odds": 1.8,
+  "closing_at": "2026-12-12T09:30:49.181510+00:00",
+  "clv": 0.0704
  },
  {
   "id": "ca352b0954",
@@ -11615,6 +11625,11 @@
   "expected_profit": 60.79,
   "channel": "classic",
   "exec_checked_at": "2026-12-12T09:19:15.090119+00:00",
-  "exec_odds": 1.72
+  "exec_odds": 1.72,
+  "closing_fair_prob": 0.60496,
+  "closing_fair_odds": 1.653,
+  "closing_sharp_odds": 1.606,
+  "closing_at": "2026-12-12T09:30:49.181510+00:00",
+  "clv": 0.04053
  }
 ]
