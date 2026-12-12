@@ -1,35 +1,5 @@
 [
  {
-  "time": "2026-12-11T09:10:00.311435+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 0
-  },
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 0,
-  "fixtures_both": 0,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "snapshots": 0,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-11T09:15:00.311246+00:00",
   "mode": "hu",
   "settled": 0,
@@ -22269,6 +22239,48 @@
   "placed": 2,
   "not_executable": 0,
   "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-12T10:23:04.565268+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 854
+  },
+  "top_ev": [
+   "+17.0% Hai Phong – Bac Ninh · Ázsiai hendikep: Bac Ninh (-0) @3.3 (fair 2.82)",
+   "+16.4% Hai Phong – Bac Ninh · 1X2: Bac Ninh győz @4.4 (fair 3.78)",
+   "+9.0% Hai Phong – Bac Ninh · Ázsiai hendikep: Bac Ninh (+0.5) @2.06 (fair 1.891)",
+   "+8.3% Hai Phong – Bac Ninh · Ázsiai hendikep: Bac Ninh (+0.75) @1.8 (fair 1.662)",
+   "+2.5% ASA Aarhus – Köge · 1X2: Köge győz @1.1 (fair 1.073)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 1,
+  "fast": true,
+  "fixtures_checked": 55,
+  "fixtures_both": 35,
+  "rejected_mismatch": 0,
+  "candidates": 3,
+  "steam_fixtures": 0,
+  "classic_checked": 32,
+  "classic_candidates": 3,
+  "top_ev_classic": [
+   "+5.8% Hai Phong – Bac Ninh · 1X2: Bac Ninh győz @4.0 (fair 3.78)",
+   "+4.9% ASA Aarhus – Köge · Ázsiai hendikep: Köge (-1.75) @1.47 (fair 1.401)",
+   "+3.0% Zhejiang Golden Bulls – Liaoning Flying Leopards · Győztes (hosszabbítással): Zhejiang Golden Bulls győz @1.33 (fair 1.291)",
+   "+3.0% ASA Aarhus – Köge · Ázsiai hendikep: Köge (-2.25) @1.79 (fair 1.738)",
+   "+1.8% Midtjylland – Hjörring · Gólszám 3: Kevesebb @1.7 (fair 1.669)"
+  ],
+  "snapshots": 55,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
   "free_calls": 0
  }
 ]

@@ -9684,7 +9684,7 @@
   "closing_fair_prob": 0.70179,
   "closing_fair_odds": 1.425,
   "closing_sharp_odds": 1.367,
-  "closing_at": "2026-12-12T10:18:04.564894+00:00",
+  "closing_at": "2026-12-12T10:23:04.565268+00:00",
   "clv": -0.00346
  },
  {
@@ -9706,7 +9706,7 @@
   "closing_fair_prob": 0.68038,
   "closing_fair_odds": 1.47,
   "closing_sharp_odds": 1.414,
-  "closing_at": "2026-12-12T10:18:04.564894+00:00",
+  "closing_at": "2026-12-12T10:23:04.565268+00:00",
   "clv": 0.02737
  },
  {
@@ -10700,7 +10700,7 @@
   "closing_fair_prob": 0.61472,
   "closing_fair_odds": 1.627,
   "closing_sharp_odds": 1.543,
-  "closing_at": "2026-12-12T10:18:04.564894+00:00",
+  "closing_at": "2026-12-12T10:23:04.565268+00:00",
   "clv": 0.05731
  },
  {
@@ -12016,7 +12016,7 @@
   "closing_fair_prob": 0.93212,
   "closing_fair_odds": 1.073,
   "closing_sharp_odds": 1.06,
-  "closing_at": "2026-12-12T10:18:04.564894+00:00",
+  "closing_at": "2026-12-12T10:23:04.565268+00:00",
   "clv": 0.03465
  },
  {
@@ -12540,7 +12540,12 @@
   "ev": 0.08954,
   "band": "1.80–2.10",
   "trigger": "normál",
-  "bet": false
+  "bet": false,
+  "closing_fair_prob": 0.5289,
+  "closing_fair_odds": 1.891,
+  "closing_sharp_odds": 1.813,
+  "closing_at": "2026-12-12T10:23:04.565268+00:00",
+  "clv": 0.08954
  },
  {
   "fixture_id": "pin:1641729553",
@@ -12556,6 +12561,23 @@
   "fair_prob": 0.49103,
   "ev": 0.07536,
   "band": "2.10–2.50",
+  "trigger": "normál",
+  "bet": false
+ },
+ {
+  "fixture_id": "pin:1641727841",
+  "market_id": 1066,
+  "outcome_id": 1067,
+  "first_at": "2026-12-12T10:23:04.565268+00:00",
+  "start": "2026-12-12T11:00:00Z",
+  "home": "Hai Phong",
+  "away": "Bac Ninh",
+  "tournament": "Vietnámi bajnokság",
+  "label": "Ázsiai hendikep: Bac Ninh (+0.75)",
+  "odds": 1.8,
+  "fair_prob": 0.60167,
+  "ev": 0.083,
+  "band": "1.50–1.80",
   "trigger": "normál",
   "bet": false
  }
