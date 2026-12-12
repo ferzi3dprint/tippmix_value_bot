@@ -1,35 +1,5 @@
 [
  {
-  "time": "2026-12-11T06:10:00.306807+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 0
-  },
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 0,
-  "fixtures_both": 0,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "snapshots": 0,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-11T06:15:00.307002+00:00",
   "mode": "hu",
   "settled": 0,
@@ -21804,6 +21774,50 @@
    "+3.2% Seoul Thunders – Wonju Dongbu · Összpontszám (hosszabbítással) 171.5: Kevesebb @1.9 (fair 1.841)"
   ],
   "snapshots": 15,
+  "placed": 1,
+  "not_executable": 0,
+  "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-12T07:12:13.731462+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 1,
+  "live_ref": {
+   "kit": {
+    "pinnodds:Soccer": 809
+   },
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 931
+  },
+  "top_ev": [
+   "+16.4% Perth Glory – Melbourne City · 1X2: Perth Glory győz @6.5 (fair 5.585)",
+   "+5.6% Perth Glory – Melbourne City · Ázsiai hendikep: Perth Glory (+0) @4.7 (fair 4.45)",
+   "+5.4% Perth Glory – Melbourne City · Ázsiai hendikep: Perth Glory (+1) @1.83 (fair 1.737)",
+   "+3.8% Perth Glory – Melbourne City · Ázsiai hendikep: Perth Glory (+0.75) @2.14 (fair 2.062)",
+   "+2.6% Melbourne Victory – Newcastle Jets · 1X2: Melbourne Victory győz @2.13 (fair 2.076)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 14,
+  "fixtures_both": 9,
+  "rejected_mismatch": 0,
+  "candidates": 1,
+  "steam_fixtures": 0,
+  "classic_checked": 5,
+  "classic_candidates": 5,
+  "top_ev_classic": [
+   "+8.1% Hiroshima – Mikawa Seahorses · Győztes (hosszabbítással): Mikawa Seahorses győz @2.27 (fair 2.101)",
+   "+6.7% Hiroshima – Mikawa Seahorses · Hendikep (hosszabbítással): Mikawa Seahorses (+3.5) @1.84 (fair 1.724)",
+   "+6.3% Hiroshima – Mikawa Seahorses · Hendikep (hosszabbítással): Mikawa Seahorses (+2.5) @1.97 (fair 1.854)",
+   "+3.1% Perth Glory – Melbourne City · Ázsiai hendikep: Perth Glory (+1.25) @1.6 (fair 1.552)",
+   "+2.9% Perth Glory – Melbourne City · 1X2: Perth Glory győz @5.75 (fair 5.585)"
+  ],
+  "snapshots": 16,
   "placed": 1,
   "not_executable": 0,
   "api_calls": 3,
