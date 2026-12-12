@@ -1,162 +1,5 @@
 [
  {
-  "time": "2026-12-11T06:05:00.306735+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "boosts": 0,
-  "kit_prefetch": {},
-  "classic": {
-   "events": 444,
-   "paired": 0,
-   "classic_only": 0
-  },
-  "tippmix_matches": 1427,
-  "pinnacle_fixtures": 24,
-  "paired": 0,
-  "by_sport": {
-   "Soccer": [
-    567,
-    0
-   ],
-   "Tennis": [
-    137,
-    0
-   ],
-   "Basketball": [
-    298,
-    0
-   ],
-   "Ice Hockey": [
-    112,
-    0
-   ],
-   "Handball": [
-    61,
-    0
-   ],
-   "Volleyball": [
-    39,
-    0
-   ],
-   "Table Tennis": [
-    27,
-    0
-   ],
-   "Cricket": [
-    33,
-    0
-   ],
-   "Badminton": [
-    35,
-    0
-   ],
-   "Darts": [
-    27,
-    0
-   ],
-   "Futsal": [
-    10,
-    0
-   ],
-   "Waterpolo": [
-    18,
-    0
-   ],
-   "ESport Counter-Strike": [
-    13,
-    0
-   ],
-   "ESport Dota": [
-    4,
-    0
-   ],
-   "ESport League of Legends": [
-    0,
-    0
-   ],
-   "eSoccer": [
-    39,
-    0
-   ],
-   "eBasketball": [
-    6,
-    0
-   ],
-   "American Football": [
-    0,
-    0
-   ],
-   "Boxing": [
-    1,
-    0
-   ],
-   "MMA": [
-    0,
-    0
-   ],
-   "Snooker": [
-    0,
-    0
-   ],
-   "Rugby": [
-    0,
-    0
-   ],
-   "Aussie Rules": [
-    0,
-    0
-   ],
-   "Squash": [
-    0,
-    0
-   ],
-   "Baseball": [
-    0,
-    0
-   ],
-   "Beach Volley": [
-    0,
-    0
-   ],
-   "Bandy": [
-    0,
-    0
-   ],
-   "Floorball": [
-    0,
-    0
-   ]
-  },
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 0
-  },
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": false,
-  "fixtures_checked": 0,
-  "fixtures_both": 0,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "replayed": 0,
-  "replay_due": 0,
-  "replay_bets": 0,
-  "snapshots": 0,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 3,
-  "free_calls": 0
- },
- {
   "time": "2026-12-11T06:10:00.306807+00:00",
   "mode": "hu",
   "settled": 0,
@@ -21918,6 +21761,50 @@
   "replay_bets": 0,
   "snapshots": 0,
   "placed": 0,
+  "not_executable": 0,
+  "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-12T07:07:13.730703+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 1,
+  "live_ref": {
+   "kit": {
+    "pinnapi:Ice Hockey": 121
+   },
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 931
+  },
+  "top_ev": [
+   "+7.4% Perth Glory – Melbourne City · 1X2: Perth Glory győz @6.0 (fair 5.585)",
+   "+3.6% Perth Glory – Melbourne City · Ázsiai hendikep: Perth Glory (+1) @1.8 (fair 1.737)",
+   "+2.6% Melbourne Victory – Newcastle Jets · 1X2: Melbourne Victory győz @2.13 (fair 2.076)",
+   "+0.4% Perth Glory – Melbourne City · Ázsiai hendikep: Perth Glory (+0.75) @2.07 (fair 2.062)",
+   "+0.0% Perth Glory – Melbourne City · Ázsiai hendikep: Perth Glory (+1.5) @1.44 (fair 1.44)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 15,
+  "fixtures_both": 10,
+  "rejected_mismatch": 0,
+  "candidates": 1,
+  "steam_fixtures": 0,
+  "classic_checked": 6,
+  "classic_candidates": 5,
+  "top_ev_classic": [
+   "+8.1% Hiroshima – Mikawa Seahorses · Győztes (hosszabbítással): Mikawa Seahorses győz @2.27 (fair 2.101)",
+   "+6.7% Hiroshima – Mikawa Seahorses · Hendikep (hosszabbítással): Mikawa Seahorses (+3.5) @1.84 (fair 1.724)",
+   "+6.3% Hiroshima – Mikawa Seahorses · Hendikep (hosszabbítással): Mikawa Seahorses (+2.5) @1.97 (fair 1.854)",
+   "+3.2% Seoul Thunders – Wonju Dongbu · Összpontszám (hosszabbítással) 172.5: Kevesebb @1.82 (fair 1.763)",
+   "+3.2% Seoul Thunders – Wonju Dongbu · Összpontszám (hosszabbítással) 171.5: Kevesebb @1.9 (fair 1.841)"
+  ],
+  "snapshots": 15,
+  "placed": 1,
   "not_executable": 0,
   "api_calls": 3,
   "free_calls": 0
