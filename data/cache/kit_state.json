@@ -3,7 +3,7 @@
   "1": "2026-12-12T07:38:17.961645+00:00",
   "2": "2026-12-12T04:52:10.126880+00:00",
   "3": "2026-12-12T07:28:11.298521+00:00",
-  "4": "2026-12-12T07:07:13.730703+00:00",
+  "4": "2026-12-12T07:43:17.961016+00:00",
   "5": "2026-12-12T00:03:46.137782+00:00",
   "7": "2026-12-12T02:10:06.545913+00:00",
   "9": "2026-12-11T20:51:44.510473+00:00",
@@ -19,8 +19,8 @@
   },
   "pinnodds": {
    "day": "2026-12-12",
-   "n": 29,
-   "at": "2026-12-12T07:28:11.298521+00:00"
+   "n": 30,
+   "at": "2026-12-12T07:43:17.961016+00:00"
   }
  },
  "events": {
@@ -11434,7 +11434,7 @@
    ]
   },
   "Ice Hockey": {
-   "t": "2026-12-12T07:07:13.730703+00:00",
+   "t": "2026-12-12T07:43:17.961016+00:00",
    "data": [
     {
      "fixtureId": "pin:1641725706",
@@ -11500,10 +11500,28 @@
      "sportName": "Ice Hockey"
     },
     {
+     "fixtureId": "pin:1641747532",
+     "startTime": "2026-12-12T12:00:00Z",
+     "participant1Name": "HIFK",
+     "participant2Name": "Tappara",
+     "tournamentName": "Finland - Suomi Sarja U20",
+     "tournamentId": 1379,
+     "sportName": "Ice Hockey"
+    },
+    {
      "fixtureId": "pin:1641749629",
      "startTime": "2026-12-12T12:00:00Z",
      "participant1Name": "SaiPa",
      "participant2Name": "RoKi",
+     "tournamentName": "Finland - Suomi Sarja U20",
+     "tournamentId": 1379,
+     "sportName": "Ice Hockey"
+    },
+    {
+     "fixtureId": "pin:1641749630",
+     "startTime": "2026-12-12T12:00:00Z",
+     "participant1Name": "Lukko",
+     "participant2Name": "Kiekko-Espoo",
      "tournamentName": "Finland - Suomi Sarja U20",
      "tournamentId": 1379,
      "sportName": "Ice Hockey"
@@ -11527,6 +11545,15 @@
      "sportName": "Ice Hockey"
     },
     {
+     "fixtureId": "pin:1641749690",
+     "startTime": "2026-12-12T13:00:00Z",
+     "participant1Name": "Finland",
+     "participant2Name": "Sweden",
+     "tournamentName": "Europe - Hockey Tour",
+     "tournamentId": 4605,
+     "sportName": "Ice Hockey"
+    },
+    {
      "fixtureId": "pin:1641749718",
      "startTime": "2026-12-12T14:00:00Z",
      "participant1Name": "Neftyanik Almetyevsk",
@@ -11536,10 +11563,28 @@
      "sportName": "Ice Hockey"
     },
     {
+     "fixtureId": "pin:1641749720",
+     "startTime": "2026-12-12T14:00:00Z",
+     "participant1Name": "Ceske Budejovice",
+     "participant2Name": "Litvinov",
+     "tournamentName": "Czech Republic - Extraliga U20",
+     "tournamentId": 222925,
+     "sportName": "Ice Hockey"
+    },
+    {
      "fixtureId": "pin:1641755068",
      "startTime": "2026-12-12T13:00:00Z",
      "participant1Name": "Vitkovice",
      "participant2Name": "HC Kometa Brno",
+     "tournamentName": "Czech Republic - Extraliga U20",
+     "tournamentId": 222925,
+     "sportName": "Ice Hockey"
+    },
+    {
+     "fixtureId": "pin:1641755097",
+     "startTime": "2026-12-12T13:35:00Z",
+     "participant1Name": "Dukla Jihlava",
+     "participant2Name": "Energie Karlovy Vary",
      "tournamentName": "Czech Republic - Extraliga U20",
      "tournamentId": 222925,
      "sportName": "Ice Hockey"
@@ -11590,12 +11635,30 @@
      "sportName": "Ice Hockey"
     },
     {
+     "fixtureId": "pin:1641768042",
+     "startTime": "2026-12-12T15:00:00Z",
+     "participant1Name": "Kalpa",
+     "participant2Name": "Jokerit",
+     "tournamentName": "Finland - SM Liiga",
+     "tournamentId": 1401,
+     "sportName": "Ice Hockey"
+    },
+    {
      "fixtureId": "pin:1641768043",
      "startTime": "2026-12-12T15:00:00Z",
      "participant1Name": "HK Olimpija Ljubljana",
      "participant2Name": "BEMER Pioneers Vorarlberg",
      "tournamentName": "Austria - EHL",
      "tournamentId": 1275,
+     "sportName": "Ice Hockey"
+    },
+    {
+     "fixtureId": "pin:1641768045",
+     "startTime": "2026-12-12T15:00:00Z",
+     "participant1Name": "Kiekko-Espoo",
+     "participant2Name": "Lukko",
+     "tournamentName": "Finland - SM Liiga",
+     "tournamentId": 1401,
      "sportName": "Ice Hockey"
     },
     {
@@ -11612,6 +11675,15 @@
      "startTime": "2026-12-12T15:00:00Z",
      "participant1Name": "Kookoo",
      "participant2Name": "Ilves",
+     "tournamentName": "Finland - SM Liiga",
+     "tournamentId": 1401,
+     "sportName": "Ice Hockey"
+    },
+    {
+     "fixtureId": "pin:1641771072",
+     "startTime": "2026-12-12T15:00:00Z",
+     "participant1Name": "Assat",
+     "participant2Name": "Tappara",
      "tournamentName": "Finland - SM Liiga",
      "tournamentId": 1401,
      "sportName": "Ice Hockey"
@@ -11635,12 +11707,57 @@
      "sportName": "Ice Hockey"
     },
     {
+     "fixtureId": "pin:1641771102",
+     "startTime": "2026-12-12T15:00:00Z",
+     "participant1Name": "KeuPa",
+     "participant2Name": "Pyry",
+     "tournamentName": "Finland - Mestis",
+     "tournamentId": 4529,
+     "sportName": "Ice Hockey"
+    },
+    {
      "fixtureId": "pin:1641771103",
      "startTime": "2026-12-12T15:00:00Z",
      "participant1Name": "Nykopings SK",
      "participant2Name": "Boras HC",
      "tournamentName": "Sweden - HockeyEttan",
      "tournamentId": 217161,
+     "sportName": "Ice Hockey"
+    },
+    {
+     "fixtureId": "pin:1641771105",
+     "startTime": "2026-12-12T15:00:00Z",
+     "participant1Name": "Wings Arlanda HC",
+     "participant2Name": "Hudiksvalls HC",
+     "tournamentName": "Sweden - HockeyEttan",
+     "tournamentId": 217161,
+     "sportName": "Ice Hockey"
+    },
+    {
+     "fixtureId": "pin:1641771106",
+     "startTime": "2026-12-12T15:00:00Z",
+     "participant1Name": "Imatran Kettera",
+     "participant2Name": "Roki",
+     "tournamentName": "Finland - Mestis",
+     "tournamentId": 4529,
+     "sportName": "Ice Hockey"
+    },
+    {
+     "fixtureId": "pin:1641772733",
+     "startTime": "2026-12-12T15:00:00Z",
+     "participant1Name": "HPK",
+     "participant2Name": "Jyp",
+     "tournamentName": "Finland - SM Liiga",
+     "tournamentId": 1401,
+     "sportName": "Ice Hockey"
+    },
+    {
+     "fixtureId": "pin:1641772768",
+     "startTime": "2026-12-12T15:00:00Z",
+     "participant1Name": "Tuto",
+     "participant2Name": "Hermes",
+     "tournamentName": "Finland - Mestis",
+     "tournamentId": 4529,
      "sportName": "Ice Hockey"
     },
     {
@@ -11680,6 +11797,60 @@
      "sportName": "Ice Hockey"
     },
     {
+     "fixtureId": "pin:1641782033",
+     "startTime": "2026-12-12T18:00:00Z",
+     "participant1Name": "Boston Bruins",
+     "participant2Name": "New Jersey Devils",
+     "tournamentName": "NHL",
+     "tournamentId": 1456,
+     "sportName": "Ice Hockey"
+    },
+    {
+     "fixtureId": "pin:1641782034",
+     "startTime": "2026-12-12T18:00:00Z",
+     "participant1Name": "Columbus Blue Jackets",
+     "participant2Name": "Montreal Canadiens",
+     "tournamentName": "NHL",
+     "tournamentId": 1456,
+     "sportName": "Ice Hockey"
+    },
+    {
+     "fixtureId": "pin:1641783627",
+     "startTime": "2026-12-12T16:30:00Z",
+     "participant1Name": "JYP",
+     "participant2Name": "HPK",
+     "tournamentName": "Finland - Suomi Sarja U20",
+     "tournamentId": 1379,
+     "sportName": "Ice Hockey"
+    },
+    {
+     "fixtureId": "pin:1641783649",
+     "startTime": "2026-12-12T14:00:00Z",
+     "participant1Name": "Slovakia",
+     "participant2Name": "Latvia",
+     "tournamentName": "Europe - European Cup of Nations",
+     "tournamentId": 280900,
+     "sportName": "Ice Hockey"
+    },
+    {
+     "fixtureId": "pin:1641791257",
+     "startTime": "2026-12-12T17:00:00Z",
+     "participant1Name": "Switzerland",
+     "participant2Name": "Czech Republic",
+     "tournamentName": "Europe - Hockey Tour",
+     "tournamentId": 4605,
+     "sportName": "Ice Hockey"
+    },
+    {
+     "fixtureId": "pin:1641791263",
+     "startTime": "2026-12-12T17:00:00Z",
+     "participant1Name": "Leksands IF",
+     "participant2Name": "BIK Karlskoga",
+     "tournamentName": "Sweden - Hockey Allsvenskan",
+     "tournamentId": 1512,
+     "sportName": "Ice Hockey"
+    },
+    {
      "fixtureId": "pin:1641791274",
      "startTime": "2026-12-12T17:30:00Z",
      "participant1Name": "Moser Medical Graz 99ers",
@@ -11695,6 +11866,15 @@
      "participant2Name": "Iowa Wild",
      "tournamentName": "USA - American Hockey League",
      "tournamentId": 1264,
+     "sportName": "Ice Hockey"
+    },
+    {
+     "fixtureId": "pin:1641795206",
+     "startTime": "2026-12-13T00:00:00Z",
+     "participant1Name": "Buffalo Sabres",
+     "participant2Name": "Anaheim Ducks",
+     "tournamentName": "NHL",
+     "tournamentId": 1456,
      "sportName": "Ice Hockey"
     },
     {
@@ -11725,12 +11905,57 @@
      "sportName": "Ice Hockey"
     },
     {
+     "fixtureId": "pin:1641795262",
+     "startTime": "2026-12-12T20:30:00Z",
+     "participant1Name": "Tampa Bay Lightning",
+     "participant2Name": "Pittsburgh Penguins",
+     "tournamentName": "NHL",
+     "tournamentId": 1456,
+     "sportName": "Ice Hockey"
+    },
+    {
+     "fixtureId": "pin:1641795306",
+     "startTime": "2026-12-13T00:00:00Z",
+     "participant1Name": "Ottawa Senators",
+     "participant2Name": "Edmonton Oilers",
+     "tournamentName": "NHL",
+     "tournamentId": 1456,
+     "sportName": "Ice Hockey"
+    },
+    {
      "fixtureId": "pin:1641795307",
      "startTime": "2026-12-13T00:00:00Z",
      "participant1Name": "Calgary Wranglers",
      "participant2Name": "Coachella Valley Firebirds",
      "tournamentName": "USA - American Hockey League",
      "tournamentId": 1264,
+     "sportName": "Ice Hockey"
+    },
+    {
+     "fixtureId": "pin:1641797881",
+     "startTime": "2026-12-12T20:30:00Z",
+     "participant1Name": "Minnesota Wild",
+     "participant2Name": "Winnipeg Jets",
+     "tournamentName": "NHL",
+     "tournamentId": 1456,
+     "sportName": "Ice Hockey"
+    },
+    {
+     "fixtureId": "pin:1641797917",
+     "startTime": "2026-12-13T00:00:00Z",
+     "participant1Name": "Chicago Blackhawks",
+     "participant2Name": "Utah Mammoth",
+     "tournamentName": "NHL",
+     "tournamentId": 1456,
+     "sportName": "Ice Hockey"
+    },
+    {
+     "fixtureId": "pin:1641797918",
+     "startTime": "2026-12-13T00:00:00Z",
+     "participant1Name": "Toronto Maple Leafs",
+     "participant2Name": "Vegas Golden Knights",
+     "tournamentName": "NHL",
+     "tournamentId": 1456,
      "sportName": "Ice Hockey"
     },
     {
@@ -11752,12 +11977,39 @@
      "sportName": "Ice Hockey"
     },
     {
+     "fixtureId": "pin:1641797970",
+     "startTime": "2026-12-13T02:00:00Z",
+     "participant1Name": "Colorado Avalanche",
+     "participant2Name": "Washington Capitals",
+     "tournamentName": "NHL",
+     "tournamentId": 1456,
+     "sportName": "Ice Hockey"
+    },
+    {
+     "fixtureId": "pin:1641797978",
+     "startTime": "2026-12-13T03:00:00Z",
+     "participant1Name": "Seattle Kraken",
+     "participant2Name": "Nashville Predators",
+     "tournamentName": "NHL",
+     "tournamentId": 1456,
+     "sportName": "Ice Hockey"
+    },
+    {
      "fixtureId": "pin:1641804953",
      "startTime": "2026-12-13T06:00:00Z",
      "participant1Name": "Sibirskie Snaipery",
      "participant2Name": "Omskie Yastreby",
      "tournamentName": "Russia - Junior Hockey League (MHL)",
      "tournamentId": 149037,
+     "sportName": "Ice Hockey"
+    },
+    {
+     "fixtureId": "pin:1641805377",
+     "startTime": "2026-12-13T01:00:00Z",
+     "participant1Name": "Dallas Stars",
+     "participant2Name": "St. Louis Blues",
+     "tournamentName": "NHL",
+     "tournamentId": 1456,
      "sportName": "Ice Hockey"
     },
     {
@@ -11770,12 +12022,66 @@
      "sportName": "Ice Hockey"
     },
     {
+     "fixtureId": "pin:1641805469",
+     "startTime": "2026-12-13T10:00:00Z",
+     "participant1Name": "HC Akm Tula",
+     "participant2Name": "HC Yugra",
+     "tournamentName": "Russia - Vysshaya hokkeinaya Liga",
+     "tournamentId": 5154,
+     "sportName": "Ice Hockey"
+    },
+    {
      "fixtureId": "pin:1641809861",
      "startTime": "2026-12-13T11:00:00Z",
      "participant1Name": "Irbis Kazan",
      "participant2Name": "Belye Medvedi",
      "tournamentName": "Russia - Junior Hockey League (MHL)",
      "tournamentId": 149037,
+     "sportName": "Ice Hockey"
+    },
+    {
+     "fixtureId": "pin:1641811879",
+     "startTime": "2026-12-13T08:00:00Z",
+     "participant1Name": "Gornyak-UGMK Verkhnyaya Pyshma",
+     "participant2Name": "Yuzhny Ural Orsk",
+     "tournamentName": "Russia - Vysshaya hokkeinaya Liga",
+     "tournamentId": 5154,
+     "sportName": "Ice Hockey"
+    },
+    {
+     "fixtureId": "pin:1641819690",
+     "startTime": "2026-12-13T12:00:00Z",
+     "participant1Name": "Farjestads BK",
+     "participant2Name": "Djurgardens IF",
+     "tournamentName": "Sweden - SDHL Women",
+     "tournamentId": 223040,
+     "sportName": "Ice Hockey"
+    },
+    {
+     "fixtureId": "pin:1641819718",
+     "startTime": "2026-12-13T13:00:00Z",
+     "participant1Name": "MODO Hockey",
+     "participant2Name": "HV 71",
+     "tournamentName": "Sweden - SDHL Women",
+     "tournamentId": 223040,
+     "sportName": "Ice Hockey"
+    },
+    {
+     "fixtureId": "pin:1641819738",
+     "startTime": "2026-12-13T14:00:00Z",
+     "participant1Name": "Esbjerg Energy",
+     "participant2Name": "Aalborg Pirates",
+     "tournamentName": "Denmark - Metal Ligaen",
+     "tournamentId": 1316,
+     "sportName": "Ice Hockey"
+    },
+    {
+     "fixtureId": "pin:1641819755",
+     "startTime": "2026-12-13T14:00:00Z",
+     "participant1Name": "HK Ryazan",
+     "participant2Name": "Rubin Tyumen",
+     "tournamentName": "Russia - Vysshaya hokkeinaya Liga",
+     "tournamentId": 5154,
      "sportName": "Ice Hockey"
     },
     {
@@ -11788,10 +12094,64 @@
      "sportName": "Ice Hockey"
     },
     {
+     "fixtureId": "pin:1641824991",
+     "startTime": "2026-12-13T14:00:00Z",
+     "participant1Name": "SKA-VMF",
+     "participant2Name": "Toros Neftekamsk",
+     "tournamentName": "Russia - Vysshaya hokkeinaya Liga",
+     "tournamentId": 5154,
+     "sportName": "Ice Hockey"
+    },
+    {
      "fixtureId": "pin:1641824996",
      "startTime": "2026-12-13T14:00:00Z",
      "participant1Name": "AZ Havirov",
      "participant2Name": "HC Frydek Mistek",
+     "tournamentName": "Czech Republic - 1. Liga",
+     "tournamentId": 206705,
+     "sportName": "Ice Hockey"
+    },
+    {
+     "fixtureId": "pin:1641825026",
+     "startTime": "2026-12-13T15:00:00Z",
+     "participant1Name": "HK Nove Zamky",
+     "participant2Name": "HK Gladiators Trnava",
+     "tournamentName": "Slovakia - 1. Liga",
+     "tournamentId": 1497,
+     "sportName": "Ice Hockey"
+    },
+    {
+     "fixtureId": "pin:1641825038",
+     "startTime": "2026-12-13T15:00:00Z",
+     "participant1Name": "IF Vallentuna",
+     "participant2Name": "Lindlovens IF",
+     "tournamentName": "Sweden - HockeyEttan",
+     "tournamentId": 217161,
+     "sportName": "Ice Hockey"
+    },
+    {
+     "fixtureId": "pin:1641825042",
+     "startTime": "2026-12-13T15:00:00Z",
+     "participant1Name": "Vasterviks IK",
+     "participant2Name": "HC Dalen",
+     "tournamentName": "Sweden - HockeyEttan",
+     "tournamentId": 217161,
+     "sportName": "Ice Hockey"
+    },
+    {
+     "fixtureId": "pin:1641826449",
+     "startTime": "2026-12-13T14:00:00Z",
+     "participant1Name": "Skelleftea AIK",
+     "participant2Name": "Brynas IF",
+     "tournamentName": "Sweden - SDHL Women",
+     "tournamentId": 223040,
+     "sportName": "Ice Hockey"
+    },
+    {
+     "fixtureId": "pin:1641826493",
+     "startTime": "2026-12-13T15:00:00Z",
+     "participant1Name": "SC Kolin",
+     "participant2Name": "VHK Vsetin",
      "tournamentName": "Czech Republic - 1. Liga",
      "tournamentId": 206705,
      "sportName": "Ice Hockey"
@@ -11806,12 +12166,66 @@
      "sportName": "Ice Hockey"
     },
     {
+     "fixtureId": "pin:1641832717",
+     "startTime": "2026-12-13T15:00:00Z",
+     "participant1Name": "MHC Mountfield Martin",
+     "participant2Name": "HC Detva",
+     "tournamentName": "Slovakia - 1. Liga",
+     "tournamentId": 1497,
+     "sportName": "Ice Hockey"
+    },
+    {
+     "fixtureId": "pin:1641832733",
+     "startTime": "2026-12-13T15:00:00Z",
+     "participant1Name": "Surahammar IF",
+     "participant2Name": "Vasby IK HK",
+     "tournamentName": "Sweden - HockeyEttan",
+     "tournamentId": 217161,
+     "sportName": "Ice Hockey"
+    },
+    {
+     "fixtureId": "pin:1641832809",
+     "startTime": "2026-12-13T16:00:00Z",
+     "participant1Name": "HC TEBS Bratislava",
+     "participant2Name": "HC Topolcany",
+     "tournamentName": "Slovakia - 1. Liga",
+     "tournamentId": 1497,
+     "sportName": "Ice Hockey"
+    },
+    {
+     "fixtureId": "pin:1641834736",
+     "startTime": "2026-12-13T16:00:00Z",
+     "participant1Name": "95 Povazska Bystrica",
+     "participant2Name": "HK Spartak Dubnica",
+     "tournamentName": "Slovakia - 1. Liga",
+     "tournamentId": 1497,
+     "sportName": "Ice Hockey"
+    },
+    {
      "fixtureId": "pin:1641834744",
      "startTime": "2026-12-13T16:00:00Z",
      "participant1Name": "HC Pardubice B",
      "participant2Name": "HC Slavia Prague",
      "tournamentName": "Czech Republic - 1. Liga",
      "tournamentId": 206705,
+     "sportName": "Ice Hockey"
+    },
+    {
+     "fixtureId": "pin:1641836125",
+     "startTime": "2026-12-13T16:00:00Z",
+     "participant1Name": "HK Levice",
+     "participant2Name": "HK 36 Skalica",
+     "tournamentName": "Slovakia - 1. Liga",
+     "tournamentId": 1497,
+     "sportName": "Ice Hockey"
+    },
+    {
+     "fixtureId": "pin:1641837544",
+     "startTime": "2026-12-13T17:00:00Z",
+     "participant1Name": "HK MSK Ziar nad Hronom",
+     "participant2Name": "HC 19 Humenne",
+     "tournamentName": "Slovakia - 1. Liga",
+     "tournamentId": 1497,
      "sportName": "Ice Hockey"
     },
     {
@@ -11839,6 +12253,15 @@
      "participant2Name": "HC Shakhtyor Soligorsk",
      "tournamentName": "Belarus - Extraleague",
      "tournamentId": 1282,
+     "sportName": "Ice Hockey"
+    },
+    {
+     "fixtureId": "pin:1641849794",
+     "startTime": "2026-12-14T15:30:00Z",
+     "participant1Name": "MHC Spartak Max",
+     "participant2Name": "HC Taifun",
+     "tournamentName": "Russia - Junior Hockey League (MHL)",
+     "tournamentId": 149037,
      "sportName": "Ice Hockey"
     },
     {
@@ -12067,6 +12490,15 @@
      "sportName": "Ice Hockey"
     },
     {
+     "fixtureId": "pin:1642029351",
+     "startTime": "2026-12-13T10:00:00Z",
+     "participant1Name": "Zvezda Moscow",
+     "participant2Name": "Olympia",
+     "tournamentName": "Russia - Vysshaya hokkeinaya Liga",
+     "tournamentId": 5154,
+     "sportName": "Ice Hockey"
+    },
+    {
      "fixtureId": "pin:1642029352",
      "startTime": "2026-12-13T08:00:00Z",
      "participant1Name": "JHC Molot",
@@ -12085,444 +12517,12 @@
      "sportName": "Ice Hockey"
     },
     {
-     "fixtureId": "pin:1641749690",
-     "startTime": "2026-12-12T13:00:00Z",
-     "participant1Name": "Finland",
-     "participant2Name": "Sweden",
-     "tournamentName": "Europe - Hockey Tour",
-     "tournamentId": 4605,
-     "sportName": "Ice Hockey"
-    },
-    {
-     "fixtureId": "pin:1641791257",
-     "startTime": "2026-12-12T17:00:00Z",
-     "participant1Name": "Switzerland",
-     "participant2Name": "Czech Republic",
-     "tournamentName": "Europe - Hockey Tour",
-     "tournamentId": 4605,
-     "sportName": "Ice Hockey"
-    },
-    {
-     "fixtureId": "pin:1641783649",
-     "startTime": "2026-12-12T14:00:00Z",
-     "participant1Name": "Slovakia",
-     "participant2Name": "Latvia",
-     "tournamentName": "Europe - European Cup of Nations",
-     "tournamentId": 280900,
-     "sportName": "Ice Hockey"
-    },
-    {
-     "fixtureId": "pin:1641811879",
-     "startTime": "2026-12-13T08:00:00Z",
-     "participant1Name": "Gornyak-UGMK Verkhnyaya Pyshma",
-     "participant2Name": "Yuzhny Ural Orsk",
-     "tournamentName": "Russia - Vysshaya hokkeinaya Liga",
-     "tournamentId": 5154,
-     "sportName": "Ice Hockey"
-    },
-    {
-     "fixtureId": "pin:1641771102",
-     "startTime": "2026-12-12T15:00:00Z",
-     "participant1Name": "KeuPa",
-     "participant2Name": "Pyry",
-     "tournamentName": "Finland - Mestis",
-     "tournamentId": 4529,
-     "sportName": "Ice Hockey"
-    },
-    {
-     "fixtureId": "pin:1641795206",
-     "startTime": "2026-12-13T00:00:00Z",
-     "participant1Name": "Buffalo Sabres",
-     "participant2Name": "Anaheim Ducks",
-     "tournamentName": "NHL",
-     "tournamentId": 1456,
-     "sportName": "Ice Hockey"
-    },
-    {
-     "fixtureId": "pin:1641768042",
-     "startTime": "2026-12-12T15:00:00Z",
-     "participant1Name": "Kalpa",
-     "participant2Name": "Jokerit",
-     "tournamentName": "Finland - SM Liiga",
-     "tournamentId": 1401,
-     "sportName": "Ice Hockey"
-    },
-    {
-     "fixtureId": "pin:1641747532",
-     "startTime": "2026-12-12T12:00:00Z",
-     "participant1Name": "HIFK",
-     "participant2Name": "Tappara",
-     "tournamentName": "Finland - Suomi Sarja U20",
-     "tournamentId": 1379,
-     "sportName": "Ice Hockey"
-    },
-    {
-     "fixtureId": "pin:1641749630",
-     "startTime": "2026-12-12T12:00:00Z",
-     "participant1Name": "Lukko",
-     "participant2Name": "Kiekko-Espoo",
-     "tournamentName": "Finland - Suomi Sarja U20",
-     "tournamentId": 1379,
-     "sportName": "Ice Hockey"
-    },
-    {
-     "fixtureId": "pin:1641749720",
-     "startTime": "2026-12-12T14:00:00Z",
-     "participant1Name": "Ceske Budejovice",
-     "participant2Name": "Litvinov",
-     "tournamentName": "Czech Republic - Extraliga U20",
-     "tournamentId": 222925,
-     "sportName": "Ice Hockey"
-    },
-    {
-     "fixtureId": "pin:1641755097",
-     "startTime": "2026-12-12T13:35:00Z",
-     "participant1Name": "Dukla Jihlava",
-     "participant2Name": "Energie Karlovy Vary",
-     "tournamentName": "Czech Republic - Extraliga U20",
-     "tournamentId": 222925,
-     "sportName": "Ice Hockey"
-    },
-    {
-     "fixtureId": "pin:1641768045",
-     "startTime": "2026-12-12T15:00:00Z",
-     "participant1Name": "Kiekko-Espoo",
-     "participant2Name": "Lukko",
-     "tournamentName": "Finland - SM Liiga",
-     "tournamentId": 1401,
-     "sportName": "Ice Hockey"
-    },
-    {
-     "fixtureId": "pin:1641771072",
-     "startTime": "2026-12-12T15:00:00Z",
-     "participant1Name": "Assat",
-     "participant2Name": "Tappara",
-     "tournamentName": "Finland - SM Liiga",
-     "tournamentId": 1401,
-     "sportName": "Ice Hockey"
-    },
-    {
-     "fixtureId": "pin:1641771106",
-     "startTime": "2026-12-12T15:00:00Z",
-     "participant1Name": "Imatran Kettera",
-     "participant2Name": "Roki",
-     "tournamentName": "Finland - Mestis",
-     "tournamentId": 4529,
-     "sportName": "Ice Hockey"
-    },
-    {
-     "fixtureId": "pin:1641772733",
-     "startTime": "2026-12-12T15:00:00Z",
-     "participant1Name": "HPK",
-     "participant2Name": "Jyp",
-     "tournamentName": "Finland - SM Liiga",
-     "tournamentId": 1401,
-     "sportName": "Ice Hockey"
-    },
-    {
-     "fixtureId": "pin:1641772768",
-     "startTime": "2026-12-12T15:00:00Z",
-     "participant1Name": "Tuto",
-     "participant2Name": "Hermes",
-     "tournamentName": "Finland - Mestis",
-     "tournamentId": 4529,
-     "sportName": "Ice Hockey"
-    },
-    {
-     "fixtureId": "pin:1641782033",
-     "startTime": "2026-12-12T18:00:00Z",
-     "participant1Name": "Boston Bruins",
-     "participant2Name": "New Jersey Devils",
-     "tournamentName": "NHL",
-     "tournamentId": 1456,
-     "sportName": "Ice Hockey"
-    },
-    {
-     "fixtureId": "pin:1641782034",
-     "startTime": "2026-12-12T18:00:00Z",
-     "participant1Name": "Columbus Blue Jackets",
-     "participant2Name": "Montreal Canadiens",
-     "tournamentName": "NHL",
-     "tournamentId": 1456,
-     "sportName": "Ice Hockey"
-    },
-    {
-     "fixtureId": "pin:1641783627",
-     "startTime": "2026-12-12T16:30:00Z",
-     "participant1Name": "JYP",
-     "participant2Name": "HPK",
-     "tournamentName": "Finland - Suomi Sarja U20",
-     "tournamentId": 1379,
-     "sportName": "Ice Hockey"
-    },
-    {
-     "fixtureId": "pin:1641795262",
-     "startTime": "2026-12-12T20:30:00Z",
-     "participant1Name": "Tampa Bay Lightning",
-     "participant2Name": "Pittsburgh Penguins",
-     "tournamentName": "NHL",
-     "tournamentId": 1456,
-     "sportName": "Ice Hockey"
-    },
-    {
-     "fixtureId": "pin:1641795306",
-     "startTime": "2026-12-13T00:00:00Z",
-     "participant1Name": "Ottawa Senators",
-     "participant2Name": "Edmonton Oilers",
-     "tournamentName": "NHL",
-     "tournamentId": 1456,
-     "sportName": "Ice Hockey"
-    },
-    {
-     "fixtureId": "pin:1641797881",
-     "startTime": "2026-12-12T20:30:00Z",
-     "participant1Name": "Minnesota Wild",
-     "participant2Name": "Winnipeg Jets",
-     "tournamentName": "NHL",
-     "tournamentId": 1456,
-     "sportName": "Ice Hockey"
-    },
-    {
-     "fixtureId": "pin:1641797917",
-     "startTime": "2026-12-13T00:00:00Z",
-     "participant1Name": "Chicago Blackhawks",
-     "participant2Name": "Utah Mammoth",
-     "tournamentName": "NHL",
-     "tournamentId": 1456,
-     "sportName": "Ice Hockey"
-    },
-    {
-     "fixtureId": "pin:1641797918",
-     "startTime": "2026-12-13T00:00:00Z",
-     "participant1Name": "Toronto Maple Leafs",
-     "participant2Name": "Vegas Golden Knights",
-     "tournamentName": "NHL",
-     "tournamentId": 1456,
-     "sportName": "Ice Hockey"
-    },
-    {
-     "fixtureId": "pin:1641797970",
-     "startTime": "2026-12-13T02:00:00Z",
-     "participant1Name": "Colorado Avalanche",
-     "participant2Name": "Washington Capitals",
-     "tournamentName": "NHL",
-     "tournamentId": 1456,
-     "sportName": "Ice Hockey"
-    },
-    {
-     "fixtureId": "pin:1641797978",
-     "startTime": "2026-12-13T03:00:00Z",
-     "participant1Name": "Seattle Kraken",
-     "participant2Name": "Nashville Predators",
-     "tournamentName": "NHL",
-     "tournamentId": 1456,
-     "sportName": "Ice Hockey"
-    },
-    {
-     "fixtureId": "pin:1641805377",
-     "startTime": "2026-12-13T01:00:00Z",
-     "participant1Name": "Dallas Stars",
-     "participant2Name": "St. Louis Blues",
-     "tournamentName": "NHL",
-     "tournamentId": 1456,
-     "sportName": "Ice Hockey"
-    },
-    {
-     "fixtureId": "pin:1641805469",
-     "startTime": "2026-12-13T10:00:00Z",
-     "participant1Name": "HC Akm Tula",
-     "participant2Name": "HC Yugra",
-     "tournamentName": "Russia - Vysshaya hokkeinaya Liga",
-     "tournamentId": 5154,
-     "sportName": "Ice Hockey"
-    },
-    {
-     "fixtureId": "pin:1641819690",
-     "startTime": "2026-12-13T12:00:00Z",
-     "participant1Name": "Farjestads BK",
-     "participant2Name": "Djurgardens IF",
-     "tournamentName": "Sweden - SDHL Women",
-     "tournamentId": 223040,
-     "sportName": "Ice Hockey"
-    },
-    {
-     "fixtureId": "pin:1641819718",
-     "startTime": "2026-12-13T13:00:00Z",
-     "participant1Name": "MODO Hockey",
-     "participant2Name": "HV 71",
-     "tournamentName": "Sweden - SDHL Women",
-     "tournamentId": 223040,
-     "sportName": "Ice Hockey"
-    },
-    {
-     "fixtureId": "pin:1641819755",
-     "startTime": "2026-12-13T14:00:00Z",
-     "participant1Name": "HK Ryazan",
-     "participant2Name": "Rubin Tyumen",
-     "tournamentName": "Russia - Vysshaya hokkeinaya Liga",
-     "tournamentId": 5154,
-     "sportName": "Ice Hockey"
-    },
-    {
-     "fixtureId": "pin:1641824991",
-     "startTime": "2026-12-13T14:00:00Z",
-     "participant1Name": "SKA-VMF",
-     "participant2Name": "Toros Neftekamsk",
-     "tournamentName": "Russia - Vysshaya hokkeinaya Liga",
-     "tournamentId": 5154,
-     "sportName": "Ice Hockey"
-    },
-    {
-     "fixtureId": "pin:1641825026",
-     "startTime": "2026-12-13T15:00:00Z",
-     "participant1Name": "HK Nove Zamky",
-     "participant2Name": "HK Gladiators Trnava",
-     "tournamentName": "Slovakia - 1. Liga",
-     "tournamentId": 1497,
-     "sportName": "Ice Hockey"
-    },
-    {
-     "fixtureId": "pin:1641826449",
-     "startTime": "2026-12-13T14:00:00Z",
-     "participant1Name": "Skelleftea AIK",
-     "participant2Name": "Brynas IF",
-     "tournamentName": "Sweden - SDHL Women",
-     "tournamentId": 223040,
-     "sportName": "Ice Hockey"
-    },
-    {
-     "fixtureId": "pin:1641826493",
-     "startTime": "2026-12-13T15:00:00Z",
-     "participant1Name": "SC Kolin",
-     "participant2Name": "VHK Vsetin",
-     "tournamentName": "Czech Republic - 1. Liga",
-     "tournamentId": 206705,
-     "sportName": "Ice Hockey"
-    },
-    {
-     "fixtureId": "pin:1641832717",
-     "startTime": "2026-12-13T15:00:00Z",
-     "participant1Name": "MHC Mountfield Martin",
-     "participant2Name": "HC Detva",
-     "tournamentName": "Slovakia - 1. Liga",
-     "tournamentId": 1497,
-     "sportName": "Ice Hockey"
-    },
-    {
-     "fixtureId": "pin:1641832809",
-     "startTime": "2026-12-13T16:00:00Z",
-     "participant1Name": "HC TEBS Bratislava",
-     "participant2Name": "HC Topolcany",
-     "tournamentName": "Slovakia - 1. Liga",
-     "tournamentId": 1497,
-     "sportName": "Ice Hockey"
-    },
-    {
-     "fixtureId": "pin:1641834736",
-     "startTime": "2026-12-13T16:00:00Z",
-     "participant1Name": "95 Povazska Bystrica",
-     "participant2Name": "HK Spartak Dubnica",
-     "tournamentName": "Slovakia - 1. Liga",
-     "tournamentId": 1497,
-     "sportName": "Ice Hockey"
-    },
-    {
-     "fixtureId": "pin:1641836125",
-     "startTime": "2026-12-13T16:00:00Z",
-     "participant1Name": "HK Levice",
-     "participant2Name": "HK 36 Skalica",
-     "tournamentName": "Slovakia - 1. Liga",
-     "tournamentId": 1497,
-     "sportName": "Ice Hockey"
-    },
-    {
-     "fixtureId": "pin:1641837544",
-     "startTime": "2026-12-13T17:00:00Z",
-     "participant1Name": "HK MSK Ziar nad Hronom",
-     "participant2Name": "HC 19 Humenne",
-     "tournamentName": "Slovakia - 1. Liga",
-     "tournamentId": 1497,
-     "sportName": "Ice Hockey"
-    },
-    {
-     "fixtureId": "pin:1641849794",
-     "startTime": "2026-12-14T15:30:00Z",
-     "participant1Name": "MHC Spartak Max",
-     "participant2Name": "HC Taifun",
-     "tournamentName": "Russia - Junior Hockey League (MHL)",
-     "tournamentId": 149037,
-     "sportName": "Ice Hockey"
-    },
-    {
-     "fixtureId": "pin:1642029351",
-     "startTime": "2026-12-13T10:00:00Z",
-     "participant1Name": "Zvezda Moscow",
-     "participant2Name": "Olympia",
-     "tournamentName": "Russia - Vysshaya hokkeinaya Liga",
-     "tournamentId": 5154,
-     "sportName": "Ice Hockey"
-    },
-    {
      "fixtureId": "pin:1642041613",
      "startTime": "2026-12-13T10:00:00Z",
      "participant1Name": "HK Dinamo St. Petersburg",
      "participant2Name": "Izhstal Izhevsk",
      "tournamentName": "Russia - Vysshaya hokkeinaya Liga",
      "tournamentId": 5154,
-     "sportName": "Ice Hockey"
-    },
-    {
-     "fixtureId": "pin:1641771105",
-     "startTime": "2026-12-12T15:00:00Z",
-     "participant1Name": "Wings Arlanda HC",
-     "participant2Name": "Hudiksvalls HC",
-     "tournamentName": "Sweden - HockeyEttan",
-     "tournamentId": 217161,
-     "sportName": "Ice Hockey"
-    },
-    {
-     "fixtureId": "pin:1641791263",
-     "startTime": "2026-12-12T17:00:00Z",
-     "participant1Name": "Leksands IF",
-     "participant2Name": "BIK Karlskoga",
-     "tournamentName": "Sweden - Hockey Allsvenskan",
-     "tournamentId": 1512,
-     "sportName": "Ice Hockey"
-    },
-    {
-     "fixtureId": "pin:1641819738",
-     "startTime": "2026-12-13T14:00:00Z",
-     "participant1Name": "Esbjerg Energy",
-     "participant2Name": "Aalborg Pirates",
-     "tournamentName": "Denmark - Metal Ligaen",
-     "tournamentId": 1316,
-     "sportName": "Ice Hockey"
-    },
-    {
-     "fixtureId": "pin:1641825038",
-     "startTime": "2026-12-13T15:00:00Z",
-     "participant1Name": "IF Vallentuna",
-     "participant2Name": "Lindlovens IF",
-     "tournamentName": "Sweden - HockeyEttan",
-     "tournamentId": 217161,
-     "sportName": "Ice Hockey"
-    },
-    {
-     "fixtureId": "pin:1641825042",
-     "startTime": "2026-12-13T15:00:00Z",
-     "participant1Name": "Vasterviks IK",
-     "participant2Name": "HC Dalen",
-     "tournamentName": "Sweden - HockeyEttan",
-     "tournamentId": 217161,
-     "sportName": "Ice Hockey"
-    },
-    {
-     "fixtureId": "pin:1641832733",
-     "startTime": "2026-12-13T15:00:00Z",
-     "participant1Name": "Surahammar IF",
-     "participant2Name": "Vasby IK HK",
-     "tournamentName": "Sweden - HockeyEttan",
-     "tournamentId": 217161,
      "sportName": "Ice Hockey"
     }
    ]
@@ -188404,6 +188404,9333 @@
      {
       "home": 1.598,
       "away": 2.32
+     }
+    ]
+   ]
+  },
+  "pin:1641725706": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.763,
+      "away": 1.909
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 2.27,
+      "draw": 3.4,
+      "away": 2.49
+     }
+    ],
+    [
+     "ou",
+     4.0,
+     {
+      "over": 1.549,
+      "under": 2.18
+     }
+    ],
+    [
+     "ou",
+     4.5,
+     {
+      "over": 1.9,
+      "under": 1.769
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 2.32,
+      "under": 1.483
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 2.24,
+      "away": 1.537
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 2.78,
+      "away": 1.338
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 1.751,
+      "away": 1.925
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.448,
+      "away": 2.44
+     }
+    ],
+    [
+     "ah",
+     1.0,
+     {
+      "home": 1.272,
+      "away": 3.06
+     }
+    ]
+   ]
+  },
+  "pin:1641725730": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 2.78,
+      "away": 1.389
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 3.83,
+      "draw": 4.08,
+      "away": 1.666
+     }
+    ],
+    [
+     "ou",
+     4.0,
+     {
+      "over": 1.408,
+      "under": 2.65
+     }
+    ],
+    [
+     "ou",
+     4.5,
+     {
+      "over": 1.729,
+      "under": 2.03
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 2.03,
+      "under": 1.709
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 2.12,
+      "away": 1.666
+     }
+    ],
+    [
+     "ah",
+     1.0,
+     {
+      "home": 1.877,
+      "away": 1.862
+     }
+    ],
+    [
+     "ah",
+     1.5,
+     {
+      "home": 1.68,
+      "away": 2.1
+     }
+    ]
+   ]
+  },
+  "pin:1641727801": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.458,
+      "away": 2.72
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 1.751,
+      "draw": 4.44,
+      "away": 3.62
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 1.714,
+      "under": 2.11
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 2.07,
+      "under": 1.769
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 2.56,
+      "under": 1.49
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 1.751,
+      "away": 2.09
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 2.01,
+      "away": 1.819
+     }
+    ],
+    [
+     "ah",
+     -1.5,
+     {
+      "home": 2.31,
+      "away": 1.625
+     }
+    ],
+    [
+     "ah",
+     -2.0,
+     {
+      "home": 2.87,
+      "away": 1.416
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 1.409,
+      "away": 2.9
+     }
+    ]
+   ]
+  },
+  "pin:1641729535": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.526,
+      "away": 2.52
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 1.84,
+      "draw": 4.29,
+      "away": 3.38
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 1.704,
+      "under": 2.13
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 2.04,
+      "under": 1.787
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 2.51,
+      "under": 1.51
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 1.84,
+      "away": 1.98
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 2.16,
+      "away": 1.709
+     }
+    ],
+    [
+     "ah",
+     -1.5,
+     {
+      "home": 2.48,
+      "away": 1.543
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 1.469,
+      "away": 2.69
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.326,
+      "away": 3.3
+     }
+    ]
+   ]
+  },
+  "pin:1641729537": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.495,
+      "away": 2.61
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 1.813,
+      "draw": 4.23,
+      "away": 3.53
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 1.68,
+      "under": 2.16
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 2.01,
+      "under": 1.819
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 2.44,
+      "under": 1.537
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 1.813,
+      "away": 2.02
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 2.08,
+      "away": 1.763
+     }
+    ],
+    [
+     "ah",
+     -1.5,
+     {
+      "home": 2.36,
+      "away": 1.595
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 1.436,
+      "away": 2.8
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.303,
+      "away": 3.43
+     }
+    ]
+   ]
+  },
+  "pin:1641729542": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 2.09,
+      "away": 1.757
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 2.74,
+      "draw": 3.92,
+      "away": 2.22
+     }
+    ],
+    [
+     "ou",
+     4.5,
+     {
+      "over": 1.689,
+      "under": 2.14
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 2.01,
+      "under": 1.813
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 2.36,
+      "under": 1.571
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 2.71,
+      "away": 1.462
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 3.56,
+      "away": 1.284
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 2.13,
+      "away": 1.724
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.675,
+      "away": 2.21
+     }
+    ],
+    [
+     "ah",
+     1.0,
+     {
+      "home": 1.469,
+      "away": 2.69
+     }
+    ]
+   ]
+  },
+  "pin:1641729553": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.9,
+      "away": 1.84
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 2.38,
+      "draw": 4.01,
+      "away": 2.3
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 1.645,
+      "under": 2.12
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 1.943,
+      "under": 1.8
+     }
+    ],
+    [
+     "ou",
+     6.5,
+     {
+      "over": 2.28,
+      "under": 1.555
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 2.36,
+      "away": 1.54
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 1.9,
+      "away": 1.84
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.574,
+      "away": 2.29
+     }
+    ]
+   ]
+  },
+  "pin:1641747532": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.338,
+      "away": 2.98
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 1.571,
+      "draw": 4.49,
+      "away": 4.04
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 1.662,
+      "under": 2.09
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 1.97,
+      "under": 1.775
+     }
+    ],
+    [
+     "ou",
+     6.5,
+     {
+      "over": 2.31,
+      "under": 1.54
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 1.704,
+      "away": 2.07
+     }
+    ],
+    [
+     "ah",
+     -1.5,
+     {
+      "home": 1.9,
+      "away": 1.84
+     }
+    ],
+    [
+     "ah",
+     -2.0,
+     {
+      "home": 2.23,
+      "away": 1.606
+     }
+    ]
+   ]
+  },
+  "pin:1641749629": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.067,
+      "away": 6.24
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 1.142,
+      "draw": 7.6,
+      "away": 10.96
+     }
+    ],
+    [
+     "ou",
+     6.5,
+     {
+      "over": 1.617,
+      "under": 2.16
+     }
+    ],
+    [
+     "ou",
+     7.0,
+     {
+      "over": 1.826,
+      "under": 1.917
+     }
+    ],
+    [
+     "ou",
+     7.5,
+     {
+      "over": 2.07,
+      "under": 1.68
+     }
+    ],
+    [
+     "ah",
+     -3.0,
+     {
+      "home": 1.602,
+      "away": 2.23
+     }
+    ],
+    [
+     "ah",
+     -3.5,
+     {
+      "home": 1.884,
+      "away": 1.854
+     }
+    ],
+    [
+     "ah",
+     -4.0,
+     {
+      "home": 2.22,
+      "away": 1.606
+     }
+    ]
+   ]
+  },
+  "pin:1641749630": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.709,
+      "away": 2.06
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 2.13,
+      "draw": 3.91,
+      "away": 2.63
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 1.632,
+      "under": 2.14
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 1.925,
+      "under": 1.813
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 2.36,
+      "under": 1.515
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 2.12,
+      "away": 1.666
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 1.689,
+      "away": 2.09
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.448,
+      "away": 2.59
+     }
+    ]
+   ]
+  },
+  "pin:1641749631": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.049,
+      "away": 7.03
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 1.109,
+      "draw": 8.62,
+      "away": 13.14
+     }
+    ],
+    [
+     "ou",
+     7.0,
+     {
+      "over": 1.709,
+      "under": 2.03
+     }
+    ],
+    [
+     "ou",
+     7.5,
+     {
+      "over": 1.952,
+      "under": 1.793
+     }
+    ],
+    [
+     "ou",
+     8.0,
+     {
+      "over": 2.25,
+      "under": 1.568
+     }
+    ],
+    [
+     "ah",
+     -3.5,
+     {
+      "home": 1.714,
+      "away": 2.05
+     }
+    ],
+    [
+     "ah",
+     -4.0,
+     {
+      "home": 1.97,
+      "away": 1.781
+     }
+    ],
+    [
+     "ah",
+     -4.5,
+     {
+      "home": 2.26,
+      "away": 1.588
+     }
+    ]
+   ]
+  },
+  "pin:1641749675": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.943,
+      "away": 1.735
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 2.52,
+      "draw": 3.44,
+      "away": 2.22
+     }
+    ],
+    [
+     "ou",
+     4.0,
+     {
+      "over": 1.46,
+      "under": 2.36
+     }
+    ],
+    [
+     "ou",
+     4.5,
+     {
+      "over": 1.793,
+      "under": 1.877
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 2.14,
+      "under": 1.574
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 2.47,
+      "away": 1.436
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 3.09,
+      "away": 1.266
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 1.961,
+      "away": 1.719
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.561,
+      "away": 2.2
+     }
+    ],
+    [
+     "ah",
+     1.0,
+     {
+      "home": 1.363,
+      "away": 2.69
+     }
+    ]
+   ]
+  },
+  "pin:1641749690": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 2.05,
+      "away": 1.757
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 2.64,
+      "draw": 3.91,
+      "away": 2.22
+     }
+    ],
+    [
+     "ou",
+     4.5,
+     {
+      "over": 1.628,
+      "under": 2.2
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 1.909,
+      "under": 1.877
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 2.24,
+      "under": 1.606
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 2.61,
+      "away": 1.473
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 3.25,
+      "away": 1.315
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 2.07,
+      "away": 1.74
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.649,
+      "away": 2.21
+     }
+    ],
+    [
+     "ah",
+     1.0,
+     {
+      "home": 1.456,
+      "away": 2.66
+     }
+    ]
+   ]
+  },
+  "pin:1641749718": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.355,
+      "away": 2.72
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 1.636,
+      "draw": 3.75,
+      "away": 3.8
+     }
+    ],
+    [
+     "ou",
+     4.0,
+     {
+      "over": 1.448,
+      "under": 2.39
+     }
+    ],
+    [
+     "ou",
+     4.5,
+     {
+      "over": 1.769,
+      "under": 1.9
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 2.1,
+      "under": 1.595
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 1.636,
+      "away": 2.07
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 1.869,
+      "away": 1.8
+     }
+    ],
+    [
+     "ah",
+     -1.5,
+     {
+      "home": 2.15,
+      "away": 1.591
+     }
+    ],
+    [
+     "ah",
+     -2.0,
+     {
+      "home": 2.66,
+      "away": 1.374
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 1.295,
+      "away": 2.95
+     }
+    ]
+   ]
+  },
+  "pin:1641749720": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.358,
+      "away": 2.89
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 1.606,
+      "draw": 4.39,
+      "away": 3.9
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 1.657,
+      "under": 2.1
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 1.943,
+      "under": 1.8
+     }
+    ],
+    [
+     "ou",
+     6.5,
+     {
+      "over": 2.25,
+      "under": 1.568
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 1.751,
+      "away": 2.0
+     }
+    ],
+    [
+     "ah",
+     -1.5,
+     {
+      "home": 1.961,
+      "away": 1.787
+     }
+    ],
+    [
+     "ah",
+     -2.0,
+     {
+      "home": 2.31,
+      "away": 1.561
+     }
+    ]
+   ]
+  },
+  "pin:1641755068": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.917,
+      "away": 1.819
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 2.44,
+      "draw": 3.84,
+      "away": 2.3
+     }
+    ],
+    [
+     "ou",
+     4.5,
+     {
+      "over": 1.523,
+      "under": 2.34
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 1.74,
+      "under": 2.02
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 2.04,
+      "under": 1.694
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 2.41,
+      "away": 1.512
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 1.925,
+      "away": 1.813
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.574,
+      "away": 2.28
+     }
+    ]
+   ]
+  },
+  "pin:1641755097": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 2.55,
+      "away": 1.458
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 3.37,
+      "draw": 4.12,
+      "away": 1.763
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 1.54,
+      "under": 2.31
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 1.826,
+      "under": 1.909
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 2.17,
+      "under": 1.609
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.99,
+      "away": 1.763
+     }
+    ],
+    [
+     "ah",
+     1.0,
+     {
+      "home": 1.769,
+      "away": 1.98
+     }
+    ],
+    [
+     "ah",
+     1.5,
+     {
+      "home": 1.613,
+      "away": 2.21
+     }
+    ]
+   ]
+  },
+  "pin:1641755117": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.387,
+      "away": 2.99
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 1.657,
+      "draw": 4.47,
+      "away": 4.08
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 1.546,
+      "under": 2.42
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 1.84,
+      "under": 1.99
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 2.18,
+      "under": 1.666
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 1.657,
+      "away": 2.24
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 1.833,
+      "away": 1.99
+     }
+    ],
+    [
+     "ah",
+     -1.5,
+     {
+      "home": 2.07,
+      "away": 1.769
+     }
+    ],
+    [
+     "ah",
+     -2.0,
+     {
+      "home": 2.51,
+      "away": 1.531
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 1.334,
+      "away": 3.25
+     }
+    ]
+   ]
+  },
+  "pin:1641755119": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.684,
+      "away": 2.09
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 2.09,
+      "draw": 3.95,
+      "away": 2.68
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 1.671,
+      "under": 2.07
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 1.99,
+      "under": 1.763
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 2.44,
+      "under": 1.483
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 2.09,
+      "away": 1.689
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 2.43,
+      "away": 1.505
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 1.662,
+      "away": 2.13
+     }
+    ]
+   ]
+  },
+  "pin:1641767993": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.746,
+      "away": 2.01
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 2.19,
+      "draw": 3.84,
+      "away": 2.57
+     }
+    ],
+    [
+     "ou",
+     4.5,
+     {
+      "over": 1.546,
+      "under": 2.3
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 1.775,
+      "under": 1.97
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 2.08,
+      "under": 1.666
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 2.18,
+      "away": 1.628
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 1.729,
+      "away": 2.03
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.467,
+      "away": 2.54
+     }
+    ]
+   ]
+  },
+  "pin:1641767995": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.138,
+      "away": 4.6
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 1.297,
+      "draw": 4.9,
+      "away": 7.68
+     }
+    ],
+    [
+     "ou",
+     4.0,
+     {
+      "over": 1.628,
+      "under": 2.14
+     }
+    ],
+    [
+     "ou",
+     4.5,
+     {
+      "over": 2.0,
+      "under": 1.751
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 2.45,
+      "under": 1.478
+     }
+    ],
+    [
+     "ah",
+     -1.5,
+     {
+      "home": 1.609,
+      "away": 2.21
+     }
+    ],
+    [
+     "ah",
+     -2.0,
+     {
+      "home": 1.884,
+      "away": 1.854
+     }
+    ],
+    [
+     "ah",
+     -2.5,
+     {
+      "home": 2.26,
+      "away": 1.588
+     }
+    ]
+   ]
+  },
+  "pin:1641768009": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 2.11,
+      "away": 1.675
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 2.69,
+      "draw": 3.96,
+      "away": 2.08
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 1.497,
+      "under": 2.4
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 1.781,
+      "under": 1.97
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 2.1,
+      "under": 1.657
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 2.14,
+      "away": 1.653
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.699,
+      "away": 2.07
+     }
+    ],
+    [
+     "ah",
+     1.0,
+     {
+      "home": 1.502,
+      "away": 2.44
+     }
+    ]
+   ]
+  },
+  "pin:1641768042": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.729,
+      "away": 2.09
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 2.24,
+      "draw": 3.56,
+      "away": 2.8
+     }
+    ],
+    [
+     "ou",
+     4.5,
+     {
+      "over": 1.558,
+      "under": 2.31
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 1.793,
+      "under": 2.0
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 2.09,
+      "under": 1.689
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 2.2,
+      "away": 1.621
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 2.64,
+      "away": 1.431
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 1.699,
+      "away": 2.13
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.413,
+      "away": 2.7
+     }
+    ],
+    [
+     "ah",
+     1.0,
+     {
+      "home": 1.263,
+      "away": 3.38
+     }
+    ]
+   ]
+  },
+  "pin:1641768043": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.095,
+      "away": 6.62
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 1.187,
+      "draw": 7.54,
+      "away": 10.93
+     }
+    ],
+    [
+     "ou",
+     6.5,
+     {
+      "over": 1.757,
+      "under": 2.05
+     }
+    ],
+    [
+     "ou",
+     7.0,
+     {
+      "over": 2.05,
+      "under": 1.781
+     }
+    ],
+    [
+     "ou",
+     7.5,
+     {
+      "over": 2.34,
+      "under": 1.584
+     }
+    ],
+    [
+     "ah",
+     -2.0,
+     {
+      "home": 1.369,
+      "away": 3.07
+     }
+    ],
+    [
+     "ah",
+     -2.5,
+     {
+      "home": 1.549,
+      "away": 2.46
+     }
+    ],
+    [
+     "ah",
+     -3.0,
+     {
+      "home": 1.793,
+      "away": 2.04
+     }
+    ],
+    [
+     "ah",
+     -3.5,
+     {
+      "home": 2.18,
+      "away": 1.699
+     }
+    ],
+    [
+     "ah",
+     -4.0,
+     {
+      "home": 2.72,
+      "away": 1.458
+     }
+    ]
+   ]
+  },
+  "pin:1641768045": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 2.0,
+      "away": 1.8
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 2.64,
+      "draw": 3.58,
+      "away": 2.35
+     }
+    ],
+    [
+     "ou",
+     4.5,
+     {
+      "over": 1.543,
+      "under": 2.35
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 1.757,
+      "under": 2.05
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 2.04,
+      "under": 1.724
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 2.55,
+      "away": 1.46
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 3.18,
+      "away": 1.297
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 2.01,
+      "away": 1.787
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.568,
+      "away": 2.29
+     }
+    ],
+    [
+     "ah",
+     1.0,
+     {
+      "home": 1.392,
+      "away": 2.77
+     }
+    ]
+   ]
+  },
+  "pin:1641768080": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 2.45,
+      "away": 1.497
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 3.22,
+      "draw": 4.06,
+      "away": 1.819
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 1.578,
+      "under": 2.23
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 1.877,
+      "under": 1.862
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 2.25,
+      "under": 1.571
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 2.57,
+      "away": 1.454
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.917,
+      "away": 1.819
+     }
+    ],
+    [
+     "ah",
+     1.0,
+     {
+      "home": 1.704,
+      "away": 2.06
+     }
+    ]
+   ]
+  },
+  "pin:1641771071": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 3.42,
+      "away": 1.285
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 5.0,
+      "draw": 4.44,
+      "away": 1.515
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 1.574,
+      "under": 2.28
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 1.862,
+      "under": 1.925
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 2.23,
+      "under": 1.606
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 2.45,
+      "away": 1.497
+     }
+    ],
+    [
+     "ah",
+     1.0,
+     {
+      "home": 2.23,
+      "away": 1.606
+     }
+    ],
+    [
+     "ah",
+     1.5,
+     {
+      "home": 1.99,
+      "away": 1.806
+     }
+    ],
+    [
+     "ah",
+     2.0,
+     {
+      "home": 1.709,
+      "away": 2.06
+     }
+    ],
+    [
+     "ah",
+     2.5,
+     {
+      "home": 1.546,
+      "away": 2.34
+     }
+    ]
+   ]
+  },
+  "pin:1641771072": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 2.15,
+      "away": 1.684
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 2.91,
+      "draw": 3.48,
+      "away": 2.2
+     }
+    ],
+    [
+     "ou",
+     4.5,
+     {
+      "over": 1.694,
+      "under": 2.08
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 2.02,
+      "under": 1.781
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 2.33,
+      "under": 1.552
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 2.79,
+      "away": 1.386
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 2.17,
+      "away": 1.641
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.657,
+      "away": 2.2
+     }
+    ],
+    [
+     "ah",
+     1.0,
+     {
+      "home": 1.434,
+      "away": 2.63
+     }
+    ],
+    [
+     "ah",
+     1.5,
+     {
+      "home": 1.347,
+      "away": 2.94
+     }
+    ]
+   ]
+  },
+  "pin:1641771085": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.188,
+      "away": 3.98
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 1.35,
+      "draw": 4.99,
+      "away": 6.04
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 1.662,
+      "under": 2.09
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 1.934,
+      "under": 1.806
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 2.37,
+      "under": 1.512
+     }
+    ],
+    [
+     "ah",
+     -1.5,
+     {
+      "home": 1.606,
+      "away": 2.22
+     }
+    ],
+    [
+     "ah",
+     -2.0,
+     {
+      "home": 1.826,
+      "away": 1.917
+     }
+    ],
+    [
+     "ah",
+     -2.5,
+     {
+      "home": 2.13,
+      "away": 1.662
+     }
+    ]
+   ]
+  },
+  "pin:1641771089": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.411,
+      "away": 2.7
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 1.675,
+      "draw": 4.36,
+      "away": 3.57
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 1.609,
+      "under": 2.17
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 1.862,
+      "under": 1.877
+     }
+    ],
+    [
+     "ou",
+     6.5,
+     {
+      "over": 2.16,
+      "under": 1.617
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 1.675,
+      "away": 2.11
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 1.84,
+      "away": 1.9
+     }
+    ],
+    [
+     "ah",
+     -1.5,
+     {
+      "home": 2.04,
+      "away": 1.724
+     }
+    ]
+   ]
+  },
+  "pin:1641771102": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.666,
+      "away": 2.12
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 2.04,
+      "draw": 4.11,
+      "away": 2.69
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 1.684,
+      "under": 2.06
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 2.01,
+      "under": 1.74
+     }
+    ],
+    [
+     "ou",
+     6.5,
+     {
+      "over": 2.36,
+      "under": 1.518
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 2.04,
+      "away": 1.724
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 2.35,
+      "away": 1.543
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 1.641,
+      "away": 2.16
+     }
+    ]
+   ]
+  },
+  "pin:1641771103": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 5.81,
+      "away": 1.08
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 10.36,
+      "draw": 6.6,
+      "away": 1.173
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 1.546,
+      "under": 2.29
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 1.826,
+      "under": 1.917
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 2.13,
+      "under": 1.636
+     }
+    ],
+    [
+     "ah",
+     2.5,
+     {
+      "home": 2.16,
+      "away": 1.641
+     }
+    ],
+    [
+     "ah",
+     3.0,
+     {
+      "home": 1.826,
+      "away": 1.917
+     }
+    ],
+    [
+     "ah",
+     3.5,
+     {
+      "home": 1.588,
+      "away": 2.26
+     }
+    ]
+   ]
+  },
+  "pin:1641771105": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 9.45,
+      "away": 1.019
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 21.48,
+      "draw": 12.33,
+      "away": 1.051
+     }
+    ],
+    [
+     "ou",
+     7.5,
+     {
+      "over": 1.671,
+      "under": 2.08
+     }
+    ],
+    [
+     "ou",
+     8.0,
+     {
+      "over": 1.877,
+      "under": 1.862
+     }
+    ],
+    [
+     "ou",
+     8.5,
+     {
+      "over": 2.09,
+      "under": 1.666
+     }
+    ],
+    [
+     "ah",
+     4.5,
+     {
+      "home": 2.17,
+      "away": 1.641
+     }
+    ],
+    [
+     "ah",
+     5.0,
+     {
+      "home": 1.925,
+      "away": 1.813
+     }
+    ],
+    [
+     "ah",
+     5.5,
+     {
+      "home": 1.719,
+      "away": 2.04
+     }
+    ]
+   ]
+  },
+  "pin:1641771106": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.877,
+      "away": 1.862
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 2.36,
+      "draw": 3.99,
+      "away": 2.32
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 1.564,
+      "under": 2.26
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 1.854,
+      "under": 1.884
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 2.23,
+      "under": 1.581
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 2.34,
+      "away": 1.549
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 1.884,
+      "away": 1.854
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.561,
+      "away": 2.31
+     }
+    ]
+   ]
+  },
+  "pin:1641772733": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 2.02,
+      "away": 1.781
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 2.65,
+      "draw": 3.65,
+      "away": 2.3
+     }
+    ],
+    [
+     "ou",
+     4.5,
+     {
+      "over": 1.632,
+      "under": 2.18
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 1.909,
+      "under": 1.877
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 2.21,
+      "under": 1.613
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 2.57,
+      "away": 1.454
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 3.19,
+      "away": 1.295
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 2.04,
+      "away": 1.763
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.588,
+      "away": 2.25
+     }
+    ],
+    [
+     "ah",
+     1.0,
+     {
+      "home": 1.409,
+      "away": 2.7
+     }
+    ]
+   ]
+  },
+  "pin:1641772768": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.411,
+      "away": 2.7
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 1.689,
+      "draw": 4.25,
+      "away": 3.59
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 1.526,
+      "under": 2.34
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 1.826,
+      "under": 1.917
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 2.18,
+      "under": 1.609
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 1.689,
+      "away": 2.09
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 1.869,
+      "away": 1.869
+     }
+    ],
+    [
+     "ah",
+     -1.5,
+     {
+      "home": 2.09,
+      "away": 1.689
+     }
+    ]
+   ]
+  },
+  "pin:1641772770": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.196,
+      "away": 3.9
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 1.357,
+      "draw": 5.12,
+      "away": 5.75
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 1.613,
+      "under": 2.17
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 1.862,
+      "under": 1.877
+     }
+    ],
+    [
+     "ou",
+     6.5,
+     {
+      "over": 2.16,
+      "under": 1.621
+     }
+    ],
+    [
+     "ah",
+     -1.5,
+     {
+      "home": 1.584,
+      "away": 2.27
+     }
+    ],
+    [
+     "ah",
+     -2.0,
+     {
+      "home": 1.769,
+      "away": 1.98
+     }
+    ],
+    [
+     "ah",
+     -2.5,
+     {
+      "home": 2.03,
+      "away": 1.729
+     }
+    ]
+   ]
+  },
+  "pin:1641772800": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.719,
+      "away": 2.1
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 2.24,
+      "draw": 3.52,
+      "away": 2.83
+     }
+    ],
+    [
+     "ou",
+     4.5,
+     {
+      "over": 1.666,
+      "under": 2.13
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 1.98,
+      "under": 1.813
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 2.3,
+      "under": 1.564
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 2.2,
+      "away": 1.621
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 2.67,
+      "away": 1.421
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 1.689,
+      "away": 2.14
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.406,
+      "away": 2.72
+     }
+    ],
+    [
+     "ah",
+     1.0,
+     {
+      "home": 1.253,
+      "away": 3.44
+     }
+    ]
+   ]
+  },
+  "pin:1641772813": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 2.11,
+      "away": 1.74
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 2.75,
+      "draw": 4.01,
+      "away": 2.19
+     }
+    ],
+    [
+     "ou",
+     4.5,
+     {
+      "over": 1.694,
+      "under": 2.14
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 2.02,
+      "under": 1.813
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 2.37,
+      "under": 1.571
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 2.72,
+      "away": 1.46
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 3.62,
+      "away": 1.277
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 2.15,
+      "away": 1.709
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.694,
+      "away": 2.18
+     }
+    ],
+    [
+     "ah",
+     1.0,
+     {
+      "home": 1.526,
+      "away": 2.53
+     }
+    ]
+   ]
+  },
+  "pin:1641778783": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.507,
+      "away": 2.43
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 1.806,
+      "draw": 4.3,
+      "away": 3.13
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 1.621,
+      "under": 2.16
+     }
+    ],
+    [
+     "ou",
+     6.5,
+     {
+      "over": 1.917,
+      "under": 1.819
+     }
+    ],
+    [
+     "ou",
+     7.0,
+     {
+      "over": 2.26,
+      "under": 1.564
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 1.806,
+      "away": 1.934
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 2.0,
+      "away": 1.751
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 1.467,
+      "away": 2.53
+     }
+    ]
+   ]
+  },
+  "pin:1641782033": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 2.31,
+      "away": 1.684
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 2.92,
+      "draw": 4.31,
+      "away": 2.07
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 1.909,
+      "under": 1.934
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 2.92,
+      "away": 1.409
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 2.32,
+      "away": 1.621
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.793,
+      "away": 2.07
+     }
+    ],
+    [
+     "ah",
+     1.0,
+     {
+      "home": 1.598,
+      "away": 2.36
+     }
+    ]
+   ]
+  },
+  "pin:1641782034": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 2.1,
+      "away": 1.826
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 2.66,
+      "draw": 4.13,
+      "away": 2.28
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 2.07,
+      "under": 1.8
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 2.65,
+      "away": 1.483
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 3.22,
+      "away": 1.346
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 2.09,
+      "away": 1.781
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.645,
+      "away": 2.27
+     }
+    ],
+    [
+     "ah",
+     1.0,
+     {
+      "home": 1.462,
+      "away": 2.72
+     }
+    ]
+   ]
+  },
+  "pin:1641783627": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.99,
+      "away": 1.757
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 2.51,
+      "draw": 4.04,
+      "away": 2.18
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 1.602,
+      "under": 2.19
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 1.862,
+      "under": 1.877
+     }
+    ],
+    [
+     "ou",
+     6.5,
+     {
+      "over": 2.17,
+      "under": 1.613
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 2.48,
+      "away": 1.487
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 2.01,
+      "away": 1.746
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.636,
+      "away": 2.17
+     }
+    ]
+   ]
+  },
+  "pin:1641783649": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.111,
+      "away": 5.61
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 1.219,
+      "draw": 6.49,
+      "away": 9.3
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 1.689,
+      "under": 2.1
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 1.97,
+      "under": 1.819
+     }
+    ],
+    [
+     "ou",
+     6.5,
+     {
+      "over": 2.27,
+      "under": 1.595
+     }
+    ],
+    [
+     "ah",
+     -2.0,
+     {
+      "home": 1.487,
+      "away": 2.57
+     }
+    ],
+    [
+     "ah",
+     -2.5,
+     {
+      "home": 1.724,
+      "away": 2.1
+     }
+    ],
+    [
+     "ah",
+     -3.0,
+     {
+      "home": 2.06,
+      "away": 1.751
+     }
+    ],
+    [
+     "ah",
+     -3.5,
+     {
+      "home": 2.45,
+      "away": 1.534
+     }
+    ],
+    [
+     "ah",
+     -4.0,
+     {
+      "home": 3.18,
+      "away": 1.327
+     }
+    ]
+   ]
+  },
+  "pin:1641791257": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.714,
+      "away": 2.11
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 2.14,
+      "draw": 3.98,
+      "away": 2.72
+     }
+    ],
+    [
+     "ou",
+     4.5,
+     {
+      "over": 1.529,
+      "under": 2.41
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 1.746,
+      "under": 2.07
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 2.05,
+      "under": 1.729
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 2.14,
+      "away": 1.694
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 2.52,
+      "away": 1.505
+     }
+    ],
+    [
+     "ah",
+     -1.5,
+     {
+      "home": 2.81,
+      "away": 1.413
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 1.689,
+      "away": 2.15
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.448,
+      "away": 2.69
+     }
+    ]
+   ]
+  },
+  "pin:1641791263": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.507,
+      "away": 2.43
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 1.833,
+      "draw": 4.05,
+      "away": 3.19
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 1.709,
+      "under": 2.02
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 2.02,
+      "under": 1.74
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 2.5,
+      "under": 1.456
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 1.833,
+      "away": 1.909
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 2.09,
+      "away": 1.689
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 1.462,
+      "away": 2.54
+     }
+    ]
+   ]
+  },
+  "pin:1641791274": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.636,
+      "away": 2.28
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 1.97,
+      "draw": 4.52,
+      "away": 2.91
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 1.709,
+      "under": 2.12
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 2.06,
+      "under": 1.775
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 2.53,
+      "under": 1.502
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 1.97,
+      "away": 1.847
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 2.24,
+      "away": 1.662
+     }
+    ],
+    [
+     "ah",
+     -1.5,
+     {
+      "home": 2.48,
+      "away": 1.546
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 1.598,
+      "away": 2.36
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.418,
+      "away": 2.87
+     }
+    ]
+   ]
+  },
+  "pin:1641791312": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.625,
+      "away": 2.3
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 2.0,
+      "draw": 4.24,
+      "away": 2.98
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 1.561,
+      "under": 2.26
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 1.847,
+      "under": 1.892
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 2.22,
+      "under": 1.584
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 1.952,
+      "away": 1.793
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 2.24,
+      "away": 1.595
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 1.561,
+      "away": 2.31
+     }
+    ]
+   ]
+  },
+  "pin:1641795206": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.775,
+      "away": 2.17
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 2.19,
+      "draw": 4.31,
+      "away": 2.72
+     }
+    ],
+    [
+     "ou",
+     6.5,
+     {
+      "over": 1.952,
+      "under": 1.9
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 2.17,
+      "away": 1.699
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 2.5,
+      "away": 1.54
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 1.729,
+      "away": 2.17
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.465,
+      "away": 2.71
+     }
+    ],
+    [
+     "ah",
+     1.0,
+     {
+      "home": 1.334,
+      "away": 3.29
+     }
+    ]
+   ]
+  },
+  "pin:1641795231": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.423,
+      "away": 2.66
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 1.699,
+      "draw": 4.28,
+      "away": 3.53
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 1.5,
+      "under": 2.39
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 1.781,
+      "under": 1.961
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 2.1,
+      "under": 1.657
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 1.699,
+      "away": 2.08
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 1.892,
+      "away": 1.847
+     }
+    ],
+    [
+     "ah",
+     -1.5,
+     {
+      "home": 2.13,
+      "away": 1.662
+     }
+    ]
+   ]
+  },
+  "pin:1641795232": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 2.48,
+      "away": 1.487
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 3.22,
+      "draw": 4.2,
+      "away": 1.793
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 1.48,
+      "under": 2.44
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 1.751,
+      "under": 2.0
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 2.05,
+      "under": 1.689
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 2.59,
+      "away": 1.448
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.952,
+      "away": 1.793
+     }
+    ],
+    [
+     "ah",
+     1.0,
+     {
+      "home": 1.751,
+      "away": 2.0
+     }
+    ]
+   ]
+  },
+  "pin:1641795233": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 4.71,
+      "away": 1.13
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 7.4,
+      "draw": 6.01,
+      "away": 1.245
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 1.621,
+      "under": 2.15
+     }
+    ],
+    [
+     "ou",
+     6.5,
+     {
+      "over": 1.9,
+      "under": 1.84
+     }
+    ],
+    [
+     "ou",
+     7.0,
+     {
+      "over": 2.21,
+      "under": 1.591
+     }
+    ],
+    [
+     "ah",
+     2.0,
+     {
+      "home": 2.43,
+      "away": 1.51
+     }
+    ],
+    [
+     "ah",
+     2.5,
+     {
+      "home": 2.04,
+      "away": 1.724
+     }
+    ],
+    [
+     "ah",
+     3.0,
+     {
+      "home": 1.704,
+      "away": 2.07
+     }
+    ]
+   ]
+  },
+  "pin:1641795262": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.653,
+      "away": 2.38
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 2.04,
+      "draw": 4.25,
+      "away": 3.02
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 1.97,
+      "under": 1.884
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 2.04,
+      "away": 1.826
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 2.32,
+      "away": 1.621
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 1.584,
+      "away": 2.39
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.386,
+      "away": 3.02
+     }
+    ]
+   ]
+  },
+  "pin:1641795306": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.751,
+      "away": 2.2
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 2.19,
+      "draw": 4.13,
+      "away": 2.8
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 2.2,
+      "under": 1.714
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 2.19,
+      "away": 1.714
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 2.56,
+      "away": 1.518
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 1.689,
+      "away": 2.19
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.442,
+      "away": 2.79
+     }
+    ]
+   ]
+  },
+  "pin:1641795307": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.943,
+      "away": 1.877
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 2.46,
+      "draw": 4.14,
+      "away": 2.36
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 1.606,
+      "under": 2.18
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 1.884,
+      "under": 1.854
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 2.32,
+      "under": 1.534
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 2.37,
+      "away": 1.531
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 1.909,
+      "away": 1.833
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.571,
+      "away": 2.29
+     }
+    ]
+   ]
+  },
+  "pin:1641797881": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.51,
+      "away": 2.75
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 1.826,
+      "draw": 4.43,
+      "away": 3.51
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 1.961,
+      "under": 1.892
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 1.826,
+      "away": 2.04
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 2.02,
+      "away": 1.806
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 1.434,
+      "away": 2.82
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.3,
+      "away": 3.51
+     }
+    ]
+   ]
+  },
+  "pin:1641797917": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 2.8,
+      "away": 1.495
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 3.58,
+      "draw": 4.49,
+      "away": 1.8
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 1.917,
+      "under": 1.934
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 2.89,
+      "away": 1.416
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 2.06,
+      "away": 1.781
+     }
+    ],
+    [
+     "ah",
+     1.0,
+     {
+      "home": 1.854,
+      "away": 2.0
+     }
+    ]
+   ]
+  },
+  "pin:1641797918": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 2.34,
+      "away": 1.671
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 2.98,
+      "draw": 4.19,
+      "away": 2.07
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 2.07,
+      "under": 1.8
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 2.98,
+      "away": 1.395
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 2.35,
+      "away": 1.602
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.8,
+      "away": 2.07
+     }
+    ],
+    [
+     "ah",
+     1.0,
+     {
+      "home": 1.598,
+      "away": 2.36
+     }
+    ]
+   ]
+  },
+  "pin:1641797920": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 2.04,
+      "away": 1.793
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 2.71,
+      "draw": 3.68,
+      "away": 2.33
+     }
+    ],
+    [
+     "ou",
+     3.5,
+     {
+      "over": 1.512,
+      "under": 2.37
+     }
+    ],
+    [
+     "ou",
+     4.0,
+     {
+      "over": 1.793,
+      "under": 1.952
+     }
+    ],
+    [
+     "ou",
+     4.5,
+     {
+      "over": 2.19,
+      "under": 1.602
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 2.59,
+      "away": 1.448
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 2.02,
+      "away": 1.74
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.588,
+      "away": 2.25
+     }
+    ]
+   ]
+  },
+  "pin:1641797942": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 3.24,
+      "away": 1.335
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 4.43,
+      "draw": 4.83,
+      "away": 1.564
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 1.558,
+      "under": 2.27
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 1.781,
+      "under": 1.97
+     }
+    ],
+    [
+     "ou",
+     6.5,
+     {
+      "over": 2.07,
+      "under": 1.68
+     }
+    ],
+    [
+     "ah",
+     1.0,
+     {
+      "home": 2.14,
+      "away": 1.657
+     }
+    ],
+    [
+     "ah",
+     1.5,
+     {
+      "home": 1.892,
+      "away": 1.847
+     }
+    ],
+    [
+     "ah",
+     2.0,
+     {
+      "home": 1.657,
+      "away": 2.14
+     }
+    ]
+   ]
+  },
+  "pin:1641797970": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.675,
+      "away": 2.33
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 2.05,
+      "draw": 4.33,
+      "away": 2.95
+     }
+    ],
+    [
+     "ou",
+     6.5,
+     {
+      "over": 2.02,
+      "under": 1.833
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 2.06,
+      "away": 1.813
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 2.32,
+      "away": 1.617
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 1.606,
+      "away": 2.34
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.403,
+      "away": 2.95
+     }
+    ]
+   ]
+  },
+  "pin:1641797978": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 2.32,
+      "away": 1.684
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 2.92,
+      "draw": 4.33,
+      "away": 2.06
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 1.833,
+      "under": 2.03
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 2.92,
+      "away": 1.409
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 2.32,
+      "away": 1.617
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.8,
+      "away": 2.07
+     }
+    ],
+    [
+     "ah",
+     1.0,
+     {
+      "home": 1.606,
+      "away": 2.35
+     }
+    ]
+   ]
+  },
+  "pin:1641804953": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 2.27,
+      "away": 1.645
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 2.97,
+      "draw": 4.19,
+      "away": 2.02
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 1.595,
+      "under": 2.31
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 1.909,
+      "under": 1.909
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 2.28,
+      "under": 1.613
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 2.92,
+      "away": 1.404
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 2.36,
+      "away": 1.598
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.813,
+      "away": 2.01
+     }
+    ],
+    [
+     "ah",
+     1.0,
+     {
+      "home": 1.584,
+      "away": 2.39
+     }
+    ],
+    [
+     "ah",
+     1.5,
+     {
+      "home": 1.465,
+      "away": 2.71
+     }
+    ]
+   ]
+  },
+  "pin:1641805377": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.574,
+      "away": 2.56
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 1.934,
+      "draw": 4.24,
+      "away": 3.29
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 2.26,
+      "under": 1.675
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 1.934,
+      "away": 1.917
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 2.19,
+      "away": 1.689
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 1.5,
+      "away": 2.61
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.335,
+      "away": 3.28
+     }
+    ]
+   ]
+  },
+  "pin:1641805404": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.99,
+      "away": 1.833
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 2.53,
+      "draw": 4.11,
+      "away": 2.31
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 1.714,
+      "under": 2.02
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 2.02,
+      "under": 1.735
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 2.52,
+      "under": 1.452
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 2.44,
+      "away": 1.505
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 1.952,
+      "away": 1.787
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.595,
+      "away": 2.24
+     }
+    ]
+   ]
+  },
+  "pin:1641805469": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 2.15,
+      "away": 1.591
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 2.94,
+      "draw": 3.34,
+      "away": 2.0
+     }
+    ],
+    [
+     "ou",
+     3.5,
+     {
+      "over": 1.473,
+      "under": 2.34
+     }
+    ],
+    [
+     "ou",
+     4.0,
+     {
+      "over": 1.724,
+      "under": 1.952
+     }
+    ],
+    [
+     "ou",
+     4.5,
+     {
+      "over": 2.09,
+      "under": 1.602
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 2.83,
+      "away": 1.325
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 2.26,
+      "away": 1.531
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.689,
+      "away": 2.0
+     }
+    ],
+    [
+     "ah",
+     1.0,
+     {
+      "home": 1.442,
+      "away": 2.46
+     }
+    ],
+    [
+     "ah",
+     1.5,
+     {
+      "home": 1.335,
+      "away": 2.79
+     }
+    ]
+   ]
+  },
+  "pin:1641809861": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.37,
+      "away": 3.07
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 1.632,
+      "draw": 4.48,
+      "away": 4.25
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 1.675,
+      "under": 2.17
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 1.99,
+      "under": 1.833
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 2.42,
+      "under": 1.549
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 1.628,
+      "away": 2.29
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 1.819,
+      "away": 2.01
+     }
+    ],
+    [
+     "ah",
+     -1.5,
+     {
+      "home": 2.09,
+      "away": 1.757
+     }
+    ],
+    [
+     "ah",
+     -2.0,
+     {
+      "home": 2.52,
+      "away": 1.529
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 1.312,
+      "away": 3.38
+     }
+    ]
+   ]
+  },
+  "pin:1641811879": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.465,
+      "away": 2.4
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 1.819,
+      "draw": 3.52,
+      "away": 3.27
+     }
+    ],
+    [
+     "ou",
+     4.0,
+     {
+      "over": 1.578,
+      "under": 2.13
+     }
+    ],
+    [
+     "ou",
+     4.5,
+     {
+      "over": 1.934,
+      "under": 1.735
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 2.37,
+      "under": 1.46
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 1.819,
+      "away": 1.847
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 2.15,
+      "away": 1.591
+     }
+    ],
+    [
+     "ah",
+     -1.5,
+     {
+      "home": 2.44,
+      "away": 1.448
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 1.413,
+      "away": 2.54
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.266,
+      "away": 3.09
+     }
+    ]
+   ]
+  },
+  "pin:1641819690": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.9,
+      "away": 1.84
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 2.45,
+      "draw": 3.65,
+      "away": 2.36
+     }
+    ],
+    [
+     "ou",
+     4.0,
+     {
+      "over": 1.571,
+      "under": 2.24
+     }
+    ],
+    [
+     "ou",
+     4.5,
+     {
+      "over": 1.952,
+      "under": 1.793
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 2.38,
+      "under": 1.505
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 2.43,
+      "away": 1.507
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 1.909,
+      "away": 1.833
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.546,
+      "away": 2.34
+     }
+    ]
+   ]
+  },
+  "pin:1641819718": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.469,
+      "away": 2.53
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 1.813,
+      "draw": 3.77,
+      "away": 3.45
+     }
+    ],
+    [
+     "ou",
+     4.0,
+     {
+      "over": 1.662,
+      "under": 2.09
+     }
+    ],
+    [
+     "ou",
+     4.5,
+     {
+      "over": 2.08,
+      "under": 1.694
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 2.55,
+      "under": 1.44
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 1.813,
+      "away": 1.925
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 2.12,
+      "away": 1.671
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 1.414,
+      "away": 2.69
+     }
+    ]
+   ]
+  },
+  "pin:1641819738": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.526,
+      "away": 2.39
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 1.847,
+      "draw": 4.16,
+      "away": 3.1
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 1.709,
+      "under": 2.03
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 2.04,
+      "under": 1.724
+     }
+    ],
+    [
+     "ou",
+     6.5,
+     {
+      "over": 2.37,
+      "under": 1.512
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 1.847,
+      "away": 1.892
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 2.08,
+      "away": 1.694
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 1.485,
+      "away": 2.49
+     }
+    ]
+   ]
+  },
+  "pin:1641819755": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.581,
+      "away": 2.17
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 1.99,
+      "draw": 3.44,
+      "away": 2.9
+     }
+    ],
+    [
+     "ou",
+     4.0,
+     {
+      "over": 1.625,
+      "under": 2.06
+     }
+    ],
+    [
+     "ou",
+     4.5,
+     {
+      "over": 2.0,
+      "under": 1.689
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 2.46,
+      "under": 1.423
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 1.99,
+      "away": 1.699
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 2.39,
+      "away": 1.469
+     }
+    ],
+    [
+     "ah",
+     -1.5,
+     {
+      "home": 2.7,
+      "away": 1.362
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 1.537,
+      "away": 2.25
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.335,
+      "away": 2.79
+     }
+    ]
+   ]
+  },
+  "pin:1641819767": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.505,
+      "away": 2.44
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 1.826,
+      "draw": 4.06,
+      "away": 3.2
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 1.671,
+      "under": 2.08
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 1.99,
+      "under": 1.757
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 2.43,
+      "under": 1.485
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 1.826,
+      "away": 1.909
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 2.08,
+      "away": 1.694
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 1.46,
+      "away": 2.55
+     }
+    ]
+   ]
+  },
+  "pin:1641824991": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.411,
+      "away": 2.54
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 1.746,
+      "draw": 3.53,
+      "away": 3.54
+     }
+    ],
+    [
+     "ou",
+     3.5,
+     {
+      "over": 1.48,
+      "under": 2.32
+     }
+    ],
+    [
+     "ou",
+     4.0,
+     {
+      "over": 1.735,
+      "under": 1.943
+     }
+    ],
+    [
+     "ou",
+     4.5,
+     {
+      "over": 2.09,
+      "under": 1.602
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 1.746,
+      "away": 1.934
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 2.05,
+      "away": 1.657
+     }
+    ],
+    [
+     "ah",
+     -1.5,
+     {
+      "home": 2.36,
+      "away": 1.485
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 1.352,
+      "away": 2.73
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.229,
+      "away": 3.29
+     }
+    ]
+   ]
+  },
+  "pin:1641824996": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.943,
+      "away": 1.877
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 2.48,
+      "draw": 4.01,
+      "away": 2.39
+     }
+    ],
+    [
+     "ou",
+     4.5,
+     {
+      "over": 1.574,
+      "under": 2.36
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 1.813,
+      "under": 2.01
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 2.14,
+      "under": 1.694
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 2.46,
+      "away": 1.552
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 3.01,
+      "away": 1.383
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 1.943,
+      "away": 1.877
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.588,
+      "away": 2.38
+     }
+    ],
+    [
+     "ah",
+     1.0,
+     {
+      "home": 1.411,
+      "away": 2.9
+     }
+    ]
+   ]
+  },
+  "pin:1641825026": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.495,
+      "away": 2.46
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 1.8,
+      "draw": 4.25,
+      "away": 3.18
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 1.689,
+      "under": 2.05
+     }
+    ],
+    [
+     "ou",
+     6.5,
+     {
+      "over": 2.0,
+      "under": 1.751
+     }
+    ],
+    [
+     "ou",
+     7.0,
+     {
+      "over": 2.38,
+      "under": 1.505
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 1.8,
+      "away": 1.943
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 2.0,
+      "away": 1.757
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 1.454,
+      "away": 2.57
+     }
+    ]
+   ]
+  },
+  "pin:1641825038": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 4.45,
+      "away": 1.148
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 7.01,
+      "draw": 5.47,
+      "away": 1.282
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 1.609,
+      "under": 2.17
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 1.854,
+      "under": 1.884
+     }
+    ],
+    [
+     "ou",
+     6.5,
+     {
+      "over": 2.14,
+      "under": 1.628
+     }
+    ],
+    [
+     "ah",
+     2.0,
+     {
+      "home": 2.17,
+      "away": 1.636
+     }
+    ],
+    [
+     "ah",
+     2.5,
+     {
+      "home": 1.847,
+      "away": 1.892
+     }
+    ],
+    [
+     "ah",
+     3.0,
+     {
+      "home": 1.52,
+      "away": 2.4
+     }
+    ]
+   ]
+  },
+  "pin:1641825042": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 2.46,
+      "away": 1.497
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 3.22,
+      "draw": 4.09,
+      "away": 1.819
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 1.515,
+      "under": 2.36
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 1.8,
+      "under": 1.943
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 2.13,
+      "under": 1.641
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 2.57,
+      "away": 1.454
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.925,
+      "away": 1.819
+     }
+    ],
+    [
+     "ah",
+     1.0,
+     {
+      "home": 1.714,
+      "away": 2.05
+     }
+    ]
+   ]
+  },
+  "pin:1641826449": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 4.9,
+      "away": 1.12
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 8.46,
+      "draw": 5.43,
+      "away": 1.248
+     }
+    ],
+    [
+     "ou",
+     4.0,
+     {
+      "over": 1.507,
+      "under": 2.38
+     }
+    ],
+    [
+     "ou",
+     4.5,
+     {
+      "over": 1.833,
+      "under": 1.909
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 2.17,
+      "under": 1.613
+     }
+    ],
+    [
+     "ah",
+     2.0,
+     {
+      "home": 2.12,
+      "away": 1.671
+     }
+    ],
+    [
+     "ah",
+     2.5,
+     {
+      "home": 1.763,
+      "away": 1.99
+     }
+    ],
+    [
+     "ah",
+     3.0,
+     {
+      "home": 1.469,
+      "away": 2.53
+     }
+    ]
+   ]
+  },
+  "pin:1641826493": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 2.37,
+      "away": 1.595
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 3.12,
+      "draw": 4.1,
+      "away": 1.97
+     }
+    ],
+    [
+     "ou",
+     4.5,
+     {
+      "over": 1.578,
+      "under": 2.35
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 1.819,
+      "under": 2.01
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 2.14,
+      "under": 1.694
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 3.06,
+      "away": 1.373
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 2.46,
+      "away": 1.555
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.847,
+      "away": 1.97
+     }
+    ],
+    [
+     "ah",
+     1.0,
+     {
+      "home": 1.628,
+      "away": 2.29
+     }
+    ],
+    [
+     "ah",
+     1.5,
+     {
+      "home": 1.505,
+      "away": 2.58
+     }
+    ]
+   ]
+  },
+  "pin:1641826521": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.153,
+      "away": 4.38
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 1.287,
+      "draw": 5.51,
+      "away": 6.81
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 1.645,
+      "under": 2.12
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 1.909,
+      "under": 1.833
+     }
+    ],
+    [
+     "ou",
+     6.5,
+     {
+      "over": 2.2,
+      "under": 1.598
+     }
+    ],
+    [
+     "ah",
+     -2.0,
+     {
+      "home": 1.628,
+      "away": 2.18
+     }
+    ],
+    [
+     "ah",
+     -2.5,
+     {
+      "home": 1.884,
+      "away": 1.854
+     }
+    ],
+    [
+     "ah",
+     -3.0,
+     {
+      "home": 2.36,
+      "away": 1.537
+     }
+    ]
+   ]
+  },
+  "pin:1641832717": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.208,
+      "away": 3.79
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 1.374,
+      "draw": 5.08,
+      "away": 5.5
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 1.555,
+      "under": 2.28
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 1.769,
+      "under": 1.98
+     }
+    ],
+    [
+     "ou",
+     6.5,
+     {
+      "over": 2.05,
+      "under": 1.689
+     }
+    ],
+    [
+     "ah",
+     -1.5,
+     {
+      "home": 1.602,
+      "away": 2.23
+     }
+    ],
+    [
+     "ah",
+     -2.0,
+     {
+      "home": 1.793,
+      "away": 1.952
+     }
+    ],
+    [
+     "ah",
+     -2.5,
+     {
+      "home": 2.05,
+      "away": 1.714
+     }
+    ]
+   ]
+  },
+  "pin:1641832733": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 2.16,
+      "away": 1.645
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 2.82,
+      "draw": 3.92,
+      "away": 2.02
+     }
+    ],
+    [
+     "ou",
+     4.5,
+     {
+      "over": 1.588,
+      "under": 2.22
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 1.847,
+      "under": 1.892
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 2.17,
+      "under": 1.613
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 2.24,
+      "away": 1.598
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.74,
+      "away": 2.02
+     }
+    ],
+    [
+     "ah",
+     1.0,
+     {
+      "home": 1.534,
+      "away": 2.37
+     }
+    ]
+   ]
+  },
+  "pin:1641832809": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.591,
+      "away": 2.25
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 1.943,
+      "draw": 4.07,
+      "away": 2.89
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 1.662,
+      "under": 2.09
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 1.952,
+      "under": 1.793
+     }
+    ],
+    [
+     "ou",
+     6.5,
+     {
+      "over": 2.26,
+      "under": 1.564
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 1.943,
+      "away": 1.8
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 2.21,
+      "away": 1.613
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 1.555,
+      "away": 2.32
+     }
+    ]
+   ]
+  },
+  "pin:1641834736": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 2.74,
+      "away": 1.4
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 3.64,
+      "draw": 4.3,
+      "away": 1.671
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 1.645,
+      "under": 2.12
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 1.917,
+      "under": 1.819
+     }
+    ],
+    [
+     "ou",
+     6.5,
+     {
+      "over": 2.23,
+      "under": 1.581
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 2.12,
+      "away": 1.671
+     }
+    ],
+    [
+     "ah",
+     1.0,
+     {
+      "home": 1.9,
+      "away": 1.84
+     }
+    ],
+    [
+     "ah",
+     1.5,
+     {
+      "home": 1.714,
+      "away": 2.05
+     }
+    ]
+   ]
+  },
+  "pin:1641834744": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.694,
+      "away": 2.18
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 2.1,
+      "draw": 4.08,
+      "away": 2.85
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 1.657,
+      "under": 2.2
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 1.98,
+      "under": 1.84
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 2.42,
+      "under": 1.543
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 2.1,
+      "away": 1.746
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 2.46,
+      "away": 1.552
+     }
+    ],
+    [
+     "ah",
+     -1.5,
+     {
+      "home": 2.75,
+      "away": 1.45
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 1.653,
+      "away": 2.25
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.432,
+      "away": 2.82
+     }
+    ]
+   ]
+  },
+  "pin:1641836125": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 2.47,
+      "away": 1.492
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 3.21,
+      "draw": 4.21,
+      "away": 1.8
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 1.621,
+      "under": 2.16
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 1.884,
+      "under": 1.854
+     }
+    ],
+    [
+     "ou",
+     6.5,
+     {
+      "over": 2.18,
+      "under": 1.606
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 2.58,
+      "away": 1.45
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.943,
+      "away": 1.8
+     }
+    ],
+    [
+     "ah",
+     1.0,
+     {
+      "home": 1.757,
+      "away": 2.0
+     }
+    ]
+   ]
+  },
+  "pin:1641837544": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.925,
+      "away": 1.813
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 2.44,
+      "draw": 3.9,
+      "away": 2.28
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 1.529,
+      "under": 2.33
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 1.793,
+      "under": 1.952
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 2.16,
+      "under": 1.617
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 2.42,
+      "away": 1.512
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 1.934,
+      "away": 1.806
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.584,
+      "away": 2.27
+     }
+    ]
+   ]
+  },
+  "pin:1641839338": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.694,
+      "away": 2.18
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 2.14,
+      "draw": 3.93,
+      "away": 2.87
+     }
+    ],
+    [
+     "ou",
+     4.0,
+     {
+      "over": 1.436,
+      "under": 2.56
+     }
+    ],
+    [
+     "ou",
+     4.5,
+     {
+      "over": 1.757,
+      "under": 2.0
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 2.07,
+      "under": 1.675
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 2.08,
+      "away": 1.694
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 2.46,
+      "away": 1.497
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 1.632,
+      "away": 2.18
+     }
+    ]
+   ]
+  },
+  "pin:1641846111": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.203,
+      "away": 4.33
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 1.361,
+      "draw": 5.54,
+      "away": 6.44
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 1.699,
+      "under": 2.13
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 1.99,
+      "under": 1.833
+     }
+    ],
+    [
+     "ou",
+     6.5,
+     {
+      "over": 2.31,
+      "under": 1.598
+     }
+    ],
+    [
+     "ah",
+     -1.5,
+     {
+      "home": 1.591,
+      "away": 2.37
+     }
+    ],
+    [
+     "ah",
+     -2.0,
+     {
+      "home": 1.775,
+      "away": 2.06
+     }
+    ],
+    [
+     "ah",
+     -2.5,
+     {
+      "home": 2.06,
+      "away": 1.781
+     }
+    ],
+    [
+     "ah",
+     -3.0,
+     {
+      "home": 2.71,
+      "away": 1.462
+     }
+    ],
+    [
+     "ah",
+     -3.5,
+     {
+      "home": 3.22,
+      "away": 1.34
+     }
+    ]
+   ]
+  },
+  "pin:1641849793": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 5.01,
+      "away": 1.157
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 7.85,
+      "draw": 6.0,
+      "away": 1.289
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 1.709,
+      "under": 2.12
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 2.0,
+      "under": 1.826
+     }
+    ],
+    [
+     "ou",
+     6.5,
+     {
+      "over": 2.31,
+      "under": 1.595
+     }
+    ],
+    [
+     "ah",
+     1.5,
+     {
+      "home": 2.61,
+      "away": 1.497
+     }
+    ],
+    [
+     "ah",
+     2.0,
+     {
+      "home": 2.26,
+      "away": 1.649
+     }
+    ],
+    [
+     "ah",
+     2.5,
+     {
+      "home": 1.9,
+      "away": 1.917
+     }
+    ],
+    [
+     "ah",
+     3.0,
+     {
+      "home": 1.561,
+      "away": 2.44
+     }
+    ],
+    [
+     "ah",
+     3.5,
+     {
+      "home": 1.404,
+      "away": 2.92
+     }
+    ]
+   ]
+  },
+  "pin:1641849794": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.757,
+      "away": 2.08
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 2.21,
+      "draw": 4.05,
+      "away": 2.69
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 1.645,
+      "under": 2.22
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 1.97,
+      "under": 1.854
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 2.38,
+      "under": 1.564
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 2.21,
+      "away": 1.68
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 2.68,
+      "away": 1.471
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 1.74,
+      "away": 2.11
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.478,
+      "away": 2.66
+     }
+    ],
+    [
+     "ah",
+     1.0,
+     {
+      "home": 1.311,
+      "away": 3.39
+     }
+    ]
+   ]
+  },
+  "pin:1641855771": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 2.18,
+      "away": 1.694
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 2.87,
+      "draw": 3.94,
+      "away": 2.13
+     }
+    ],
+    [
+     "ou",
+     4.0,
+     {
+      "over": 1.51,
+      "under": 2.51
+     }
+    ],
+    [
+     "ou",
+     4.5,
+     {
+      "over": 1.862,
+      "under": 1.952
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 2.25,
+      "under": 1.625
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 2.83,
+      "away": 1.427
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 2.24,
+      "away": 1.657
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.729,
+      "away": 2.13
+     }
+    ],
+    [
+     "ah",
+     1.0,
+     {
+      "home": 1.523,
+      "away": 2.53
+     }
+    ],
+    [
+     "ah",
+     1.5,
+     {
+      "home": 1.423,
+      "away": 2.84
+     }
+    ]
+   ]
+  },
+  "pin:1641857812": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.17,
+      "away": 4.79
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 1.317,
+      "draw": 5.68,
+      "away": 7.42
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 1.552,
+      "under": 2.41
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 1.833,
+      "under": 1.99
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 2.16,
+      "under": 1.68
+     }
+    ],
+    [
+     "ah",
+     -1.5,
+     {
+      "home": 1.543,
+      "away": 2.48
+     }
+    ],
+    [
+     "ah",
+     -2.0,
+     {
+      "home": 1.724,
+      "away": 2.14
+     }
+    ],
+    [
+     "ah",
+     -2.5,
+     {
+      "home": 2.01,
+      "away": 1.813
+     }
+    ],
+    [
+     "ah",
+     -3.0,
+     {
+      "home": 2.62,
+      "away": 1.492
+     }
+    ],
+    [
+     "ah",
+     -3.5,
+     {
+      "home": 3.13,
+      "away": 1.358
+     }
+    ]
+   ]
+  },
+  "pin:1641886096": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 2.07,
+      "away": 1.775
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 2.75,
+      "draw": 3.75,
+      "away": 2.27
+     }
+    ],
+    [
+     "ou",
+     4.0,
+     {
+      "over": 1.44,
+      "under": 2.68
+     }
+    ],
+    [
+     "ou",
+     4.5,
+     {
+      "over": 1.8,
+      "under": 2.03
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 2.12,
+      "under": 1.694
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 2.66,
+      "away": 1.446
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 3.38,
+      "away": 1.283
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 2.11,
+      "away": 1.74
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.628,
+      "away": 2.23
+     }
+    ],
+    [
+     "ah",
+     1.0,
+     {
+      "home": 1.411,
+      "away": 2.78
+     }
+    ]
+   ]
+  },
+  "pin:1641886264": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 2.16,
+      "away": 1.709
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 2.9,
+      "draw": 3.62,
+      "away": 2.22
+     }
+    ],
+    [
+     "ou",
+     4.5,
+     {
+      "over": 1.645,
+      "under": 2.2
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 1.917,
+      "under": 1.892
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 2.22,
+      "under": 1.632
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 2.79,
+      "away": 1.406
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 3.59,
+      "away": 1.252
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 2.2,
+      "away": 1.68
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.657,
+      "away": 2.18
+     }
+    ],
+    [
+     "ah",
+     1.0,
+     {
+      "home": 1.448,
+      "away": 2.65
+     }
+    ]
+   ]
+  },
+  "pin:1641886294": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.42,
+      "away": 2.86
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 1.751,
+      "draw": 3.94,
+      "away": 4.06
+     }
+    ],
+    [
+     "ou",
+     4.5,
+     {
+      "over": 1.602,
+      "under": 2.28
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 1.847,
+      "under": 1.98
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 2.13,
+      "under": 1.684
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 1.729,
+      "away": 2.07
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 2.0,
+      "away": 1.826
+     }
+    ],
+    [
+     "ah",
+     -1.5,
+     {
+      "home": 2.25,
+      "away": 1.617
+     }
+    ],
+    [
+     "ah",
+     -2.0,
+     {
+      "home": 2.95,
+      "away": 1.367
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 1.343,
+      "away": 3.05
+     }
+    ]
+   ]
+  },
+  "pin:1641886313": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 3.14,
+      "away": 1.355
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 4.4,
+      "draw": 4.5,
+      "away": 1.609
+     }
+    ],
+    [
+     "ou",
+     4.5,
+     {
+      "over": 1.632,
+      "under": 2.24
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 1.909,
+      "under": 1.909
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 2.25,
+      "under": 1.632
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 2.34,
+      "away": 1.606
+     }
+    ],
+    [
+     "ah",
+     1.0,
+     {
+      "home": 2.05,
+      "away": 1.787
+     }
+    ],
+    [
+     "ah",
+     1.5,
+     {
+      "home": 1.793,
+      "away": 2.04
+     }
+    ],
+    [
+     "ah",
+     2.0,
+     {
+      "home": 1.534,
+      "away": 2.51
+     }
+    ],
+    [
+     "ah",
+     2.5,
+     {
+      "home": 1.413,
+      "away": 2.89
+     }
+    ]
+   ]
+  },
+  "pin:1641897735": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 2.55,
+      "away": 1.518
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 3.41,
+      "draw": 4.22,
+      "away": 1.847
+     }
+    ],
+    [
+     "ou",
+     4.0,
+     {
+      "over": 1.469,
+      "under": 2.62
+     }
+    ],
+    [
+     "ou",
+     4.5,
+     {
+      "over": 1.806,
+      "under": 2.03
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 2.17,
+      "under": 1.675
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 3.32,
+      "away": 1.321
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 2.7,
+      "away": 1.465
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.97,
+      "away": 1.847
+     }
+    ],
+    [
+     "ah",
+     1.0,
+     {
+      "home": 1.694,
+      "away": 2.18
+     }
+    ],
+    [
+     "ah",
+     1.5,
+     {
+      "home": 1.529,
+      "away": 2.52
+     }
+    ]
+   ]
+  },
+  "pin:1641897752": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 3.93,
+      "away": 1.239
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 6.02,
+      "draw": 4.65,
+      "away": 1.45
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 1.502,
+      "under": 2.5
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 1.775,
+      "under": 2.07
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 2.09,
+      "under": 1.709
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 2.7,
+      "away": 1.432
+     }
+    ],
+    [
+     "ah",
+     1.0,
+     {
+      "home": 2.39,
+      "away": 1.546
+     }
+    ],
+    [
+     "ah",
+     1.5,
+     {
+      "home": 2.05,
+      "away": 1.787
+     }
+    ],
+    [
+     "ah",
+     2.0,
+     {
+      "home": 1.689,
+      "away": 2.13
+     }
+    ],
+    [
+     "ah",
+     2.5,
+     {
+      "home": 1.492,
+      "away": 2.52
+     }
+    ]
+   ]
+  },
+  "pin:1641897759": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.227,
+      "away": 3.63
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 1.4,
+      "draw": 5.03,
+      "away": 5.18
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 1.657,
+      "under": 2.1
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 1.952,
+      "under": 1.787
+     }
+    ],
+    [
+     "ou",
+     6.5,
+     {
+      "over": 2.28,
+      "under": 1.552
+     }
+    ],
+    [
+     "ah",
+     -1.5,
+     {
+      "home": 1.653,
+      "away": 2.14
+     }
+    ],
+    [
+     "ah",
+     -2.0,
+     {
+      "home": 1.884,
+      "away": 1.854
+     }
+    ],
+    [
+     "ah",
+     -2.5,
+     {
+      "home": 2.17,
+      "away": 1.636
+     }
+    ]
+   ]
+  },
+  "pin:1641897760": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.892,
+      "away": 1.847
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 2.43,
+      "draw": 3.83,
+      "away": 2.31
+     }
+    ],
+    [
+     "ou",
+     4.5,
+     {
+      "over": 1.662,
+      "under": 2.09
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 1.97,
+      "under": 1.781
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 2.3,
+      "under": 1.546
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 2.41,
+      "away": 1.518
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 1.917,
+      "away": 1.819
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.568,
+      "away": 2.3
+     }
+    ]
+   ]
+  },
+  "pin:1641901412": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.847,
+      "away": 1.98
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 2.43,
+      "draw": 3.64,
+      "away": 2.59
+     }
+    ],
+    [
+     "ou",
+     4.0,
+     {
+      "over": 1.462,
+      "under": 2.6
+     }
+    ],
+    [
+     "ou",
+     4.5,
+     {
+      "over": 1.84,
+      "under": 1.98
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 2.18,
+      "under": 1.657
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 2.38,
+      "away": 1.552
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 2.97,
+      "away": 1.362
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 1.847,
+      "away": 1.97
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.492,
+      "away": 2.52
+     }
+    ],
+    [
+     "ah",
+     1.0,
+     {
+      "home": 1.312,
+      "away": 3.2
+     }
+    ]
+   ]
+  },
+  "pin:1641912207": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 3.3,
+      "away": 1.325
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 4.87,
+      "draw": 4.07,
+      "away": 1.613
+     }
+    ],
+    [
+     "ou",
+     4.0,
+     {
+      "over": 1.425,
+      "under": 2.72
+     }
+    ],
+    [
+     "ou",
+     4.5,
+     {
+      "over": 1.793,
+      "under": 2.04
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 2.08,
+      "under": 1.719
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 3.6,
+      "away": 1.25
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 2.29,
+      "away": 1.595
+     }
+    ],
+    [
+     "ah",
+     1.0,
+     {
+      "home": 2.01,
+      "away": 1.813
+     }
+    ],
+    [
+     "ah",
+     1.5,
+     {
+      "home": 1.724,
+      "away": 2.07
+     }
+    ],
+    [
+     "ah",
+     2.0,
+     {
+      "home": 1.431,
+      "away": 2.71
+     }
+    ]
+   ]
+  },
+  "pin:1641912208": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.245,
+      "away": 3.88
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 1.483,
+      "draw": 4.31,
+      "away": 6.09
+     }
+    ],
+    [
+     "ou",
+     4.0,
+     {
+      "over": 1.492,
+      "under": 2.52
+     }
+    ],
+    [
+     "ou",
+     4.5,
+     {
+      "over": 1.877,
+      "under": 1.943
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 2.22,
+      "under": 1.632
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 1.465,
+      "away": 2.6
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 1.609,
+      "away": 2.26
+     }
+    ],
+    [
+     "ah",
+     -1.5,
+     {
+      "home": 1.892,
+      "away": 1.925
+     }
+    ],
+    [
+     "ah",
+     -2.0,
+     {
+      "home": 2.37,
+      "away": 1.555
+     }
+    ],
+    [
+     "ah",
+     -2.5,
+     {
+      "home": 2.84,
+      "away": 1.393
+     }
+    ]
+   ]
+  },
+  "pin:1641912209": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.97,
+      "away": 1.775
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 2.49,
+      "draw": 3.95,
+      "away": 2.22
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 1.617,
+      "under": 2.16
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 1.925,
+      "under": 1.813
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 2.33,
+      "under": 1.529
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 2.47,
+      "away": 1.492
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 1.99,
+      "away": 1.763
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.617,
+      "away": 2.21
+     }
+    ]
+   ]
+  },
+  "pin:1641912210": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 2.42,
+      "away": 1.512
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 3.15,
+      "draw": 4.09,
+      "away": 1.84
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 1.581,
+      "under": 2.23
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 1.884,
+      "under": 1.854
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 2.26,
+      "under": 1.564
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 2.52,
+      "away": 1.471
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.9,
+      "away": 1.84
+     }
+    ],
+    [
+     "ah",
+     1.0,
+     {
+      "home": 1.689,
+      "away": 2.08
+     }
+    ]
+   ]
+  },
+  "pin:1641912221": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.735,
+      "away": 2.12
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 2.23,
+      "draw": 3.73,
+      "away": 2.81
+     }
+    ],
+    [
+     "ou",
+     4.0,
+     {
+      "over": 1.704,
+      "under": 2.12
+     }
+    ],
+    [
+     "ou",
+     4.5,
+     {
+      "over": 2.13,
+      "under": 1.724
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 2.7,
+      "under": 1.444
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 2.23,
+      "away": 1.666
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 2.74,
+      "away": 1.452
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 1.709,
+      "away": 2.16
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.442,
+      "away": 2.78
+     }
+    ],
+    [
+     "ah",
+     1.0,
+     {
+      "home": 1.273,
+      "away": 3.64
+     }
+    ]
+   ]
+  },
+  "pin:1641912261": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.273,
+      "away": 3.31
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 1.465,
+      "draw": 4.88,
+      "away": 4.56
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 1.649,
+      "under": 2.11
+     }
+    ],
+    [
+     "ou",
+     6.5,
+     {
+      "over": 1.961,
+      "under": 1.787
+     }
+    ],
+    [
+     "ou",
+     7.0,
+     {
+      "over": 2.34,
+      "under": 1.523
+     }
+    ],
+    [
+     "ah",
+     -1.5,
+     {
+      "home": 1.729,
+      "away": 2.03
+     }
+    ],
+    [
+     "ah",
+     -2.0,
+     {
+      "home": 1.98,
+      "away": 1.769
+     }
+    ],
+    [
+     "ah",
+     -2.5,
+     {
+      "home": 2.26,
+      "away": 1.588
+     }
+    ]
+   ]
+  },
+  "pin:1641912264": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.198,
+      "away": 3.88
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 1.352,
+      "draw": 5.31,
+      "away": 5.62
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 1.689,
+      "under": 2.05
+     }
+    ],
+    [
+     "ou",
+     6.5,
+     {
+      "over": 2.0,
+      "under": 1.751
+     }
+    ],
+    [
+     "ou",
+     7.0,
+     {
+      "over": 2.38,
+      "under": 1.505
+     }
+    ],
+    [
+     "ah",
+     -2.0,
+     {
+      "home": 1.74,
+      "away": 2.01
+     }
+    ],
+    [
+     "ah",
+     -2.5,
+     {
+      "home": 2.0,
+      "away": 1.751
+     }
+    ],
+    [
+     "ah",
+     -3.0,
+     {
+      "home": 2.65,
+      "away": 1.429
+     }
+    ]
+   ]
+  },
+  "pin:1641915953": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 3.14,
+      "away": 1.304
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 4.3,
+      "draw": 4.81,
+      "away": 1.502
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 1.505,
+      "under": 2.38
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 1.769,
+      "under": 1.98
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 2.11,
+      "under": 1.649
+     }
+    ],
+    [
+     "ah",
+     1.0,
+     {
+      "home": 2.21,
+      "away": 1.609
+     }
+    ],
+    [
+     "ah",
+     1.5,
+     {
+      "home": 1.943,
+      "away": 1.8
+     }
+    ],
+    [
+     "ah",
+     2.0,
+     {
+      "home": 1.684,
+      "away": 2.09
+     }
+    ]
+   ]
+  },
+  "pin:1641916455": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.369,
+      "away": 2.86
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 1.636,
+      "draw": 4.14,
+      "away": 3.94
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 1.51,
+      "under": 2.37
+     }
+    ],
+    [
+     "ou",
+     6.5,
+     {
+      "over": 1.769,
+      "under": 1.98
+     }
+    ],
+    [
+     "ou",
+     7.0,
+     {
+      "over": 2.04,
+      "under": 1.699
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 1.636,
+      "away": 2.17
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 1.8,
+      "away": 1.943
+     }
+    ],
+    [
+     "ah",
+     -1.5,
+     {
+      "home": 2.01,
+      "away": 1.746
+     }
+    ]
+   ]
+  },
+  "pin:1641916461": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.877,
+      "away": 1.862
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 2.27,
+      "draw": 4.38,
+      "away": 2.29
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 1.636,
+      "under": 2.13
+     }
+    ],
+    [
+     "ou",
+     6.5,
+     {
+      "over": 1.952,
+      "under": 1.787
+     }
+    ],
+    [
+     "ou",
+     7.0,
+     {
+      "over": 2.37,
+      "under": 1.512
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 2.26,
+      "away": 1.584
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 1.862,
+      "away": 1.877
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.581,
+      "away": 2.27
+     }
+    ]
+   ]
+  },
+  "pin:1641978768": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.595,
+      "away": 2.25
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 1.909,
+      "draw": 4.27,
+      "away": 2.88
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 1.561,
+      "under": 2.26
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 1.793,
+      "under": 1.952
+     }
+    ],
+    [
+     "ou",
+     6.5,
+     {
+      "over": 2.09,
+      "under": 1.662
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 1.909,
+      "away": 1.833
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 2.16,
+      "away": 1.641
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 1.546,
+      "away": 2.34
+     }
+    ]
+   ]
+  },
+  "pin:1641994199": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.218,
+      "away": 4.14
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 1.374,
+      "draw": 5.57,
+      "away": 6.12
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 1.588,
+      "under": 2.33
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 1.869,
+      "under": 1.943
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 2.21,
+      "under": 1.653
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 1.448,
+      "away": 2.76
+     }
+    ],
+    [
+     "ah",
+     -1.5,
+     {
+      "home": 1.628,
+      "away": 2.3
+     }
+    ],
+    [
+     "ah",
+     -2.0,
+     {
+      "home": 1.826,
+      "away": 2.0
+     }
+    ],
+    [
+     "ah",
+     -2.5,
+     {
+      "home": 2.1,
+      "away": 1.751
+     }
+    ],
+    [
+     "ah",
+     -3.0,
+     {
+      "home": 2.7,
+      "away": 1.465
+     }
+    ]
+   ]
+  },
+  "pin:1641994200": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.653,
+      "away": 2.25
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 2.07,
+      "draw": 3.99,
+      "away": 2.97
+     }
+    ],
+    [
+     "ou",
+     4.5,
+     {
+      "over": 1.657,
+      "under": 2.2
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 1.943,
+      "under": 1.877
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 2.27,
+      "under": 1.613
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 2.07,
+      "away": 1.775
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 2.49,
+      "away": 1.537
+     }
+    ],
+    [
+     "ah",
+     -1.5,
+     {
+      "home": 2.84,
+      "away": 1.425
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 1.613,
+      "away": 2.32
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.404,
+      "away": 2.92
+     }
+    ]
+   ]
+  },
+  "pin:1642029350": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 2.02,
+      "away": 1.813
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 2.61,
+      "draw": 3.89,
+      "away": 2.32
+     }
+    ],
+    [
+     "ou",
+     4.5,
+     {
+      "over": 1.657,
+      "under": 2.2
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 1.943,
+      "under": 1.877
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 2.28,
+      "under": 1.609
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 2.59,
+      "away": 1.502
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 3.33,
+      "away": 1.32
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 2.03,
+      "away": 1.8
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.625,
+      "away": 2.31
+     }
+    ],
+    [
+     "ah",
+     1.0,
+     {
+      "home": 1.414,
+      "away": 2.88
+     }
+    ]
+   ]
+  },
+  "pin:1642029351": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.763,
+      "away": 1.909
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 2.27,
+      "draw": 3.37,
+      "away": 2.49
+     }
+    ],
+    [
+     "ou",
+     4.0,
+     {
+      "over": 1.617,
+      "under": 2.07
+     }
+    ],
+    [
+     "ou",
+     4.5,
+     {
+      "over": 1.99,
+      "under": 1.694
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 2.45,
+      "under": 1.423
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 2.25,
+      "away": 1.534
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 2.79,
+      "away": 1.334
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 1.751,
+      "away": 1.925
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.448,
+      "away": 2.45
+     }
+    ],
+    [
+     "ah",
+     1.0,
+     {
+      "home": 1.265,
+      "away": 3.09
+     }
+    ]
+   ]
+  },
+  "pin:1642029352": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 3.46,
+      "away": 1.3
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 4.84,
+      "draw": 4.82,
+      "away": 1.52
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 1.649,
+      "under": 2.21
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 1.9,
+      "under": 1.917
+     }
+    ],
+    [
+     "ou",
+     6.5,
+     {
+      "over": 2.2,
+      "under": 1.657
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 2.54,
+      "away": 1.52
+     }
+    ],
+    [
+     "ah",
+     1.0,
+     {
+      "home": 2.24,
+      "away": 1.657
+     }
+    ],
+    [
+     "ah",
+     1.5,
+     {
+      "home": 1.925,
+      "away": 1.892
+     }
+    ],
+    [
+     "ah",
+     2.0,
+     {
+      "home": 1.684,
+      "away": 2.19
+     }
+    ],
+    [
+     "ah",
+     2.5,
+     {
+      "home": 1.54,
+      "away": 2.49
+     }
+    ]
+   ]
+  },
+  "pin:1642041610": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 2.18,
+      "away": 1.694
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 2.81,
+      "draw": 4.19,
+      "away": 2.1
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 1.588,
+      "under": 2.33
+     }
+    ],
+    [
+     "ou",
+     5.5,
+     {
+      "over": 1.892,
+      "under": 1.925
+     }
+    ],
+    [
+     "ou",
+     6.0,
+     {
+      "over": 2.26,
+      "under": 1.625
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 2.78,
+      "away": 1.442
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 2.24,
+      "away": 1.662
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.751,
+      "away": 2.09
+     }
+    ],
+    [
+     "ah",
+     1.0,
+     {
+      "home": 1.552,
+      "away": 2.46
+     }
+    ],
+    [
+     "ah",
+     1.5,
+     {
+      "home": 1.448,
+      "away": 2.76
+     }
+    ]
+   ]
+  },
+  "pin:1642041613": {
+   "t": "2026-12-12T07:43:17.961016+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.44,
+      "away": 2.47
+     }
+    ],
+    [
+     "1x2reg",
+     0.0,
+     {
+      "home": 1.775,
+      "draw": 3.57,
+      "away": 3.37
+     }
+    ],
+    [
+     "ou",
+     4.0,
+     {
+      "over": 1.518,
+      "under": 2.24
+     }
+    ],
+    [
+     "ou",
+     4.5,
+     {
+      "over": 1.862,
+      "under": 1.806
+     }
+    ],
+    [
+     "ou",
+     5.0,
+     {
+      "over": 2.25,
+      "under": 1.515
+     }
+    ],
+    [
+     "ah",
+     -0.5,
+     {
+      "home": 1.775,
+      "away": 1.892
+     }
+    ],
+    [
+     "ah",
+     -1.0,
+     {
+      "home": 2.08,
+      "away": 1.636
+     }
+    ],
+    [
+     "ah",
+     -1.5,
+     {
+      "home": 2.37,
+      "away": 1.48
+     }
+    ],
+    [
+     "ah",
+     0.0,
+     {
+      "home": 1.386,
+      "away": 2.62
+     }
+    ],
+    [
+     "ah",
+     0.5,
+     {
+      "home": 1.251,
+      "away": 3.16
      }
     ]
    ]

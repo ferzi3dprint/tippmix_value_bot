@@ -1,35 +1,5 @@
 [
  {
-  "time": "2026-12-11T06:40:00.307760+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 0
-  },
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 0,
-  "fixtures_both": 0,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "snapshots": 0,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-11T06:45:00.307495+00:00",
   "mode": "hu",
   "settled": 0,
@@ -21885,6 +21855,177 @@
   "placed": 0,
   "not_executable": 0,
   "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-12T07:43:17.961016+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 2,
+  "boosts": 0,
+  "kit_prefetch": {},
+  "classic": {
+   "events": 1018,
+   "paired": 526,
+   "classic_only": 35
+  },
+  "tippmix_matches": 2113,
+  "pinnacle_fixtures": 1438,
+  "paired": 946,
+  "by_sport": {
+   "Soccer": [
+    944,
+    562
+   ],
+   "Tennis": [
+    100,
+    0
+   ],
+   "Basketball": [
+    545,
+    310
+   ],
+   "Ice Hockey": [
+    110,
+    62
+   ],
+   "Handball": [
+    83,
+    0
+   ],
+   "Volleyball": [
+    160,
+    0
+   ],
+   "Table Tennis": [
+    30,
+    0
+   ],
+   "Cricket": [
+    22,
+    0
+   ],
+   "Badminton": [
+    20,
+    0
+   ],
+   "Darts": [
+    16,
+    0
+   ],
+   "Futsal": [
+    11,
+    0
+   ],
+   "Waterpolo": [
+    21,
+    0
+   ],
+   "ESport Counter-Strike": [
+    9,
+    0
+   ],
+   "ESport Dota": [
+    5,
+    0
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    34,
+    0
+   ],
+   "eBasketball": [
+    3,
+    0
+   ],
+   "American Football": [
+    0,
+    12
+   ],
+   "Boxing": [
+    0,
+    0
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    0
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    0,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    0,
+    0
+   ]
+  },
+  "live_ref": {
+   "kit": {
+    "pinnodds:Ice Hockey": 121
+   },
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 934
+  },
+  "top_ev": [
+   "+9.9% Al-Arabi Irbid – Ramtha · Gólszám 2: Több @1.77 (fair 1.61)",
+   "+7.1% Huddersfield – Leyton · Gólszám 3.25: Több @2.35 (fair 2.194)",
+   "+6.9% Al-Arabi Irbid – Ramtha · Gólszám 3: Több @3.55 (fair 3.319)",
+   "+6.8% Huddersfield – Leyton · Gólszám 2.75: Több @1.82 (fair 1.705)",
+   "+6.1% Csíkszereda – Farul Constanta · Gólszám 3: Több @2.68 (fair 2.526)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 3,
+  "fast": false,
+  "fixtures_checked": 200,
+  "fixtures_both": 155,
+  "rejected_mismatch": 0,
+  "candidates": 11,
+  "steam_fixtures": 0,
+  "classic_checked": 125,
+  "classic_candidates": 8,
+  "top_ev_classic": [
+   "+8.1% Hiroshima – Mikawa Seahorses · Győztes (hosszabbítással): Mikawa Seahorses győz @2.27 (fair 2.1)",
+   "+6.7% Hiroshima – Mikawa Seahorses · Hendikep (hosszabbítással): Mikawa Seahorses (+3.5) @1.84 (fair 1.724)",
+   "+6.3% Hiroshima – Mikawa Seahorses · Hendikep (hosszabbítással): Mikawa Seahorses (+2.5) @1.97 (fair 1.854)",
+   "+3.9% Stevenage – Stockport · Gólszám 3: Kevesebb @1.6 (fair 1.541)",
+   "+3.0% Al-Shabab Kuvait – Al-Arabi (KUW) · Gólszám 3.5: Kevesebb @1.56 (fair 1.515)"
+  ],
+  "replayed": 0,
+  "replay_due": 0,
+  "replay_bets": 0,
+  "snapshots": 0,
+  "placed": 2,
+  "not_executable": 0,
+  "api_calls": 4,
   "free_calls": 0
  }
 ]
