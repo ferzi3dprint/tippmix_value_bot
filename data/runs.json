@@ -1,35 +1,5 @@
 [
  {
-  "time": "2026-12-11T00:59:12.042294+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "ip_limit"
-   },
-   "live_fixtures": 0
-  },
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 0,
-  "fixtures_both": 0,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "snapshots": 0,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-11T01:04:12.042854+00:00",
   "mode": "hu",
   "settled": 0,
@@ -21015,6 +20985,175 @@
   "placed": 0,
   "not_executable": 0,
   "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-12T01:53:46.140783+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 1,
+  "boosts": 0,
+  "kit_prefetch": {},
+  "classic": {
+   "events": 644,
+   "paired": 409,
+   "classic_only": 35
+  },
+  "tippmix_matches": 1878,
+  "pinnacle_fixtures": 1523,
+  "paired": 938,
+  "by_sport": {
+   "Soccer": [
+    787,
+    526
+   ],
+   "Tennis": [
+    91,
+    8
+   ],
+   "Basketball": [
+    540,
+    329
+   ],
+   "Ice Hockey": [
+    75,
+    63
+   ],
+   "Handball": [
+    67,
+    0
+   ],
+   "Volleyball": [
+    159,
+    0
+   ],
+   "Table Tennis": [
+    20,
+    0
+   ],
+   "Cricket": [
+    28,
+    0
+   ],
+   "Badminton": [
+    17,
+    0
+   ],
+   "Darts": [
+    16,
+    0
+   ],
+   "Futsal": [
+    12,
+    0
+   ],
+   "Waterpolo": [
+    20,
+    0
+   ],
+   "ESport Counter-Strike": [
+    8,
+    0
+   ],
+   "ESport Dota": [
+    5,
+    0
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    29,
+    0
+   ],
+   "eBasketball": [
+    4,
+    0
+   ],
+   "American Football": [
+    0,
+    12
+   ],
+   "Boxing": [
+    0,
+    0
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    0
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    0,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    0,
+    0
+   ]
+  },
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "ip_limit"
+   },
+   "live_fixtures": 918
+  },
+  "top_ev": [
+   "+5.7% Everett Silvertips – Spokane Chiefs · Hendikep (rendes játékidő): Spokane Chiefs (-0) @1.81 (fair 1.712)",
+   "+3.4% Everett Silvertips – Spokane Chiefs · Hendikep (rendes játékidő): Spokane Chiefs (-0.5) @2.28 (fair 2.205)",
+   "+0.1% Levadiakosz – Aszterasz Tripolisz · Ázsiai hendikep: Levadiakosz (+0.5) @1.29 (fair 1.289)",
+   "-0.4% Levante – Alavés · Gólszám 1.5: Több @1.31 (fair 1.315)",
+   "-0.5% Everett Silvertips – Spokane Chiefs · Győztes (hosszabbítással): Spokane Chiefs győz @1.74 (fair 1.748)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 2,
+  "fast": false,
+  "fixtures_checked": 200,
+  "fixtures_both": 106,
+  "rejected_mismatch": 0,
+  "candidates": 1,
+  "steam_fixtures": 0,
+  "classic_checked": 101,
+  "classic_candidates": 4,
+  "top_ev_classic": [
+   "+6.3% Nagasaki Velca – Shiga · Hendikep (hosszabbítással): Shiga (+4.5) @1.97 (fair 1.854)",
+   "+5.2% Nagasaki Velca – Shiga · Hendikep (hosszabbítással): Shiga (+5.5) @1.82 (fair 1.73)",
+   "+4.5% Nagasaki Velca – Shiga · Győztes (hosszabbítással): Shiga győz @2.66 (fair 2.546)",
+   "+4.0% Toyama – Yokohama B-Corsairs · Hendikep (hosszabbítással): Yokohama B-Corsairs (+6.5) @1.85 (fair 1.779)",
+   "+3.6% Toyama – Yokohama B-Corsairs · Hendikep (hosszabbítással): Yokohama B-Corsairs (+5.5) @1.99 (fair 1.921)"
+  ],
+  "replayed": 0,
+  "replay_due": 0,
+  "replay_bets": 0,
+  "snapshots": 0,
+  "placed": 1,
+  "not_executable": 0,
+  "api_calls": 4,
   "free_calls": 0
  }
 ]
