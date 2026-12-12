@@ -1,49 +1,5 @@
 [
  {
-  "time": "2026-12-11T14:13:33.490156+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "soccer": 1316,
-    "tennis": 69,
-    "paired": 0
-   },
-   "live_fixtures": 655
-  },
-  "top_ev": [
-   "-1.9% Hajer Al-Ahsa – Al-Orubah · Gólszám 1.5: Több @1.38 (fair 1.407)",
-   "-2.0% Al-Kholood – Al-Hilal (KSA) · Gólszám 4.5: Kevesebb @1.33 (fair 1.357)",
-   "-2.4% A'Ali FC – Al-Ahli Manama · 1X2: Al-Ahli Manama győz @1.73 (fair 1.773)",
-   "-2.7% Hajer Al-Ahsa – Al-Orubah · Gólszám 2: Több @1.64 (fair 1.685)",
-   "-3.1% Al-Kholood – Al-Hilal (KSA) · Gólszám 5.5: Kevesebb @1.11 (fair 1.145)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 4,
-  "fast": true,
-  "fixtures_checked": 29,
-  "fixtures_both": 16,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 11,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-0.5% Al-Kholood – Al-Hilal (KSA) · Gólszám 4.5: Kevesebb @1.35 (fair 1.357)",
-   "-2.1% Al-Kholood – Al-Hilal (KSA) · Gólszám 3.75: Kevesebb @1.65 (fair 1.685)",
-   "-2.4% A'Ali FC – Al-Ahli Manama · 1X2: Al-Ahli Manama győz @1.73 (fair 1.773)",
-   "-2.9% Elmer Möller – A. Cazaux · Győztes: A. Cazaux győz @1.28 (fair 1.318)",
-   "-3.3% F. de Dios – L.E. Ambrogi · Győztes: L.E. Ambrogi győz @1.07 (fair 1.107)"
-  ],
-  "snapshots": 29,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-11T14:18:33.491471+00:00",
   "mode": "hu",
   "settled": 0,
@@ -22523,6 +22479,52 @@
    "+4.3% Mönchengladbach – E. Frankfurt · Gólszám 3: Kevesebb @2.65 (fair 2.542)",
    "+4.3% Cholet – Bourg · Hendikep (hosszabbítással): Cholet (+2.5) @1.75 (fair 1.678)",
    "+3.7% Mönchengladbach – E. Frankfurt · Gólszám 3.25: Kevesebb @2.23 (fair 2.15)"
+  ],
+  "snapshots": 132,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-12T15:39:49.936796+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnodds:Soccer": 7
+   },
+   "pinnfeed": {
+    "soccer": 998,
+    "tennis": 23,
+    "paired": 0
+   },
+   "live_fixtures": 610
+  },
+  "top_ev": [
+   "+10.8% WSG Tirol – Altach · Gólszám 3: Több @2.8 (fair 2.526)",
+   "+8.2% WSG Tirol – Altach · Gólszám 2: Több @1.53 (fair 1.414)",
+   "+7.1% Graz – Salzburg · Hendikep (rendes játékidő): Salzburg (-0) @2.7 (fair 2.521)",
+   "+5.9% WSG Tirol – Altach · Gólszám 2.75: Több @2.25 (fair 2.124)",
+   "+5.9% WSG Tirol – Altach · Gólszám 2.5: Több @2.0 (fair 1.889)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 1,
+  "fast": true,
+  "fixtures_checked": 132,
+  "fixtures_both": 60,
+  "rejected_mismatch": 0,
+  "candidates": 17,
+  "steam_fixtures": 0,
+  "classic_checked": 84,
+  "classic_candidates": 5,
+  "top_ev_classic": [
+   "+6.6% Oberwart – Basket Swans Gmunden · Hendikep (hosszabbítással): Basket Swans Gmunden (+8.5) @1.79 (fair 1.68)",
+   "+5.3% Cholet – Bourg · Hendikep (hosszabbítással): Cholet (+1.5) @1.86 (fair 1.766)",
+   "+4.7% Cholet – Bourg · Győztes (hosszabbítással): Cholet győz @1.97 (fair 1.882)",
+   "+4.3% Cholet – Bourg · Hendikep (hosszabbítással): Cholet (+2.5) @1.75 (fair 1.678)",
+   "+2.5% Levadiakosz – Aszterasz Tripolisz · Ázsiai hendikep: Levadiakosz (+0.25) @1.41 (fair 1.375)"
   ],
   "snapshots": 132,
   "placed": 0,
