@@ -1,162 +1,5 @@
 [
  {
-  "time": "2026-12-11T08:05:00.309279+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "boosts": 0,
-  "kit_prefetch": {},
-  "classic": {
-   "events": 731,
-   "paired": 0,
-   "classic_only": 1
-  },
-  "tippmix_matches": 1519,
-  "pinnacle_fixtures": 26,
-  "paired": 1,
-  "by_sport": {
-   "Soccer": [
-    583,
-    0
-   ],
-   "Tennis": [
-    150,
-    0
-   ],
-   "Basketball": [
-    306,
-    0
-   ],
-   "Ice Hockey": [
-    122,
-    0
-   ],
-   "Handball": [
-    76,
-    0
-   ],
-   "Volleyball": [
-    47,
-    0
-   ],
-   "Table Tennis": [
-    48,
-    0
-   ],
-   "Cricket": [
-    30,
-    0
-   ],
-   "Badminton": [
-    35,
-    0
-   ],
-   "Darts": [
-    27,
-    0
-   ],
-   "Futsal": [
-    14,
-    0
-   ],
-   "Waterpolo": [
-    21,
-    0
-   ],
-   "ESport Counter-Strike": [
-    13,
-    0
-   ],
-   "ESport Dota": [
-    4,
-    0
-   ],
-   "ESport League of Legends": [
-    0,
-    0
-   ],
-   "eSoccer": [
-    38,
-    0
-   ],
-   "eBasketball": [
-    4,
-    0
-   ],
-   "American Football": [
-    0,
-    0
-   ],
-   "Boxing": [
-    1,
-    0
-   ],
-   "MMA": [
-    0,
-    0
-   ],
-   "Snooker": [
-    0,
-    0
-   ],
-   "Rugby": [
-    0,
-    1
-   ],
-   "Aussie Rules": [
-    0,
-    0
-   ],
-   "Squash": [
-    0,
-    0
-   ],
-   "Baseball": [
-    0,
-    0
-   ],
-   "Beach Volley": [
-    0,
-    0
-   ],
-   "Bandy": [
-    0,
-    0
-   ],
-   "Floorball": [
-    0,
-    0
-   ]
-  },
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 0
-  },
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": false,
-  "fixtures_checked": 0,
-  "fixtures_both": 0,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "replayed": 0,
-  "replay_due": 0,
-  "replay_bets": 0,
-  "snapshots": 0,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 3,
-  "free_calls": 0
- },
- {
   "time": "2026-12-11T08:10:00.309595+00:00",
   "mode": "hu",
   "settled": 0,
@@ -22228,6 +22071,48 @@
   "placed": 1,
   "not_executable": 0,
   "api_calls": 4,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-12T09:15:49.181184+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 1,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 858
+  },
+  "top_ev": [
+   "+1.0% Erzurumspor – Kasimpasa · Gólszám 2.75: Kevesebb @1.67 (fair 1.653)",
+   "+0.3% Real Union Tenerife – Villaverde Norte · 1X2: Real Union Tenerife győz @1.14 (fair 1.137)",
+   "+0.2% Erzurumspor – Kasimpasa · Gólszám 2.25: Kevesebb @2.14 (fair 2.135)",
+   "+0.2% Truong Tuoi Dong Nai – Ninh Binh · Gólszám 3: Kevesebb @1.63 (fair 1.627)",
+   "-0.2% Lamphun Warrior – Prachuap · Gólszám 2: Több @1.51 (fair 1.513)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 1,
+  "fast": true,
+  "fixtures_checked": 28,
+  "fixtures_both": 20,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 15,
+  "classic_candidates": 3,
+  "top_ev_classic": [
+   "+4.1% Erzurumspor – Kasimpasa · Gólszám 2.75: Kevesebb @1.72 (fair 1.653)",
+   "+4.0% Erzurumspor – Kasimpasa · Gólszám 2: Kevesebb @2.82 (fair 2.711)",
+   "+4.0% Erzurumspor – Kasimpasa · Gólszám 2.25: Kevesebb @2.22 (fair 2.135)",
+   "+3.9% Erzurumspor – Kasimpasa · Gólszám 2.5: Kevesebb @1.92 (fair 1.847)",
+   "+2.8% Truong Tuoi Dong Nai – Ninh Binh · Gólszám 2.5: Kevesebb @2.17 (fair 2.111)"
+  ],
+  "snapshots": 28,
+  "placed": 1,
+  "not_executable": 0,
+  "api_calls": 3,
   "free_calls": 0
  }
 ]
