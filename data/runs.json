@@ -1,49 +1,5 @@
 [
  {
-  "time": "2026-12-11T13:53:07.404447+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "soccer": 1320,
-    "tennis": 78,
-    "paired": 0
-   },
-   "live_fixtures": 760
-  },
-  "top_ev": [
-   "-1.9% Hajer Al-Ahsa – Al-Orubah · Gólszám 1.5: Több @1.38 (fair 1.407)",
-   "-2.3% Al-Kholood – Al-Hilal (KSA) · Gólszám 4.5: Kevesebb @1.31 (fair 1.341)",
-   "-2.7% Hajer Al-Ahsa – Al-Orubah · Gólszám 2: Több @1.64 (fair 1.685)",
-   "-3.1% A'Ali FC – Al-Ahli Manama · Ázsiai hendikep: Al-Ahli Manama (-0) @1.37 (fair 1.414)",
-   "-3.4% Al-Kholood – Al-Hilal (KSA) · Gólszám 5.5: Kevesebb @1.1 (fair 1.138)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 4,
-  "fast": true,
-  "fixtures_checked": 18,
-  "fixtures_both": 14,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 7,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-1.6% Al-Kholood – Al-Hilal (KSA) · Gólszám 4.5: Kevesebb @1.32 (fair 1.341)",
-   "-3.9% Al-Kholood – Al-Hilal (KSA) · Gólszám 3.75: Kevesebb @1.59 (fair 1.655)",
-   "-5.1% A'Ali FC – Al-Ahli Manama · 1X2: Al-Ahli Manama győz @1.87 (fair 1.971)",
-   "-5.3% Al-Kholood – Al-Hilal (KSA) · Gólszám 3.5: Kevesebb @1.74 (fair 1.838)",
-   "-6.1% Al-Kholood – Al-Hilal (KSA) · Ázsiai hendikep: Al-Hilal (KSA) (-1.5) @1.6 (fair 1.705)"
-  ],
-  "snapshots": 18,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-11T13:58:07.402394+00:00",
   "mode": "hu",
   "settled": 0,
@@ -22525,6 +22481,52 @@
    "-0.2% Ostrava – Pardubice · Hendikep (hosszabbítással): Pardubice (-3.5) @1.75 (fair 1.754)"
   ],
   "snapshots": 107,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-12T15:19:49.936370+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnapi:Soccer": 546
+   },
+   "pinnfeed": {
+    "soccer": 1037,
+    "tennis": 25,
+    "paired": 0
+   },
+   "live_fixtures": 575
+  },
+  "top_ev": [
+   "+8.9% WSG Tirol – Altach · Gólszám 3: Több @2.75 (fair 2.526)",
+   "+7.1% Levadiakosz – Aszterasz Tripolisz · Ázsiai hendikep: Levadiakosz (+0) @1.63 (fair 1.522)",
+   "+6.8% WSG Tirol – Altach · Gólszám 2: Több @1.51 (fair 1.414)",
+   "+5.9% WSG Tirol – Altach · Gólszám 2.75: Több @2.25 (fair 2.124)",
+   "+4.8% WSG Tirol – Altach · Gólszám 2.5: Több @1.98 (fair 1.889)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 110,
+  "fixtures_both": 44,
+  "rejected_mismatch": 0,
+  "candidates": 12,
+  "steam_fixtures": 0,
+  "classic_checked": 65,
+  "classic_candidates": 4,
+  "top_ev_classic": [
+   "+5.3% Cholet – Bourg · Hendikep (hosszabbítással): Cholet (+1.5) @1.86 (fair 1.766)",
+   "+4.7% Cholet – Bourg · Győztes (hosszabbítással): Cholet győz @1.97 (fair 1.882)",
+   "+4.3% Cholet – Bourg · Hendikep (hosszabbítással): Cholet (+2.5) @1.75 (fair 1.678)",
+   "+3.3% Levadiakosz – Aszterasz Tripolisz · Ázsiai hendikep: Levadiakosz (+0.25) @1.42 (fair 1.375)",
+   "-0.2% Ostrava – Pardubice · Hendikep (hosszabbítással): Pardubice (-3.5) @1.75 (fair 1.754)"
+  ],
+  "snapshots": 110,
   "placed": 0,
   "not_executable": 0,
   "api_calls": 2,
