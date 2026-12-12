@@ -10704,7 +10704,7 @@
   "closing_fair_prob": 0.59419,
   "closing_fair_odds": 1.683,
   "closing_sharp_odds": 1.6173,
-  "closing_at": "2026-12-12T13:38:03.309483+00:00",
+  "closing_at": "2026-12-12T13:43:03.309373+00:00",
   "clv": 0.03983
  },
  {
@@ -10845,7 +10845,7 @@
   "closing_fair_prob": 0.73624,
   "closing_fair_odds": 1.358,
   "closing_sharp_odds": 1.33,
-  "closing_at": "2026-12-12T13:38:03.309483+00:00",
+  "closing_at": "2026-12-12T13:43:03.309373+00:00",
   "clv": 0.02338
  },
  {
@@ -11137,7 +11137,7 @@
   "closing_fair_prob": 0.45161,
   "closing_fair_odds": 2.214,
   "closing_sharp_odds": 2.1,
-  "closing_at": "2026-12-12T13:38:03.309483+00:00",
+  "closing_at": "2026-12-12T13:43:03.309373+00:00",
   "clv": 0.05224
  },
  {
@@ -11279,7 +11279,12 @@
   "expected_profit": 97.99,
   "channel": "classic",
   "exec_checked_at": "2026-12-12T07:28:11.298521+00:00",
-  "exec_odds": 1.63
+  "exec_odds": 1.63,
+  "closing_fair_prob": 0.64267,
+  "closing_fair_odds": 1.556,
+  "closing_sharp_odds": 1.5076,
+  "closing_at": "2026-12-12T13:43:03.309373+00:00",
+  "clv": 0.04755
  },
  {
   "id": "017437dd53",
@@ -11325,7 +11330,7 @@
   "closing_fair_prob": 0.66018,
   "closing_fair_odds": 1.515,
   "closing_sharp_odds": 1.4464,
-  "closing_at": "2026-12-12T13:38:03.309483+00:00",
+  "closing_at": "2026-12-12T13:43:03.309373+00:00",
   "clv": 0.02988
  },
  {
@@ -11372,7 +11377,7 @@
   "closing_fair_prob": 0.66668,
   "closing_fair_odds": 1.5,
   "closing_sharp_odds": 1.4545,
-  "closing_at": "2026-12-12T13:38:03.309483+00:00",
+  "closing_at": "2026-12-12T13:43:03.309373+00:00",
   "clv": 0.02002
  },
  {
@@ -11518,7 +11523,7 @@
   "closing_fair_prob": 0.50685,
   "closing_fair_odds": 1.973,
   "closing_sharp_odds": 1.8696,
-  "closing_at": "2026-12-12T13:38:03.309483+00:00",
+  "closing_at": "2026-12-12T13:43:03.309373+00:00",
   "clv": 0.12015
  },
  {
@@ -11618,7 +11623,7 @@
  {
   "id": "ca352b0954",
   "placed_at": "2026-12-12T09:15:49.181184+00:00",
-  "status": "open",
+  "status": "settled",
   "exec_status": "ok",
   "fixture_id": "pin:1641427449",
   "sport": "Soccer",
@@ -11660,7 +11665,12 @@
   "closing_fair_odds": 1.653,
   "closing_sharp_odds": 1.606,
   "closing_at": "2026-12-12T10:06:58.592007+00:00",
-  "clv": 0.04053
+  "clv": 0.04053,
+  "result": "WIN",
+  "payout": 2580.0,
+  "profit": 1080.0,
+  "settled_at": "2026-12-12T13:43:03.309373+00:00",
+  "settled_by": "tippmix"
  },
  {
   "id": "ac7f5974f4",
@@ -11706,7 +11716,7 @@
   "closing_fair_prob": 0.49532,
   "closing_fair_odds": 2.019,
   "closing_sharp_odds": 1.9346,
-  "closing_at": "2026-12-12T13:38:03.309483+00:00",
+  "closing_at": "2026-12-12T13:43:03.309373+00:00",
   "clv": -0.07375
  },
  {
@@ -11753,7 +11763,7 @@
   "closing_fair_prob": 0.57589,
   "closing_fair_odds": 1.736,
   "closing_sharp_odds": 1.6897,
-  "closing_at": "2026-12-12T13:38:03.309483+00:00",
+  "closing_at": "2026-12-12T13:43:03.309373+00:00",
   "clv": 0.03085
  },
  {
@@ -12077,7 +12087,91 @@
   "closing_fair_prob": 0.63859,
   "closing_fair_odds": 1.566,
   "closing_sharp_odds": 1.5236,
-  "closing_at": "2026-12-12T13:38:03.309483+00:00",
+  "closing_at": "2026-12-12T13:43:03.309373+00:00",
   "clv": 0.02174
+ },
+ {
+  "id": "9d7f21d2e7",
+  "placed_at": "2026-12-12T13:43:03.309373+00:00",
+  "status": "open",
+  "exec_status": "ok",
+  "fixture_id": "pin:1641768006",
+  "sport": "Soccer",
+  "tournament": "Osztrák 2.",
+  "home": "Sturm Graz 2",
+  "away": "SV Austria Salzburg",
+  "start": "2026-12-12T14:30:00Z",
+  "label": "Gólszám 3: Több",
+  "band": "1.80–2.10",
+  "stake": 1250,
+  "signal_odds": 2.06,
+  "signal_ev": 0.04912,
+  "link": "https://www.tippmix.hu/",
+  "tm_id": 5634499,
+  "tm_url": "https://www.tippmix.hu/",
+  "cl_id": 5634499,
+  "market_id": 10174,
+  "market": "Over Under Full Time 3",
+  "outcome_id": 10174,
+  "outcome": "Over",
+  "odds": 2.06,
+  "sharp_odds": 1.8772,
+  "fair_prob": 0.50928,
+  "fair_odds": 1.964,
+  "ev": 0.04912,
+  "sharp_overround": 1.0473,
+  "line": 3.0,
+  "mtype": "totals",
+  "ref": "Pinnacle",
+  "steam": null,
+  "trigger": "normál",
+  "tm_tip": "Ázsiai Gólszám 3 → Több, mint 3 (esemény-kód 38148, tipp 2)",
+  "min_odds": 1.98,
+  "expected_profit": 61.4,
+  "channel": "classic",
+  "exec_checked_at": "2026-12-12T13:49:11.617312+00:00",
+  "exec_odds": 2.06
+ },
+ {
+  "id": "8bd6ca3be7",
+  "placed_at": "2026-12-12T13:43:03.309373+00:00",
+  "status": "open",
+  "exec_status": "ok",
+  "fixture_id": "pin:1641408456",
+  "sport": "Soccer",
+  "tournament": "Bundesliga 1.",
+  "home": "VfB Stuttgart",
+  "away": "Union Berlin",
+  "start": "2026-12-12T14:30:00Z",
+  "label": "Ázsiai hendikep: VfB Stuttgart (-1)",
+  "band": "1.50–1.80",
+  "stake": 700,
+  "signal_odds": 1.75,
+  "signal_ev": 0.03107,
+  "link": "https://www.tippmix.hu/",
+  "tm_id": 5634081,
+  "tm_url": "https://www.tippmix.hu/",
+  "cl_id": 5634081,
+  "market_id": 1064,
+  "market": "Asian Handicap",
+  "outcome_id": 1064,
+  "outcome": "1",
+  "odds": 1.75,
+  "sharp_odds": 1.6579,
+  "fair_prob": 0.58918,
+  "fair_odds": 1.697,
+  "ev": 0.03107,
+  "sharp_overround": 1.0305,
+  "line": -1.0,
+  "mtype": "spreads",
+  "ref": "Pinnacle",
+  "steam": null,
+  "trigger": "normál",
+  "tm_tip": "Ázsiai Hendikep -1 → VfB Stuttgart -1 (esemény-kód 27033, tipp 1)",
+  "min_odds": 1.71,
+  "expected_profit": 21.75,
+  "channel": "classic",
+  "exec_checked_at": "2026-12-12T13:49:11.617312+00:00",
+  "exec_odds": 1.75
  }
 ]
