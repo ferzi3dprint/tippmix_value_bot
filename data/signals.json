@@ -10546,7 +10546,7 @@
   "closing_fair_prob": 0.45665,
   "closing_fair_odds": 2.19,
   "closing_sharp_odds": 2.14,
-  "closing_at": "2026-12-12T05:30:12.389307+00:00",
+  "closing_at": "2026-12-12T05:35:12.389479+00:00",
   "clv": 0.05031
  },
  {
@@ -10568,7 +10568,7 @@
   "closing_fair_prob": 0.72377,
   "closing_fair_odds": 1.382,
   "closing_sharp_odds": 1.355,
-  "closing_at": "2026-12-12T05:30:12.389307+00:00",
+  "closing_at": "2026-12-12T05:35:12.389479+00:00",
   "clv": 0.02051
  },
  {
@@ -10590,7 +10590,7 @@
   "closing_fair_prob": 0.61949,
   "closing_fair_odds": 1.614,
   "closing_sharp_odds": 1.581,
-  "closing_at": "2026-12-12T05:30:12.389307+00:00",
+  "closing_at": "2026-12-12T05:35:12.389479+00:00",
   "clv": 0.03454
  },
  {
@@ -10608,7 +10608,12 @@
   "ev": 0.03886,
   "band": "1.50–1.80",
   "trigger": "normál",
-  "bet": false
+  "bet": false,
+  "closing_fair_prob": 0.679,
+  "closing_fair_odds": 1.473,
+  "closing_sharp_odds": 1.444,
+  "closing_at": "2026-12-12T05:35:12.389479+00:00",
+  "clv": 0.03886
  },
  {
   "fixture_id": "pin:1640961951",
@@ -10625,7 +10630,12 @@
   "ev": 0.04538,
   "band": "1.80–2.10",
   "trigger": "normál",
-  "bet": false
+  "bet": false,
+  "closing_fair_prob": 0.52269,
+  "closing_fair_odds": 1.913,
+  "closing_sharp_odds": 1.869,
+  "closing_at": "2026-12-12T05:35:12.389479+00:00",
+  "clv": 0.04538
  },
  {
   "fixture_id": "pin:1640961951",
@@ -10642,7 +10652,12 @@
   "ev": 0.04021,
   "band": "2.10–2.50",
   "trigger": "normál",
-  "bet": false
+  "bet": false,
+  "closing_fair_prob": 0.45227,
+  "closing_fair_odds": 2.211,
+  "closing_sharp_odds": 2.14,
+  "closing_at": "2026-12-12T05:35:12.389479+00:00",
+  "clv": 0.04021
  },
  {
   "fixture_id": "pin:1640961951",
@@ -10659,6 +10674,11 @@
   "ev": 0.06553,
   "band": "2.50–5.00",
   "trigger": "normál",
-  "bet": false
+  "bet": false,
+  "closing_fair_prob": 0.30015,
+  "closing_fair_odds": 3.332,
+  "closing_sharp_odds": 3.11,
+  "closing_at": "2026-12-12T05:35:12.389479+00:00",
+  "clv": 0.06553
  }
 ]
