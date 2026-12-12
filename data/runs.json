@@ -1,35 +1,5 @@
 [
  {
-  "time": "2026-12-11T09:35:00.311658+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 0
-  },
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 0,
-  "fixtures_both": 0,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "snapshots": 0,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-11T09:40:00.311715+00:00",
   "mode": "hu",
   "settled": 0,
@@ -22330,6 +22300,48 @@
    "+3.8% Stevenage – Stockport · Gólszám 2.25: Kevesebb @2.4 (fair 2.312)"
   ],
   "snapshots": 71,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-12T10:49:18.034491+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 912
+  },
+  "top_ev": [
+   "+17.5% U20Lukko – U20Kiekko-Espoo · Győztes (hosszabbítással): U20Kiekko-Espoo győz @2.62 (fair 2.23)",
+   "+11.3% Persija Jakarta – Bali Utd. · Ázsiai hendikep: Persija Jakarta (-1) @1.81 (fair 1.626)",
+   "+8.7% Persija Jakarta – Bali Utd. · Ázsiai hendikep: Persija Jakarta (-1.25) @2.05 (fair 1.886)",
+   "+7.3% Persija Jakarta – Bali Utd. · Ázsiai hendikep: Persija Jakarta (-1.5) @2.31 (fair 2.153)",
+   "+7.3% Persija Jakarta – Bali Utd. · 1X2: Persija Jakarta győz @1.51 (fair 1.408)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 2,
+  "fast": true,
+  "fixtures_checked": 58,
+  "fixtures_both": 44,
+  "rejected_mismatch": 0,
+  "candidates": 14,
+  "steam_fixtures": 0,
+  "classic_checked": 37,
+  "classic_candidates": 9,
+  "top_ev_classic": [
+   "+6.1% Zhejiang Golden Bulls – Liaoning Flying Leopards · Győztes (hosszabbítással): Zhejiang Golden Bulls győz @1.37 (fair 1.291)",
+   "+5.2% Stevenage – Stockport · Gólszám 3: Kevesebb @1.62 (fair 1.541)",
+   "+4.9% ASA Aarhus – Köge · Ázsiai hendikep: Köge (-1.75) @1.47 (fair 1.401)",
+   "+4.9% Bani Yas – Shabab Al-Ahli (UAE) · Ázsiai hendikep: Shabab Al-Ahli (UAE) (-0.75) @1.92 (fair 1.83)",
+   "+4.6% Stevenage – Stockport · Gólszám 2.75: Kevesebb @1.84 (fair 1.759)"
+  ],
+  "snapshots": 77,
   "placed": 0,
   "not_executable": 0,
   "api_calls": 2,
