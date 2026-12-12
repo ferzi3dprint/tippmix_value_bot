@@ -1,35 +1,5 @@
 [
  {
-  "time": "2026-12-11T09:55:00.312121+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 0
-  },
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 0,
-  "fixtures_both": 0,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "snapshots": 0,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-11T10:00:00.311920+00:00",
   "mode": "hu",
   "settled": 0,
@@ -22380,6 +22350,50 @@
    "+6.2% Bani Yas – Shabab Al-Ahli (UAE) · Ázsiai hendikep: Shabab Al-Ahli (UAE) (-0.25) @1.57 (fair 1.479)",
    "+5.2% Stevenage – Stockport · Gólszám 3: Kevesebb @1.62 (fair 1.541)",
    "+4.9% ASA Aarhus – Köge · Ázsiai hendikep: Köge (-1.75) @1.47 (fair 1.401)"
+  ],
+  "snapshots": 81,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-12T11:09:18.034978+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnodds:Soccer": 777
+   },
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 608
+  },
+  "top_ev": [
+   "+17.5% U20Lukko – U20Kiekko-Espoo · Győztes (hosszabbítással): U20Kiekko-Espoo győz @2.62 (fair 2.23)",
+   "+9.6% Persija Jakarta – Bali Utd. · Ázsiai hendikep: Persija Jakarta (-1.5) @2.36 (fair 2.153)",
+   "+8.7% Persija Jakarta – Bali Utd. · Ázsiai hendikep: Persija Jakarta (-2) @3.45 (fair 3.175)",
+   "+7.8% Bani Yas – Shabab Al-Ahli (UAE) · Ázsiai hendikep: Shabab Al-Ahli (UAE) (-1) @2.29 (fair 2.124)",
+   "+7.5% Bani Yas – Shabab Al-Ahli (UAE) · 1X2: Shabab Al-Ahli (UAE) győz @1.78 (fair 1.655)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 2,
+  "fast": true,
+  "fixtures_checked": 81,
+  "fixtures_both": 63,
+  "rejected_mismatch": 0,
+  "candidates": 21,
+  "steam_fixtures": 0,
+  "classic_checked": 46,
+  "classic_candidates": 11,
+  "top_ev_classic": [
+   "+6.0% Bani Yas – Shabab Al-Ahli (UAE) · Ázsiai hendikep: Shabab Al-Ahli (UAE) (-0.75) @1.94 (fair 1.83)",
+   "+5.2% Stevenage – Stockport · Gólszám 3: Kevesebb @1.62 (fair 1.541)",
+   "+5.0% Bani Yas – Shabab Al-Ahli (UAE) · Ázsiai hendikep: Shabab Al-Ahli (UAE) (-0.5) @1.74 (fair 1.657)",
+   "+4.9% ASA Aarhus – Köge · Ázsiai hendikep: Köge (-1.75) @1.47 (fair 1.401)",
+   "+4.8% Bani Yas – Shabab Al-Ahli (UAE) · Ázsiai hendikep: Shabab Al-Ahli (UAE) (-0.25) @1.55 (fair 1.479)"
   ],
   "snapshots": 81,
   "placed": 0,
