@@ -10699,7 +10699,7 @@
   "closing_fair_prob": 0.59419,
   "closing_fair_odds": 1.683,
   "closing_sharp_odds": 1.6173,
-  "closing_at": "2026-12-12T08:25:42.558068+00:00",
+  "closing_at": "2026-12-12T08:48:40.442272+00:00",
   "clv": 0.03983
  },
  {
@@ -10746,7 +10746,7 @@
   "closing_fair_prob": 0.64912,
   "closing_fair_odds": 1.541,
   "closing_sharp_odds": 1.495,
-  "closing_at": "2026-12-12T08:25:42.558068+00:00",
+  "closing_at": "2026-12-12T08:48:40.442272+00:00",
   "clv": 0.03859
  },
  {
@@ -10793,7 +10793,7 @@
   "closing_fair_prob": 0.64246,
   "closing_fair_odds": 1.557,
   "closing_sharp_odds": 1.5208,
-  "closing_at": "2026-12-12T08:25:42.558068+00:00",
+  "closing_at": "2026-12-12T08:48:40.442272+00:00",
   "clv": 0.02794
  },
  {
@@ -10976,7 +10976,7 @@
   "closing_fair_prob": 0.69132,
   "closing_fair_odds": 1.447,
   "closing_sharp_odds": 1.4016,
-  "closing_at": "2026-12-12T08:25:42.558068+00:00",
+  "closing_at": "2026-12-12T08:48:40.442272+00:00",
   "clv": 0.03006
  },
  {
@@ -11023,7 +11023,7 @@
   "closing_fair_prob": 0.47609,
   "closing_fair_odds": 2.1,
   "closing_sharp_odds": 1.98,
-  "closing_at": "2026-12-12T08:20:42.557735+00:00",
+  "closing_at": "2026-12-12T08:43:40.442177+00:00",
   "clv": 0.04739
  },
  {
@@ -11070,7 +11070,7 @@
   "closing_fair_prob": 0.39586,
   "closing_fair_odds": 2.526,
   "closing_sharp_odds": 2.37,
-  "closing_at": "2026-12-12T08:25:42.558068+00:00",
+  "closing_at": "2026-12-12T08:48:40.442272+00:00",
   "clv": 0.07674
  },
  {
@@ -11206,7 +11206,7 @@
   "closing_fair_prob": 0.64399,
   "closing_fair_odds": 1.553,
   "closing_sharp_odds": 1.5025,
-  "closing_at": "2026-12-12T08:25:42.558068+00:00",
+  "closing_at": "2026-12-12T08:38:40.442030+00:00",
   "clv": 0.03039
  },
  {
@@ -11295,7 +11295,7 @@
   "closing_fair_prob": 0.66018,
   "closing_fair_odds": 1.515,
   "closing_sharp_odds": 1.4464,
-  "closing_at": "2026-12-12T08:25:42.558068+00:00",
+  "closing_at": "2026-12-12T08:48:40.442272+00:00",
   "clv": 0.02988
  },
  {
@@ -11338,7 +11338,12 @@
   "expected_profit": 20.02,
   "channel": "classic",
   "exec_checked_at": "2026-12-12T07:49:30.245119+00:00",
-  "exec_odds": 1.53
+  "exec_odds": 1.53,
+  "closing_fair_prob": 0.66668,
+  "closing_fair_odds": 1.5,
+  "closing_sharp_odds": 1.4545,
+  "closing_at": "2026-12-12T08:48:40.442272+00:00",
+  "clv": 0.02002
  },
  {
   "id": "97293bc554",
@@ -11431,7 +11436,7 @@
   "closing_fair_prob": 0.69691,
   "closing_fair_odds": 1.435,
   "closing_sharp_odds": 1.3984,
-  "closing_at": "2026-12-12T08:25:42.558068+00:00",
+  "closing_at": "2026-12-12T08:48:40.442272+00:00",
   "clv": 0.0384
  },
  {
@@ -11475,5 +11480,47 @@
   "channel": "classic",
   "exec_checked_at": "2026-12-12T08:33:34.228556+00:00",
   "exec_odds": 2.21
+ },
+ {
+  "id": "93e4f2ac13",
+  "placed_at": "2026-12-12T08:48:40.442272+00:00",
+  "status": "open",
+  "exec_status": "ok",
+  "fixture_id": "pin:1641729566",
+  "sport": "Basketball",
+  "tournament": "Kínai bajnokság",
+  "home": "Zhejiang Golden Bulls",
+  "away": "Liaoning Flying Leopards",
+  "start": "2026-12-12T11:35:00Z",
+  "label": "Győztes (hosszabbítással): Zhejiang Golden Bulls győz",
+  "band": "1.30–1.50",
+  "stake": 2450,
+  "signal_odds": 1.33,
+  "signal_ev": 0.03072,
+  "link": "https://www.tippmix.hu/",
+  "tm_id": 5634138,
+  "tm_url": "https://www.tippmix.hu/",
+  "cl_id": 5634138,
+  "market_id": 111,
+  "market": "Winner (incl. overtime)",
+  "outcome_id": 111,
+  "outcome": "1",
+  "odds": 1.33,
+  "sharp_odds": 1.25,
+  "fair_prob": 0.77498,
+  "fair_odds": 1.29,
+  "ev": 0.03072,
+  "sharp_overround": 1.071,
+  "line": 0.0,
+  "mtype": "moneyline",
+  "ref": "Pinnacle",
+  "steam": null,
+  "trigger": "normál",
+  "tm_tip": "A mérkőzés győztese → Zhejiang Golden Bulls (esemény-kód 29216, tipp 1)",
+  "min_odds": 1.3,
+  "expected_profit": 75.26,
+  "channel": "classic",
+  "exec_checked_at": "2026-12-12T08:54:35.954911+00:00",
+  "exec_odds": 1.33
  }
 ]
