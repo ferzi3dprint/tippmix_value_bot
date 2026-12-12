@@ -1,37 +1,5 @@
 [
  {
-  "time": "2026-12-11T10:15:47.403851+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "soccer": 1305,
-    "tennis": 115,
-    "paired": 0
-   },
-   "live_fixtures": 0
-  },
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 0,
-  "fixtures_both": 0,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "snapshots": 0,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-11T10:20:47.404236+00:00",
   "mode": "hu",
   "settled": 0,
@@ -22449,6 +22417,175 @@
   "placed": 0,
   "not_executable": 0,
   "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-12T11:34:18.035816+00:00",
+  "mode": "hu",
+  "settled": 1,
+  "rechecked": 2,
+  "boosts": 0,
+  "kit_prefetch": {},
+  "classic": {
+   "events": 1081,
+   "paired": 516,
+   "classic_only": 36
+  },
+  "tippmix_matches": 2322,
+  "pinnacle_fixtures": 1370,
+  "paired": 891,
+  "by_sport": {
+   "Soccer": [
+    930,
+    519
+   ],
+   "Tennis": [
+    103,
+    0
+   ],
+   "Basketball": [
+    564,
+    299
+   ],
+   "Ice Hockey": [
+    129,
+    61
+   ],
+   "Handball": [
+    115,
+    0
+   ],
+   "Volleyball": [
+    218,
+    0
+   ],
+   "Table Tennis": [
+    52,
+    0
+   ],
+   "Cricket": [
+    40,
+    0
+   ],
+   "Badminton": [
+    10,
+    0
+   ],
+   "Darts": [
+    18,
+    0
+   ],
+   "Futsal": [
+    30,
+    0
+   ],
+   "Waterpolo": [
+    27,
+    0
+   ],
+   "ESport Counter-Strike": [
+    5,
+    0
+   ],
+   "ESport Dota": [
+    4,
+    0
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    68,
+    0
+   ],
+   "eBasketball": [
+    5,
+    0
+   ],
+   "American Football": [
+    0,
+    12
+   ],
+   "Boxing": [
+    0,
+    0
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    0
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    4,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    0,
+    0
+   ]
+  },
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 818
+  },
+  "top_ev": [
+   "+14.4% Trnava – Ruzomberok · 1X2: Ruzomberok győz @5.5 (fair 4.81)",
+   "+11.8% Persija Jakarta – Bali Utd. · Ázsiai hendikep: Persija Jakarta (-2) @3.55 (fair 3.175)",
+   "+11.5% Sturm Graz 2 – SV Austria Salzburg · Gólszám 3: Több @2.19 (fair 1.964)",
+   "+11.0% Persija Jakarta – Bali Utd. · Ázsiai hendikep: Persija Jakarta (-1.5) @2.39 (fair 2.153)",
+   "+9.0% Inter Kashi FC – Northeast Utd. · 1X2: Inter Kashi FC győz @8.0 (fair 7.338)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 3,
+  "fast": false,
+  "fixtures_checked": 200,
+  "fixtures_both": 169,
+  "rejected_mismatch": 0,
+  "candidates": 41,
+  "steam_fixtures": 0,
+  "classic_checked": 132,
+  "classic_candidates": 24,
+  "top_ev_classic": [
+   "+14.4% Trnava – Ruzomberok · 1X2: Ruzomberok győz @5.5 (fair 4.81)",
+   "+9.5% Salford City – Colchester · Gólszám 3: Kevesebb @1.87 (fair 1.707)",
+   "+9.0% Inter Kashi FC – Northeast Utd. · 1X2: Inter Kashi FC győz @8.0 (fair 7.338)",
+   "+7.8% ASA Aarhus – Köge · Ázsiai hendikep: Köge (-1.75) @1.51 (fair 1.401)",
+   "+7.6% Salford City – Colchester · Gólszám 3.25: Kevesebb @1.68 (fair 1.561)"
+  ],
+  "replayed": 0,
+  "replay_due": 0,
+  "replay_bets": 0,
+  "snapshots": 0,
+  "placed": 2,
+  "not_executable": 0,
+  "api_calls": 4,
   "free_calls": 0
  }
 ]
