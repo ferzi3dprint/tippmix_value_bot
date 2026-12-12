@@ -1,29 +1,4 @@
 {
- "pin:1641713756": {
-  "tm": {
-   "id": "320379384102985728",
-   "sport": "Labdarúgás",
-   "name": "UNAM Pumas - América",
-   "home": "UNAM Pumas",
-   "away": "América",
-   "home_pid": "3306104757579776",
-   "away_pid": "1611985048465408",
-   "tournament": "Mexikói bajnokság, női",
-   "category": "Mexikó",
-   "tm_sport_id": "1",
-   "start": "2026-12-12T01:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641713756",
-   "startTime": "2026-12-12T01:00:00Z",
-   "participant1Name": "Pumas UNAM",
-   "participant2Name": "Club America",
-   "tournamentName": "Mexico - Liga MX Women",
-   "tournamentId": 201165,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
  "pin:1642004208": {
   "tm": {
    "id": "322324061467254784",
@@ -12724,6 +12699,31 @@
   },
   "score": 1.0
  },
+ "pin:1641840977": {
+  "tm": {
+   "id": "321219174536912896",
+   "sport": "Labdarúgás",
+   "name": "Al-Arabi Irbid - Ramtha",
+   "home": "Al-Arabi Irbid",
+   "away": "Ramtha",
+   "home_pid": "123149364730318848",
+   "away_pid": "73662",
+   "tournament": "Jordán bajnokság",
+   "category": "Jordánia",
+   "tm_sport_id": "1",
+   "start": "2026-12-12T13:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641840977",
+   "startTime": "2026-12-12T13:00:00Z",
+   "participant1Name": "Al Arabi Irbid",
+   "participant2Name": "Al Ramtha SC",
+   "tournamentName": "Jordan - Pro League",
+   "tournamentId": 9902,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
  "pin:1641795163": {
   "tm": {
    "id": "322061300159029248",
@@ -13614,6 +13614,31 @@
    "score": 1.0
   }
  },
+ "pin:1641749678": {
+  "tm": {
+   "id": "321219175197515776",
+   "sport": "Labdarúgás",
+   "name": "Koninklijke Haarlem - Spakenburg",
+   "home": "Koninklijke Haarlem",
+   "away": "Spakenburg",
+   "home_pid": "1166406",
+   "away_pid": "110460",
+   "tournament": "Holland 3.",
+   "category": "Hollandia",
+   "tm_sport_id": "1",
+   "start": "2026-12-12T13:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641749678",
+   "startTime": "2026-12-12T13:00:00Z",
+   "participant1Name": "Koninklijke HFC",
+   "participant2Name": "Spakenburg",
+   "tournamentName": "Netherlands - Tweede Divisie",
+   "tournamentId": 202454,
+   "sportName": "Soccer"
+  },
+  "score": 0.835
+ },
  "pin:1641755094": {
   "tm": {
    "id": "321221694550253568",
@@ -14233,66 +14258,6 @@
    "sportName": "Tennis"
   },
   "score": 1.0
- },
- "pin:1641876550": {
-  "tm": {
-   "id": "322321080148631552",
-   "sport": "Kosárlabda",
-   "name": "Memphis Tigers - Grand Canyon Antelopes",
-   "home": "Memphis Tigers",
-   "away": "Grand Canyon Antelopes",
-   "home_pid": "38225",
-   "away_pid": "1024342",
-   "tournament": "NCAA",
-   "category": "USA",
-   "tm_sport_id": "8",
-   "start": "2026-12-12T01:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641876550",
-   "startTime": "2026-12-12T01:00:00Z",
-   "participant1Name": "Memphis",
-   "participant2Name": "Grand Canyon",
-   "tournamentName": "NCAA",
-   "tournamentId": 493,
-   "sportName": "Basketball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5633821,
-   "name": "Memphis Tigers - Grand Canyon Antelopes",
-   "score": 1.0
-  }
- },
- "pin:1641876631": {
-  "tm": {
-   "id": "322323352887828480",
-   "sport": "Kosárlabda",
-   "name": "Colorado State Rams - Wyoming Cowboys",
-   "home": "Colorado State Rams",
-   "away": "Wyoming Cowboys",
-   "home_pid": "38212",
-   "away_pid": "187243664867643392",
-   "tournament": "NCAA",
-   "category": "USA",
-   "tm_sport_id": "8",
-   "start": "2026-12-12T01:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641876631",
-   "startTime": "2026-12-12T01:00:00Z",
-   "participant1Name": "Colorado State",
-   "participant2Name": "Wyoming",
-   "tournamentName": "NCAA",
-   "tournamentId": 493,
-   "sportName": "Basketball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5633825,
-   "name": "Colorado State Rams - Wyoming Cowboys",
-   "score": 1.0
-  }
  },
  "pin:1641876562": {
   "tm": {
@@ -19739,36 +19704,6 @@
   },
   "score": 1.0
  },
- "pin:1641925181": {
-  "tm": {
-   "id": "322187999902244864",
-   "sport": "Kosárlabda",
-   "name": "Boston - San Antonio",
-   "home": "Boston",
-   "away": "San Antonio",
-   "home_pid": "2176",
-   "away_pid": "2187",
-   "tournament": "NBA Cup",
-   "category": "USA",
-   "tm_sport_id": "8",
-   "start": "2026-12-12T01:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641925181",
-   "startTime": "2026-12-12T01:10:00Z",
-   "participant1Name": "Boston Celtics",
-   "participant2Name": "San Antonio Spurs",
-   "tournamentName": "NBA",
-   "tournamentId": 487,
-   "sportName": "Basketball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5724266,
-   "name": "Boston - San Antonio",
-   "score": 1.0
-  }
- },
  "pin:1641837503": {
   "tm": {
    "id": "321347607236517888",
@@ -23479,106 +23414,6 @@
   },
   "score": 1.0
  },
- "pin:1641717607": {
-  "tm": {
-   "id": "321257011590275072",
-   "sport": "Jégkorong",
-   "name": "Moose Jaw Warriors - Medicine Hat Tigers",
-   "home": "Moose Jaw Warriors",
-   "away": "Medicine Hat Tigers",
-   "home_pid": "183986585853808640",
-   "away_pid": "154878503858262016",
-   "tournament": "WHL",
-   "category": "Kanada",
-   "tm_sport_id": "6",
-   "start": "2026-12-12T01:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641717607",
-   "startTime": "2026-12-12T01:00:00Z",
-   "participant1Name": "Moose Jaw Warriors",
-   "participant2Name": "Medicine Hat Tigers",
-   "tournamentName": "Canada - Western Hockey League",
-   "tournamentId": 206704,
-   "sportName": "Ice Hockey"
-  },
-  "score": 1.0
- },
- "pin:1641718207": {
-  "tm": {
-   "id": "321257012357832704",
-   "sport": "Jégkorong",
-   "name": "Regina Pats - Saskatoon Blades",
-   "home": "Regina Pats",
-   "away": "Saskatoon Blades",
-   "home_pid": "183869783422324736",
-   "away_pid": "183869796432007168",
-   "tournament": "WHL",
-   "category": "Kanada",
-   "tm_sport_id": "6",
-   "start": "2026-12-12T01:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641718207",
-   "startTime": "2026-12-12T01:00:00Z",
-   "participant1Name": "Regina Pats",
-   "participant2Name": "Saskatoon Blades",
-   "tournamentName": "Canada - Western Hockey League",
-   "tournamentId": 206704,
-   "sportName": "Ice Hockey"
-  },
-  "score": 1.0
- },
- "pin:1641717605": {
-  "tm": {
-   "id": "321257011766435840",
-   "sport": "Jégkorong",
-   "name": "Lethbridge Hurricanes - Swift Current Broncos",
-   "home": "Lethbridge Hurricanes",
-   "away": "Swift Current Broncos",
-   "home_pid": "183869770689466368",
-   "away_pid": "184072146702618624",
-   "tournament": "WHL",
-   "category": "Kanada",
-   "tm_sport_id": "6",
-   "start": "2026-12-12T01:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641717605",
-   "startTime": "2026-12-12T01:00:00Z",
-   "participant1Name": "Lethbridge Hurricanes",
-   "participant2Name": "Swift Current Broncos",
-   "tournamentName": "Canada - Western Hockey League",
-   "tournamentId": 206704,
-   "sportName": "Ice Hockey"
-  },
-  "score": 1.0
- },
- "pin:1641717606": {
-  "tm": {
-   "id": "321257012122951680",
-   "sport": "Jégkorong",
-   "name": "Prince Albert Raiders - Red Deer Rebels",
-   "home": "Prince Albert Raiders",
-   "away": "Red Deer Rebels",
-   "home_pid": "183986591395532800",
-   "away_pid": "184072127560863744",
-   "tournament": "WHL",
-   "category": "Kanada",
-   "tm_sport_id": "6",
-   "start": "2026-12-12T01:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641717606",
-   "startTime": "2026-12-12T01:00:00Z",
-   "participant1Name": "Prince Albert Raiders",
-   "participant2Name": "Red Deer Rebels",
-   "tournamentName": "Canada - Western Hockey League",
-   "tournamentId": 206704,
-   "sportName": "Ice Hockey"
-  },
-  "score": 1.0
- },
  "pin:1641717616": {
   "tm": {
    "id": "321257011673112576",
@@ -24208,48 +24043,6 @@
    "home": "Seoul Thunders",
    "away": "Wonju Dongbu",
    "tournament": "Dél-koreai bajnokság"
-  }
- },
- "pin:1641717604": {
-  "tm": null,
-  "fx": {
-   "fixtureId": "pin:1641717604",
-   "startTime": "2026-12-12T01:00:00Z",
-   "participant1Name": "Texas Stars",
-   "participant2Name": "Grand Rapids Griffins",
-   "tournamentName": "USA - American Hockey League",
-   "tournamentId": 1264,
-   "sportName": "Ice Hockey"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5633940,
-   "name": "Texas Stars - Grand Rapids",
-   "score": 1.0,
-   "home": "Texas Stars",
-   "away": "Grand Rapids",
-   "tournament": "AHL"
-  }
- },
- "pin:1641718206": {
-  "tm": null,
-  "fx": {
-   "fixtureId": "pin:1641718206",
-   "startTime": "2026-12-12T01:00:00Z",
-   "participant1Name": "Milwaukee Admirals",
-   "participant2Name": "Rockford Icehogs",
-   "tournamentName": "USA - American Hockey League",
-   "tournamentId": 1264,
-   "sportName": "Ice Hockey"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5633942,
-   "name": "Milwaukee - Rockford",
-   "score": 1.0,
-   "home": "Milwaukee",
-   "away": "Rockford",
-   "tournament": "AHL"
   }
  },
  "pin:1641718216": {
