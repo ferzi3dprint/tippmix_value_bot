@@ -10564,7 +10564,7 @@
  {
   "id": "afb236aafd",
   "placed_at": "2026-12-12T01:53:46.140783+00:00",
-  "status": "open",
+  "status": "settled",
   "exec_status": "ok",
   "fixture_id": "pin:1641718257",
   "sport": "Basketball",
@@ -10606,7 +10606,12 @@
   "closing_fair_odds": 1.779,
   "closing_sharp_odds": 1.6897,
   "closing_at": "2026-12-12T04:37:10.126299+00:00",
-  "clv": 0.03968
+  "clv": 0.03968,
+  "result": "LOSE",
+  "payout": 0.0,
+  "profit": -1250.0,
+  "settled_at": "2026-12-12T08:25:42.558068+00:00",
+  "settled_by": "tippmix"
  },
  {
   "id": "b8f0bfa0fa",
@@ -10691,11 +10696,11 @@
   "channel": "classic",
   "exec_checked_at": "2026-12-12T04:02:03.190457+00:00",
   "exec_odds": 1.75,
-  "closing_fair_prob": 0.59425,
+  "closing_fair_prob": 0.59419,
   "closing_fair_odds": 1.683,
-  "closing_sharp_odds": 1.617,
-  "closing_at": "2026-12-12T07:22:13.730962+00:00",
-  "clv": 0.03994
+  "closing_sharp_odds": 1.6173,
+  "closing_at": "2026-12-12T08:25:42.558068+00:00",
+  "clv": 0.03983
  },
  {
   "id": "b6faf065ef",
@@ -10741,7 +10746,7 @@
   "closing_fair_prob": 0.64912,
   "closing_fair_odds": 1.541,
   "closing_sharp_odds": 1.495,
-  "closing_at": "2026-12-12T08:04:50.240044+00:00",
+  "closing_at": "2026-12-12T08:25:42.558068+00:00",
   "clv": 0.03859
  },
  {
@@ -10788,7 +10793,7 @@
   "closing_fair_prob": 0.64246,
   "closing_fair_odds": 1.557,
   "closing_sharp_odds": 1.5208,
-  "closing_at": "2026-12-12T08:04:50.240044+00:00",
+  "closing_at": "2026-12-12T08:25:42.558068+00:00",
   "clv": 0.02794
  },
  {
@@ -10971,7 +10976,7 @@
   "closing_fair_prob": 0.69132,
   "closing_fair_odds": 1.447,
   "closing_sharp_odds": 1.4016,
-  "closing_at": "2026-12-12T08:04:50.240044+00:00",
+  "closing_at": "2026-12-12T08:25:42.558068+00:00",
   "clv": 0.03006
  },
  {
@@ -11018,7 +11023,7 @@
   "closing_fair_prob": 0.47609,
   "closing_fair_odds": 2.1,
   "closing_sharp_odds": 1.98,
-  "closing_at": "2026-12-12T08:04:50.240044+00:00",
+  "closing_at": "2026-12-12T08:20:42.557735+00:00",
   "clv": 0.04739
  },
  {
@@ -11065,7 +11070,7 @@
   "closing_fair_prob": 0.39586,
   "closing_fair_odds": 2.526,
   "closing_sharp_odds": 2.37,
-  "closing_at": "2026-12-12T08:04:50.240044+00:00",
+  "closing_at": "2026-12-12T08:25:42.558068+00:00",
   "clv": 0.07674
  },
  {
@@ -11108,7 +11113,12 @@
   "expected_profit": 54.46,
   "channel": "classic",
   "exec_checked_at": "2026-12-12T06:47:07.690485+00:00",
-  "exec_odds": 2.33
+  "exec_odds": 2.33,
+  "closing_fair_prob": 0.45161,
+  "closing_fair_odds": 2.214,
+  "closing_sharp_odds": 2.1,
+  "closing_at": "2026-12-12T08:25:42.558068+00:00",
+  "clv": 0.05224
  },
  {
   "id": "fa864301b7",
@@ -11196,7 +11206,7 @@
   "closing_fair_prob": 0.64399,
   "closing_fair_odds": 1.553,
   "closing_sharp_odds": 1.5025,
-  "closing_at": "2026-12-12T08:04:50.240044+00:00",
+  "closing_at": "2026-12-12T08:25:42.558068+00:00",
   "clv": 0.03039
  },
  {
@@ -11281,7 +11291,12 @@
   "expected_profit": 41.83,
   "channel": "classic",
   "exec_checked_at": "2026-12-12T07:49:30.245119+00:00",
-  "exec_odds": 1.62
+  "exec_odds": 1.62,
+  "closing_fair_prob": 0.66018,
+  "closing_fair_odds": 1.515,
+  "closing_sharp_odds": 1.4464,
+  "closing_at": "2026-12-12T08:25:42.558068+00:00",
+  "clv": 0.02988
  },
  {
   "id": "585fbeb807",
@@ -11412,6 +11427,53 @@
   "expected_profit": 80.64,
   "channel": "classic",
   "exec_checked_at": "2026-12-12T08:10:35.954016+00:00",
-  "exec_odds": 1.49
+  "exec_odds": 1.49,
+  "closing_fair_prob": 0.69691,
+  "closing_fair_odds": 1.435,
+  "closing_sharp_odds": 1.3984,
+  "closing_at": "2026-12-12T08:25:42.558068+00:00",
+  "clv": 0.0384
+ },
+ {
+  "id": "51a7532cf7",
+  "placed_at": "2026-12-12T08:25:42.558068+00:00",
+  "status": "open",
+  "exec_status": "ok",
+  "fixture_id": "pin:1641772784",
+  "sport": "Soccer",
+  "tournament": "Skót Liga 2.",
+  "home": "Spartans Edinburgh",
+  "away": "Stirling Albion",
+  "start": "2026-12-12T15:00:00Z",
+  "label": "Gólszám 3.5: Kevesebb",
+  "band": "2.10–2.50",
+  "stake": 2650,
+  "signal_odds": 2.21,
+  "signal_ev": 0.12015,
+  "link": "https://www.tippmix.hu/",
+  "tm_id": 5634519,
+  "tm_url": "https://www.tippmix.hu/",
+  "cl_id": 5634519,
+  "market_id": 1012,
+  "market": "Over Under Full Time 3.5",
+  "outcome_id": 1013,
+  "outcome": "Under",
+  "odds": 2.21,
+  "sharp_odds": 1.8696,
+  "fair_prob": 0.50685,
+  "fair_odds": 1.973,
+  "ev": 0.12015,
+  "sharp_overround": 1.0564,
+  "line": 3.5,
+  "mtype": "totals",
+  "ref": "Pinnacle",
+  "steam": null,
+  "trigger": "normál",
+  "tm_tip": "Gólszám 3,5 → Kevesebb, mint 3,5 (esemény-kód 11296, tipp 1)",
+  "min_odds": 1.99,
+  "expected_profit": 318.4,
+  "channel": "classic",
+  "exec_checked_at": "2026-12-12T08:33:34.228556+00:00",
+  "exec_odds": 2.21
  }
 ]

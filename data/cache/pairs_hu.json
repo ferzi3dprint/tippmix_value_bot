@@ -1,29 +1,4 @@
 {
- "pin:1641727828": {
-  "tm": {
-   "id": "322020217833201664",
-   "sport": "Labdarúgás",
-   "name": "Persipura Jayapura - Persela Lamongan",
-   "home": "Persipura Jayapura",
-   "away": "Persela Lamongan",
-   "home_pid": "4125942900066304",
-   "away_pid": "61062",
-   "tournament": "Indonéz 2.",
-   "category": "Indonézia",
-   "tm_sport_id": "1",
-   "start": "2026-12-12T08:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641727828",
-   "startTime": "2026-12-12T08:30:00Z",
-   "participant1Name": "Persipura Jayapura",
-   "participant2Name": "Persela Lamongan",
-   "tournamentName": "Indonesia - Championship",
-   "tournamentId": 201493,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
  "pin:1641729520": {
   "tm": {
    "id": "322370758518054912",
@@ -43,6 +18,31 @@
    "startTime": "2026-12-12T08:30:00Z",
    "participant1Name": "PSPS Pekanbaru",
    "participant2Name": "Semen Padang",
+   "tournamentName": "Indonesia - Championship",
+   "tournamentId": 201493,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "pin:1641727828": {
+  "tm": {
+   "id": "322020217833201664",
+   "sport": "Labdarúgás",
+   "name": "Persipura Jayapura - Persela Lamongan",
+   "home": "Persipura Jayapura",
+   "away": "Persela Lamongan",
+   "home_pid": "4125942900066304",
+   "away_pid": "61062",
+   "tournament": "Indonéz 2.",
+   "category": "Indonézia",
+   "tm_sport_id": "1",
+   "start": "2026-12-12T08:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641727828",
+   "startTime": "2026-12-12T08:30:00Z",
+   "participant1Name": "Persipura Jayapura",
+   "participant2Name": "Persela Lamongan",
    "tournamentName": "Indonesia - Championship",
    "tournamentId": 201493,
    "sportName": "Soccer"
@@ -604,36 +604,6 @@
   },
   "score": 1.0
  },
- "pin:1641727841": {
-  "tm": {
-   "id": "321211590269542400",
-   "sport": "Labdarúgás",
-   "name": "Hai Phong - Bac Ninh",
-   "home": "Hai Phong",
-   "away": "Bac Ninh",
-   "home_pid": "395445",
-   "away_pid": "233240938126151680",
-   "tournament": "Vietnámi bajnokság",
-   "category": "Vietnám",
-   "tm_sport_id": "1",
-   "start": "2026-12-12T11:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641727841",
-   "startTime": "2026-12-12T11:00:00Z",
-   "participant1Name": "Hai Phong",
-   "participant2Name": "Bac Ninh",
-   "tournamentName": "Vietnam - V League",
-   "tournamentId": 9154,
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5634119,
-   "name": "Hai Phong - Bac Ninh",
-   "score": 1.0
-  }
- },
  "pin:1641725733": {
   "tm": {
    "id": "321211590439411712",
@@ -661,6 +631,36 @@
   "cl": {
    "id": 5634117,
    "name": "Hong Linh Ha Tinh - Da Nang",
+   "score": 1.0
+  }
+ },
+ "pin:1641727841": {
+  "tm": {
+   "id": "321211590269542400",
+   "sport": "Labdarúgás",
+   "name": "Hai Phong - Bac Ninh",
+   "home": "Hai Phong",
+   "away": "Bac Ninh",
+   "home_pid": "395445",
+   "away_pid": "233240938126151680",
+   "tournament": "Vietnámi bajnokság",
+   "category": "Vietnám",
+   "tm_sport_id": "1",
+   "start": "2026-12-12T11:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641727841",
+   "startTime": "2026-12-12T11:00:00Z",
+   "participant1Name": "Hai Phong",
+   "participant2Name": "Bac Ninh",
+   "tournamentName": "Vietnam - V League",
+   "tournamentId": 9154,
+   "sportName": "Soccer"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5634119,
+   "name": "Hai Phong - Bac Ninh",
    "score": 1.0
   }
  },
@@ -2354,31 +2354,6 @@
    "score": 1.0
   }
  },
- "pin:1641755080": {
-  "tm": {
-   "id": "321221693557252096",
-   "sport": "Labdarúgás",
-   "name": "HHC Hardenberg - Hoek",
-   "home": "HHC Hardenberg",
-   "away": "Hoek",
-   "home_pid": "110455",
-   "away_pid": "997753",
-   "tournament": "Holland 3.",
-   "category": "Hollandia",
-   "tm_sport_id": "1",
-   "start": "2026-12-12T13:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641755080",
-   "startTime": "2026-12-12T13:30:00Z",
-   "participant1Name": "HHC Hardenberg",
-   "participant2Name": "HSV Hoek",
-   "tournamentName": "Netherlands - Tweede Divisie",
-   "tournamentId": 202454,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
  "pin:1641747578": {
   "tm": {
    "id": "321221693766967296",
@@ -2398,6 +2373,31 @@
    "startTime": "2026-12-12T13:30:00Z",
    "participant1Name": "RKAV Volendam",
    "participant2Name": "Katwijk",
+   "tournamentName": "Netherlands - Tweede Divisie",
+   "tournamentId": 202454,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "pin:1641755080": {
+  "tm": {
+   "id": "321221693557252096",
+   "sport": "Labdarúgás",
+   "name": "HHC Hardenberg - Hoek",
+   "home": "HHC Hardenberg",
+   "away": "Hoek",
+   "home_pid": "110455",
+   "away_pid": "997753",
+   "tournament": "Holland 3.",
+   "category": "Hollandia",
+   "tm_sport_id": "1",
+   "start": "2026-12-12T13:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641755080",
+   "startTime": "2026-12-12T13:30:00Z",
+   "participant1Name": "HHC Hardenberg",
+   "participant2Name": "HSV Hoek",
    "tournamentName": "Netherlands - Tweede Divisie",
    "tournamentId": 202454,
    "sportName": "Soccer"
@@ -2549,6 +2549,36 @@
    "score": 1.0
   }
  },
+ "pin:1641713732": {
+  "tm": {
+   "id": "321222324103749632",
+   "sport": "Labdarúgás",
+   "name": "Quevilly Rouen - Aubagne",
+   "home": "Quevilly Rouen",
+   "away": "Aubagne",
+   "home_pid": "214025327720157184",
+   "away_pid": "89122669388103680",
+   "tournament": "Francia 3.",
+   "category": "Franciaország",
+   "tm_sport_id": "1",
+   "start": "2026-12-12T13:45:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641713732",
+   "startTime": "2026-12-12T13:45:00Z",
+   "participant1Name": "Quevilly",
+   "participant2Name": "Aubagne",
+   "tournamentName": "France - Ligue 3",
+   "tournamentId": 2027,
+   "sportName": "Soccer"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5634265,
+   "name": "Quevilly Rouen - Aubagne",
+   "score": 1.0
+  }
+ },
  "pin:1641718188": {
   "tm": {
    "id": "321222324019863552",
@@ -2603,36 +2633,6 @@
    "sportName": "Soccer"
   },
   "score": 1.0
- },
- "pin:1641713732": {
-  "tm": {
-   "id": "321222324103749632",
-   "sport": "Labdarúgás",
-   "name": "Quevilly Rouen - Aubagne",
-   "home": "Quevilly Rouen",
-   "away": "Aubagne",
-   "home_pid": "214025327720157184",
-   "away_pid": "89122669388103680",
-   "tournament": "Francia 3.",
-   "category": "Franciaország",
-   "tm_sport_id": "1",
-   "start": "2026-12-12T13:45:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641713732",
-   "startTime": "2026-12-12T13:45:00Z",
-   "participant1Name": "Quevilly",
-   "participant2Name": "Aubagne",
-   "tournamentName": "France - Ligue 3",
-   "tournamentId": 2027,
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5634265,
-   "name": "Quevilly Rouen - Aubagne",
-   "score": 1.0
-  }
  },
  "pin:1641747585": {
   "tm": {
@@ -3334,36 +3334,6 @@
    "score": 1.0
   }
  },
- "pin:1641768006": {
-  "tm": {
-   "id": "321224846389354496",
-   "sport": "Labdarúgás",
-   "name": "Sturm Graz 2 - SV Austria Salzburg",
-   "home": "Sturm Graz 2",
-   "away": "SV Austria Salzburg",
-   "home_pid": "1615",
-   "away_pid": "868570",
-   "tournament": "Osztrák 2.",
-   "category": "Ausztria",
-   "tm_sport_id": "1",
-   "start": "2026-12-12T14:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641768006",
-   "startTime": "2026-12-12T14:30:00Z",
-   "participant1Name": "Sturm Graz II",
-   "participant2Name": "Austria Salzburg",
-   "tournamentName": "Austria - 2. Liga",
-   "tournamentId": 1773,
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5634499,
-   "name": "Sturm Graz 2 - Austria Salzburg",
-   "score": 1.0
-  }
- },
  "pin:1641755130": {
   "tm": {
    "id": "321224846477434880",
@@ -3391,6 +3361,36 @@
   "cl": {
    "id": 5634501,
    "name": "SW Bregenz - Liefering",
+   "score": 1.0
+  }
+ },
+ "pin:1641768006": {
+  "tm": {
+   "id": "321224846389354496",
+   "sport": "Labdarúgás",
+   "name": "Sturm Graz 2 - SV Austria Salzburg",
+   "home": "Sturm Graz 2",
+   "away": "SV Austria Salzburg",
+   "home_pid": "1615",
+   "away_pid": "868570",
+   "tournament": "Osztrák 2.",
+   "category": "Ausztria",
+   "tm_sport_id": "1",
+   "start": "2026-12-12T14:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641768006",
+   "startTime": "2026-12-12T14:30:00Z",
+   "participant1Name": "Sturm Graz II",
+   "participant2Name": "Austria Salzburg",
+   "tournamentName": "Austria - 2. Liga",
+   "tournamentId": 1773,
+   "sportName": "Soccer"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5634499,
+   "name": "Sturm Graz 2 - Austria Salzburg",
    "score": 1.0
   }
  },
@@ -3994,36 +3994,6 @@
    "score": 1.0
   }
  },
- "pin:1641518322": {
-  "tm": {
-   "id": "321226741327667200",
-   "sport": "Labdarúgás",
-   "name": "Notts County - Plymouth",
-   "home": "Notts County",
-   "away": "Plymouth",
-   "home_pid": "77",
-   "away_pid": "103",
-   "tournament": "Angol Liga 1.",
-   "category": "Anglia",
-   "tm_sport_id": "1",
-   "start": "2026-12-12T15:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641518322",
-   "startTime": "2026-12-12T15:00:00Z",
-   "participant1Name": "Notts County",
-   "participant2Name": "Plymouth Argyle",
-   "tournamentName": "England - League 1",
-   "tournamentId": 1957,
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5634483,
-   "name": "Notts County - Plymouth",
-   "score": 1.0
-  }
- },
  "pin:1641518321": {
   "tm": {
    "id": "321226740944936960",
@@ -4054,33 +4024,33 @@
    "score": 1.0
   }
  },
- "pin:1641518509": {
+ "pin:1641518322": {
   "tm": {
-   "id": "321226741169332224",
+   "id": "321226741327667200",
    "sport": "Labdarúgás",
-   "name": "Doncaster - Bromley",
-   "home": "Doncaster",
-   "away": "Bromley",
-   "home_pid": "962",
-   "away_pid": "9048",
+   "name": "Notts County - Plymouth",
+   "home": "Notts County",
+   "away": "Plymouth",
+   "home_pid": "77",
+   "away_pid": "103",
    "tournament": "Angol Liga 1.",
    "category": "Anglia",
    "tm_sport_id": "1",
    "start": "2026-12-12T15:00:00+00:00"
   },
   "fx": {
-   "fixtureId": "pin:1641518509",
+   "fixtureId": "pin:1641518322",
    "startTime": "2026-12-12T15:00:00Z",
-   "participant1Name": "Doncaster Rovers",
-   "participant2Name": "Bromley",
+   "participant1Name": "Notts County",
+   "participant2Name": "Plymouth Argyle",
    "tournamentName": "England - League 1",
    "tournamentId": 1957,
    "sportName": "Soccer"
   },
   "score": 1.0,
   "cl": {
-   "id": 5634479,
-   "name": "Doncaster - Bromley",
+   "id": 5634483,
+   "name": "Notts County - Plymouth",
    "score": 1.0
   }
  },
@@ -4114,6 +4084,36 @@
    "score": 1.0
   }
  },
+ "pin:1641518509": {
+  "tm": {
+   "id": "321226741169332224",
+   "sport": "Labdarúgás",
+   "name": "Doncaster - Bromley",
+   "home": "Doncaster",
+   "away": "Bromley",
+   "home_pid": "962",
+   "away_pid": "9048",
+   "tournament": "Angol Liga 1.",
+   "category": "Anglia",
+   "tm_sport_id": "1",
+   "start": "2026-12-12T15:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641518509",
+   "startTime": "2026-12-12T15:00:00Z",
+   "participant1Name": "Doncaster Rovers",
+   "participant2Name": "Bromley",
+   "tournamentName": "England - League 1",
+   "tournamentId": 1957,
+   "sportName": "Soccer"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5634479,
+   "name": "Doncaster - Bromley",
+   "score": 1.0
+  }
+ },
  "pin:1641518346": {
   "tm": {
    "id": "321226744062353408",
@@ -4141,156 +4141,6 @@
   "cl": {
    "id": 5634481,
    "name": "Barnet - Northampton",
-   "score": 1.0
-  }
- },
- "pin:1641518438": {
-  "tm": {
-   "id": "321226743575814144",
-   "sport": "Labdarúgás",
-   "name": "Shrewsbury - Port Vale",
-   "home": "Shrewsbury",
-   "away": "Port Vale",
-   "home_pid": "106",
-   "away_pid": "53",
-   "tournament": "Angol Liga 2.",
-   "category": "Anglia",
-   "tm_sport_id": "1",
-   "start": "2026-12-12T15:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641518438",
-   "startTime": "2026-12-12T15:00:00Z",
-   "participant1Name": "Shrewsbury Town",
-   "participant2Name": "Port Vale",
-   "tournamentName": "England - League 2",
-   "tournamentId": 1958,
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5634461,
-   "name": "Shrewsbury - Port Vale",
-   "score": 1.0
-  }
- },
- "pin:1641518345": {
-  "tm": {
-   "id": "321226743417479168",
-   "sport": "Labdarúgás",
-   "name": "Fleetwood - Swindon",
-   "home": "Fleetwood",
-   "away": "Swindon",
-   "home_pid": "10956",
-   "away_pid": "58",
-   "tournament": "Angol Liga 2.",
-   "category": "Anglia",
-   "tm_sport_id": "1",
-   "start": "2026-12-12T15:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641518345",
-   "startTime": "2026-12-12T15:00:00Z",
-   "participant1Name": "Fleetwood Town",
-   "participant2Name": "Swindon Town",
-   "tournamentName": "England - League 2",
-   "tournamentId": 1958,
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5634466,
-   "name": "Fleetwood - Swindon",
-   "score": 1.0
-  }
- },
- "pin:1641518537": {
-  "tm": {
-   "id": "321226743325204480",
-   "sport": "Labdarúgás",
-   "name": "Cheltenham - Crewe",
-   "home": "Cheltenham",
-   "away": "Crewe",
-   "home_pid": "90",
-   "away_pid": "44",
-   "tournament": "Angol Liga 2.",
-   "category": "Anglia",
-   "tm_sport_id": "1",
-   "start": "2026-12-12T15:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641518537",
-   "startTime": "2026-12-12T15:00:00Z",
-   "participant1Name": "Cheltenham Town",
-   "participant2Name": "Crewe Alexandra",
-   "tournamentName": "England - League 2",
-   "tournamentId": 1958,
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5634460,
-   "name": "Cheltenham - Crewe",
-   "score": 1.0
-  }
- },
- "pin:1641518435": {
-  "tm": {
-   "id": "321226743934427136",
-   "sport": "Labdarúgás",
-   "name": "Bristol Rovers - Accrington",
-   "home": "Bristol Rovers",
-   "away": "Accrington",
-   "home_pid": "67",
-   "away_pid": "3499",
-   "tournament": "Angol Liga 2.",
-   "category": "Anglia",
-   "tm_sport_id": "1",
-   "start": "2026-12-12T15:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641518435",
-   "startTime": "2026-12-12T15:00:00Z",
-   "participant1Name": "Bristol Rovers",
-   "participant2Name": "Accrington Stanley",
-   "tournamentName": "England - League 2",
-   "tournamentId": 1958,
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5634462,
-   "name": "Bristol Rovers - Accrington",
-   "score": 1.0
-  }
- },
- "pin:1641518434": {
-  "tm": {
-   "id": "321226743244464128",
-   "sport": "Labdarúgás",
-   "name": "Exeter - Rochdale",
-   "home": "Exeter",
-   "away": "Rochdale",
-   "home_pid": "93",
-   "away_pid": "104",
-   "tournament": "Angol Liga 2.",
-   "category": "Anglia",
-   "tm_sport_id": "1",
-   "start": "2026-12-12T15:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641518434",
-   "startTime": "2026-12-12T15:00:00Z",
-   "participant1Name": "Exeter City",
-   "participant2Name": "Rochdale",
-   "tournamentName": "England - League 2",
-   "tournamentId": 1958,
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5634473,
-   "name": "Exeter - Rochdale",
    "score": 1.0
   }
  },
@@ -4324,6 +4174,126 @@
    "score": 1.0
   }
  },
+ "pin:1641518438": {
+  "tm": {
+   "id": "321226743575814144",
+   "sport": "Labdarúgás",
+   "name": "Shrewsbury - Port Vale",
+   "home": "Shrewsbury",
+   "away": "Port Vale",
+   "home_pid": "106",
+   "away_pid": "53",
+   "tournament": "Angol Liga 2.",
+   "category": "Anglia",
+   "tm_sport_id": "1",
+   "start": "2026-12-12T15:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641518438",
+   "startTime": "2026-12-12T15:00:00Z",
+   "participant1Name": "Shrewsbury Town",
+   "participant2Name": "Port Vale",
+   "tournamentName": "England - League 2",
+   "tournamentId": 1958,
+   "sportName": "Soccer"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5634461,
+   "name": "Shrewsbury - Port Vale",
+   "score": 1.0
+  }
+ },
+ "pin:1641518537": {
+  "tm": {
+   "id": "321226743325204480",
+   "sport": "Labdarúgás",
+   "name": "Cheltenham - Crewe",
+   "home": "Cheltenham",
+   "away": "Crewe",
+   "home_pid": "90",
+   "away_pid": "44",
+   "tournament": "Angol Liga 2.",
+   "category": "Anglia",
+   "tm_sport_id": "1",
+   "start": "2026-12-12T15:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641518537",
+   "startTime": "2026-12-12T15:00:00Z",
+   "participant1Name": "Cheltenham Town",
+   "participant2Name": "Crewe Alexandra",
+   "tournamentName": "England - League 2",
+   "tournamentId": 1958,
+   "sportName": "Soccer"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5634460,
+   "name": "Cheltenham - Crewe",
+   "score": 1.0
+  }
+ },
+ "pin:1641518434": {
+  "tm": {
+   "id": "321226743244464128",
+   "sport": "Labdarúgás",
+   "name": "Exeter - Rochdale",
+   "home": "Exeter",
+   "away": "Rochdale",
+   "home_pid": "93",
+   "away_pid": "104",
+   "tournament": "Angol Liga 2.",
+   "category": "Anglia",
+   "tm_sport_id": "1",
+   "start": "2026-12-12T15:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641518434",
+   "startTime": "2026-12-12T15:00:00Z",
+   "participant1Name": "Exeter City",
+   "participant2Name": "Rochdale",
+   "tournamentName": "England - League 2",
+   "tournamentId": 1958,
+   "sportName": "Soccer"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5634473,
+   "name": "Exeter - Rochdale",
+   "score": 1.0
+  }
+ },
+ "pin:1641518345": {
+  "tm": {
+   "id": "321226743417479168",
+   "sport": "Labdarúgás",
+   "name": "Fleetwood - Swindon",
+   "home": "Fleetwood",
+   "away": "Swindon",
+   "home_pid": "10956",
+   "away_pid": "58",
+   "tournament": "Angol Liga 2.",
+   "category": "Anglia",
+   "tm_sport_id": "1",
+   "start": "2026-12-12T15:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641518345",
+   "startTime": "2026-12-12T15:00:00Z",
+   "participant1Name": "Fleetwood Town",
+   "participant2Name": "Swindon Town",
+   "tournamentName": "England - League 2",
+   "tournamentId": 1958,
+   "sportName": "Soccer"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5634466,
+   "name": "Fleetwood - Swindon",
+   "score": 1.0
+  }
+ },
  "pin:1641518347": {
   "tm": {
    "id": "321226743723663360",
@@ -4351,6 +4321,36 @@
   "cl": {
    "id": 5634457,
    "name": "Salford City - Colchester",
+   "score": 1.0
+  }
+ },
+ "pin:1641518435": {
+  "tm": {
+   "id": "321226743934427136",
+   "sport": "Labdarúgás",
+   "name": "Bristol Rovers - Accrington",
+   "home": "Bristol Rovers",
+   "away": "Accrington",
+   "home_pid": "67",
+   "away_pid": "3499",
+   "tournament": "Angol Liga 2.",
+   "category": "Anglia",
+   "tm_sport_id": "1",
+   "start": "2026-12-12T15:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641518435",
+   "startTime": "2026-12-12T15:00:00Z",
+   "participant1Name": "Bristol Rovers",
+   "participant2Name": "Accrington Stanley",
+   "tournamentName": "England - League 2",
+   "tournamentId": 1958,
+   "sportName": "Soccer"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5634462,
+   "name": "Bristol Rovers - Accrington",
    "score": 1.0
   }
  },
@@ -4489,6 +4489,31 @@
   },
   "score": 1.0
  },
+ "pin:1641755146": {
+  "tm": {
+   "id": "321226742766313472",
+   "sport": "Labdarúgás",
+   "name": "Ramsgate - Welling Utd.",
+   "home": "Ramsgate",
+   "away": "Welling Utd.",
+   "home_pid": "16950",
+   "away_pid": "980",
+   "tournament": "Angol Isthmian Premier Liga",
+   "category": "Anglia",
+   "tm_sport_id": "1",
+   "start": "2026-12-12T15:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641755146",
+   "startTime": "2026-12-12T15:00:00Z",
+   "participant1Name": "Ramsgate",
+   "participant2Name": "Welling United",
+   "tournamentName": "England - Isthmian Premier League",
+   "tournamentId": 11697,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
  "pin:1641755147": {
   "tm": {
    "id": "321226742943522816",
@@ -4508,31 +4533,6 @@
    "startTime": "2026-12-12T15:00:00Z",
    "participant1Name": "Lewes",
    "participant2Name": "Aveley",
-   "tournamentName": "England - Isthmian Premier League",
-   "tournamentId": 11697,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
- "pin:1641771060": {
-  "tm": {
-   "id": "321226743100809216",
-   "sport": "Labdarúgás",
-   "name": "Three Bridges - Dulwich Hamlet",
-   "home": "Three Bridges",
-   "away": "Dulwich Hamlet",
-   "home_pid": "1017951",
-   "away_pid": "6732",
-   "tournament": "Angol Isthmian Premier Liga",
-   "category": "Anglia",
-   "tm_sport_id": "1",
-   "start": "2026-12-12T15:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641771060",
-   "startTime": "2026-12-12T15:00:00Z",
-   "participant1Name": "Three Bridges",
-   "participant2Name": "Dulwich Hamlet",
    "tournamentName": "England - Isthmian Premier League",
    "tournamentId": 11697,
    "sportName": "Soccer"
@@ -4564,25 +4564,25 @@
   },
   "score": 1.0
  },
- "pin:1641755146": {
+ "pin:1641771060": {
   "tm": {
-   "id": "321226742766313472",
+   "id": "321226743100809216",
    "sport": "Labdarúgás",
-   "name": "Ramsgate - Welling Utd.",
-   "home": "Ramsgate",
-   "away": "Welling Utd.",
-   "home_pid": "16950",
-   "away_pid": "980",
+   "name": "Three Bridges - Dulwich Hamlet",
+   "home": "Three Bridges",
+   "away": "Dulwich Hamlet",
+   "home_pid": "1017951",
+   "away_pid": "6732",
    "tournament": "Angol Isthmian Premier Liga",
    "category": "Anglia",
    "tm_sport_id": "1",
    "start": "2026-12-12T15:00:00+00:00"
   },
   "fx": {
-   "fixtureId": "pin:1641755146",
+   "fixtureId": "pin:1641771060",
    "startTime": "2026-12-12T15:00:00Z",
-   "participant1Name": "Ramsgate",
-   "participant2Name": "Welling United",
+   "participant1Name": "Three Bridges",
+   "participant2Name": "Dulwich Hamlet",
    "tournamentName": "England - Isthmian Premier League",
    "tournamentId": 11697,
    "sportName": "Soccer"
@@ -4610,6 +4610,56 @@
    "participant2Name": "Chatham Town",
    "tournamentName": "England - Isthmian Premier League",
    "tournamentId": 11697,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "pin:1641768024": {
+  "tm": {
+   "id": "321226738491269120",
+   "sport": "Labdarúgás",
+   "name": "Ilkeston - Bury",
+   "home": "Ilkeston",
+   "away": "Bury",
+   "home_pid": "757402",
+   "away_pid": "69",
+   "tournament": "Angol NPL",
+   "category": "Anglia",
+   "tm_sport_id": "1",
+   "start": "2026-12-12T15:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641768024",
+   "startTime": "2026-12-12T15:00:00Z",
+   "participant1Name": "Ilkeston Town",
+   "participant2Name": "Bury FC",
+   "tournamentName": "England - Northern Premier League",
+   "tournamentId": 11693,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "pin:1641768021": {
+  "tm": {
+   "id": "321226738601369600",
+   "sport": "Labdarúgás",
+   "name": "Warrington Rylands - Alfreton Town",
+   "home": "Warrington Rylands",
+   "away": "Alfreton Town",
+   "home_pid": "119269057853706240",
+   "away_pid": "9032",
+   "tournament": "Angol NPL",
+   "category": "Anglia",
+   "tm_sport_id": "1",
+   "start": "2026-12-12T15:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641768021",
+   "startTime": "2026-12-12T15:00:00Z",
+   "participant1Name": "Warrington Rylands",
+   "participant2Name": "Alfreton Town",
+   "tournamentName": "England - Northern Premier League",
+   "tournamentId": 11693,
    "sportName": "Soccer"
   },
   "score": 1.0
@@ -4664,25 +4714,25 @@
   },
   "score": 1.0
  },
- "pin:1641768021": {
+ "pin:1641768022": {
   "tm": {
-   "id": "321226738601369600",
+   "id": "321226738098053120",
    "sport": "Labdarúgás",
-   "name": "Warrington Rylands - Alfreton Town",
-   "home": "Warrington Rylands",
-   "away": "Alfreton Town",
-   "home_pid": "119269057853706240",
-   "away_pid": "9032",
+   "name": "Lancaster City - Guiseley AFC",
+   "home": "Lancaster City",
+   "away": "Guiseley AFC",
+   "home_pid": "3500",
+   "away_pid": "9071",
    "tournament": "Angol NPL",
    "category": "Anglia",
    "tm_sport_id": "1",
    "start": "2026-12-12T15:00:00+00:00"
   },
   "fx": {
-   "fixtureId": "pin:1641768021",
+   "fixtureId": "pin:1641768022",
    "startTime": "2026-12-12T15:00:00Z",
-   "participant1Name": "Warrington Rylands",
-   "participant2Name": "Alfreton Town",
+   "participant1Name": "Lancaster City",
+   "participant2Name": "Guiseley",
    "tournamentName": "England - Northern Premier League",
    "tournamentId": 11693,
    "sportName": "Soccer"
@@ -4739,56 +4789,6 @@
   },
   "score": 1.0
  },
- "pin:1641768022": {
-  "tm": {
-   "id": "321226738098053120",
-   "sport": "Labdarúgás",
-   "name": "Lancaster City - Guiseley AFC",
-   "home": "Lancaster City",
-   "away": "Guiseley AFC",
-   "home_pid": "3500",
-   "away_pid": "9071",
-   "tournament": "Angol NPL",
-   "category": "Anglia",
-   "tm_sport_id": "1",
-   "start": "2026-12-12T15:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641768022",
-   "startTime": "2026-12-12T15:00:00Z",
-   "participant1Name": "Lancaster City",
-   "participant2Name": "Guiseley",
-   "tournamentName": "England - Northern Premier League",
-   "tournamentId": 11693,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
- "pin:1641768024": {
-  "tm": {
-   "id": "321226738491269120",
-   "sport": "Labdarúgás",
-   "name": "Ilkeston - Bury",
-   "home": "Ilkeston",
-   "away": "Bury",
-   "home_pid": "757402",
-   "away_pid": "69",
-   "tournament": "Angol NPL",
-   "category": "Anglia",
-   "tm_sport_id": "1",
-   "start": "2026-12-12T15:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641768024",
-   "startTime": "2026-12-12T15:00:00Z",
-   "participant1Name": "Ilkeston Town",
-   "participant2Name": "Bury FC",
-   "tournamentName": "England - Northern Premier League",
-   "tournamentId": 11693,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
  "pin:1641768023": {
   "tm": {
    "id": "321226738692595712",
@@ -4810,31 +4810,6 @@
    "participant2Name": "Redcar Athletic",
    "tournamentName": "England - Northern Premier League",
    "tournamentId": 11693,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
- "pin:1640622589": {
-  "tm": {
-   "id": "319842773905776640",
-   "sport": "Labdarúgás",
-   "name": "Folkestone Invicta - Dorking",
-   "home": "Folkestone Invicta",
-   "away": "Dorking",
-   "home_pid": "6357",
-   "away_pid": "1177685",
-   "tournament": "Angol Nemzeti Liga 2., Dél",
-   "category": "Anglia",
-   "tm_sport_id": "1",
-   "start": "2026-12-12T15:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1640622589",
-   "startTime": "2026-12-12T15:00:00Z",
-   "participant1Name": "Folkestone Invicta",
-   "participant2Name": "Dorking Wanderers",
-   "tournamentName": "England - National League South",
-   "tournamentId": 1952,
    "sportName": "Soccer"
   },
   "score": 1.0
@@ -4883,6 +4858,31 @@
    "startTime": "2026-12-12T15:00:00Z",
    "participant1Name": "Hemel Hempstead Town",
    "participant2Name": "Braintree Town",
+   "tournamentName": "England - National League South",
+   "tournamentId": 1952,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "pin:1640622589": {
+  "tm": {
+   "id": "319842773905776640",
+   "sport": "Labdarúgás",
+   "name": "Folkestone Invicta - Dorking",
+   "home": "Folkestone Invicta",
+   "away": "Dorking",
+   "home_pid": "6357",
+   "away_pid": "1177685",
+   "tournament": "Angol Nemzeti Liga 2., Dél",
+   "category": "Anglia",
+   "tm_sport_id": "1",
+   "start": "2026-12-12T15:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1640622589",
+   "startTime": "2026-12-12T15:00:00Z",
+   "participant1Name": "Folkestone Invicta",
+   "participant2Name": "Dorking Wanderers",
    "tournamentName": "England - National League South",
    "tournamentId": 1952,
    "sportName": "Soccer"
@@ -4989,31 +4989,6 @@
   },
   "score": 1.0
  },
- "pin:1641771055": {
-  "tm": {
-   "id": "321226739188572160",
-   "sport": "Labdarúgás",
-   "name": "Plymouth Parkway - Berkhamsted",
-   "home": "Plymouth Parkway",
-   "away": "Berkhamsted",
-   "home_pid": "149013972846170112",
-   "away_pid": "1908631773540352",
-   "tournament": "Angol Southern League, Premier Dél",
-   "category": "Anglia",
-   "tm_sport_id": "1",
-   "start": "2026-12-12T15:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641771055",
-   "startTime": "2026-12-12T15:00:00Z",
-   "participant1Name": "Plymouth Parkway",
-   "participant2Name": "Berkhamsted",
-   "tournamentName": "England - Southern Premier League South",
-   "tournamentId": 283292,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
  "pin:1641755138": {
   "tm": {
    "id": "321226739517825024",
@@ -5039,50 +5014,50 @@
   },
   "score": 1.0
  },
- "pin:1641771054": {
+ "pin:1641771055": {
   "tm": {
-   "id": "321226739367878656",
+   "id": "321226739188572160",
    "sport": "Labdarúgás",
-   "name": "Evesham Utd. - Wimborne Town",
-   "home": "Evesham Utd.",
-   "away": "Wimborne Town",
-   "home_pid": "953129",
-   "away_pid": "36391",
+   "name": "Plymouth Parkway - Berkhamsted",
+   "home": "Plymouth Parkway",
+   "away": "Berkhamsted",
+   "home_pid": "149013972846170112",
+   "away_pid": "1908631773540352",
    "tournament": "Angol Southern League, Premier Dél",
    "category": "Anglia",
    "tm_sport_id": "1",
    "start": "2026-12-12T15:00:00+00:00"
   },
   "fx": {
-   "fixtureId": "pin:1641771054",
+   "fixtureId": "pin:1641771055",
    "startTime": "2026-12-12T15:00:00Z",
-   "participant1Name": "Evesham United",
-   "participant2Name": "Wimborne Town",
+   "participant1Name": "Plymouth Parkway",
+   "participant2Name": "Berkhamsted",
    "tournamentName": "England - Southern Premier League South",
    "tournamentId": 283292,
    "sportName": "Soccer"
   },
   "score": 1.0
  },
- "pin:1641768030": {
+ "pin:1641768027": {
   "tm": {
-   "id": "321226739004022784",
+   "id": "321226739446521856",
    "sport": "Labdarúgás",
-   "name": "Chertsey Town - Havant & Waterlooville",
-   "home": "Chertsey Town",
-   "away": "Havant & Waterlooville",
-   "home_pid": "184485348784525312",
-   "away_pid": "5609",
+   "name": "Gloucester - Gosport Borough",
+   "home": "Gloucester",
+   "away": "Gosport Borough",
+   "home_pid": "122828",
+   "away_pid": "16923",
    "tournament": "Angol Southern League, Premier Dél",
    "category": "Anglia",
    "tm_sport_id": "1",
    "start": "2026-12-12T15:00:00+00:00"
   },
   "fx": {
-   "fixtureId": "pin:1641768030",
+   "fixtureId": "pin:1641768027",
    "startTime": "2026-12-12T15:00:00Z",
-   "participant1Name": "Chertsey Town",
-   "participant2Name": "Havant and Waterlooville",
+   "participant1Name": "Gloucester City",
+   "participant2Name": "Gosport Borough",
    "tournamentName": "England - Southern Premier League South",
    "tournamentId": 283292,
    "sportName": "Soccer"
@@ -5139,6 +5114,31 @@
   },
   "score": 1.0
  },
+ "pin:1641768030": {
+  "tm": {
+   "id": "321226739004022784",
+   "sport": "Labdarúgás",
+   "name": "Chertsey Town - Havant & Waterlooville",
+   "home": "Chertsey Town",
+   "away": "Havant & Waterlooville",
+   "home_pid": "184485348784525312",
+   "away_pid": "5609",
+   "tournament": "Angol Southern League, Premier Dél",
+   "category": "Anglia",
+   "tm_sport_id": "1",
+   "start": "2026-12-12T15:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641768030",
+   "startTime": "2026-12-12T15:00:00Z",
+   "participant1Name": "Chertsey Town",
+   "participant2Name": "Havant and Waterlooville",
+   "tournamentName": "England - Southern Premier League South",
+   "tournamentId": 283292,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
  "pin:1641747626": {
   "tm": {
    "id": "321226739779969024",
@@ -5164,50 +5164,50 @@
   },
   "score": 1.0
  },
- "pin:1641768027": {
+ "pin:1641771054": {
   "tm": {
-   "id": "321226739446521856",
+   "id": "321226739367878656",
    "sport": "Labdarúgás",
-   "name": "Gloucester - Gosport Borough",
-   "home": "Gloucester",
-   "away": "Gosport Borough",
-   "home_pid": "122828",
-   "away_pid": "16923",
+   "name": "Evesham Utd. - Wimborne Town",
+   "home": "Evesham Utd.",
+   "away": "Wimborne Town",
+   "home_pid": "953129",
+   "away_pid": "36391",
    "tournament": "Angol Southern League, Premier Dél",
    "category": "Anglia",
    "tm_sport_id": "1",
    "start": "2026-12-12T15:00:00+00:00"
   },
   "fx": {
-   "fixtureId": "pin:1641768027",
+   "fixtureId": "pin:1641771054",
    "startTime": "2026-12-12T15:00:00Z",
-   "participant1Name": "Gloucester City",
-   "participant2Name": "Gosport Borough",
+   "participant1Name": "Evesham United",
+   "participant2Name": "Wimborne Town",
    "tournamentName": "England - Southern Premier League South",
    "tournamentId": 283292,
    "sportName": "Soccer"
   },
   "score": 1.0
  },
- "pin:1641768032": {
+ "pin:1641755143": {
   "tm": {
-   "id": "321226737480441856",
+   "id": "321226737795014656",
    "sport": "Labdarúgás",
-   "name": "Rushall Olympic - Peterborough Sports",
-   "home": "Rushall Olympic",
-   "away": "Peterborough Sports",
-   "home_pid": "23306",
-   "away_pid": "1339156",
+   "name": "Leiston - Banbury Utd.",
+   "home": "Leiston",
+   "away": "Banbury Utd.",
+   "home_pid": "125710",
+   "away_pid": "9038",
    "tournament": "Angol Southern League, Premier Közép",
    "category": "Anglia",
    "tm_sport_id": "1",
    "start": "2026-12-12T15:00:00+00:00"
   },
   "fx": {
-   "fixtureId": "pin:1641768032",
+   "fixtureId": "pin:1641755143",
    "startTime": "2026-12-12T15:00:00Z",
-   "participant1Name": "Rushall Olympic",
-   "participant2Name": "Peterborough Sports",
+   "participant1Name": "Leiston",
+   "participant2Name": "Banbury United",
    "tournamentName": "England - Southern Premier League Central",
    "tournamentId": 283341,
    "sportName": "Soccer"
@@ -5239,31 +5239,6 @@
   },
   "score": 1.0
  },
- "pin:1641755143": {
-  "tm": {
-   "id": "321226737795014656",
-   "sport": "Labdarúgás",
-   "name": "Leiston - Banbury Utd.",
-   "home": "Leiston",
-   "away": "Banbury Utd.",
-   "home_pid": "125710",
-   "away_pid": "9038",
-   "tournament": "Angol Southern League, Premier Közép",
-   "category": "Anglia",
-   "tm_sport_id": "1",
-   "start": "2026-12-12T15:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641755143",
-   "startTime": "2026-12-12T15:00:00Z",
-   "participant1Name": "Leiston",
-   "participant2Name": "Banbury United",
-   "tournamentName": "England - Southern Premier League Central",
-   "tournamentId": 283341,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
  "pin:1641755144": {
   "tm": {
    "id": "321226737726857216",
@@ -5283,6 +5258,31 @@
    "startTime": "2026-12-12T15:00:00Z",
    "participant1Name": "Stourbridge",
    "participant2Name": "Hitchin Town",
+   "tournamentName": "England - Southern Premier League Central",
+   "tournamentId": 283341,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "pin:1641771058": {
+  "tm": {
+   "id": "321226738011021312",
+   "sport": "Labdarúgás",
+   "name": "Leamington - Bishop's Stortford",
+   "home": "Leamington",
+   "away": "Bishop's Stortford",
+   "home_pid": "16935",
+   "away_pid": "9045",
+   "tournament": "Angol Southern League, Premier Közép",
+   "category": "Anglia",
+   "tm_sport_id": "1",
+   "start": "2026-12-12T15:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641771058",
+   "startTime": "2026-12-12T15:00:00Z",
+   "participant1Name": "Leamington",
+   "participant2Name": "Bishops Stortford",
    "tournamentName": "England - Southern Premier League Central",
    "tournamentId": 283341,
    "sportName": "Soccer"
@@ -5314,25 +5314,25 @@
   },
   "score": 1.0
  },
- "pin:1641771058": {
+ "pin:1641768032": {
   "tm": {
-   "id": "321226738011021312",
+   "id": "321226737480441856",
    "sport": "Labdarúgás",
-   "name": "Leamington - Bishop's Stortford",
-   "home": "Leamington",
-   "away": "Bishop's Stortford",
-   "home_pid": "16935",
-   "away_pid": "9045",
+   "name": "Rushall Olympic - Peterborough Sports",
+   "home": "Rushall Olympic",
+   "away": "Peterborough Sports",
+   "home_pid": "23306",
+   "away_pid": "1339156",
    "tournament": "Angol Southern League, Premier Közép",
    "category": "Anglia",
    "tm_sport_id": "1",
    "start": "2026-12-12T15:00:00+00:00"
   },
   "fx": {
-   "fixtureId": "pin:1641771058",
+   "fixtureId": "pin:1641768032",
    "startTime": "2026-12-12T15:00:00Z",
-   "participant1Name": "Leamington",
-   "participant2Name": "Bishops Stortford",
+   "participant1Name": "Rushall Olympic",
+   "participant2Name": "Peterborough Sports",
    "tournamentName": "England - Southern Premier League Central",
    "tournamentId": 283341,
    "sportName": "Soccer"
@@ -5929,36 +5929,6 @@
    "score": 1.0
   }
  },
- "pin:1641392627": {
-  "tm": {
-   "id": "321226745287090176",
-   "sport": "Labdarúgás",
-   "name": "Falkirk - Aberdeen",
-   "home": "Falkirk",
-   "away": "Aberdeen",
-   "home_pid": "125",
-   "away_pid": "111",
-   "tournament": "Skót bajnokság",
-   "category": "Skócia",
-   "tm_sport_id": "1",
-   "start": "2026-12-12T15:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641392627",
-   "startTime": "2026-12-12T15:00:00Z",
-   "participant1Name": "Falkirk",
-   "participant2Name": "Aberdeen",
-   "tournamentName": "Scotland - Premiership",
-   "tournamentId": 2421,
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5634509,
-   "name": "Falkirk - Aberdeen",
-   "score": 1.0
-  }
- },
  "pin:1641388415": {
   "tm": {
    "id": "321226745359441920",
@@ -5986,6 +5956,36 @@
   "cl": {
    "id": 5634511,
    "name": "Dundee Utd. - St. Mirren",
+   "score": 1.0
+  }
+ },
+ "pin:1641392627": {
+  "tm": {
+   "id": "321226745287090176",
+   "sport": "Labdarúgás",
+   "name": "Falkirk - Aberdeen",
+   "home": "Falkirk",
+   "away": "Aberdeen",
+   "home_pid": "125",
+   "away_pid": "111",
+   "tournament": "Skót bajnokság",
+   "category": "Skócia",
+   "tm_sport_id": "1",
+   "start": "2026-12-12T15:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641392627",
+   "startTime": "2026-12-12T15:00:00Z",
+   "participant1Name": "Falkirk",
+   "participant2Name": "Aberdeen",
+   "tournamentName": "Scotland - Premiership",
+   "tournamentId": 2421,
+   "sportName": "Soccer"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5634509,
+   "name": "Falkirk - Aberdeen",
    "score": 1.0
   }
  },
@@ -6169,36 +6169,6 @@
    "score": 1.0
   }
  },
- "pin:1641772780": {
-  "tm": {
-   "id": "321226744567767040",
-   "sport": "Labdarúgás",
-   "name": "Montrose - Airdrieonians",
-   "home": "Montrose",
-   "away": "Airdrieonians",
-   "home_pid": "958",
-   "away_pid": "121",
-   "tournament": "Skót Liga 1.",
-   "category": "Skócia",
-   "tm_sport_id": "1",
-   "start": "2026-12-12T15:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641772780",
-   "startTime": "2026-12-12T15:00:00Z",
-   "participant1Name": "Montrose",
-   "participant2Name": "Airdrieonians",
-   "tournamentName": "Scotland - League One",
-   "tournamentId": 2418,
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5634507,
-   "name": "Montrose - Airdrieonians",
-   "score": 1.0
-  }
- },
  "pin:1641772781": {
   "tm": {
    "id": "321226744277311488",
@@ -6259,33 +6229,33 @@
    "score": 1.0
   }
  },
- "pin:1641772782": {
+ "pin:1641772780": {
   "tm": {
-   "id": "321226745890021376",
+   "id": "321226744567767040",
    "sport": "Labdarúgás",
-   "name": "Annan - Edinburgh City",
-   "home": "Annan",
-   "away": "Edinburgh City",
-   "home_pid": "98590",
-   "away_pid": "763906",
-   "tournament": "Skót Liga 2.",
+   "name": "Montrose - Airdrieonians",
+   "home": "Montrose",
+   "away": "Airdrieonians",
+   "home_pid": "958",
+   "away_pid": "121",
+   "tournament": "Skót Liga 1.",
    "category": "Skócia",
    "tm_sport_id": "1",
    "start": "2026-12-12T15:00:00+00:00"
   },
   "fx": {
-   "fixtureId": "pin:1641772782",
+   "fixtureId": "pin:1641772780",
    "startTime": "2026-12-12T15:00:00Z",
-   "participant1Name": "Annan Athletic",
-   "participant2Name": "Edinburgh City",
-   "tournamentName": "Scotland - League Two",
-   "tournamentId": 2419,
+   "participant1Name": "Montrose",
+   "participant2Name": "Airdrieonians",
+   "tournamentName": "Scotland - League One",
+   "tournamentId": 2418,
    "sportName": "Soccer"
   },
   "score": 1.0,
   "cl": {
-   "id": 5634517,
-   "name": "Annan - Edinburgh City",
+   "id": 5634507,
+   "name": "Montrose - Airdrieonians",
    "score": 1.0
   }
  },
@@ -6316,6 +6286,36 @@
   "cl": {
    "id": 5634519,
    "name": "Spartans Edinburgh - Stirling Albion",
+   "score": 1.0
+  }
+ },
+ "pin:1641772782": {
+  "tm": {
+   "id": "321226745890021376",
+   "sport": "Labdarúgás",
+   "name": "Annan - Edinburgh City",
+   "home": "Annan",
+   "away": "Edinburgh City",
+   "home_pid": "98590",
+   "away_pid": "763906",
+   "tournament": "Skót Liga 2.",
+   "category": "Skócia",
+   "tm_sport_id": "1",
+   "start": "2026-12-12T15:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641772782",
+   "startTime": "2026-12-12T15:00:00Z",
+   "participant1Name": "Annan Athletic",
+   "participant2Name": "Edinburgh City",
+   "tournamentName": "Scotland - League Two",
+   "tournamentId": 2419,
+   "sportName": "Soccer"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5634517,
+   "name": "Annan - Edinburgh City",
    "score": 1.0
   }
  },
@@ -6406,6 +6406,96 @@
   "cl": {
    "id": 5634515,
    "name": "Dumbarton - Kelty Hearts",
+   "score": 1.0
+  }
+ },
+ "pin:1641925201": {
+  "tm": {
+   "id": "322300028424101888",
+   "sport": "Labdarúgás",
+   "name": "Al-Shabab - Al-Musannah SC",
+   "home": "Al-Shabab",
+   "away": "Al-Musannah SC",
+   "home_pid": "182242590652944384",
+   "away_pid": "281808490381578240",
+   "tournament": "Ománi bajnokság",
+   "category": "Omán",
+   "tm_sport_id": "1",
+   "start": "2026-12-12T15:10:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641925201",
+   "startTime": "2026-12-12T15:10:00Z",
+   "participant1Name": "Al Shabab Seeb",
+   "participant2Name": "Al-Musannah",
+   "tournamentName": "Oman - Pro League",
+   "tournamentId": 210715,
+   "sportName": "Soccer"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5721160,
+   "name": "Al-Shabab - Al-Musannah",
+   "score": 1.0
+  }
+ },
+ "pin:1641350101": {
+  "tm": {
+   "id": "321227996984844288",
+   "sport": "Labdarúgás",
+   "name": "Villarreal - Rayo Vallecano",
+   "home": "Villarreal",
+   "away": "Rayo Vallecano",
+   "home_pid": "403",
+   "away_pid": "297",
+   "tournament": "Spanyol bajnokság",
+   "category": "Spanyolország",
+   "tm_sport_id": "1",
+   "start": "2026-12-12T15:15:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641350101",
+   "startTime": "2026-12-12T15:15:00Z",
+   "participant1Name": "Villarreal",
+   "participant2Name": "Rayo Vallecano",
+   "tournamentName": "Spain - La Liga",
+   "tournamentId": 2196,
+   "sportName": "Soccer"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5636664,
+   "name": "Villarreal - Rayo Vallecano",
+   "score": 1.0
+  }
+ },
+ "pin:1641771110": {
+  "tm": {
+   "id": "321227997102284800",
+   "sport": "Labdarúgás",
+   "name": "Cadiz - Sabadell",
+   "home": "Cadiz",
+   "away": "Sabadell",
+   "home_pid": "6359",
+   "away_pid": "77191",
+   "tournament": "Spanyol 2.",
+   "category": "Spanyolország",
+   "tm_sport_id": "1",
+   "start": "2026-12-12T15:15:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641771110",
+   "startTime": "2026-12-12T15:15:00Z",
+   "participant1Name": "Cadiz",
+   "participant2Name": "Sabadell",
+   "tournamentName": "Spain - Segunda Division",
+   "tournamentId": 2432,
+   "sportName": "Soccer"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5636655,
+   "name": "Cadiz - Sabadell",
    "score": 1.0
   }
  },
@@ -7219,36 +7309,6 @@
    "score": 1.0
   }
  },
- "pin:1640978362": {
-  "tm": {
-   "id": "320736172157509632",
-   "sport": "Labdarúgás",
-   "name": "Cesena - Palermo",
-   "home": "Cesena",
-   "away": "Palermo",
-   "home_pid": "179",
-   "away_pid": "397",
-   "tournament": "Olasz B",
-   "category": "Olaszország",
-   "tm_sport_id": "1",
-   "start": "2026-12-12T16:15:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1640978362",
-   "startTime": "2026-12-12T16:15:00Z",
-   "participant1Name": "Cesena",
-   "participant2Name": "Palermo",
-   "tournamentName": "Italy - Serie B",
-   "tournamentId": 2438,
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5634696,
-   "name": "Cesena - Palermo",
-   "score": 1.0
-  }
- },
  "pin:1641849844": {
   "tm": {
    "id": "322216388409237504",
@@ -8044,6 +8104,56 @@
    "score": 1.0
   }
  },
+ "pin:1641849815": {
+  "tm": {
+   "id": "322218953430605824",
+   "sport": "Labdarúgás",
+   "name": "Lalin - Estradense",
+   "home": "Lalin",
+   "away": "Estradense",
+   "home_pid": "271185809781166080",
+   "away_pid": "10276196400631808",
+   "tournament": "Spanyol 5., 1. csoport",
+   "category": "Spanyolország",
+   "tm_sport_id": "1",
+   "start": "2026-12-12T17:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641849815",
+   "startTime": "2026-12-12T17:30:00Z",
+   "participant1Name": "Lalin",
+   "participant2Name": "Estradense",
+   "tournamentName": "Spain - Tercera Division",
+   "tournamentId": 199926,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "pin:1641876499": {
+  "tm": {
+   "id": "322309543668293632",
+   "sport": "Labdarúgás",
+   "name": "Yague - Agoncillo",
+   "home": "Yague",
+   "away": "Agoncillo",
+   "home_pid": "247536955615211520",
+   "away_pid": "247536945887571968",
+   "tournament": "Spanyol 5., 16. csoport",
+   "category": "Spanyolország",
+   "tm_sport_id": "1",
+   "start": "2026-12-12T17:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641876499",
+   "startTime": "2026-12-12T17:30:00Z",
+   "participant1Name": "Yague",
+   "participant2Name": "Agoncillo",
+   "tournamentName": "Spain - Tercera Division",
+   "tournamentId": 199926,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
  "pin:1641403922": {
   "tm": {
    "id": "321236191399714816",
@@ -8073,31 +8183,6 @@
    "name": "Mönchengladbach - E. Frankfurt",
    "score": 1.0
   }
- },
- "pin:1641713754": {
-  "tm": {
-   "id": "321236190817755136",
-   "sport": "Labdarúgás",
-   "name": "Al-Nassr - Al-Shabab (KSA)",
-   "home": "Al-Nassr",
-   "away": "Al-Shabab (KSA)",
-   "home_pid": "1360",
-   "away_pid": "762614",
-   "tournament": "Szaúdi bajnokság",
-   "category": "Szaúd-Arábia",
-   "tm_sport_id": "1",
-   "start": "2026-12-12T17:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641713754",
-   "startTime": "2026-12-12T17:30:00Z",
-   "participant1Name": "Al-Nassr",
-   "participant2Name": "Al-Shabab",
-   "tournamentName": "Saudi Arabia - Pro League",
-   "tournamentId": 10419,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
  },
  "pin:1641772777": {
   "tm": {
@@ -8333,6 +8418,31 @@
    "name": "Gimnastic - Antequera",
    "score": 1.0
   }
+ },
+ "pin:1641826503": {
+  "tm": {
+   "id": "322217635953582080",
+   "sport": "Labdarúgás",
+   "name": "Beti Onak - Doneztebe FT",
+   "home": "Beti Onak",
+   "away": "Doneztebe FT",
+   "home_pid": "6481906724388864",
+   "away_pid": "312253379875860480",
+   "tournament": "Spanyol 5., 15. csoport",
+   "category": "Spanyolország",
+   "tm_sport_id": "1",
+   "start": "2026-12-12T17:45:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641826503",
+   "startTime": "2026-12-12T17:45:00Z",
+   "participant1Name": "Beti Onak",
+   "participant2Name": "Doneztebe FT",
+   "tournamentName": "Spain - Tercera Division",
+   "tournamentId": 199926,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
  },
  "pin:1641388588": {
   "tm": {
@@ -8679,31 +8789,6 @@
   },
   "score": 1.0
  },
- "pin:1641791314": {
-  "tm": {
-   "id": "321241862944923648",
-   "sport": "Labdarúgás",
-   "name": "K Lyra-Lierse Berlaar - Hoogstraten VV",
-   "home": "K Lyra-Lierse Berlaar",
-   "away": "Hoogstraten VV",
-   "home_pid": "9940366722338816",
-   "away_pid": "146288196863447040",
-   "tournament": "Belga 3., Flandria",
-   "category": "Belgium",
-   "tm_sport_id": "1",
-   "start": "2026-12-12T19:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641791314",
-   "startTime": "2026-12-12T19:00:00Z",
-   "participant1Name": "Lyra-Lierse Berlaar",
-   "participant2Name": "Hoogstraten VV",
-   "tournamentName": "Belgium - First Amateur Division",
-   "tournamentId": 202447,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
  "pin:1641791313": {
   "tm": {
    "id": "321241862747791360",
@@ -8723,6 +8808,31 @@
    "startTime": "2026-12-12T19:00:00Z",
    "participant1Name": "Houtvenne",
    "participant2Name": "Belisia Bilzen SV",
+   "tournamentName": "Belgium - First Amateur Division",
+   "tournamentId": 202447,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "pin:1641791314": {
+  "tm": {
+   "id": "321241862944923648",
+   "sport": "Labdarúgás",
+   "name": "K Lyra-Lierse Berlaar - Hoogstraten VV",
+   "home": "K Lyra-Lierse Berlaar",
+   "away": "Hoogstraten VV",
+   "home_pid": "9940366722338816",
+   "away_pid": "146288196863447040",
+   "tournament": "Belga 3., Flandria",
+   "category": "Belgium",
+   "tm_sport_id": "1",
+   "start": "2026-12-12T19:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641791314",
+   "startTime": "2026-12-12T19:00:00Z",
+   "participant1Name": "Lyra-Lierse Berlaar",
+   "participant2Name": "Hoogstraten VV",
    "tournamentName": "Belgium - First Amateur Division",
    "tournamentId": 202447,
    "sportName": "Soccer"
@@ -8804,31 +8914,6 @@
   },
   "score": 1.0
  },
- "pin:1641782063": {
-  "tm": {
-   "id": "321241862014836736",
-   "sport": "Labdarúgás",
-   "name": "Union Rochefortoise - FC Flenu",
-   "home": "Union Rochefortoise",
-   "away": "FC Flenu",
-   "home_pid": "118285711822606336",
-   "away_pid": "277827224255729664",
-   "tournament": "Belga 3., Vallónia",
-   "category": "Belgium",
-   "tm_sport_id": "1",
-   "start": "2026-12-12T19:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641782063",
-   "startTime": "2026-12-12T19:00:00Z",
-   "participant1Name": "Union Rochefortoise",
-   "participant2Name": "Flenu",
-   "tournamentName": "Belgium - First Amateur Division",
-   "tournamentId": 202447,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
  "pin:1641795228": {
   "tm": {
    "id": "321241862233989120",
@@ -8848,6 +8933,31 @@
    "startTime": "2026-12-12T19:00:00Z",
    "participant1Name": "RAEC Mons",
    "participant2Name": "Onhaye",
+   "tournamentName": "Belgium - First Amateur Division",
+   "tournamentId": 202447,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "pin:1641782063": {
+  "tm": {
+   "id": "321241862014836736",
+   "sport": "Labdarúgás",
+   "name": "Union Rochefortoise - FC Flenu",
+   "home": "Union Rochefortoise",
+   "away": "FC Flenu",
+   "home_pid": "118285711822606336",
+   "away_pid": "277827224255729664",
+   "tournament": "Belga 3., Vallónia",
+   "category": "Belgium",
+   "tm_sport_id": "1",
+   "start": "2026-12-12T19:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641782063",
+   "startTime": "2026-12-12T19:00:00Z",
+   "participant1Name": "Union Rochefortoise",
+   "participant2Name": "Flenu",
    "tournamentName": "Belgium - First Amateur Division",
    "tournamentId": 202447,
    "sportName": "Soccer"
@@ -9379,6 +9489,31 @@
    "score": 1.0
   }
  },
+ "pin:1641849797": {
+  "tm": {
+   "id": "321340222043398144",
+   "sport": "Labdarúgás",
+   "name": "Orense SC - Manta FC",
+   "home": "Orense SC",
+   "away": "Manta FC",
+   "home_pid": "3911124961724416",
+   "away_pid": "143032",
+   "tournament": "Ecuadori bajnokság",
+   "category": "Ecuador",
+   "tm_sport_id": "1",
+   "start": "2026-12-12T21:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641849797",
+   "startTime": "2026-12-12T21:30:00Z",
+   "participant1Name": "Orense",
+   "participant2Name": "Manta",
+   "tournamentName": "Ecuador - Serie A",
+   "tournamentId": 5598,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
  "pin:1641855761": {
   "tm": {
    "id": "321340222124138496",
@@ -9455,6 +9590,31 @@
    "participant2Name": "Inter Santa Tecla",
    "tournamentName": "El Salvador - Primera Division",
    "tournamentId": 196742,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "pin:1641797956": {
+  "tm": {
+   "id": "321249425679785984",
+   "sport": "Labdarúgás",
+   "name": "Monterrey - Chivas Guadalajara",
+   "home": "Monterrey",
+   "away": "Chivas Guadalajara",
+   "home_pid": "3306133529456640",
+   "away_pid": "2590829944926208",
+   "tournament": "Mexikói bajnokság, női",
+   "category": "Mexikó",
+   "tm_sport_id": "1",
+   "start": "2026-12-13T01:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641797956",
+   "startTime": "2026-12-13T01:00:00Z",
+   "participant1Name": "Monterrey",
+   "participant2Name": "Chivas Guadalajara",
+   "tournamentName": "Mexico - Liga MX Women",
+   "tournamentId": 201165,
    "sportName": "Soccer"
   },
   "score": 1.0
@@ -10374,31 +10534,6 @@
   },
   "score": 1.0
  },
- "pin:1641812244": {
-  "tm": {
-   "id": "320942121397854208",
-   "sport": "Labdarúgás",
-   "name": "Manchester Utd. - Brighton",
-   "home": "Manchester Utd.",
-   "away": "Brighton",
-   "home_pid": "5917513930303488",
-   "away_pid": "2381589018603520",
-   "tournament": "Angol bajnokság, női",
-   "category": "Anglia",
-   "tm_sport_id": "1",
-   "start": "2026-12-13T12:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641812244",
-   "startTime": "2026-12-13T12:00:00Z",
-   "participant1Name": "Manchester United",
-   "participant2Name": "Brighton",
-   "tournamentName": "England - Women Super League",
-   "tournamentId": 8713,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
  "pin:1641811965": {
   "tm": {
    "id": "320942121482788864",
@@ -10418,6 +10553,31 @@
    "startTime": "2026-12-13T12:00:00Z",
    "participant1Name": "Crystal Palace",
    "participant2Name": "Manchester City",
+   "tournamentName": "England - Women Super League",
+   "tournamentId": 8713,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "pin:1641812244": {
+  "tm": {
+   "id": "320942121397854208",
+   "sport": "Labdarúgás",
+   "name": "Manchester Utd. - Brighton",
+   "home": "Manchester Utd.",
+   "away": "Brighton",
+   "home_pid": "5917513930303488",
+   "away_pid": "2381589018603520",
+   "tournament": "Angol bajnokság, női",
+   "category": "Anglia",
+   "tm_sport_id": "1",
+   "start": "2026-12-13T12:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641812244",
+   "startTime": "2026-12-13T12:00:00Z",
+   "participant1Name": "Manchester United",
+   "participant2Name": "Brighton",
    "tournamentName": "England - Women Super League",
    "tournamentId": 8713,
    "sportName": "Soccer"
@@ -10974,6 +11134,36 @@
    "score": 1.0
   }
  },
+ "pin:1641826433": {
+  "tm": {
+   "id": "321311856100712448",
+   "sport": "Labdarúgás",
+   "name": "Pergolettese - Desenzano Calvina",
+   "home": "Pergolettese",
+   "away": "Desenzano Calvina",
+   "home_pid": "972378",
+   "away_pid": "6895293058383872",
+   "tournament": "Olasz C, A csoport",
+   "category": "Olaszország",
+   "tm_sport_id": "1",
+   "start": "2026-12-13T13:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641826433",
+   "startTime": "2026-12-13T13:30:00Z",
+   "participant1Name": "Pergolettese",
+   "participant2Name": "Desenzano",
+   "tournamentName": "Italy - Serie C Group A",
+   "tournamentId": 217401,
+   "sportName": "Soccer"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5636039,
+   "name": "Pergolettese - Desenzano Calvina",
+   "score": 1.0
+  }
+ },
  "pin:1641824977": {
   "tm": {
    "id": "321311856423673856",
@@ -11061,36 +11251,6 @@
   "cl": {
    "id": 5636040,
    "name": "Cittadella - Alcione Milano",
-   "score": 1.0
-  }
- },
- "pin:1641826433": {
-  "tm": {
-   "id": "321311856100712448",
-   "sport": "Labdarúgás",
-   "name": "Pergolettese - Desenzano Calvina",
-   "home": "Pergolettese",
-   "away": "Desenzano Calvina",
-   "home_pid": "972378",
-   "away_pid": "6895293058383872",
-   "tournament": "Olasz C, A csoport",
-   "category": "Olaszország",
-   "tm_sport_id": "1",
-   "start": "2026-12-13T13:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641826433",
-   "startTime": "2026-12-13T13:30:00Z",
-   "participant1Name": "Pergolettese",
-   "participant2Name": "Desenzano",
-   "tournamentName": "Italy - Serie C Group A",
-   "tournamentId": 217401,
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5636039,
-   "name": "Pergolettese - Desenzano Calvina",
    "score": 1.0
   }
  },
@@ -11394,31 +11554,6 @@
    "score": 1.0
   }
  },
- "pin:1641824985": {
-  "tm": {
-   "id": "320942140476694528",
-   "sport": "Labdarúgás",
-   "name": "West Ham - Aston Villa",
-   "home": "West Ham",
-   "away": "Aston Villa",
-   "home_pid": "1476460",
-   "away_pid": "596434",
-   "tournament": "Angol bajnokság, női",
-   "category": "Anglia",
-   "tm_sport_id": "1",
-   "start": "2026-12-13T14:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641824985",
-   "startTime": "2026-12-13T14:00:00Z",
-   "participant1Name": "West Ham United",
-   "participant2Name": "Aston Villa",
-   "tournamentName": "England - Women Super League",
-   "tournamentId": 8713,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
  "pin:1641819742": {
   "tm": {
    "id": "320942140566872064",
@@ -11438,6 +11573,31 @@
    "startTime": "2026-12-13T14:00:00Z",
    "participant1Name": "Birmingham City",
    "participant2Name": "Liverpool",
+   "tournamentName": "England - Women Super League",
+   "tournamentId": 8713,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "pin:1641824985": {
+  "tm": {
+   "id": "320942140476694528",
+   "sport": "Labdarúgás",
+   "name": "West Ham - Aston Villa",
+   "home": "West Ham",
+   "away": "Aston Villa",
+   "home_pid": "1476460",
+   "away_pid": "596434",
+   "tournament": "Angol bajnokság, női",
+   "category": "Anglia",
+   "tm_sport_id": "1",
+   "start": "2026-12-13T14:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641824985",
+   "startTime": "2026-12-13T14:00:00Z",
+   "participant1Name": "West Ham United",
+   "participant2Name": "Aston Villa",
    "tournamentName": "England - Women Super League",
    "tournamentId": 8713,
    "sportName": "Soccer"
@@ -13944,90 +14104,35 @@
    "score": 0.767
   }
  },
- "pin:1641350101": {
+ "pin:1640978362": {
   "tm": {
-   "id": "321227996984844288",
+   "id": "320736172157509632",
    "sport": "Labdarúgás",
-   "name": "Villarreal - Rayo Vallecano",
-   "home": "Villarreal",
-   "away": "Rayo Vallecano",
-   "home_pid": "403",
-   "away_pid": "297",
-   "tournament": "Spanyol bajnokság",
-   "category": "Spanyolország",
+   "name": "Cesena - Palermo",
+   "home": "Cesena",
+   "away": "Palermo",
+   "home_pid": "179",
+   "away_pid": "397",
+   "tournament": "Olasz B",
+   "category": "Olaszország",
    "tm_sport_id": "1",
-   "start": "2026-12-12T15:15:00+00:00"
+   "start": "2026-12-12T16:15:00+00:00"
   },
   "fx": {
-   "fixtureId": "pin:1641350101",
-   "startTime": "2026-12-12T15:15:00Z",
-   "participant1Name": "Villarreal",
-   "participant2Name": "Rayo Vallecano",
-   "tournamentName": "Spain - La Liga",
-   "tournamentId": 2196,
+   "fixtureId": "pin:1640978362",
+   "startTime": "2026-12-12T16:15:00Z",
+   "participant1Name": "Cesena",
+   "participant2Name": "Palermo",
+   "tournamentName": "Italy - Serie B",
+   "tournamentId": 2438,
    "sportName": "Soccer"
   },
   "score": 1.0,
   "cl": {
-   "id": 5636664,
-   "name": "Villarreal - Rayo Vallecano",
+   "id": 5634696,
+   "name": "Cesena - Palermo",
    "score": 1.0
   }
- },
- "pin:1641771110": {
-  "tm": {
-   "id": "321227997102284800",
-   "sport": "Labdarúgás",
-   "name": "Cadiz - Sabadell",
-   "home": "Cadiz",
-   "away": "Sabadell",
-   "home_pid": "6359",
-   "away_pid": "77191",
-   "tournament": "Spanyol 2.",
-   "category": "Spanyolország",
-   "tm_sport_id": "1",
-   "start": "2026-12-12T15:15:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641771110",
-   "startTime": "2026-12-12T15:15:00Z",
-   "participant1Name": "Cadiz",
-   "participant2Name": "Sabadell",
-   "tournamentName": "Spain - Segunda Division",
-   "tournamentId": 2432,
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5636655,
-   "name": "Cadiz - Sabadell",
-   "score": 1.0
-  }
- },
- "pin:1641849797": {
-  "tm": {
-   "id": "321340222043398144",
-   "sport": "Labdarúgás",
-   "name": "Orense SC - Manta FC",
-   "home": "Orense SC",
-   "away": "Manta FC",
-   "home_pid": "3911124961724416",
-   "away_pid": "143032",
-   "tournament": "Ecuadori bajnokság",
-   "category": "Ecuador",
-   "tm_sport_id": "1",
-   "start": "2026-12-12T21:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641849797",
-   "startTime": "2026-12-12T21:30:00Z",
-   "participant1Name": "Orense",
-   "participant2Name": "Manta",
-   "tournamentName": "Ecuador - Serie A",
-   "tournamentId": 5598,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
  },
  "pin:1641749665": {
   "tm": {
@@ -14050,136 +14155,6 @@
    "participant2Name": "Fujairah FC",
    "tournamentName": "UAE - Division 1",
    "tournamentId": 2625,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
- "pin:1641797956": {
-  "tm": {
-   "id": "321249425679785984",
-   "sport": "Labdarúgás",
-   "name": "Monterrey - Chivas Guadalajara",
-   "home": "Monterrey",
-   "away": "Chivas Guadalajara",
-   "home_pid": "3306133529456640",
-   "away_pid": "2590829944926208",
-   "tournament": "Mexikói bajnokság, női",
-   "category": "Mexikó",
-   "tm_sport_id": "1",
-   "start": "2026-12-13T01:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641797956",
-   "startTime": "2026-12-13T01:00:00Z",
-   "participant1Name": "Monterrey",
-   "participant2Name": "Chivas Guadalajara",
-   "tournamentName": "Mexico - Liga MX Women",
-   "tournamentId": 201165,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
- "pin:1641925201": {
-  "tm": {
-   "id": "322300028424101888",
-   "sport": "Labdarúgás",
-   "name": "Al-Shabab - Al-Musannah SC",
-   "home": "Al-Shabab",
-   "away": "Al-Musannah SC",
-   "home_pid": "182242590652944384",
-   "away_pid": "281808490381578240",
-   "tournament": "Ománi bajnokság",
-   "category": "Omán",
-   "tm_sport_id": "1",
-   "start": "2026-12-12T15:10:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641925201",
-   "startTime": "2026-12-12T15:10:00Z",
-   "participant1Name": "Al Shabab Seeb",
-   "participant2Name": "Al-Musannah",
-   "tournamentName": "Oman - Pro League",
-   "tournamentId": 210715,
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5721160,
-   "name": "Al-Shabab - Al-Musannah",
-   "score": 1.0
-  }
- },
- "pin:1641849815": {
-  "tm": {
-   "id": "322218953430605824",
-   "sport": "Labdarúgás",
-   "name": "Lalin - Estradense",
-   "home": "Lalin",
-   "away": "Estradense",
-   "home_pid": "271185809781166080",
-   "away_pid": "10276196400631808",
-   "tournament": "Spanyol 5., 1. csoport",
-   "category": "Spanyolország",
-   "tm_sport_id": "1",
-   "start": "2026-12-12T17:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641849815",
-   "startTime": "2026-12-12T17:30:00Z",
-   "participant1Name": "Lalin",
-   "participant2Name": "Estradense",
-   "tournamentName": "Spain - Tercera Division",
-   "tournamentId": 199926,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
- "pin:1641876499": {
-  "tm": {
-   "id": "322309543668293632",
-   "sport": "Labdarúgás",
-   "name": "Yague - Agoncillo",
-   "home": "Yague",
-   "away": "Agoncillo",
-   "home_pid": "247536955615211520",
-   "away_pid": "247536945887571968",
-   "tournament": "Spanyol 5., 16. csoport",
-   "category": "Spanyolország",
-   "tm_sport_id": "1",
-   "start": "2026-12-12T17:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641876499",
-   "startTime": "2026-12-12T17:30:00Z",
-   "participant1Name": "Yague",
-   "participant2Name": "Agoncillo",
-   "tournamentName": "Spain - Tercera Division",
-   "tournamentId": 199926,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
- "pin:1641826503": {
-  "tm": {
-   "id": "322217635953582080",
-   "sport": "Labdarúgás",
-   "name": "Beti Onak - Doneztebe FT",
-   "home": "Beti Onak",
-   "away": "Doneztebe FT",
-   "home_pid": "6481906724388864",
-   "away_pid": "312253379875860480",
-   "tournament": "Spanyol 5., 15. csoport",
-   "category": "Spanyolország",
-   "tm_sport_id": "1",
-   "start": "2026-12-12T17:45:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641826503",
-   "startTime": "2026-12-12T17:45:00Z",
-   "participant1Name": "Beti Onak",
-   "participant2Name": "Doneztebe FT",
-   "tournamentName": "Spain - Tercera Division",
-   "tournamentId": 199926,
    "sportName": "Soccer"
   },
   "score": 1.0
@@ -15379,6 +15354,31 @@
    "score": 1.0
   }
  },
+ "pin:1641849831": {
+  "tm": {
+   "id": "322217637653323776",
+   "sport": "Labdarúgás",
+   "name": "UE San Juan Montcada - CE Europa II",
+   "home": "UE San Juan Montcada",
+   "away": "CE Europa II",
+   "home_pid": "288253015265415168",
+   "away_pid": "247537139190460416",
+   "tournament": "Spanyol 5., 5. csoport",
+   "category": "Spanyolország",
+   "tm_sport_id": "1",
+   "start": "2026-12-12T17:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641849831",
+   "startTime": "2026-12-12T17:30:00Z",
+   "participant1Name": "San Juan Atletico de Montcada",
+   "participant2Name": "CE Europa II",
+   "tournamentName": "Spain - Tercera Division",
+   "tournamentId": 199926,
+   "sportName": "Soccer"
+  },
+  "score": 0.825
+ },
  "pin:1641805438": {
   "tm": {
    "id": "321283471813189632",
@@ -15468,31 +15468,6 @@
    "name": "Nea Szalamina Famaguszta - Olympiakosz Nicosia",
    "score": 1.0
   }
- },
- "pin:1641849831": {
-  "tm": {
-   "id": "322217637653323776",
-   "sport": "Labdarúgás",
-   "name": "UE San Juan Montcada - CE Europa II",
-   "home": "UE San Juan Montcada",
-   "away": "CE Europa II",
-   "home_pid": "288253015265415168",
-   "away_pid": "247537139190460416",
-   "tournament": "Spanyol 5., 5. csoport",
-   "category": "Spanyolország",
-   "tm_sport_id": "1",
-   "start": "2026-12-12T17:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641849831",
-   "startTime": "2026-12-12T17:30:00Z",
-   "participant1Name": "San Juan Atletico de Montcada",
-   "participant2Name": "CE Europa II",
-   "tournamentName": "Spain - Tercera Division",
-   "tournamentId": 199926,
-   "sportName": "Soccer"
-  },
-  "score": 0.825
  },
  "pin:1641840986": {
   "tm": {
@@ -15894,36 +15869,6 @@
   },
   "score": 0.72
  },
- "pin:1641727802": {
-  "tm": {
-   "id": "321257053333037056",
-   "sport": "Kosárlabda",
-   "name": "Tokyo Alvark - Hokkaido",
-   "home": "Tokyo Alvark",
-   "away": "Hokkaido",
-   "home_pid": "420834",
-   "away_pid": "420841",
-   "tournament": "Japán bajnokság",
-   "category": "Japán",
-   "tm_sport_id": "8",
-   "start": "2026-12-12T08:05:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641727802",
-   "startTime": "2026-12-12T08:05:00Z",
-   "participant1Name": "Alvark Tokyo",
-   "participant2Name": "Levanga Hokkaido",
-   "tournamentName": "Japan - B.League Premier",
-   "tournamentId": 197721,
-   "sportName": "Basketball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5633841,
-   "name": "Tokyo Alvark - Hokkaido",
-   "score": 1.0
-  }
- },
  "pin:1641729514": {
   "tm": {
    "id": "321257066117275648",
@@ -16013,6 +15958,31 @@
    "name": "Hiroshima - Mikawa Seahorses",
    "score": 1.0
   }
+ },
+ "pin:1641725682": {
+  "tm": {
+   "id": "321257040626393088",
+   "sport": "Kosárlabda",
+   "name": "Sportul Studentesc Bucuresti - CS Universitatea Cluj",
+   "home": "Sportul Studentesc Bucuresti",
+   "away": "CS Universitatea Cluj",
+   "home_pid": "222196062340927488",
+   "away_pid": "183448642902872064",
+   "tournament": "Román bajnokság, női",
+   "category": "Románia",
+   "tm_sport_id": "8",
+   "start": "2026-12-12T10:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641725682",
+   "startTime": "2026-12-12T10:00:00Z",
+   "participant1Name": "Sportul Studentesc Bucuresti",
+   "participant2Name": "CS Universitatea Cluj",
+   "tournamentName": "Romania - Division A Women",
+   "tournamentId": 523,
+   "sportName": "Basketball"
+  },
+  "score": 1.0
  },
  "pin:1641812205": {
   "tm": {
@@ -16814,6 +16784,266 @@
    "score": 1.0
   }
  },
+ "pin:1641771114": {
+  "tm": {
+   "id": "321257066779975680",
+   "sport": "Kosárlabda",
+   "name": "Jurbarkas - Mazeikiai",
+   "home": "Jurbarkas",
+   "away": "Mazeikiai",
+   "home_pid": "217013288333103104",
+   "away_pid": "184037459574706176",
+   "tournament": "Litván 2.",
+   "category": "Litvánia",
+   "tm_sport_id": "8",
+   "start": "2026-12-12T15:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641771114",
+   "startTime": "2026-12-12T15:00:00Z",
+   "participant1Name": "BC Jurbarkas-Karys",
+   "participant2Name": "Mazeikiai M Basket",
+   "tournamentName": "Lithuania - National Basketball League",
+   "tournamentId": 208618,
+   "sportName": "Basketball"
+  },
+  "score": 1.0
+ },
+ "pin:1641771087": {
+  "tm": {
+   "id": "321257046302334976",
+   "sport": "Kosárlabda",
+   "name": "Oslo Tigers - TNT Towers",
+   "home": "Oslo Tigers",
+   "away": "TNT Towers",
+   "home_pid": "607389",
+   "away_pid": "226469488971894784",
+   "tournament": "Norvég bajnokság",
+   "category": "Norvégia",
+   "tm_sport_id": "8",
+   "start": "2026-12-12T15:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641771087",
+   "startTime": "2026-12-12T15:00:00Z",
+   "participant1Name": "Centrum Tigers Oslo",
+   "participant2Name": "TNT Towers",
+   "tournamentName": "Norway - BLNO",
+   "tournamentId": 501,
+   "sportName": "Basketball"
+  },
+  "score": 1.0
+ },
+ "pin:1641772743": {
+  "tm": {
+   "id": "321257046380978176",
+   "sport": "Kosárlabda",
+   "name": "Fröya - Tromsö",
+   "home": "Fröya",
+   "away": "Tromsö",
+   "home_pid": "300881",
+   "away_pid": "607391",
+   "tournament": "Norvég bajnokság",
+   "category": "Norvégia",
+   "tm_sport_id": "8",
+   "start": "2026-12-12T15:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641772743",
+   "startTime": "2026-12-12T15:00:00Z",
+   "participant1Name": "Froya",
+   "participant2Name": "Tromso Storm",
+   "tournamentName": "Norway - BLNO",
+   "tournamentId": 501,
+   "sportName": "Basketball"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5634610,
+   "name": "Fröya - Tromsö",
+   "score": 1.0
+  }
+ },
+ "pin:1641771084": {
+  "tm": {
+   "id": "321257073660731392",
+   "sport": "Kosárlabda",
+   "name": "CAB Madeira - Ovarense",
+   "home": "CAB Madeira",
+   "away": "Ovarense",
+   "home_pid": "54167",
+   "away_pid": "36782",
+   "tournament": "Portugál bajnokság",
+   "category": "Portugália",
+   "tm_sport_id": "8",
+   "start": "2026-12-12T15:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641771084",
+   "startTime": "2026-12-12T15:00:00Z",
+   "participant1Name": "CAB Madeira",
+   "participant2Name": "Ovarense Basquetebol",
+   "tournamentName": "Portugal - Liga Portuguesa de Basquetebol",
+   "tournamentId": 517,
+   "sportName": "Basketball"
+  },
+  "score": 1.0
+ },
+ "pin:1641768055": {
+  "tm": {
+   "id": "321257073085063168",
+   "sport": "Kosárlabda",
+   "name": "Queluz - Maia",
+   "home": "Queluz",
+   "away": "Maia",
+   "home_pid": "188134539167584256",
+   "away_pid": "977231",
+   "tournament": "Portugál 2.",
+   "category": "Portugália",
+   "tm_sport_id": "8",
+   "start": "2026-12-12T15:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641768055",
+   "startTime": "2026-12-12T15:00:00Z",
+   "participant1Name": "CB Queluz",
+   "participant2Name": "Maia Basket Clube",
+   "tournamentName": "Portugal - Proliga",
+   "tournamentId": 210004,
+   "sportName": "Basketball"
+  },
+  "score": 1.0
+ },
+ "pin:1641778826": {
+  "tm": {
+   "id": "321257055023341568",
+   "sport": "Kosárlabda",
+   "name": "Nis - Kraljevo",
+   "home": "Nis",
+   "away": "Kraljevo",
+   "home_pid": "151274549221212160",
+   "away_pid": "186759036232847360",
+   "tournament": "Szerb bajnokság, női",
+   "category": "Szerbia",
+   "tm_sport_id": "8",
+   "start": "2026-12-12T15:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641778826",
+   "startTime": "2026-12-12T15:00:00Z",
+   "participant1Name": "Student Nis",
+   "participant2Name": "ZKK Kraljevo",
+   "tournamentName": "Serbia - 1 ZLS Women",
+   "tournamentId": 210482,
+   "sportName": "Basketball"
+  },
+  "score": 1.0
+ },
+ "pin:1641771116": {
+  "tm": {
+   "id": "321257068042461184",
+   "sport": "Kosárlabda",
+   "name": "Alvik - Visby",
+   "home": "Alvik",
+   "away": "Visby",
+   "home_pid": "1198941",
+   "away_pid": "1082832",
+   "tournament": "Svéd bajnokság, női",
+   "category": "Svédország",
+   "tm_sport_id": "8",
+   "start": "2026-12-12T15:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641771116",
+   "startTime": "2026-12-12T15:00:00Z",
+   "participant1Name": "Alvik Basket",
+   "participant2Name": "Visby",
+   "tournamentName": "Sweden - Basketligan Women",
+   "tournamentId": 210233,
+   "sportName": "Basketball"
+  },
+  "score": 1.0
+ },
+ "pin:1641772742": {
+  "tm": {
+   "id": "321257048073379840",
+   "sport": "Kosárlabda",
+   "name": "Eskilstuna Basket - Wetterbygden Stars",
+   "home": "Eskilstuna Basket",
+   "away": "Wetterbygden Stars",
+   "home_pid": "281342859490234368",
+   "away_pid": "155060577726681088",
+   "tournament": "Svéd 2.",
+   "category": "Svédország",
+   "tm_sport_id": "8",
+   "start": "2026-12-12T15:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641772742",
+   "startTime": "2026-12-12T15:00:00Z",
+   "participant1Name": "Eskilstuna Basket",
+   "participant2Name": "Wetterbygden Stars",
+   "tournamentName": "Sweden - Superettan",
+   "tournamentId": 216542,
+   "sportName": "Basketball"
+  },
+  "score": 1.0
+ },
+ "pin:1641768044": {
+  "tm": {
+   "id": "321257052454330368",
+   "sport": "Kosárlabda",
+   "name": "Karsiyaka - Körfez Basket",
+   "home": "Karsiyaka",
+   "away": "Körfez Basket",
+   "home_pid": "12540",
+   "away_pid": "183508690490413056",
+   "tournament": "Török bajnokság",
+   "category": "Törökország",
+   "tm_sport_id": "8",
+   "start": "2026-12-12T15:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641768044",
+   "startTime": "2026-12-12T15:00:00Z",
+   "participant1Name": "Pinar Karsiyaka",
+   "participant2Name": "Korfez Basket",
+   "tournamentName": "Turkey - Super League",
+   "tournamentId": 197913,
+   "sportName": "Basketball"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5634616,
+   "name": "Karsiyaka - Körfez Basket",
+   "score": 1.0
+  }
+ },
+ "pin:1641725735": {
+  "tm": {
+   "id": "321257064332599296",
+   "sport": "Kosárlabda",
+   "name": "Emlak Konut - Turgutlu",
+   "home": "Emlak Konut",
+   "away": "Turgutlu",
+   "home_pid": "182047582659334144",
+   "away_pid": "140011942886559744",
+   "tournament": "Török bajnokság, női",
+   "category": "Törökország",
+   "tm_sport_id": "8",
+   "start": "2026-12-12T15:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641725735",
+   "startTime": "2026-12-12T15:00:00Z",
+   "participant1Name": "Emlak Konut SK",
+   "participant2Name": "Turgutlu",
+   "tournamentName": "Turkey - Super League Women",
+   "tournamentId": 210291,
+   "sportName": "Basketball"
+  },
+  "score": 1.0
+ },
  "pin:1641935474": {
   "tm": {
    "id": "321257060213792768",
@@ -17091,276 +17321,6 @@
   "cl": {
    "id": 5634757,
    "name": "Lokomotív Plovdiv - Minyor 2015",
-   "score": 1.0
-  }
- },
- "pin:1641771136": {
-  "tm": {
-   "id": "321257061422800896",
-   "sport": "Kosárlabda",
-   "name": "Slovanka MB Tabor - KP Brno",
-   "home": "Slovanka MB Tabor",
-   "away": "KP Brno",
-   "home_pid": "184237951296786432",
-   "away_pid": "181108875842342912",
-   "tournament": "Cseh bajnokság, női",
-   "category": "Csehország",
-   "tm_sport_id": "8",
-   "start": "2026-12-12T16:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641771136",
-   "startTime": "2026-12-12T16:00:00Z",
-   "participant1Name": "Slovanka MB",
-   "participant2Name": "Valosun KP Brno",
-   "tournamentName": "Czech Republic - ZBL Women",
-   "tournamentId": 210215,
-   "sportName": "Basketball"
-  },
-  "score": 1.0
- },
- "pin:1641771137": {
-  "tm": {
-   "id": "321257061492006912",
-   "sport": "Kosárlabda",
-   "name": "Zabiny Brno - Basket Ostrava",
-   "home": "Zabiny Brno",
-   "away": "Basket Ostrava",
-   "home_pid": "1988498010828800",
-   "away_pid": "282518482130702336",
-   "tournament": "Cseh bajnokság, női",
-   "category": "Csehország",
-   "tm_sport_id": "8",
-   "start": "2026-12-12T16:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641771137",
-   "startTime": "2026-12-12T16:00:00Z",
-   "participant1Name": "BK Zabiny Brno",
-   "participant2Name": "Basket Ostrava",
-   "tournamentName": "Czech Republic - ZBL Women",
-   "tournamentId": 210215,
-   "sportName": "Basketball"
-  },
-  "score": 1.0
- },
- "pin:1641772803": {
-  "tm": {
-   "id": "321257073431093248",
-   "sport": "Kosárlabda",
-   "name": "Portimonense - Porto",
-   "home": "Portimonense",
-   "away": "Porto",
-   "home_pid": "8446671692406784",
-   "away_pid": "1350013",
-   "tournament": "Portugál bajnokság",
-   "category": "Portugália",
-   "tm_sport_id": "8",
-   "start": "2026-12-12T16:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641772803",
-   "startTime": "2026-12-12T16:00:00Z",
-   "participant1Name": "Portimonense SC",
-   "participant2Name": "FC Porto",
-   "tournamentName": "Portugal - Liga Portuguesa de Basquetebol",
-   "tournamentId": 517,
-   "sportName": "Basketball"
-  },
-  "score": 1.0
- },
- "pin:1641771142": {
-  "tm": {
-   "id": "321257073584185344",
-   "sport": "Kosárlabda",
-   "name": "Oliveirense - Sporting CP",
-   "home": "Oliveirense",
-   "away": "Sporting CP",
-   "home_pid": "977228",
-   "away_pid": "10490735623278592",
-   "tournament": "Portugál bajnokság",
-   "category": "Portugália",
-   "tm_sport_id": "8",
-   "start": "2026-12-12T16:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641771142",
-   "startTime": "2026-12-12T16:00:00Z",
-   "participant1Name": "UD Oliveirense",
-   "participant2Name": "Sporting Cp",
-   "tournamentName": "Portugal - Liga Portuguesa de Basquetebol",
-   "tournamentId": 517,
-   "sportName": "Basketball"
-  },
-  "score": 1.0
- },
- "pin:1641772821": {
-  "tm": {
-   "id": "321257073257029632",
-   "sport": "Kosárlabda",
-   "name": "Sampaense - Olhanense",
-   "home": "Sampaense",
-   "away": "Olhanense",
-   "home_pid": "182947354232541184",
-   "away_pid": "184855663415971840",
-   "tournament": "Portugál 2.",
-   "category": "Portugália",
-   "tm_sport_id": "8",
-   "start": "2026-12-12T16:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641772821",
-   "startTime": "2026-12-12T16:00:00Z",
-   "participant1Name": "Sampaense Basket",
-   "participant2Name": "Ginasio Clube Olhanense",
-   "tournamentName": "Portugal - Proliga",
-   "tournamentId": 210004,
-   "sportName": "Basketball"
-  },
-  "score": 1.0
- },
- "pin:1641772820": {
-  "tm": {
-   "id": "321257072709672960",
-   "sport": "Kosárlabda",
-   "name": "AD Sanjoanense - Sporting CP",
-   "home": "AD Sanjoanense",
-   "away": "Sporting CP",
-   "home_pid": "154529444834365440",
-   "away_pid": "222821034049556480",
-   "tournament": "Portugál bajnokság, női",
-   "category": "Portugália",
-   "tm_sport_id": "8",
-   "start": "2026-12-12T16:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641772820",
-   "startTime": "2026-12-12T16:00:00Z",
-   "participant1Name": "AD Sanjoanense",
-   "participant2Name": "Sporting CP",
-   "tournamentName": "Portugal - Liga Feminina de Basquetebol",
-   "tournamentId": 213142,
-   "sportName": "Basketball"
-  },
-  "score": 1.0
- },
- "pin:1641846044": {
-  "tm": {
-   "id": "321257070512906240",
-   "sport": "Kosárlabda",
-   "name": "Voluntari - Timisoara",
-   "home": "Voluntari",
-   "away": "Timisoara",
-   "home_pid": "6280553781542912",
-   "away_pid": "1097061",
-   "tournament": "Román bajnokság",
-   "category": "Románia",
-   "tm_sport_id": "8",
-   "start": "2026-12-12T16:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641846044",
-   "startTime": "2026-12-12T16:00:00Z",
-   "participant1Name": "Cso Voluntari",
-   "participant2Name": "SCM Timisoara",
-   "tournamentName": "Romania - Division A",
-   "tournamentId": 527,
-   "sportName": "Basketball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5634609,
-   "name": "Voluntari - Timisoara",
-   "score": 1.0
-  }
- },
- "pin:1641846055": {
-  "tm": {
-   "id": "321257070791827456",
-   "sport": "Kosárlabda",
-   "name": "Arges Pitesti - Corona Brasov",
-   "home": "Arges Pitesti",
-   "away": "Corona Brasov",
-   "home_pid": "1087834",
-   "away_pid": "189382326534328320",
-   "tournament": "Román bajnokság",
-   "category": "Románia",
-   "tm_sport_id": "8",
-   "start": "2026-12-12T16:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641846055",
-   "startTime": "2026-12-12T16:00:00Z",
-   "participant1Name": "BCMU Arges Pitesti",
-   "participant2Name": "Csm Corona Brasov",
-   "tournamentName": "Romania - Division A",
-   "tournamentId": 527,
-   "sportName": "Basketball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5634607,
-   "name": "Arges Pitesti - Corona Brassó",
-   "score": 0.946
-  }
- },
- "pin:1641778772": {
-  "tm": {
-   "id": "321257081902538752",
-   "sport": "Kosárlabda",
-   "name": "Inter Basket - Komarno",
-   "home": "Inter Basket",
-   "away": "Komarno",
-   "home_pid": "315084187243278336",
-   "away_pid": "150605115152191488",
-   "tournament": "Szlovák bajnokság",
-   "category": "Szlovákia",
-   "tm_sport_id": "8",
-   "start": "2026-12-12T16:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641778772",
-   "startTime": "2026-12-12T16:00:00Z",
-   "participant1Name": "Inter Basket",
-   "participant2Name": "MBK Rieker Komarno",
-   "tournamentName": "Slovakia - Extraliga",
-   "tournamentId": 544,
-   "sportName": "Basketball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5634749,
-   "name": "Inter Basket - Komarno",
-   "score": 1.0
-  }
- },
- "pin:1641772819": {
-  "tm": {
-   "id": "321257064224595968",
-   "sport": "Kosárlabda",
-   "name": "Uppsala - Södertälje",
-   "home": "Uppsala",
-   "away": "Södertälje",
-   "home_pid": "185495945312522240",
-   "away_pid": "10895",
-   "tournament": "Svéd bajnokság",
-   "category": "Svédország",
-   "tm_sport_id": "8",
-   "start": "2026-12-12T16:04:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641772819",
-   "startTime": "2026-12-12T16:04:00Z",
-   "participant1Name": "Sloga Uppsala",
-   "participant2Name": "Sodertalje BBK",
-   "tournamentName": "Sweden - Basketligan",
-   "tournamentId": 565,
-   "sportName": "Basketball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5634752,
-   "name": "Sloga Uppsala - Södertälje",
    "score": 1.0
   }
  },
@@ -19069,6 +19029,31 @@
    "score": 1.0
   }
  },
+ "pin:1641795134": {
+  "tm": {
+   "id": "321257048775925760",
+   "sport": "Kosárlabda",
+   "name": "Tres Cantos - CB Ciudad de Ponferrada",
+   "home": "Tres Cantos",
+   "away": "CB Ciudad de Ponferrada",
+   "home_pid": "263160813711273984",
+   "away_pid": "181362933574455296",
+   "tournament": "Spanyol 3.",
+   "category": "Spanyolország",
+   "tm_sport_id": "8",
+   "start": "2026-12-12T19:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641795134",
+   "startTime": "2026-12-12T19:00:00Z",
+   "participant1Name": "Tres Cantos",
+   "participant2Name": "Ponferrada",
+   "tournamentName": "Spain - Segunda FEB",
+   "tournamentId": 238263,
+   "sportName": "Basketball"
+  },
+  "score": 1.0
+ },
  "pin:1641795132": {
   "tm": {
    "id": "321257081332113408",
@@ -19123,6 +19108,31 @@
    "name": "Tronche Meylan - ASVEL Lyon",
    "score": 1.0
   }
+ },
+ "pin:1641937590": {
+  "tm": {
+   "id": "321257066206404608",
+   "sport": "Kosárlabda",
+   "name": "Mulhouse - SCABB Andrezieux-Boutheon",
+   "home": "Mulhouse",
+   "away": "SCABB Andrezieux-Boutheon",
+   "home_pid": "182686550913503232",
+   "away_pid": "151185718782410752",
+   "tournament": "Francia 3.",
+   "category": "Franciaország",
+   "tm_sport_id": "8",
+   "start": "2026-12-12T19:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641937590",
+   "startTime": "2026-12-12T19:00:00Z",
+   "participant1Name": "Mulhouse",
+   "participant2Name": "SCABB",
+   "tournamentName": "France - Nationale 1",
+   "tournamentId": 210286,
+   "sportName": "Basketball"
+  },
+  "score": 1.0
  },
  "pin:1641791325": {
   "tm": {
@@ -19595,6 +19605,31 @@
    "participant2Name": "SC Braga",
    "tournamentName": "Portugal - Liga Portuguesa de Basquetebol",
    "tournamentId": 517,
+   "sportName": "Basketball"
+  },
+  "score": 1.0
+ },
+ "pin:1641901370": {
+  "tm": {
+   "id": "321257054398390272",
+   "sport": "Kosárlabda",
+   "name": "Union Santa Fe - Independiente BBC de Santiago del Estero",
+   "home": "Union Santa Fe",
+   "away": "Independiente BBC de Santiago del Estero",
+   "home_pid": "130604070635360256",
+   "away_pid": "287401310662463488",
+   "tournament": "Argentin 2.",
+   "category": "Argentína",
+   "tm_sport_id": "8",
+   "start": "2026-12-12T22:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641901370",
+   "startTime": "2026-12-12T22:30:00Z",
+   "participant1Name": "Union de Santa Fe",
+   "participant2Name": "Independiente Santiago del Estero",
+   "tournamentName": "Argentina - La Liga",
+   "tournamentId": 212148,
    "sportName": "Basketball"
   },
   "score": 1.0
@@ -20264,31 +20299,6 @@
    "score": 1.0
   }
  },
- "pin:1641826473": {
-  "tm": {
-   "id": "321347609410215936",
-   "sport": "Kosárlabda",
-   "name": "Parnu - BK Ogre",
-   "home": "Parnu",
-   "away": "BK Ogre",
-   "home_pid": "182606122257010688",
-   "away_pid": "267238743483748352",
-   "tournament": "Észt-Lett Liga",
-   "category": "Európa",
-   "tm_sport_id": "8",
-   "start": "2026-12-13T15:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641826473",
-   "startTime": "2026-12-13T15:00:00Z",
-   "participant1Name": "KK Parnu",
-   "participant2Name": "BK Ogre",
-   "tournamentName": "Estonian - Latvian Basketball League",
-   "tournamentId": 202722,
-   "sportName": "Basketball"
-  },
-  "score": 1.0
- },
  "pin:1641826474": {
   "tm": {
    "id": "321347609499344896",
@@ -20308,6 +20318,31 @@
    "startTime": "2026-12-13T15:00:00Z",
    "participant1Name": "KK Viimsi",
    "participant2Name": "Keila Korvpallikool",
+   "tournamentName": "Estonian - Latvian Basketball League",
+   "tournamentId": 202722,
+   "sportName": "Basketball"
+  },
+  "score": 1.0
+ },
+ "pin:1641826473": {
+  "tm": {
+   "id": "321347609410215936",
+   "sport": "Kosárlabda",
+   "name": "Parnu - BK Ogre",
+   "home": "Parnu",
+   "away": "BK Ogre",
+   "home_pid": "182606122257010688",
+   "away_pid": "267238743483748352",
+   "tournament": "Észt-Lett Liga",
+   "category": "Európa",
+   "tm_sport_id": "8",
+   "start": "2026-12-13T15:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641826473",
+   "startTime": "2026-12-13T15:00:00Z",
+   "participant1Name": "KK Parnu",
+   "participant2Name": "BK Ogre",
    "tournamentName": "Estonian - Latvian Basketball League",
    "tournamentId": 202722,
    "sportName": "Basketball"
@@ -20614,36 +20649,6 @@
   },
   "score": 1.0
  },
- "pin:1641837552": {
-  "tm": {
-   "id": "321347625126273024",
-   "sport": "Kosárlabda",
-   "name": "Roseto - Brixia",
-   "home": "Roseto",
-   "away": "Brixia",
-   "home_pid": "185609719383117824",
-   "away_pid": "120841067125854208",
-   "tournament": "Olasz bajnokság, női",
-   "category": "Olaszország",
-   "tm_sport_id": "8",
-   "start": "2026-12-13T17:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641837552",
-   "startTime": "2026-12-13T17:00:00Z",
-   "participant1Name": "Roseto",
-   "participant2Name": "Brixia Basket",
-   "tournamentName": "Italy - Lega A1 Women",
-   "tournamentId": 470,
-   "sportName": "Basketball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5636673,
-   "name": "Panthers Roseto - Brixia",
-   "score": 1.0
-  }
- },
  "pin:1641837550": {
   "tm": {
    "id": "321347624942772224",
@@ -20671,6 +20676,36 @@
   "cl": {
    "id": 5636671,
    "name": "Battipaglia - San Martino di Lupari",
+   "score": 1.0
+  }
+ },
+ "pin:1641837552": {
+  "tm": {
+   "id": "321347625126273024",
+   "sport": "Kosárlabda",
+   "name": "Roseto - Brixia",
+   "home": "Roseto",
+   "away": "Brixia",
+   "home_pid": "185609719383117824",
+   "away_pid": "120841067125854208",
+   "tournament": "Olasz bajnokság, női",
+   "category": "Olaszország",
+   "tm_sport_id": "8",
+   "start": "2026-12-13T17:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641837552",
+   "startTime": "2026-12-13T17:00:00Z",
+   "participant1Name": "Roseto",
+   "participant2Name": "Brixia Basket",
+   "tournamentName": "Italy - Lega A1 Women",
+   "tournamentId": 470,
+   "sportName": "Basketball"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5636673,
+   "name": "Panthers Roseto - Brixia",
    "score": 1.0
   }
  },
@@ -20998,31 +21033,6 @@
    "startTime": "2026-12-12T18:30:00Z",
    "participant1Name": "CB Getafe",
    "participant2Name": "Baloncesto Ciudad De Badajoz",
-   "tournamentName": "Spain - Segunda FEB",
-   "tournamentId": 238263,
-   "sportName": "Basketball"
-  },
-  "score": 1.0
- },
- "pin:1641795134": {
-  "tm": {
-   "id": "321257048775925760",
-   "sport": "Kosárlabda",
-   "name": "Tres Cantos - CB Ciudad de Ponferrada",
-   "home": "Tres Cantos",
-   "away": "CB Ciudad de Ponferrada",
-   "home_pid": "263160813711273984",
-   "away_pid": "181362933574455296",
-   "tournament": "Spanyol 3.",
-   "category": "Spanyolország",
-   "tm_sport_id": "8",
-   "start": "2026-12-12T19:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641795134",
-   "startTime": "2026-12-12T19:00:00Z",
-   "participant1Name": "Tres Cantos",
-   "participant2Name": "Ponferrada",
    "tournamentName": "Spain - Segunda FEB",
    "tournamentId": 238263,
    "sportName": "Basketball"
@@ -21454,27 +21464,27 @@
   },
   "score": 1.0
  },
- "pin:1641901370": {
+ "pin:1641985945": {
   "tm": {
-   "id": "321257054398390272",
+   "id": "322347909542649856",
    "sport": "Kosárlabda",
-   "name": "Union Santa Fe - Independiente BBC de Santiago del Estero",
-   "home": "Union Santa Fe",
-   "away": "Independiente BBC de Santiago del Estero",
-   "home_pid": "130604070635360256",
-   "away_pid": "287401310662463488",
-   "tournament": "Argentin 2.",
-   "category": "Argentína",
+   "name": "SK Tirana - Apollonia",
+   "home": "SK Tirana",
+   "away": "Apollonia",
+   "home_pid": "187511534211092480",
+   "away_pid": "198348852274819072",
+   "tournament": "Albán bajnokság",
+   "category": "Albánia",
    "tm_sport_id": "8",
-   "start": "2026-12-12T22:30:00+00:00"
+   "start": "2026-12-12T18:30:00+00:00"
   },
   "fx": {
-   "fixtureId": "pin:1641901370",
-   "startTime": "2026-12-12T22:30:00Z",
-   "participant1Name": "Union de Santa Fe",
-   "participant2Name": "Independiente Santiago del Estero",
-   "tournamentName": "Argentina - La Liga",
-   "tournamentId": 212148,
+   "fixtureId": "pin:1641985945",
+   "startTime": "2026-12-12T18:30:00Z",
+   "participant1Name": "KB Tirana",
+   "participant2Name": "Apollonia",
+   "tournamentName": "Albania - Superleague",
+   "tournamentId": 216824,
    "sportName": "Basketball"
   },
   "score": 1.0
@@ -21704,6 +21714,56 @@
   },
   "score": 1.0
  },
+ "pin:1641771136": {
+  "tm": {
+   "id": "321257061422800896",
+   "sport": "Kosárlabda",
+   "name": "Slovanka MB Tabor - KP Brno",
+   "home": "Slovanka MB Tabor",
+   "away": "KP Brno",
+   "home_pid": "184237951296786432",
+   "away_pid": "181108875842342912",
+   "tournament": "Cseh bajnokság, női",
+   "category": "Csehország",
+   "tm_sport_id": "8",
+   "start": "2026-12-12T16:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641771136",
+   "startTime": "2026-12-12T16:00:00Z",
+   "participant1Name": "Slovanka MB",
+   "participant2Name": "Valosun KP Brno",
+   "tournamentName": "Czech Republic - ZBL Women",
+   "tournamentId": 210215,
+   "sportName": "Basketball"
+  },
+  "score": 1.0
+ },
+ "pin:1641771137": {
+  "tm": {
+   "id": "321257061492006912",
+   "sport": "Kosárlabda",
+   "name": "Zabiny Brno - Basket Ostrava",
+   "home": "Zabiny Brno",
+   "away": "Basket Ostrava",
+   "home_pid": "1988498010828800",
+   "away_pid": "282518482130702336",
+   "tournament": "Cseh bajnokság, női",
+   "category": "Csehország",
+   "tm_sport_id": "8",
+   "start": "2026-12-12T16:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641771137",
+   "startTime": "2026-12-12T16:00:00Z",
+   "participant1Name": "BK Zabiny Brno",
+   "participant2Name": "Basket Ostrava",
+   "tournamentName": "Czech Republic - ZBL Women",
+   "tournamentId": 210215,
+   "sportName": "Basketball"
+  },
+  "score": 1.0
+ },
  "pin:1641767999": {
   "tm": {
    "id": "322397901042032640",
@@ -21754,31 +21814,6 @@
   },
   "score": 1.0
  },
- "pin:1641791307": {
-  "tm": {
-   "id": "322397900582756352",
-   "sport": "Kosárlabda",
-   "name": "Essex Rebels - Bristol Hurricanes",
-   "home": "Essex Rebels",
-   "away": "Bristol Hurricanes",
-   "home_pid": "256453423763152896",
-   "away_pid": "260956290767249408",
-   "tournament": "Brit Championship",
-   "category": "Egyesült Királyság",
-   "tm_sport_id": "8",
-   "start": "2026-12-12T18:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641791307",
-   "startTime": "2026-12-12T18:30:00Z",
-   "participant1Name": "Essex Rebels",
-   "participant2Name": "Bristol Hurricanes",
-   "tournamentName": "British - Championship",
-   "tournamentId": 280547,
-   "sportName": "Basketball"
-  },
-  "score": 1.0
- },
  "pin:1641782058": {
   "tm": {
    "id": "322397901311516672",
@@ -21798,6 +21833,31 @@
    "startTime": "2026-12-12T18:30:00Z",
    "participant1Name": "Loughborough Riders",
    "participant2Name": "Worthing Thunder",
+   "tournamentName": "British - Championship",
+   "tournamentId": 280547,
+   "sportName": "Basketball"
+  },
+  "score": 1.0
+ },
+ "pin:1641791307": {
+  "tm": {
+   "id": "322397900582756352",
+   "sport": "Kosárlabda",
+   "name": "Essex Rebels - Bristol Hurricanes",
+   "home": "Essex Rebels",
+   "away": "Bristol Hurricanes",
+   "home_pid": "256453423763152896",
+   "away_pid": "260956290767249408",
+   "tournament": "Brit Championship",
+   "category": "Egyesült Királyság",
+   "tm_sport_id": "8",
+   "start": "2026-12-12T18:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641791307",
+   "startTime": "2026-12-12T18:30:00Z",
+   "participant1Name": "Essex Rebels",
+   "participant2Name": "Bristol Hurricanes",
    "tournamentName": "British - Championship",
    "tournamentId": 280547,
    "sportName": "Basketball"
@@ -22229,86 +22289,6 @@
   },
   "score": 1.0
  },
- "pin:1641771114": {
-  "tm": {
-   "id": "321257066779975680",
-   "sport": "Kosárlabda",
-   "name": "Jurbarkas - Mazeikiai",
-   "home": "Jurbarkas",
-   "away": "Mazeikiai",
-   "home_pid": "217013288333103104",
-   "away_pid": "184037459574706176",
-   "tournament": "Litván 2.",
-   "category": "Litvánia",
-   "tm_sport_id": "8",
-   "start": "2026-12-12T15:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641771114",
-   "startTime": "2026-12-12T15:00:00Z",
-   "participant1Name": "BC Jurbarkas-Karys",
-   "participant2Name": "Mazeikiai M Basket",
-   "tournamentName": "Lithuania - National Basketball League",
-   "tournamentId": 208618,
-   "sportName": "Basketball"
-  },
-  "score": 1.0
- },
- "pin:1641771087": {
-  "tm": {
-   "id": "321257046302334976",
-   "sport": "Kosárlabda",
-   "name": "Oslo Tigers - TNT Towers",
-   "home": "Oslo Tigers",
-   "away": "TNT Towers",
-   "home_pid": "607389",
-   "away_pid": "226469488971894784",
-   "tournament": "Norvég bajnokság",
-   "category": "Norvégia",
-   "tm_sport_id": "8",
-   "start": "2026-12-12T15:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641771087",
-   "startTime": "2026-12-12T15:00:00Z",
-   "participant1Name": "Centrum Tigers Oslo",
-   "participant2Name": "TNT Towers",
-   "tournamentName": "Norway - BLNO",
-   "tournamentId": 501,
-   "sportName": "Basketball"
-  },
-  "score": 1.0
- },
- "pin:1641772743": {
-  "tm": {
-   "id": "321257046380978176",
-   "sport": "Kosárlabda",
-   "name": "Fröya - Tromsö",
-   "home": "Fröya",
-   "away": "Tromsö",
-   "home_pid": "300881",
-   "away_pid": "607391",
-   "tournament": "Norvég bajnokság",
-   "category": "Norvégia",
-   "tm_sport_id": "8",
-   "start": "2026-12-12T15:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641772743",
-   "startTime": "2026-12-12T15:00:00Z",
-   "participant1Name": "Froya",
-   "participant2Name": "Tromso Storm",
-   "tournamentName": "Norway - BLNO",
-   "tournamentId": 501,
-   "sportName": "Basketball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5634610,
-   "name": "Fröya - Tromsö",
-   "score": 1.0
-  }
- },
  "pin:1641836128": {
   "tm": {
    "id": "321347609963864064",
@@ -22334,80 +22314,165 @@
   },
   "score": 1.0
  },
- "pin:1641771084": {
+ "pin:1641772803": {
   "tm": {
-   "id": "321257073660731392",
+   "id": "321257073431093248",
    "sport": "Kosárlabda",
-   "name": "CAB Madeira - Ovarense",
-   "home": "CAB Madeira",
-   "away": "Ovarense",
-   "home_pid": "54167",
-   "away_pid": "36782",
+   "name": "Portimonense - Porto",
+   "home": "Portimonense",
+   "away": "Porto",
+   "home_pid": "8446671692406784",
+   "away_pid": "1350013",
    "tournament": "Portugál bajnokság",
    "category": "Portugália",
    "tm_sport_id": "8",
-   "start": "2026-12-12T15:00:00+00:00"
+   "start": "2026-12-12T16:00:00+00:00"
   },
   "fx": {
-   "fixtureId": "pin:1641771084",
-   "startTime": "2026-12-12T15:00:00Z",
-   "participant1Name": "CAB Madeira",
-   "participant2Name": "Ovarense Basquetebol",
+   "fixtureId": "pin:1641772803",
+   "startTime": "2026-12-12T16:00:00Z",
+   "participant1Name": "Portimonense SC",
+   "participant2Name": "FC Porto",
    "tournamentName": "Portugal - Liga Portuguesa de Basquetebol",
    "tournamentId": 517,
    "sportName": "Basketball"
   },
   "score": 1.0
  },
- "pin:1641768055": {
+ "pin:1641771142": {
   "tm": {
-   "id": "321257073085063168",
+   "id": "321257073584185344",
    "sport": "Kosárlabda",
-   "name": "Queluz - Maia",
-   "home": "Queluz",
-   "away": "Maia",
-   "home_pid": "188134539167584256",
-   "away_pid": "977231",
+   "name": "Oliveirense - Sporting CP",
+   "home": "Oliveirense",
+   "away": "Sporting CP",
+   "home_pid": "977228",
+   "away_pid": "10490735623278592",
+   "tournament": "Portugál bajnokság",
+   "category": "Portugália",
+   "tm_sport_id": "8",
+   "start": "2026-12-12T16:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641771142",
+   "startTime": "2026-12-12T16:00:00Z",
+   "participant1Name": "UD Oliveirense",
+   "participant2Name": "Sporting Cp",
+   "tournamentName": "Portugal - Liga Portuguesa de Basquetebol",
+   "tournamentId": 517,
+   "sportName": "Basketball"
+  },
+  "score": 1.0
+ },
+ "pin:1641772821": {
+  "tm": {
+   "id": "321257073257029632",
+   "sport": "Kosárlabda",
+   "name": "Sampaense - Olhanense",
+   "home": "Sampaense",
+   "away": "Olhanense",
+   "home_pid": "182947354232541184",
+   "away_pid": "184855663415971840",
    "tournament": "Portugál 2.",
    "category": "Portugália",
    "tm_sport_id": "8",
-   "start": "2026-12-12T15:00:00+00:00"
+   "start": "2026-12-12T16:00:00+00:00"
   },
   "fx": {
-   "fixtureId": "pin:1641768055",
-   "startTime": "2026-12-12T15:00:00Z",
-   "participant1Name": "CB Queluz",
-   "participant2Name": "Maia Basket Clube",
+   "fixtureId": "pin:1641772821",
+   "startTime": "2026-12-12T16:00:00Z",
+   "participant1Name": "Sampaense Basket",
+   "participant2Name": "Ginasio Clube Olhanense",
    "tournamentName": "Portugal - Proliga",
    "tournamentId": 210004,
    "sportName": "Basketball"
   },
   "score": 1.0
  },
- "pin:1641725682": {
+ "pin:1641772820": {
   "tm": {
-   "id": "321257040626393088",
+   "id": "321257072709672960",
    "sport": "Kosárlabda",
-   "name": "Sportul Studentesc Bucuresti - CS Universitatea Cluj",
-   "home": "Sportul Studentesc Bucuresti",
-   "away": "CS Universitatea Cluj",
-   "home_pid": "222196062340927488",
-   "away_pid": "183448642902872064",
-   "tournament": "Román bajnokság, női",
-   "category": "Románia",
+   "name": "AD Sanjoanense - Sporting CP",
+   "home": "AD Sanjoanense",
+   "away": "Sporting CP",
+   "home_pid": "154529444834365440",
+   "away_pid": "222821034049556480",
+   "tournament": "Portugál bajnokság, női",
+   "category": "Portugália",
    "tm_sport_id": "8",
-   "start": "2026-12-12T10:00:00+00:00"
+   "start": "2026-12-12T16:00:00+00:00"
   },
   "fx": {
-   "fixtureId": "pin:1641725682",
-   "startTime": "2026-12-12T10:00:00Z",
-   "participant1Name": "Sportul Studentesc Bucuresti",
-   "participant2Name": "CS Universitatea Cluj",
-   "tournamentName": "Romania - Division A Women",
-   "tournamentId": 523,
+   "fixtureId": "pin:1641772820",
+   "startTime": "2026-12-12T16:00:00Z",
+   "participant1Name": "AD Sanjoanense",
+   "participant2Name": "Sporting CP",
+   "tournamentName": "Portugal - Liga Feminina de Basquetebol",
+   "tournamentId": 213142,
    "sportName": "Basketball"
   },
   "score": 1.0
+ },
+ "pin:1641846044": {
+  "tm": {
+   "id": "321257070512906240",
+   "sport": "Kosárlabda",
+   "name": "Voluntari - Timisoara",
+   "home": "Voluntari",
+   "away": "Timisoara",
+   "home_pid": "6280553781542912",
+   "away_pid": "1097061",
+   "tournament": "Román bajnokság",
+   "category": "Románia",
+   "tm_sport_id": "8",
+   "start": "2026-12-12T16:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641846044",
+   "startTime": "2026-12-12T16:00:00Z",
+   "participant1Name": "Cso Voluntari",
+   "participant2Name": "SCM Timisoara",
+   "tournamentName": "Romania - Division A",
+   "tournamentId": 527,
+   "sportName": "Basketball"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5634609,
+   "name": "Voluntari - Timisoara",
+   "score": 1.0
+  }
+ },
+ "pin:1641846055": {
+  "tm": {
+   "id": "321257070791827456",
+   "sport": "Kosárlabda",
+   "name": "Arges Pitesti - Corona Brasov",
+   "home": "Arges Pitesti",
+   "away": "Corona Brasov",
+   "home_pid": "1087834",
+   "away_pid": "189382326534328320",
+   "tournament": "Román bajnokság",
+   "category": "Románia",
+   "tm_sport_id": "8",
+   "start": "2026-12-12T16:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641846055",
+   "startTime": "2026-12-12T16:00:00Z",
+   "participant1Name": "BCMU Arges Pitesti",
+   "participant2Name": "Csm Corona Brasov",
+   "tournamentName": "Romania - Division A",
+   "tournamentId": 527,
+   "sportName": "Basketball"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5634607,
+   "name": "Arges Pitesti - Corona Brassó",
+   "score": 0.946
+  }
  },
  "pin:1641969997": {
   "tm": {
@@ -22430,31 +22495,6 @@
    "participant2Name": "Nis",
    "tournamentName": "Serbia - Nasa Liga",
    "tournamentId": 537,
-   "sportName": "Basketball"
-  },
-  "score": 1.0
- },
- "pin:1641778826": {
-  "tm": {
-   "id": "321257055023341568",
-   "sport": "Kosárlabda",
-   "name": "Nis - Kraljevo",
-   "home": "Nis",
-   "away": "Kraljevo",
-   "home_pid": "151274549221212160",
-   "away_pid": "186759036232847360",
-   "tournament": "Szerb bajnokság, női",
-   "category": "Szerbia",
-   "tm_sport_id": "8",
-   "start": "2026-12-12T15:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641778826",
-   "startTime": "2026-12-12T15:00:00Z",
-   "participant1Name": "Student Nis",
-   "participant2Name": "ZKK Kraljevo",
-   "tournamentName": "Serbia - 1 ZLS Women",
-   "tournamentId": 210482,
    "sportName": "Basketball"
   },
   "score": 1.0
@@ -22484,6 +22524,36 @@
   },
   "score": 1.0
  },
+ "pin:1641778772": {
+  "tm": {
+   "id": "321257081902538752",
+   "sport": "Kosárlabda",
+   "name": "Inter Basket - Komarno",
+   "home": "Inter Basket",
+   "away": "Komarno",
+   "home_pid": "315084187243278336",
+   "away_pid": "150605115152191488",
+   "tournament": "Szlovák bajnokság",
+   "category": "Szlovákia",
+   "tm_sport_id": "8",
+   "start": "2026-12-12T16:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641778772",
+   "startTime": "2026-12-12T16:00:00Z",
+   "participant1Name": "Inter Basket",
+   "participant2Name": "MBK Rieker Komarno",
+   "tournamentName": "Slovakia - Extraliga",
+   "tournamentId": 544,
+   "sportName": "Basketball"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5634749,
+   "name": "Inter Basket - Komarno",
+   "score": 1.0
+  }
+ },
  "pin:1641791264": {
   "tm": {
    "id": "321257048507490304",
@@ -22509,135 +22579,35 @@
   },
   "score": 1.0
  },
- "pin:1641771116": {
+ "pin:1641772819": {
   "tm": {
-   "id": "321257068042461184",
+   "id": "321257064224595968",
    "sport": "Kosárlabda",
-   "name": "Alvik - Visby",
-   "home": "Alvik",
-   "away": "Visby",
-   "home_pid": "1198941",
-   "away_pid": "1082832",
-   "tournament": "Svéd bajnokság, női",
+   "name": "Uppsala - Södertälje",
+   "home": "Uppsala",
+   "away": "Södertälje",
+   "home_pid": "185495945312522240",
+   "away_pid": "10895",
+   "tournament": "Svéd bajnokság",
    "category": "Svédország",
    "tm_sport_id": "8",
-   "start": "2026-12-12T15:00:00+00:00"
+   "start": "2026-12-12T16:04:00+00:00"
   },
   "fx": {
-   "fixtureId": "pin:1641771116",
-   "startTime": "2026-12-12T15:00:00Z",
-   "participant1Name": "Alvik Basket",
-   "participant2Name": "Visby",
-   "tournamentName": "Sweden - Basketligan Women",
-   "tournamentId": 210233,
-   "sportName": "Basketball"
-  },
-  "score": 1.0
- },
- "pin:1641772742": {
-  "tm": {
-   "id": "321257048073379840",
-   "sport": "Kosárlabda",
-   "name": "Eskilstuna Basket - Wetterbygden Stars",
-   "home": "Eskilstuna Basket",
-   "away": "Wetterbygden Stars",
-   "home_pid": "281342859490234368",
-   "away_pid": "155060577726681088",
-   "tournament": "Svéd 2.",
-   "category": "Svédország",
-   "tm_sport_id": "8",
-   "start": "2026-12-12T15:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641772742",
-   "startTime": "2026-12-12T15:00:00Z",
-   "participant1Name": "Eskilstuna Basket",
-   "participant2Name": "Wetterbygden Stars",
-   "tournamentName": "Sweden - Superettan",
-   "tournamentId": 216542,
-   "sportName": "Basketball"
-  },
-  "score": 1.0
- },
- "pin:1641768044": {
-  "tm": {
-   "id": "321257052454330368",
-   "sport": "Kosárlabda",
-   "name": "Karsiyaka - Körfez Basket",
-   "home": "Karsiyaka",
-   "away": "Körfez Basket",
-   "home_pid": "12540",
-   "away_pid": "183508690490413056",
-   "tournament": "Török bajnokság",
-   "category": "Törökország",
-   "tm_sport_id": "8",
-   "start": "2026-12-12T15:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641768044",
-   "startTime": "2026-12-12T15:00:00Z",
-   "participant1Name": "Pinar Karsiyaka",
-   "participant2Name": "Korfez Basket",
-   "tournamentName": "Turkey - Super League",
-   "tournamentId": 197913,
+   "fixtureId": "pin:1641772819",
+   "startTime": "2026-12-12T16:04:00Z",
+   "participant1Name": "Sloga Uppsala",
+   "participant2Name": "Sodertalje BBK",
+   "tournamentName": "Sweden - Basketligan",
+   "tournamentId": 565,
    "sportName": "Basketball"
   },
   "score": 1.0,
   "cl": {
-   "id": 5634616,
-   "name": "Karsiyaka - Körfez Basket",
+   "id": 5634752,
+   "name": "Sloga Uppsala - Södertälje",
    "score": 1.0
   }
- },
- "pin:1641725735": {
-  "tm": {
-   "id": "321257064332599296",
-   "sport": "Kosárlabda",
-   "name": "Emlak Konut - Turgutlu",
-   "home": "Emlak Konut",
-   "away": "Turgutlu",
-   "home_pid": "182047582659334144",
-   "away_pid": "140011942886559744",
-   "tournament": "Török bajnokság, női",
-   "category": "Törökország",
-   "tm_sport_id": "8",
-   "start": "2026-12-12T15:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641725735",
-   "startTime": "2026-12-12T15:00:00Z",
-   "participant1Name": "Emlak Konut SK",
-   "participant2Name": "Turgutlu",
-   "tournamentName": "Turkey - Super League Women",
-   "tournamentId": 210291,
-   "sportName": "Basketball"
-  },
-  "score": 1.0
- },
- "pin:1641937590": {
-  "tm": {
-   "id": "321257066206404608",
-   "sport": "Kosárlabda",
-   "name": "Mulhouse - SCABB Andrezieux-Boutheon",
-   "home": "Mulhouse",
-   "away": "SCABB Andrezieux-Boutheon",
-   "home_pid": "182686550913503232",
-   "away_pid": "151185718782410752",
-   "tournament": "Francia 3.",
-   "category": "Franciaország",
-   "tm_sport_id": "8",
-   "start": "2026-12-12T19:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641937590",
-   "startTime": "2026-12-12T19:00:00Z",
-   "participant1Name": "Mulhouse",
-   "participant2Name": "SCABB",
-   "tournamentName": "France - Nationale 1",
-   "tournamentId": 210286,
-   "sportName": "Basketball"
-  },
-  "score": 1.0
  },
  "pin:1641783664": {
   "tm": {
@@ -23109,36 +23079,6 @@
   },
   "score": 0.835
  },
- "pin:1641778788": {
-  "tm": {
-   "id": "321257070629298176",
-   "sport": "Kosárlabda",
-   "name": "Galati - Rapid Bukarest",
-   "home": "Galati",
-   "away": "Rapid Bukarest",
-   "home_pid": "1342823",
-   "away_pid": "147634235894714368",
-   "tournament": "Román bajnokság",
-   "category": "Románia",
-   "tm_sport_id": "8",
-   "start": "2026-12-12T16:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641778788",
-   "startTime": "2026-12-12T16:00:00Z",
-   "participant1Name": "CS Municipal Galati",
-   "participant2Name": "CS Rapid Bucuresti",
-   "tournamentName": "Romania - Division A",
-   "tournamentId": 527,
-   "sportName": "Basketball"
-  },
-  "score": 0.825,
-  "cl": {
-   "id": 5634608,
-   "name": "Galati - Rapid Bukarest",
-   "score": 1.0
-  }
- },
  "pin:1641812209": {
   "tm": {
    "id": "321347610163093504",
@@ -23193,6 +23133,36 @@
    "sportName": "Basketball"
   },
   "score": 0.825
+ },
+ "pin:1641778788": {
+  "tm": {
+   "id": "321257070629298176",
+   "sport": "Kosárlabda",
+   "name": "Galati - Rapid Bukarest",
+   "home": "Galati",
+   "away": "Rapid Bukarest",
+   "home_pid": "1342823",
+   "away_pid": "147634235894714368",
+   "tournament": "Román bajnokság",
+   "category": "Románia",
+   "tm_sport_id": "8",
+   "start": "2026-12-12T16:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641778788",
+   "startTime": "2026-12-12T16:00:00Z",
+   "participant1Name": "CS Municipal Galati",
+   "participant2Name": "CS Rapid Bucuresti",
+   "tournamentName": "Romania - Division A",
+   "tournamentId": 527,
+   "sportName": "Basketball"
+  },
+  "score": 0.825,
+  "cl": {
+   "id": 5634608,
+   "name": "Galati - Rapid Bukarest",
+   "score": 1.0
+  }
  },
  "pin:1641832730": {
   "tm": {
@@ -23429,31 +23399,6 @@
    "score": 1.0
   }
  },
- "pin:1641778789": {
-  "tm": {
-   "id": "321257053242859520",
-   "sport": "Kosárlabda",
-   "name": "Istanbul Utku - Kirklareli Genclik",
-   "home": "Istanbul Utku",
-   "away": "Kirklareli Genclik",
-   "home_pid": "289687833270325248",
-   "away_pid": "182047594760949760",
-   "tournament": "Török 2., női",
-   "category": "Törökország",
-   "tm_sport_id": "8",
-   "start": "2026-12-12T16:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641778789",
-   "startTime": "2026-12-12T16:00:00Z",
-   "participant1Name": "Istanbul Utku",
-   "participant2Name": "Kirklareli Basketbol",
-   "tournamentName": "Turkey - TKBL Women",
-   "tournamentId": 216341,
-   "sportName": "Basketball"
-  },
-  "score": 0.779
- },
  "pin:1641819722": {
   "tm": {
    "id": "321347596176138240",
@@ -23475,6 +23420,31 @@
    "participant2Name": "Oaklands Wolves",
    "tournamentName": "British - SLB Women",
    "tournamentId": 222835,
+   "sportName": "Basketball"
+  },
+  "score": 0.779
+ },
+ "pin:1641778789": {
+  "tm": {
+   "id": "321257053242859520",
+   "sport": "Kosárlabda",
+   "name": "Istanbul Utku - Kirklareli Genclik",
+   "home": "Istanbul Utku",
+   "away": "Kirklareli Genclik",
+   "home_pid": "289687833270325248",
+   "away_pid": "182047594760949760",
+   "tournament": "Török 2., női",
+   "category": "Törökország",
+   "tm_sport_id": "8",
+   "start": "2026-12-12T16:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641778789",
+   "startTime": "2026-12-12T16:00:00Z",
+   "participant1Name": "Istanbul Utku",
+   "participant2Name": "Kirklareli Basketbol",
+   "tournamentName": "Turkey - TKBL Women",
+   "tournamentId": 216341,
    "sportName": "Basketball"
   },
   "score": 0.779
@@ -23531,36 +23501,6 @@
   "cl": {
    "id": 5634753,
    "name": "Szpartak Pleven - Botev 2012 Vratsa",
-   "score": 1.0
-  }
- },
- "pin:1641956133": {
-  "tm": {
-   "id": "321257070400708608",
-   "sport": "Kosárlabda",
-   "name": "CSU Sibiu - Municipal Ploiesti",
-   "home": "CSU Sibiu",
-   "away": "Municipal Ploiesti",
-   "home_pid": "54062",
-   "away_pid": "147634163745345536",
-   "tournament": "Román bajnokság",
-   "category": "Románia",
-   "tm_sport_id": "8",
-   "start": "2026-12-12T16:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641956133",
-   "startTime": "2026-12-12T16:00:00Z",
-   "participant1Name": "CSU Sibiu",
-   "participant2Name": "CSM Ploiesti",
-   "tournamentName": "Romania - Division A",
-   "tournamentId": 527,
-   "sportName": "Basketball"
-  },
-  "score": 0.767,
-  "cl": {
-   "id": 5634603,
-   "name": "CSU Sibiu - Ploiesti",
    "score": 1.0
   }
  },
@@ -23728,6 +23668,36 @@
    "sportName": "Basketball"
   },
   "score": 0.767
+ },
+ "pin:1641956133": {
+  "tm": {
+   "id": "321257070400708608",
+   "sport": "Kosárlabda",
+   "name": "CSU Sibiu - Municipal Ploiesti",
+   "home": "CSU Sibiu",
+   "away": "Municipal Ploiesti",
+   "home_pid": "54062",
+   "away_pid": "147634163745345536",
+   "tournament": "Román bajnokság",
+   "category": "Románia",
+   "tm_sport_id": "8",
+   "start": "2026-12-12T16:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641956133",
+   "startTime": "2026-12-12T16:00:00Z",
+   "participant1Name": "CSU Sibiu",
+   "participant2Name": "CSM Ploiesti",
+   "tournamentName": "Romania - Division A",
+   "tournamentId": 527,
+   "sportName": "Basketball"
+  },
+  "score": 0.767,
+  "cl": {
+   "id": 5634603,
+   "name": "CSU Sibiu - Ploiesti",
+   "score": 1.0
+  }
  },
  "pin:1641783705": {
   "tm": {
@@ -24499,36 +24469,6 @@
   },
   "score": 1.0
  },
- "pin:1641795232": {
-  "tm": {
-   "id": "321257006314889216",
-   "sport": "Jégkorong",
-   "name": "Fife Flyers - Nottingham Panthers",
-   "home": "Fife Flyers",
-   "away": "Nottingham Panthers",
-   "home_pid": "153000105436303360",
-   "away_pid": "184071128576217088",
-   "tournament": "Brit Liga",
-   "category": "Egyesült Királyság",
-   "tm_sport_id": "6",
-   "start": "2026-12-12T19:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641795232",
-   "startTime": "2026-12-12T19:00:00Z",
-   "participant1Name": "Fife Flyers",
-   "participant2Name": "Nottingham Panthers",
-   "tournamentName": "British - Elite League",
-   "tournamentId": 206706,
-   "sportName": "Ice Hockey"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5635177,
-   "name": "Fife - Nottingham",
-   "score": 1.0
-  }
- },
  "pin:1641795231": {
   "tm": {
    "id": "321257006210031616",
@@ -24556,6 +24496,36 @@
   "cl": {
    "id": 5635176,
    "name": "Coventry - Guildford",
+   "score": 1.0
+  }
+ },
+ "pin:1641795232": {
+  "tm": {
+   "id": "321257006314889216",
+   "sport": "Jégkorong",
+   "name": "Fife Flyers - Nottingham Panthers",
+   "home": "Fife Flyers",
+   "away": "Nottingham Panthers",
+   "home_pid": "153000105436303360",
+   "away_pid": "184071128576217088",
+   "tournament": "Brit Liga",
+   "category": "Egyesült Királyság",
+   "tm_sport_id": "6",
+   "start": "2026-12-12T19:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641795232",
+   "startTime": "2026-12-12T19:00:00Z",
+   "participant1Name": "Fife Flyers",
+   "participant2Name": "Nottingham Panthers",
+   "tournamentName": "British - Elite League",
+   "tournamentId": 206706,
+   "sportName": "Ice Hockey"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5635177,
+   "name": "Fife - Nottingham",
    "score": 1.0
   }
  },
