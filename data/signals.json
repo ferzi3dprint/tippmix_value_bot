@@ -9681,11 +9681,11 @@
   "band": "1.30–1.50",
   "trigger": "normál",
   "bet": false,
-  "closing_fair_prob": 0.70179,
+  "closing_fair_prob": 0.70158,
   "closing_fair_odds": 1.425,
-  "closing_sharp_odds": 1.367,
-  "closing_at": "2026-12-12T04:57:10.126925+00:00",
-  "clv": -0.00346
+  "closing_sharp_odds": 1.3676,
+  "closing_at": "2026-12-12T06:00:56.880874+00:00",
+  "clv": -0.00375
  },
  {
   "fixture_id": "pin:1641956145",
@@ -9706,7 +9706,7 @@
   "closing_fair_prob": 0.6801,
   "closing_fair_odds": 1.47,
   "closing_sharp_odds": 1.4149,
-  "closing_at": "2026-12-12T05:17:40.624085+00:00",
+  "closing_at": "2026-12-12T06:00:56.880874+00:00",
   "clv": 0.02695
  },
  {
@@ -10696,7 +10696,12 @@
   "ev": 0.05731,
   "band": "1.50–1.80",
   "trigger": "normál",
-  "bet": false
+  "bet": false,
+  "closing_fair_prob": 0.61459,
+  "closing_fair_odds": 1.627,
+  "closing_sharp_odds": 1.5435,
+  "closing_at": "2026-12-12T06:00:56.880874+00:00",
+  "clv": 0.0571
  },
  {
   "fixture_id": "pin:1641755122",
@@ -10763,6 +10768,62 @@
   "fair_prob": 0.6392,
   "ev": 0.04189,
   "band": "1.50–1.80",
+  "trigger": "normál",
+  "bet": false,
+  "closing_fair_prob": 0.6392,
+  "closing_fair_odds": 1.564,
+  "closing_sharp_odds": 1.5263,
+  "closing_at": "2026-12-12T06:00:56.880874+00:00",
+  "clv": 0.04189
+ },
+ {
+  "fixture_id": "pin:1641518510",
+  "market_id": 10172,
+  "outcome_id": 10172,
+  "first_at": "2026-12-12T06:00:56.880874+00:00",
+  "start": "2026-12-12T15:00:00Z",
+  "home": "Huddersfield",
+  "away": "Leyton",
+  "tournament": "Angol Liga 1.",
+  "label": "Gólszám 2.75: Több",
+  "odds": 1.8,
+  "fair_prob": 0.58657,
+  "ev": 0.05583,
+  "band": "1.50–1.80",
+  "trigger": "normál",
+  "bet": false
+ },
+ {
+  "fixture_id": "pin:1641518510",
+  "market_id": 10174,
+  "outcome_id": 10174,
+  "first_at": "2026-12-12T06:00:56.880874+00:00",
+  "start": "2026-12-12T15:00:00Z",
+  "home": "Huddersfield",
+  "away": "Leyton",
+  "tournament": "Angol Liga 1.",
+  "label": "Gólszám 3: Több",
+  "odds": 1.99,
+  "fair_prob": 0.52462,
+  "ev": 0.04398,
+  "band": "1.80–2.10",
+  "trigger": "normál",
+  "bet": false
+ },
+ {
+  "fixture_id": "pin:1641518510",
+  "market_id": 10176,
+  "outcome_id": 10176,
+  "first_at": "2026-12-12T06:00:56.880874+00:00",
+  "start": "2026-12-12T15:00:00Z",
+  "home": "Huddersfield",
+  "away": "Leyton",
+  "tournament": "Angol Liga 1.",
+  "label": "Gólszám 3.25: Több",
+  "odds": 2.33,
+  "fair_prob": 0.4557,
+  "ev": 0.06179,
+  "band": "2.10–2.50",
   "trigger": "normál",
   "bet": false
  }
