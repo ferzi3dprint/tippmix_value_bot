@@ -1,49 +1,5 @@
 [
  {
-  "time": "2026-12-11T13:03:07.401017+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "soccer": 1303,
-    "tennis": 98,
-    "paired": 0
-   },
-   "live_fixtures": 747
-  },
-  "top_ev": [
-   "+2.4% Bidiyah Club – Al Suwaiq · Ázsiai hendikep: Al Suwaiq (-0) @1.69 (fair 1.65)",
-   "-1.9% Hajer Al-Ahsa – Al-Orubah · Gólszám 1.5: Több @1.38 (fair 1.407)",
-   "-2.6% Al-Kholood – Al-Hilal (KSA) · Gólszám 5.5: Kevesebb @1.1 (fair 1.13)",
-   "-2.6% Al-Kholood – Al-Hilal (KSA) · Gólszám 4.5: Kevesebb @1.29 (fair 1.325)",
-   "-2.7% Hajer Al-Ahsa – Al-Orubah · Gólszám 2: Több @1.64 (fair 1.685)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 5,
-  "fast": true,
-  "fixtures_checked": 37,
-  "fixtures_both": 27,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 13,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-2.6% Al-Kholood – Al-Hilal (KSA) · Gólszám 4.5: Kevesebb @1.29 (fair 1.325)",
-   "-4.2% Oman FC – Sohar · Gólszám 2.5: Kevesebb @1.56 (fair 1.629)",
-   "-4.9% Lengyelország – Ukrajna · Győztes (hosszabbítással): Lengyelország győz @1.41 (fair 1.482)",
-   "-5.0% Arda Kardzsali – Hebar Pazardzsik · Gólszám 3.25: Kevesebb @1.79 (fair 1.883)",
-   "-5.0% Al-Kholood – Al-Hilal (KSA) · Gólszám 3.75: Kevesebb @1.54 (fair 1.622)"
-  ],
-  "snapshots": 37,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-11T13:08:07.401320+00:00",
   "mode": "hu",
   "settled": 0,
@@ -22533,6 +22489,179 @@
   "placed": 0,
   "not_executable": 0,
   "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-12T14:25:44.571998+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "boosts": 0,
+  "kit_prefetch": {},
+  "classic": {
+   "events": 1052,
+   "paired": 436,
+   "classic_only": 33
+  },
+  "tippmix_matches": 1881,
+  "pinnacle_fixtures": 1221,
+  "paired": 763,
+  "by_sport": {
+   "Soccer": [
+    726,
+    431
+   ],
+   "Tennis": [
+    75,
+    0
+   ],
+   "Basketball": [
+    516,
+    271
+   ],
+   "Ice Hockey": [
+    112,
+    49
+   ],
+   "Handball": [
+    90,
+    0
+   ],
+   "Volleyball": [
+    182,
+    0
+   ],
+   "Table Tennis": [
+    32,
+    0
+   ],
+   "Cricket": [
+    39,
+    0
+   ],
+   "Badminton": [
+    4,
+    0
+   ],
+   "Darts": [
+    16,
+    0
+   ],
+   "Futsal": [
+    26,
+    0
+   ],
+   "Waterpolo": [
+    18,
+    0
+   ],
+   "ESport Counter-Strike": [
+    3,
+    0
+   ],
+   "ESport Dota": [
+    4,
+    0
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    30,
+    0
+   ],
+   "eBasketball": [
+    4,
+    0
+   ],
+   "American Football": [
+    0,
+    12
+   ],
+   "Boxing": [
+    0,
+    0
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    0
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    4,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    0,
+    0
+   ]
+  },
+  "live_ref": {
+   "kit": {
+    "pinnapi:Basketball": 394
+   },
+   "pinnfeed": {
+    "soccer": 1323,
+    "tennis": 30,
+    "paired": 0
+   },
+   "live_fixtures": 702
+  },
+  "top_ev": [
+   "+20.7% Peterhead – Hamilton · Ázsiai hendikep: Hamilton (-1) @2.65 (fair 2.196)",
+   "+14.7% Peterhead – Hamilton · Ázsiai hendikep: Hamilton (-1.5) @3.3 (fair 2.877)",
+   "+10.0% Peterhead – Hamilton · Ázsiai hendikep: Hamilton (-0.75) @2.09 (fair 1.9)",
+   "+8.9% WSG Tirol – Altach · Gólszám 3: Több @2.75 (fair 2.526)",
+   "+8.3% Kalamata – Panetolikosz · Gólszám 3: Több @3.25 (fair 3.001)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 2,
+  "fast": false,
+  "fixtures_checked": 200,
+  "fixtures_both": 143,
+  "rejected_mismatch": 0,
+  "candidates": 28,
+  "steam_fixtures": 0,
+  "classic_checked": 109,
+  "classic_candidates": 13,
+  "top_ev_classic": [
+   "+10.1% Falkirk – Aberdeen · Gólszám 3: Kevesebb @1.74 (fair 1.581)",
+   "+8.8% Falkirk – Aberdeen · Gólszám 2: Kevesebb @3.45 (fair 3.17)",
+   "+8.2% Falkirk – Aberdeen · Gólszám 2.25: Kevesebb @2.59 (fair 2.394)",
+   "+7.0% Falkirk – Aberdeen · Gólszám 2.5: Kevesebb @2.17 (fair 2.029)",
+   "+6.6% Falkirk – Aberdeen · Gólszám 3.5: Kevesebb @1.49 (fair 1.398)"
+  ],
+  "replayed": 0,
+  "replay_due": 0,
+  "replay_bets": 0,
+  "snapshots": 0,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 3,
   "free_calls": 0
  }
 ]
