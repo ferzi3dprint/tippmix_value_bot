@@ -1,99 +1,5 @@
 [
  {
-  "time": "2026-12-11T02:29:12.044231+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "ip_limit"
-   },
-   "live_fixtures": 0
-  },
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 0,
-  "fixtures_both": 0,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "snapshots": 0,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-11T02:34:12.045401+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {
-    "pinnapi:Cricket": 3
-   },
-   "pinnfeed": {
-    "disabled": "ip_limit"
-   },
-   "live_fixtures": 3
-  },
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 0,
-  "fixtures_both": 0,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "snapshots": 0,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-11T02:39:12.044747+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {
-    "pinnodds:Cricket": 3
-   },
-   "pinnfeed": {
-    "disabled": "ip_limit"
-   },
-   "live_fixtures": 3
-  },
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 0,
-  "fixtures_both": 0,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "snapshots": 0,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-11T02:44:12.044908+00:00",
   "mode": "hu",
   "settled": 0,
@@ -21245,6 +21151,136 @@
   "snapshots": 0,
   "placed": 0,
   "not_executable": 0,
+  "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-12T03:21:15.623184+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnodds:Tennis": 13
+   },
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 949
+  },
+  "top_ev": [
+   "-0.6% Auckland FC – Sydney FC · 1X2: Sydney FC győz @3.0 (fair 3.018)",
+   "-0.7% Auckland FC – Sydney FC · Gólszám 2: Több @1.45 (fair 1.46)",
+   "-1.0% Auckland FC – Sydney FC · Gólszám 1.5: Több @1.29 (fair 1.303)",
+   "-1.2% Reilac Shiga – Nagano Parceiro · Gólszám 2: Több @1.38 (fair 1.396)",
+   "-2.2% Auckland FC – Sydney FC · Ázsiai hendikep: Sydney FC (+0.75) @1.41 (fair 1.442)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 34,
+  "fixtures_both": 17,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 18,
+  "classic_candidates": 3,
+  "top_ev_classic": [
+   "+5.1% Toyama – Yokohama B-Corsairs · Hendikep (hosszabbítással): Yokohama B-Corsairs (+5.5) @2.02 (fair 1.921)",
+   "+5.1% Toyama – Yokohama B-Corsairs · Hendikep (hosszabbítással): Yokohama B-Corsairs (+6.5) @1.87 (fair 1.779)",
+   "+3.5% Toyama – Yokohama B-Corsairs · Hendikep (hosszabbítással): Yokohama B-Corsairs (+7.5) @1.73 (fair 1.672)",
+   "+2.6% Bendigo Braves – Geelong Supercats · Hendikep (hosszabbítással): Geelong Supercats (+14.5) @1.75 (fair 1.705)",
+   "+1.8% Bendigo Braves – Geelong Supercats · Hendikep (hosszabbítással): Geelong Supercats (+13.5) @1.85 (fair 1.817)"
+  ],
+  "snapshots": 34,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-12T03:26:15.621866+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 624
+  },
+  "top_ev": [
+   "-0.6% Auckland FC – Sydney FC · 1X2: Sydney FC győz @3.0 (fair 3.018)",
+   "-0.7% Auckland FC – Sydney FC · Gólszám 2: Több @1.45 (fair 1.46)",
+   "-1.0% Auckland FC – Sydney FC · Gólszám 1.5: Több @1.29 (fair 1.303)",
+   "-1.2% Reilac Shiga – Nagano Parceiro · Gólszám 2: Több @1.38 (fair 1.396)",
+   "-2.2% Auckland FC – Sydney FC · Ázsiai hendikep: Sydney FC (+0.75) @1.41 (fair 1.442)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 34,
+  "fixtures_both": 17,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 11,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-1.7% Cerezo Osaka – Machida Zelvia · Gólszám 4.5: Kevesebb @1.13 (fair 1.15)",
+   "-2.2% Auckland FC – Sydney FC · 1X2: Döntetlen @3.45 (fair 3.528)",
+   "-2.2% Sagan Tosu – Yokohama FC · Gólszám 3.5: Kevesebb @1.39 (fair 1.422)",
+   "-2.3% Auckland FC – Sydney FC · 1X2: Sydney FC győz @2.95 (fair 3.018)",
+   "-2.3% Kofu – Blaublitz Akita · Gólszám 3.5: Kevesebb @1.22 (fair 1.249)"
+  ],
+  "snapshots": 34,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-12T03:31:15.623364+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 1,
+  "live_ref": {
+   "kit": {
+    "pinnapi:Basketball": 472
+   },
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 887
+  },
+  "top_ev": [
+   "-0.6% Auckland FC – Sydney FC · 1X2: Sydney FC győz @3.0 (fair 3.018)",
+   "-0.7% Auckland FC – Sydney FC · Gólszám 2: Több @1.45 (fair 1.46)",
+   "-1.0% Auckland FC – Sydney FC · Gólszám 1.5: Több @1.29 (fair 1.303)",
+   "-1.2% Reilac Shiga – Nagano Parceiro · Gólszám 2: Több @1.38 (fair 1.396)",
+   "-2.2% Auckland FC – Sydney FC · Ázsiai hendikep: Sydney FC (+0.75) @1.41 (fair 1.442)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 34,
+  "fixtures_both": 16,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 18,
+  "classic_candidates": 4,
+  "top_ev_classic": [
+   "+6.8% Toyama – Yokohama B-Corsairs · Hendikep (hosszabbítással): Yokohama B-Corsairs (+6.5) @1.9 (fair 1.779)",
+   "+5.3% Toyama – Yokohama B-Corsairs · Hendikep (hosszabbítással): Yokohama B-Corsairs (+7.5) @1.76 (fair 1.672)",
+   "+4.4% Bendigo Braves – Geelong Supercats · Hendikep (hosszabbítással): Geelong Supercats (+14.5) @1.78 (fair 1.705)",
+   "+3.4% Bendigo Braves – Geelong Supercats · Hendikep (hosszabbítással): Geelong Supercats (+13.5) @1.88 (fair 1.817)",
+   "+0.3% Akita – Chiba Jets · Hendikep (hosszabbítással): Akita (+6.5) @1.87 (fair 1.865)"
+  ],
+  "snapshots": 34,
+  "placed": 1,
+  "not_executable": 1,
   "api_calls": 3,
   "free_calls": 0
  }
