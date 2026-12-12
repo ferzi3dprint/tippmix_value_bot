@@ -1,35 +1,5 @@
 [
  {
-  "time": "2026-12-11T05:15:00.305554+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 0
-  },
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 0,
-  "fixtures_both": 0,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "snapshots": 0,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-11T05:20:00.305839+00:00",
   "mode": "hu",
   "settled": 0,
@@ -21654,6 +21624,48 @@
    "+9.0% Nagasaki Velca – Shiga · Hendikep (hosszabbítással): Shiga (+4.5) @2.02 (fair 1.854)",
    "+7.5% Nagasaki Velca – Shiga · Hendikep (hosszabbítással): Shiga (+5.5) @1.86 (fair 1.73)",
    "+7.2% Nagasaki Velca – Shiga · Győztes (hosszabbítással): Shiga győz @2.73 (fair 2.546)",
+   "-0.9% Gamba Osaka – Tokyo Verdy · Gólszám 2: Több @1.55 (fair 1.564)",
+   "-2.3% Gamba Osaka – Tokyo Verdy · Gólszám 2.25: Több @1.79 (fair 1.833)"
+  ],
+  "snapshots": 13,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-12T06:16:40.535495+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 942
+  },
+  "top_ev": [
+   "+3.6% Gamba Osaka – Tokyo Verdy · Gólszám 2: Több @1.62 (fair 1.564)",
+   "+3.1% Gamba Osaka – Tokyo Verdy · Gólszám 2.25: Több @1.89 (fair 1.833)",
+   "+3.0% Gamba Osaka – Tokyo Verdy · 1X2: Gamba Osaka győz @1.95 (fair 1.893)",
+   "+2.1% Gamba Osaka – Tokyo Verdy · Gólszám 2.5: Több @2.15 (fair 2.105)",
+   "+1.2% Gamba Osaka – Tokyo Verdy · Gólszám 1.5: Több @1.38 (fair 1.364)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 1,
+  "fast": true,
+  "fixtures_checked": 11,
+  "fixtures_both": 7,
+  "rejected_mismatch": 0,
+  "candidates": 3,
+  "steam_fixtures": 0,
+  "classic_checked": 5,
+  "classic_candidates": 2,
+  "top_ev_classic": [
+   "+4.7% Nagasaki Velca – Shiga · Hendikep (hosszabbítással): Shiga (+4.5) @1.94 (fair 1.854)",
+   "+4.5% Nagasaki Velca – Shiga · Győztes (hosszabbítással): Shiga győz @2.66 (fair 2.546)",
+   "+3.5% Nagasaki Velca – Shiga · Hendikep (hosszabbítással): Shiga (+5.5) @1.79 (fair 1.73)",
    "-0.9% Gamba Osaka – Tokyo Verdy · Gólszám 2: Több @1.55 (fair 1.564)",
    "-2.3% Gamba Osaka – Tokyo Verdy · Gólszám 2.25: Több @1.79 (fair 1.833)"
   ],
