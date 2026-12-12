@@ -1,162 +1,5 @@
 [
  {
-  "time": "2026-12-11T01:24:12.043299+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "boosts": 0,
-  "kit_prefetch": {},
-  "classic": {
-   "events": 508,
-   "paired": 1,
-   "classic_only": 0
-  },
-  "tippmix_matches": 1364,
-  "pinnacle_fixtures": 30,
-  "paired": 3,
-  "by_sport": {
-   "Soccer": [
-    541,
-    0
-   ],
-   "Tennis": [
-    111,
-    0
-   ],
-   "Basketball": [
-    294,
-    0
-   ],
-   "Ice Hockey": [
-    99,
-    0
-   ],
-   "Handball": [
-    60,
-    0
-   ],
-   "Volleyball": [
-    41,
-    0
-   ],
-   "Table Tennis": [
-    16,
-    0
-   ],
-   "Cricket": [
-    62,
-    3
-   ],
-   "Badminton": [
-    32,
-    0
-   ],
-   "Darts": [
-    27,
-    0
-   ],
-   "Futsal": [
-    6,
-    0
-   ],
-   "Waterpolo": [
-    17,
-    0
-   ],
-   "ESport Counter-Strike": [
-    13,
-    0
-   ],
-   "ESport Dota": [
-    4,
-    0
-   ],
-   "ESport League of Legends": [
-    0,
-    0
-   ],
-   "eSoccer": [
-    34,
-    0
-   ],
-   "eBasketball": [
-    6,
-    0
-   ],
-   "American Football": [
-    0,
-    0
-   ],
-   "Boxing": [
-    1,
-    0
-   ],
-   "MMA": [
-    0,
-    0
-   ],
-   "Snooker": [
-    0,
-    0
-   ],
-   "Rugby": [
-    0,
-    0
-   ],
-   "Aussie Rules": [
-    0,
-    0
-   ],
-   "Squash": [
-    0,
-    0
-   ],
-   "Baseball": [
-    0,
-    0
-   ],
-   "Beach Volley": [
-    0,
-    0
-   ],
-   "Bandy": [
-    0,
-    0
-   ],
-   "Floorball": [
-    0,
-    0
-   ]
-  },
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "ip_limit"
-   },
-   "live_fixtures": 0
-  },
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": false,
-  "fixtures_checked": 1,
-  "fixtures_both": 0,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "replayed": 0,
-  "replay_due": 0,
-  "replay_bets": 0,
-  "snapshots": 0,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 3,
-  "free_calls": 0
- },
- {
   "time": "2026-12-11T01:29:12.043237+00:00",
   "mode": "hu",
   "settled": 0,
@@ -21207,6 +21050,50 @@
   "placed": 0,
   "not_executable": 0,
   "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-12T02:20:44.419716+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnodds:Soccer": 836
+   },
+   "pinnfeed": {
+    "disabled": "ip_limit"
+   },
+   "live_fixtures": 864
+  },
+  "top_ev": [
+   "-2.5% Auckland FC – Sydney FC · Gólszám 1.5: Több @1.27 (fair 1.302)",
+   "-3.1% Auckland FC – Sydney FC · Gólszám 4.5: Kevesebb @1.12 (fair 1.155)",
+   "-3.2% Sara Yoshida – Thasaporn Naklo · Győztes: Thasaporn Naklo győz @1.21 (fair 1.25)",
+   "-3.4% Gyeong Seo Lee – Cheapchandej Patcharin · Győztes: Cheapchandej Patcharin győz @1.49 (fair 1.542)",
+   "-3.4% Auckland FC – Sydney FC · Gólszám 2: Több @1.41 (fair 1.46)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 14,
+  "fixtures_both": 4,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 6,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "+1.5% Bendigo Braves – Geelong Supercats · Hendikep (hosszabbítással): Geelong Supercats (+14.5) @1.73 (fair 1.705)",
+   "+0.7% Bendigo Braves – Geelong Supercats · Hendikep (hosszabbítással): Geelong Supercats (+13.5) @1.83 (fair 1.817)",
+   "-2.0% Bendigo Braves – Geelong Supercats · Hendikep (hosszabbítással): Geelong Supercats (+12.5) @1.93 (fair 1.969)",
+   "-2.2% Auckland FC – Sydney FC · Gólszám 4.5: Kevesebb @1.13 (fair 1.155)",
+   "-2.2% Nagoya Dolphins – Saga Ballooners · Győztes (hosszabbítással): Nagoya Dolphins győz @1.05 (fair 1.074)"
+  ],
+  "snapshots": 14,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
   "free_calls": 0
  }
 ]
