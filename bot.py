@@ -272,7 +272,9 @@ def place(cands, bets, cfg, now, tours, channel="pro"):
             continue
         if len(ledger.active_on_fixture(bets, fid)) >= cfg["filters"]["max_bets_per_fixture"]:
             continue
-        open_st = ledger.open_stake(bets)
+        # a régi, még el nem számolt fogadások (meccs már rég lement) ne foglalják a keretet
+        open_st = sum(b["stake"] for b in bets if b["status"] == "open"
+                      and parse_time(b["start"]) > now - dt.timedelta(hours=12))
         available = min(br - open_st, br * cfg["staking"]["max_open_exposure_pct"] - open_st)
         stake = kelly_stake(c["fair_prob"], c["odds"], br, available, cfg)
         if stake <= 0:
@@ -1098,6 +1100,9 @@ def run(cfg):
         last_full = load_json("cache/last_full.json", {}).get("time")
         quick = cfg["api"].get("mode") == "hu" and bool(last_full) and \
             now - parse_time(last_full) < dt.timedelta(minutes=cfg["hu"].get("full_every_minutes", 20) - 1)
+        for b in bets:          # 3 napja lement, semmilyen forrásból nem elszámolható fogadás: kimarad a statisztikából
+            if b["status"] == "open" and now - parse_time(b["start"]) > dt.timedelta(days=3):
+                b.update(status="skipped", exec_status="unsettled")
         for b in bets:          # adathiba miatt érvénytelenített ajánlások
             if b["id"] in (cfg.get("void_bets") or []) and b["status"] == "open":
                 b.update(status="skipped", exec_status="data_error")
