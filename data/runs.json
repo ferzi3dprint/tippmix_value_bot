@@ -1,304 +1,5 @@
 [
  {
-  "time": "2026-12-12T06:16:40.535495+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 942
-  },
-  "top_ev": [
-   "+3.6% Gamba Osaka – Tokyo Verdy · Gólszám 2: Több @1.62 (fair 1.564)",
-   "+3.1% Gamba Osaka – Tokyo Verdy · Gólszám 2.25: Több @1.89 (fair 1.833)",
-   "+3.0% Gamba Osaka – Tokyo Verdy · 1X2: Gamba Osaka győz @1.95 (fair 1.893)",
-   "+2.1% Gamba Osaka – Tokyo Verdy · Gólszám 2.5: Több @2.15 (fair 2.105)",
-   "+1.2% Gamba Osaka – Tokyo Verdy · Gólszám 1.5: Több @1.38 (fair 1.364)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 1,
-  "fast": true,
-  "fixtures_checked": 11,
-  "fixtures_both": 7,
-  "rejected_mismatch": 0,
-  "candidates": 3,
-  "steam_fixtures": 0,
-  "classic_checked": 5,
-  "classic_candidates": 2,
-  "top_ev_classic": [
-   "+4.7% Nagasaki Velca – Shiga · Hendikep (hosszabbítással): Shiga (+4.5) @1.94 (fair 1.854)",
-   "+4.5% Nagasaki Velca – Shiga · Győztes (hosszabbítással): Shiga győz @2.66 (fair 2.546)",
-   "+3.5% Nagasaki Velca – Shiga · Hendikep (hosszabbítással): Shiga (+5.5) @1.79 (fair 1.73)",
-   "-0.9% Gamba Osaka – Tokyo Verdy · Gólszám 2: Több @1.55 (fair 1.564)",
-   "-2.3% Gamba Osaka – Tokyo Verdy · Gólszám 2.25: Több @1.79 (fair 1.833)"
-  ],
-  "snapshots": 13,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-12T06:21:40.534948+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "boosts": 0,
-  "kit_prefetch": {},
-  "classic": {
-   "events": 584,
-   "paired": 385,
-   "classic_only": 30
-  },
-  "tippmix_matches": 2126,
-  "pinnacle_fixtures": 1449,
-  "paired": 950,
-  "by_sport": {
-   "Soccer": [
-    944,
-    567
-   ],
-   "Tennis": [
-    108,
-    0
-   ],
-   "Basketball": [
-    548,
-    308
-   ],
-   "Ice Hockey": [
-    111,
-    63
-   ],
-   "Handball": [
-    71,
-    0
-   ],
-   "Volleyball": [
-    166,
-    0
-   ],
-   "Table Tennis": [
-    29,
-    0
-   ],
-   "Cricket": [
-    25,
-    0
-   ],
-   "Badminton": [
-    22,
-    0
-   ],
-   "Darts": [
-    16,
-    0
-   ],
-   "Futsal": [
-    11,
-    0
-   ],
-   "Waterpolo": [
-    21,
-    0
-   ],
-   "ESport Counter-Strike": [
-    8,
-    0
-   ],
-   "ESport Dota": [
-    5,
-    0
-   ],
-   "ESport League of Legends": [
-    0,
-    0
-   ],
-   "eSoccer": [
-    35,
-    0
-   ],
-   "eBasketball": [
-    6,
-    0
-   ],
-   "American Football": [
-    0,
-    12
-   ],
-   "Boxing": [
-    0,
-    0
-   ],
-   "MMA": [
-    0,
-    0
-   ],
-   "Snooker": [
-    0,
-    0
-   ],
-   "Rugby": [
-    0,
-    0
-   ],
-   "Aussie Rules": [
-    0,
-    0
-   ],
-   "Squash": [
-    0,
-    0
-   ],
-   "Baseball": [
-    0,
-    0
-   ],
-   "Beach Volley": [
-    0,
-    0
-   ],
-   "Bandy": [
-    0,
-    0
-   ],
-   "Floorball": [
-    0,
-    0
-   ]
-  },
-  "live_ref": {
-   "kit": {
-    "pinnapi:Basketball": 451
-   },
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 938
-  },
-  "top_ev": [
-   "+5.8% Zwolle – Excelsior · 1X2: Zwolle győz @2.38 (fair 2.249)",
-   "+4.5% Truong Tuoi Dong Nai – Ninh Binh · Gólszám 3: Kevesebb @1.7 (fair 1.627)",
-   "+4.5% Zwolle – Excelsior · Ázsiai hendikep: Zwolle (+0) @1.72 (fair 1.647)",
-   "+3.6% Gamba Osaka – Tokyo Verdy · Gólszám 2: Több @1.62 (fair 1.564)",
-   "+3.4% Truong Tuoi Dong Nai – Ninh Binh · Gólszám 2: Kevesebb @3.25 (fair 3.144)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 3,
-  "fast": false,
-  "fixtures_checked": 200,
-  "fixtures_both": 120,
-  "rejected_mismatch": 0,
-  "candidates": 6,
-  "steam_fixtures": 0,
-  "classic_checked": 88,
-  "classic_candidates": 5,
-  "top_ev_classic": [
-   "+20.3% Rosario Central – River Plate · Ázsiai hendikep: River Plate (-0.75) @2.93 (fair 2.435)",
-   "+17.6% Rosario Central – River Plate · Ázsiai hendikep: River Plate (-0.5) @2.41 (fair 2.049)",
-   "+8.1% Hiroshima – Mikawa Seahorses · Győztes (hosszabbítással): Mikawa Seahorses győz @2.27 (fair 2.101)",
-   "+6.7% Hiroshima – Mikawa Seahorses · Hendikep (hosszabbítással): Mikawa Seahorses (+3.5) @1.84 (fair 1.724)",
-   "+6.3% Hiroshima – Mikawa Seahorses · Hendikep (hosszabbítással): Mikawa Seahorses (+2.5) @1.97 (fair 1.854)"
-  ],
-  "replayed": 0,
-  "replay_due": 0,
-  "replay_bets": 0,
-  "snapshots": 0,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 3,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-12T06:26:40.536229+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {
-    "pinnodds:Soccer": 813
-   },
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 938
-  },
-  "top_ev": [
-   "+6.1% Gamba Osaka – Tokyo Verdy · Gólszám 2: Több @1.66 (fair 1.564)",
-   "+3.6% Gamba Osaka – Tokyo Verdy · Gólszám 2.5: Több @2.18 (fair 2.105)",
-   "+3.2% Gamba Osaka – Tokyo Verdy · Gólszám 3: Több @3.25 (fair 3.148)",
-   "+3.1% Gamba Osaka – Tokyo Verdy · Gólszám 2.25: Több @1.89 (fair 1.833)",
-   "+3.0% Gamba Osaka – Tokyo Verdy · 1X2: Gamba Osaka győz @1.95 (fair 1.893)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 1,
-  "fast": true,
-  "fixtures_checked": 11,
-  "fixtures_both": 7,
-  "rejected_mismatch": 0,
-  "candidates": 3,
-  "steam_fixtures": 0,
-  "classic_checked": 5,
-  "classic_candidates": 2,
-  "top_ev_classic": [
-   "+4.6% Nagasaki Velca – Shiga · Hendikep (hosszabbítással): Shiga (+4.5) @1.94 (fair 1.854)",
-   "+4.5% Nagasaki Velca – Shiga · Győztes (hosszabbítással): Shiga győz @2.66 (fair 2.546)",
-   "+3.5% Nagasaki Velca – Shiga · Hendikep (hosszabbítással): Shiga (+5.5) @1.79 (fair 1.73)",
-   "-0.9% Gamba Osaka – Tokyo Verdy · Gólszám 2: Több @1.55 (fair 1.564)",
-   "-1.4% Gamba Osaka – Tokyo Verdy · Ázsiai hendikep: Gamba Osaka (-0.25) @1.63 (fair 1.653)"
-  ],
-  "snapshots": 11,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-12T06:31:40.535795+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 875
-  },
-  "top_ev": [
-   "+6.1% Gamba Osaka – Tokyo Verdy · Gólszám 2: Több @1.66 (fair 1.564)",
-   "+4.2% Gamba Osaka – Tokyo Verdy · Gólszám 2.25: Több @1.91 (fair 1.833)",
-   "+3.6% Gamba Osaka – Tokyo Verdy · Gólszám 2.5: Több @2.18 (fair 2.105)",
-   "+3.2% Gamba Osaka – Tokyo Verdy · Gólszám 3: Több @3.25 (fair 3.148)",
-   "+3.0% Gamba Osaka – Tokyo Verdy · 1X2: Gamba Osaka győz @1.95 (fair 1.893)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 1,
-  "fast": true,
-  "fixtures_checked": 15,
-  "fixtures_both": 9,
-  "rejected_mismatch": 0,
-  "candidates": 3,
-  "steam_fixtures": 0,
-  "classic_checked": 6,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "+2.5% Nagasaki Velca – Shiga · Hendikep (hosszabbítással): Shiga (+4.5) @1.9 (fair 1.854)",
-   "+2.1% Nagasaki Velca – Shiga · Győztes (hosszabbítással): Shiga győz @2.6 (fair 2.546)",
-   "+1.2% Nagasaki Velca – Shiga · Hendikep (hosszabbítással): Shiga (+5.5) @1.75 (fair 1.73)",
-   "+1.0% Gamba Osaka – Tokyo Verdy · Gólszám 2: Több @1.58 (fair 1.564)",
-   "-0.7% Gamba Osaka – Tokyo Verdy · Gólszám 2.25: Több @1.82 (fair 1.833)"
-  ],
-  "snapshots": 15,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-12T06:36:40.535396+00:00",
   "mode": "hu",
   "settled": 0,
@@ -20857,6 +20558,307 @@
    "-0.7% Crystal Palace – Manchester City · Gólszám 4.75: Kevesebb @1.44 (fair 1.449)",
    "-0.7% Sporting CP 2 – Académica · Gólszám 3.5: Kevesebb @1.35 (fair 1.359)",
    "-0.7% Boluspor – Istanbulspor · Gólszám 3: Kevesebb @1.48 (fair 1.491)"
+  ],
+  "replayed": 0,
+  "replay_due": 0,
+  "replay_bets": 0,
+  "snapshots": 0,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-13T07:37:32.592099+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnodds:Soccer": 891
+   },
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 589
+  },
+  "top_ev": [
+   "-2.1% Hertha Wels – St. Pölten · 1X2: St. Pölten győz @1.82 (fair 1.859)",
+   "-2.5% Western Sydney Wanderers – Wellington Phoenix · Gólszám 1.5: Több @1.2 (fair 1.231)",
+   "-2.6% Western Sydney Wanderers – Wellington Phoenix · 1X2: Western Sydney Wanderers győz @1.9 (fair 1.95)",
+   "-3.1% Western Sydney Wanderers – Wellington Phoenix · Ázsiai hendikep: Western Sydney Wanderers (+0.5) @1.26 (fair 1.301)",
+   "-3.3% Hertha Wels – St. Pölten · Gólszám 4.5: Kevesebb @1.14 (fair 1.179)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 4,
+  "fast": true,
+  "fixtures_checked": 23,
+  "fixtures_both": 11,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 5,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-0.8% A. Kucmova – Min Liu · Győztes: A. Kucmova győz @1.03 (fair 1.039)",
+   "-2.2% Hertha Wels – St. Pölten · Gólszám 3.5: Kevesebb @1.42 (fair 1.451)",
+   "-2.3% Hertha Wels – St. Pölten · Gólszám 3.25: Kevesebb @1.51 (fair 1.545)",
+   "-3.1% Hertha Wels – St. Pölten · Gólszám 3: Kevesebb @1.63 (fair 1.683)",
+   "-3.4% Western Sydney Wanderers – Wellington Phoenix · Gólszám 4.5: Kevesebb @1.18 (fair 1.222)"
+  ],
+  "snapshots": 23,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-13T07:42:32.592159+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnapi:Ice Hockey": 143
+   },
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 658
+  },
+  "top_ev": [
+   "-2.1% Hertha Wels – St. Pölten · 1X2: St. Pölten győz @1.82 (fair 1.859)",
+   "-4.1% Hertha Wels – St. Pölten · Gólszám 4.5: Kevesebb @1.13 (fair 1.179)",
+   "-4.2% Hertha Wels – St. Pölten · Gólszám 3.5: Kevesebb @1.39 (fair 1.451)",
+   "-4.9% Hertha Wels – St. Pölten · Gólszám 3.25: Kevesebb @1.47 (fair 1.545)",
+   "-4.9% Hertha Wels – St. Pölten · Gólszám 1.5: Több @1.21 (fair 1.273)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 4,
+  "fast": true,
+  "fixtures_checked": 21,
+  "fixtures_both": 9,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 4,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-0.8% A. Kucmova – Min Liu · Győztes: A. Kucmova győz @1.03 (fair 1.039)",
+   "-2.2% Hertha Wels – St. Pölten · Gólszám 3.5: Kevesebb @1.42 (fair 1.451)",
+   "-2.3% Hertha Wels – St. Pölten · Gólszám 3.25: Kevesebb @1.51 (fair 1.545)",
+   "-3.1% Hertha Wels – St. Pölten · Gólszám 3: Kevesebb @1.63 (fair 1.683)",
+   "-4.3% Hertha Wels – St. Pölten · Gólszám 2.75: Kevesebb @1.85 (fair 1.932)"
+  ],
+  "snapshots": 23,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-13T07:47:32.592292+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 658
+  },
+  "top_ev": [
+   "-2.1% Hertha Wels – St. Pölten · 1X2: St. Pölten győz @1.82 (fair 1.859)",
+   "-3.3% Hertha Wels – St. Pölten · Gólszám 4.5: Kevesebb @1.14 (fair 1.179)",
+   "-4.1% Hertha Wels – St. Pölten · Gólszám 1.5: Több @1.22 (fair 1.273)",
+   "-4.2% Hertha Wels – St. Pölten · Gólszám 3.5: Kevesebb @1.39 (fair 1.451)",
+   "-4.9% Hertha Wels – St. Pölten · Gólszám 3.25: Kevesebb @1.47 (fair 1.545)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 4,
+  "fast": true,
+  "fixtures_checked": 19,
+  "fixtures_both": 10,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 4,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-0.8% A. Kucmova – Min Liu · Győztes: A. Kucmova győz @1.03 (fair 1.039)",
+   "-2.2% Hertha Wels – St. Pölten · Gólszám 3.5: Kevesebb @1.42 (fair 1.451)",
+   "-2.3% Hertha Wels – St. Pölten · Gólszám 3.25: Kevesebb @1.51 (fair 1.545)",
+   "-3.1% Hertha Wels – St. Pölten · Gólszám 3: Kevesebb @1.63 (fair 1.683)",
+   "-4.3% Hertha Wels – St. Pölten · Gólszám 2.75: Kevesebb @1.85 (fair 1.932)"
+  ],
+  "snapshots": 23,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-13T07:52:32.592470+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "boosts": 0,
+  "kit_prefetch": {},
+  "classic": {
+   "events": 375,
+   "paired": 247,
+   "classic_only": 25
+  },
+  "tippmix_matches": 1405,
+  "pinnacle_fixtures": 1433,
+  "paired": 875,
+  "by_sport": {
+   "Soccer": [
+    721,
+    581
+   ],
+   "Tennis": [
+    58,
+    8
+   ],
+   "Basketball": [
+    274,
+    202
+   ],
+   "Ice Hockey": [
+    73,
+    69
+   ],
+   "Handball": [
+    39,
+    0
+   ],
+   "Volleyball": [
+    86,
+    0
+   ],
+   "Table Tennis": [
+    31,
+    0
+   ],
+   "Cricket": [
+    18,
+    2
+   ],
+   "Badminton": [
+    6,
+    0
+   ],
+   "Darts": [
+    27,
+    0
+   ],
+   "Futsal": [
+    13,
+    0
+   ],
+   "Waterpolo": [
+    7,
+    0
+   ],
+   "ESport Counter-Strike": [
+    8,
+    0
+   ],
+   "ESport Dota": [
+    7,
+    0
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    35,
+    0
+   ],
+   "eBasketball": [
+    2,
+    0
+   ],
+   "American Football": [
+    0,
+    13
+   ],
+   "Boxing": [
+    0,
+    0
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    0
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    0,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    0,
+    0
+   ]
+  },
+  "live_ref": {
+   "kit": {
+    "pinnodds:Soccer": 893
+   },
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 650
+  },
+  "top_ev": [
+   "+5.8% FK BSK Banja Luka – Borac Banja Luka · Ázsiai hendikep: FK BSK Banja Luka (+2) @1.93 (fair 1.824)",
+   "+0.5% Dukagjini – FC Prishtina · Ázsiai hendikep: FC Prishtina (-0) @1.68 (fair 1.671)",
+   "-0.2% PSV – Telstar · Gólszám 4.5: Kevesebb @1.62 (fair 1.623)",
+   "-0.9% PSV – Telstar · Gólszám 6.5: Kevesebb @1.11 (fair 1.12)",
+   "-0.9% Lazio – Roma · Ázsiai hendikep: Roma (+0.5) @1.36 (fair 1.373)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 24,
+  "fast": false,
+  "fixtures_checked": 200,
+  "fixtures_both": 197,
+  "rejected_mismatch": 0,
+  "candidates": 1,
+  "steam_fixtures": 0,
+  "classic_checked": 34,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "+0.4% Granada – Ath. Bilbao · Gólszám 3.25: Kevesebb @1.46 (fair 1.454)",
+   "-0.5% Granada – Ath. Bilbao · Gólszám 3: Kevesebb @1.57 (fair 1.578)",
+   "-0.6% Boluspor – Istanbulspor · Gólszám 3: Kevesebb @1.48 (fair 1.488)",
+   "-0.6% Crystal Palace – Manchester City · Gólszám 4.75: Kevesebb @1.44 (fair 1.449)",
+   "-0.7% Sporting CP 2 – Académica · Gólszám 3.5: Kevesebb @1.35 (fair 1.359)"
   ],
   "replayed": 0,
   "replay_due": 0,
