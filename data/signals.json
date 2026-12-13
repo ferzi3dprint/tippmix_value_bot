@@ -10248,11 +10248,11 @@
   "band": "1.50–1.80",
   "trigger": "normál",
   "bet": false,
-  "closing_fair_prob": 0.50454,
+  "closing_fair_prob": 0.5046,
   "closing_fair_odds": 1.982,
-  "closing_sharp_odds": 1.8696,
-  "closing_at": "2026-12-13T10:54:21.704202+00:00",
-  "clv": -0.10697
+  "closing_sharp_odds": 1.885,
+  "closing_at": "2026-12-13T11:09:21.704950+00:00",
+  "clv": -0.10686
  },
  {
   "fixture_id": "pin:1641812267",
@@ -10270,11 +10270,11 @@
   "band": "1.80–2.10",
   "trigger": "normál",
   "bet": false,
-  "closing_fair_prob": 0.43043,
-  "closing_fair_odds": 2.323,
-  "closing_sharp_odds": 2.14,
-  "closing_at": "2026-12-13T10:54:21.704202+00:00",
-  "clv": -0.109
+  "closing_fair_prob": 0.43096,
+  "closing_fair_odds": 2.32,
+  "closing_sharp_odds": 2.16,
+  "closing_at": "2026-12-13T11:09:21.704950+00:00",
+  "clv": -0.10792
  },
  {
   "fixture_id": "pin:1641812267",
@@ -10292,11 +10292,11 @@
   "band": "1.80–2.10",
   "trigger": "normál",
   "bet": false,
-  "closing_fair_prob": 0.47955,
-  "closing_fair_odds": 2.085,
-  "closing_sharp_odds": 1.9615,
-  "closing_at": "2026-12-13T10:54:21.704202+00:00",
-  "clv": -0.09365
+  "closing_fair_prob": 0.47924,
+  "closing_fair_odds": 2.087,
+  "closing_sharp_odds": 1.9804,
+  "closing_at": "2026-12-13T11:09:21.704950+00:00",
+  "clv": -0.09423
  },
  {
   "fixture_id": "pin:1641812267",
@@ -10314,11 +10314,11 @@
   "band": "1.50–1.80",
   "trigger": "normál",
   "bet": false,
-  "closing_fair_prob": 0.53896,
-  "closing_fair_odds": 1.855,
-  "closing_sharp_odds": 1.746,
-  "closing_at": "2026-12-13T10:54:21.704202+00:00",
-  "clv": -0.08376
+  "closing_fair_prob": 0.53946,
+  "closing_fair_odds": 1.854,
+  "closing_sharp_odds": 1.757,
+  "closing_at": "2026-12-13T11:09:21.704950+00:00",
+  "clv": -0.08292
  },
  {
   "fixture_id": "pin:1641797886",
@@ -10519,11 +10519,11 @@
   "band": "1.30–1.50",
   "trigger": "normál",
   "bet": false,
-  "closing_fair_prob": 0.6084,
-  "closing_fair_odds": 1.644,
-  "closing_sharp_odds": 1.555,
-  "closing_at": "2026-12-13T10:54:21.704202+00:00",
-  "clv": -0.09348
+  "closing_fair_prob": 0.60702,
+  "closing_fair_odds": 1.647,
+  "closing_sharp_odds": 1.568,
+  "closing_at": "2026-12-13T11:09:21.704950+00:00",
+  "clv": -0.09554
  },
  {
   "fixture_id": "pin:1641812267",
@@ -10541,11 +10541,11 @@
   "band": "2.50–5.00",
   "trigger": "normál",
   "bet": false,
-  "closing_fair_prob": 0.27717,
-  "closing_fair_odds": 3.608,
-  "closing_sharp_odds": 3.06,
-  "closing_at": "2026-12-13T10:54:21.704202+00:00",
-  "clv": -0.14077
+  "closing_fair_prob": 0.27811,
+  "closing_fair_odds": 3.596,
+  "closing_sharp_odds": 3.11,
+  "closing_at": "2026-12-13T11:09:21.704950+00:00",
+  "clv": -0.13786
  },
  {
   "fixture_id": "pin:1640961951",
@@ -15345,11 +15345,11 @@
   "band": "1.80–2.10",
   "trigger": "normál",
   "bet": false,
-  "closing_fair_prob": 0.52978,
-  "closing_fair_odds": 1.888,
-  "closing_sharp_odds": 1.8,
-  "closing_at": "2026-12-13T10:54:21.704202+00:00",
-  "clv": 0.00129
+  "closing_fair_prob": 0.56599,
+  "closing_fair_odds": 1.767,
+  "closing_sharp_odds": 1.68,
+  "closing_at": "2026-12-13T11:09:21.704950+00:00",
+  "clv": 0.06972
  },
  {
   "fixture_id": "pin:1641797886",
@@ -15499,6 +15499,23 @@
   "fair_prob": 0.46246,
   "ev": 0.08215,
   "band": "2.10–2.50",
+  "trigger": "normál",
+  "bet": false
+ },
+ {
+  "fixture_id": "pin:1641395991",
+  "market_id": 1068,
+  "outcome_id": 1069,
+  "first_at": "2026-12-13T11:09:21.704950+00:00",
+  "start": "2026-12-13T11:30:00Z",
+  "home": "Lazio",
+  "away": "Roma",
+  "tournament": "Olasz A",
+  "label": "Ázsiai hendikep: Roma (+0.5)",
+  "odds": 1.41,
+  "fair_prob": 0.72344,
+  "ev": 0.02005,
+  "band": "1.30–1.50",
   "trigger": "normál",
   "bet": false
  }
