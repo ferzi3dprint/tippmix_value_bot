@@ -17,7 +17,11 @@ def call(method, payload):
     return data["result"]
 
 
-chat = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
+chat = ""
+cf = os.environ.get("CHAT_FILE")
+if cf and os.path.exists(cf):  # a bot által elmentett (bizonyítottan jó) chat ID
+    chat = json.load(open(cf, encoding="utf-8")).get("chat_id") or ""
+chat = chat or os.environ.get("TELEGRAM_CHAT_ID", "").strip()
 if not chat:  # nyugtázás nélküli lekérdezés – nem veszi el a frissítéseket a bot elől
     for u in reversed(call("getUpdates", {"timeout": 0})):
         m = u.get("message") or (u.get("callback_query") or {}).get("message")

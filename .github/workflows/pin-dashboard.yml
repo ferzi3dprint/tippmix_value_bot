@@ -12,6 +12,7 @@ jobs:
       - env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          CHAT_FILE: data/telegram_chat.json
           DASH_URL: https://ferzi3dprint.github.io/tippmix_value_bot/
           DASH_TITLE: Tippmix dashboard
         run: python tools/pin_dashboard.py
