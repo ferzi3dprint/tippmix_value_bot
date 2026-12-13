@@ -1,64 +1,4 @@
 {
- "pin:1641897728": {
-  "tm": {
-   "id": "321340222457585664",
-   "sport": "Labdarúgás",
-   "name": "Macara Ambato - Aucas",
-   "home": "Macara Ambato",
-   "away": "Aucas",
-   "home_pid": "1481",
-   "away_pid": "879899",
-   "tournament": "Ecuadori bajnokság",
-   "category": "Ecuador",
-   "tm_sport_id": "1",
-   "start": "2026-12-13T21:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641897728",
-   "startTime": "2026-12-13T21:30:00Z",
-   "participant1Name": "Macara",
-   "participant2Name": "Aucas",
-   "tournamentName": "Ecuador - Serie A",
-   "tournamentId": 5598,
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5636900,
-   "name": "Macara Ambato - Aucas Quito",
-   "score": 1.0
-  }
- },
- "pin:1641897754": {
-  "tm": {
-   "id": "321340222395719680",
-   "sport": "Labdarúgás",
-   "name": "Universidad Catolica - LDU Quito",
-   "home": "Universidad Catolica",
-   "away": "LDU Quito",
-   "home_pid": "89032",
-   "away_pid": "439350",
-   "tournament": "Ecuadori bajnokság",
-   "category": "Ecuador",
-   "tm_sport_id": "1",
-   "start": "2026-12-13T21:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641897754",
-   "startTime": "2026-12-13T21:30:00Z",
-   "participant1Name": "Universidad Catolica del Ecuador",
-   "participant2Name": "LDU Quito",
-   "tournamentName": "Ecuador - Serie A",
-   "tournamentId": 5598,
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5636901,
-   "name": "Univ. Catolica de Quito - LDU Quito",
-   "score": 0.767
-  }
- },
  "pin:1641855817": {
   "tm": {
    "id": "322307996728238080",
@@ -1979,6 +1919,31 @@
   },
   "score": 1.0
  },
+ "pin:1641849835": {
+  "tm": {
+   "id": "321498476962717696",
+   "sport": "Labdarúgás",
+   "name": "Al-Ahly (EGY) - Asyut Petroleum",
+   "home": "Al-Ahly (EGY)",
+   "away": "Asyut Petroleum",
+   "home_pid": "56834",
+   "away_pid": "2701150046941184",
+   "tournament": "Egyiptomi bajnokság",
+   "category": "Egyiptom",
+   "tm_sport_id": "1",
+   "start": "2026-12-14T18:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641849835",
+   "startTime": "2026-12-14T18:00:00Z",
+   "participant1Name": "Al Ahly",
+   "participant2Name": "Asyut Petroleum",
+   "tournamentName": "Egypt - Premier League",
+   "tournamentId": 9885,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
  "pin:1641842808": {
   "tm": {
    "id": "321415893563285504",
@@ -2236,36 +2201,6 @@
   "cl": {
    "id": 5637149,
    "name": "Beitar Jerusalem - Hapoel TA",
-   "score": 1.0
-  }
- },
- "pin:1641978889": {
-  "tm": {
-   "id": "322521791901802496",
-   "sport": "Kosárlabda",
-   "name": "North Texas Mean Green - Texas State Bobcats",
-   "home": "North Texas Mean Green",
-   "away": "Texas State Bobcats",
-   "home_pid": "38478",
-   "away_pid": "186961982703849472",
-   "tournament": "NCAA",
-   "category": "USA",
-   "tm_sport_id": "8",
-   "start": "2026-12-13T21:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641978889",
-   "startTime": "2026-12-13T21:30:00Z",
-   "participant1Name": "North Texas",
-   "participant2Name": "Texas State",
-   "tournamentName": "NCAAB",
-   "tournamentId": 0,
-   "sportName": "Basketball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5636962,
-   "name": "North Texas Mean Green - Texas State Bobcats",
    "score": 1.0
   }
  },
@@ -3776,7 +3711,7 @@
   "tm": null,
   "fx": {
    "fixtureId": "pin:1641869973",
-   "startTime": "2026-12-14T19:07:00Z",
+   "startTime": "2026-12-14T19:00:00Z",
    "participant1Name": "Ottawa Senators",
    "participant2Name": "Buffalo Sabres",
    "tournamentName": "NHL",
@@ -3814,27 +3749,6 @@
    "tournament": "NHL"
   }
  },
- "pin:1641284206": {
-  "tm": null,
-  "fx": {
-   "fixtureId": "pin:1641284206",
-   "startTime": "2026-12-13T21:25:00Z",
-   "participant1Name": "San Francisco 49ers",
-   "participant2Name": "Los Angeles Rams",
-   "tournamentName": "NFL",
-   "tournamentId": 889,
-   "sportName": "American Football"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5637065,
-   "name": "San Francisco - LA Rams",
-   "score": 1.0,
-   "home": "San Francisco",
-   "away": "LA Rams",
-   "tournament": "NFL"
-  }
- },
  "pin:1641284237": {
   "tm": null,
   "fx": {
@@ -3853,27 +3767,6 @@
    "score": 1.0,
    "home": "Green Bay",
    "away": "Buffalo",
-   "tournament": "NFL"
-  }
- },
- "pin:1641290921": {
-  "tm": null,
-  "fx": {
-   "fixtureId": "pin:1641290921",
-   "startTime": "2026-12-13T21:25:00Z",
-   "participant1Name": "Seattle Seahawks",
-   "participant2Name": "New York Giants",
-   "tournamentName": "NFL",
-   "tournamentId": 889,
-   "sportName": "American Football"
-  },
-  "score": 0.825,
-  "cl": {
-   "id": 5637064,
-   "name": "Seattle - NY Giants",
-   "score": 0.825,
-   "home": "Seattle",
-   "away": "NY Giants",
    "tournament": "NFL"
   }
  }
