@@ -1,29 +1,4 @@
 {
- "pin:1641855817": {
-  "tm": {
-   "id": "322307996728238080",
-   "sport": "Labdarúgás",
-   "name": "San Luis de Quillota - Antofagasta",
-   "home": "San Luis de Quillota",
-   "away": "Antofagasta",
-   "home_pid": "818024",
-   "away_pid": "40149",
-   "tournament": "Chilei 2.",
-   "category": "Chile",
-   "tm_sport_id": "1",
-   "start": "2026-12-13T23:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641855817",
-   "startTime": "2026-12-13T23:30:00Z",
-   "participant1Name": "San Luis de Quillota",
-   "participant2Name": "Antofagasta",
-   "tournamentName": "Chile - Primera B",
-   "tournamentId": 10279,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
  "pin:1641846042": {
   "tm": {
    "id": "322217506166087680",
@@ -1742,7 +1717,12 @@
    "tournamentId": 1766,
    "sportName": "Soccer"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5477012,
+   "name": "Adelaide Utd. - Brisbane Roar",
+   "score": 1.0
+  }
  },
  "pin:1641876626": {
   "tm": {
@@ -1767,7 +1747,12 @@
    "tournamentId": 10419,
    "sportName": "Soccer"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5656540,
+   "name": "Al-Hazem - Al-Qadisiyah",
+   "score": 1.0
+  }
  },
  "pin:1641886321": {
   "tm": {
@@ -1842,7 +1827,12 @@
    "tournamentId": 10419,
    "sportName": "Soccer"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5656539,
+   "name": "Al-Ahli (KSA) - Al-Ettifaq",
+   "score": 1.0
+  }
  },
  "pin:1641876496": {
   "tm": {
@@ -1892,7 +1882,12 @@
    "tournamentId": 1957,
    "sportName": "Soccer"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5656707,
+   "name": "Peterborough - Notts County",
+   "score": 1.0
+  }
  },
  "pin:1641870010": {
   "tm": {
@@ -1917,7 +1912,12 @@
    "tournamentId": 1957,
    "sportName": "Soccer"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5656525,
+   "name": "Doncaster - Oxford Utd.",
+   "score": 1.0
+  }
  },
  "pin:1641912289": {
   "tm": {
@@ -1942,7 +1942,12 @@
    "tournamentId": 1958,
    "sportName": "Soccer"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5656526,
+   "name": "Colchester - Port Vale",
+   "score": 1.0
+  }
  },
  "pin:1641915960": {
   "tm": {
@@ -2117,7 +2122,12 @@
    "tournamentId": 1982,
    "sportName": "Soccer"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5617304,
+   "name": "Manchester City - Bradford",
+   "score": 1.0
+  }
  },
  "pin:1641598450": {
   "tm": {
@@ -2142,7 +2152,12 @@
    "tournamentId": 0,
    "sportName": "Soccer"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5656719,
+   "name": "Bologna - Palermo",
+   "score": 1.0
+  }
  },
  "pin:1641855833": {
   "tm": {
@@ -2524,31 +2539,6 @@
    "score": 1.0
   }
  },
- "pin:1641985926": {
-  "tm": {
-   "id": "322280599942406144",
-   "sport": "Labdarúgás",
-   "name": "Independiente Santa Fe - Atl. Bucaramanga",
-   "home": "Independiente Santa Fe",
-   "away": "Atl. Bucaramanga",
-   "home_pid": "1227",
-   "away_pid": "19669",
-   "tournament": "Kolumbiai bajnokság",
-   "category": "Kolumbia",
-   "tm_sport_id": "1",
-   "start": "2026-12-13T23:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641985926",
-   "startTime": "2026-12-13T23:30:00Z",
-   "participant1Name": "Independiente Santa Fe",
-   "participant2Name": "Atletico Bucaramanga",
-   "tournamentName": "Colombia - Primera A",
-   "tournamentId": 5591,
-   "sportName": "Soccer"
-  },
-  "score": 0.9
- },
  "pin:1641846093": {
   "tm": {
    "id": "321400750899011584",
@@ -2743,61 +2733,6 @@
    "sportName": "Soccer"
   },
   "score": 0.733
- },
- "pin:1641840967": {
-  "tm": {
-   "id": "321438265389424640",
-   "sport": "Kosárlabda",
-   "name": "Asociacion Deportiva Atenas Cordoba - Argentino Junin",
-   "home": "Asociacion Deportiva Atenas Cordoba",
-   "away": "Argentino Junin",
-   "home_pid": "163165675086594048",
-   "away_pid": "153562311339229184",
-   "tournament": "Argentin bajnokság",
-   "category": "Argentína",
-   "tm_sport_id": "8",
-   "start": "2026-12-13T23:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641840967",
-   "startTime": "2026-12-13T23:30:00Z",
-   "participant1Name": "Asociacion Deportiva Atenas",
-   "participant2Name": "Club Atletico Argentino de Junín",
-   "tournamentName": "Argentina - Liga Nacional",
-   "tournamentId": 274,
-   "sportName": "Basketball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5637003,
-   "name": "Atenas Cordoba - Argentino Junin",
-   "score": 1.0
-  }
- },
- "pin:1642070119": {
-  "tm": {
-   "id": "322353534735556608",
-   "sport": "Kosárlabda",
-   "name": "Colegio Los Leones de Quilpue - Universidad de Concepcion",
-   "home": "Colegio Los Leones de Quilpue",
-   "away": "Universidad de Concepcion",
-   "home_pid": "308254300028235776",
-   "away_pid": "1380378",
-   "tournament": "Chilei bajnokság",
-   "category": "Chile",
-   "tm_sport_id": "8",
-   "start": "2026-12-13T23:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1642070119",
-   "startTime": "2026-12-13T23:30:00Z",
-   "participant1Name": "CD Colegio Los Leones",
-   "participant2Name": "CD Universidad De Concepcion",
-   "tournamentName": "Chile - LNB",
-   "tournamentId": 203908,
-   "sportName": "Basketball"
-  },
-  "score": 1.0
  },
  "pin:1641413665": {
   "tm": {
@@ -3479,31 +3414,6 @@
   },
   "score": 1.0
  },
- "pin:1641901369": {
-  "tm": {
-   "id": "321347602883878912",
-   "sport": "Kosárlabda",
-   "name": "Atletico San Isidro - Santa Paula de Galvez",
-   "home": "Atletico San Isidro",
-   "away": "Santa Paula de Galvez",
-   "home_pid": "1390015",
-   "away_pid": "162803557729484800",
-   "tournament": "Argentin 2.",
-   "category": "Argentína",
-   "tm_sport_id": "8",
-   "start": "2026-12-13T23:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641901369",
-   "startTime": "2026-12-13T23:30:00Z",
-   "participant1Name": "CA San Isidro",
-   "participant2Name": "Santa Paula de Galvez",
-   "tournamentName": "Argentina - La Liga",
-   "tournamentId": 212148,
-   "sportName": "Basketball"
-  },
-  "score": 1.0
- },
  "pin:1641886308": {
   "tm": {
    "id": "321438266873159680",
@@ -3900,6 +3810,31 @@
    "participant2Name": "Jiangsu Yannan Suke",
    "tournamentName": "China - NBL",
    "tournamentId": 214318,
+   "sportName": "Basketball"
+  },
+  "score": 1.0
+ },
+ "pin:1641855802": {
+  "tm": {
+   "id": "321573028515356672",
+   "sport": "Kosárlabda",
+   "name": "Homenetmen - Hoops Club",
+   "home": "Homenetmen",
+   "away": "Hoops Club",
+   "home_pid": "2065684077113344",
+   "away_pid": "1389307",
+   "tournament": "Libanoni bajnokság",
+   "category": "Libanon",
+   "tm_sport_id": "8",
+   "start": "2026-12-14T18:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641855802",
+   "startTime": "2026-12-14T18:30:00Z",
+   "participant1Name": "Homenetmen",
+   "participant2Name": "Hoops",
+   "tournamentName": "Lebanon - Lebanese Basketball League",
+   "tournamentId": 207012,
    "sportName": "Basketball"
   },
   "score": 1.0
@@ -4447,7 +4382,12 @@
    "tournamentId": 0,
    "sportName": "Ice Hockey"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5656635,
+   "name": "Kookoo - Kalpa",
+   "score": 1.0
+  }
  },
  "pin:1641841000": {
   "tm": {
@@ -4672,7 +4612,12 @@
    "tournamentId": 1498,
    "sportName": "Ice Hockey"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5656663,
+   "name": "Michalovce - Spisska Nova Ves",
+   "score": 1.0
+  }
  },
  "pin:1641901413": {
   "tm": {
@@ -4697,7 +4642,12 @@
    "tournamentId": 1498,
    "sportName": "Ice Hockey"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5656665,
+   "name": "Zilina - Kosice",
+   "score": 1.0
+  }
  },
  "pin:1641897760": {
   "tm": {
@@ -4722,7 +4672,12 @@
    "tournamentId": 1498,
    "sportName": "Ice Hockey"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5656667,
+   "name": "Zvolen - Trencin",
+   "score": 1.0
+  }
  },
  "pin:1641897759": {
   "tm": {
@@ -4747,7 +4702,12 @@
    "tournamentId": 1498,
    "sportName": "Ice Hockey"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5656666,
+   "name": "Liptovsky Mikulas - Presov",
+   "score": 1.0
+  }
  },
  "pin:1641842806": {
   "tm": {
@@ -5013,6 +4973,111 @@
    "tournament": "NHL"
   }
  },
+ "pin:1641876534": {
+  "tm": null,
+  "fx": {
+   "fixtureId": "pin:1641876534",
+   "startTime": "2026-12-15T00:00:00Z",
+   "participant1Name": "Philadelphia Flyers",
+   "participant2Name": "Florida Panthers",
+   "tournamentName": "NHL",
+   "tournamentId": 1456,
+   "sportName": "Ice Hockey"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5656515,
+   "name": "Philadelphia - Florida",
+   "score": 1.0,
+   "home": "Philadelphia",
+   "away": "Florida",
+   "tournament": "NHL"
+  }
+ },
+ "pin:1641876542": {
+  "tm": null,
+  "fx": {
+   "fixtureId": "pin:1641876542",
+   "startTime": "2026-12-15T00:30:00Z",
+   "participant1Name": "Montreal Canadiens",
+   "participant2Name": "Edmonton Oilers",
+   "tournamentName": "NHL",
+   "tournamentId": 1456,
+   "sportName": "Ice Hockey"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5656514,
+   "name": "Montreal - Edmonton",
+   "score": 1.0,
+   "home": "Montreal",
+   "away": "Edmonton",
+   "tournament": "NHL"
+  }
+ },
+ "pin:1641876557": {
+  "tm": null,
+  "fx": {
+   "fixtureId": "pin:1641876557",
+   "startTime": "2026-12-15T02:00:00Z",
+   "participant1Name": "Colorado Avalanche",
+   "participant2Name": "Utah Mammoth",
+   "tournamentName": "NHL",
+   "tournamentId": 1456,
+   "sportName": "Ice Hockey"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5656513,
+   "name": "Colorado - Utah",
+   "score": 1.0,
+   "home": "Colorado",
+   "away": "Utah",
+   "tournament": "NHL"
+  }
+ },
+ "pin:1641883264": {
+  "tm": null,
+  "fx": {
+   "fixtureId": "pin:1641883264",
+   "startTime": "2026-12-15T03:00:00Z",
+   "participant1Name": "San Jose Sharks",
+   "participant2Name": "Vancouver Canucks",
+   "tournamentName": "NHL",
+   "tournamentId": 1456,
+   "sportName": "Ice Hockey"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5656512,
+   "name": "San Jose - Vancouver",
+   "score": 1.0,
+   "home": "San Jose",
+   "away": "Vancouver",
+   "tournament": "NHL"
+  }
+ },
+ "pin:1641912233": {
+  "tm": null,
+  "fx": {
+   "fixtureId": "pin:1641912233",
+   "startTime": "2026-12-15T17:30:00Z",
+   "participant1Name": "HC Slovan Bratislava",
+   "participant2Name": "HK Poprad",
+   "tournamentName": "Slovakia - Extraliga",
+   "tournamentId": 1498,
+   "sportName": "Ice Hockey"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5656669,
+   "name": "Slovan Bratislava - Poprad",
+   "score": 1.0,
+   "home": "Slovan Bratislava",
+   "away": "Poprad",
+   "tournament": "Szlovák bajnokság"
+  }
+ },
  "pin:1641284237": {
   "tm": null,
   "fx": {
@@ -5031,6 +5096,27 @@
    "score": 1.0,
    "home": "Green Bay",
    "away": "Buffalo",
+   "tournament": "NFL"
+  }
+ },
+ "pin:1641379502": {
+  "tm": null,
+  "fx": {
+   "fixtureId": "pin:1641379502",
+   "startTime": "2026-12-15T01:15:00Z",
+   "participant1Name": "Jacksonville Jaguars",
+   "participant2Name": "Pittsburgh Steelers",
+   "tournamentName": "NFL",
+   "tournamentId": 889,
+   "sportName": "American Football"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5656516,
+   "name": "Jacksonville - Pittsburgh",
+   "score": 1.0,
+   "home": "Jacksonville",
+   "away": "Pittsburgh",
    "tournament": "NFL"
   }
  }
