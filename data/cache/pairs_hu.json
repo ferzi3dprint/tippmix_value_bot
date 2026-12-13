@@ -2654,6 +2654,31 @@
   },
   "score": 1.0
  },
+ "pin:1641841016": {
+  "tm": {
+   "id": "322562124522004480",
+   "sport": "Labdarúgás",
+   "name": "U21Nagoya Grampus - U21Jubilo Iwata",
+   "home": "U21Nagoya Grampus",
+   "away": "U21Jubilo Iwata",
+   "home_pid": "314312514781999104",
+   "away_pid": "314312626176421888",
+   "tournament": "U21 Japán bajnokság",
+   "category": "Japán",
+   "tm_sport_id": "1",
+   "start": "2026-12-14T05:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641841016",
+   "startTime": "2026-12-14T05:00:00Z",
+   "participant1Name": "Nagoya Grampus",
+   "participant2Name": "Jubilo Iwata",
+   "tournamentName": "Japan - J League U21",
+   "tournamentId": 294942,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
  "pin:1642122775": {
   "tm": {
    "id": "322488420968505344",
@@ -3123,31 +3148,6 @@
    "sportName": "Soccer"
   },
   "score": 0.756
- },
- "pin:1641839321": {
-  "tm": {
-   "id": "322121651976216576",
-   "sport": "Labdarúgás",
-   "name": "Real Murcia 2 - Valencia 2",
-   "home": "Real Murcia 2",
-   "away": "Valencia 2",
-   "home_pid": "592784",
-   "away_pid": "67147",
-   "tournament": "Spanyol 4., 3. csoport",
-   "category": "Spanyolország",
-   "tm_sport_id": "1",
-   "start": "2026-12-13T17:45:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641839321",
-   "startTime": "2026-12-13T17:45:00Z",
-   "participant1Name": "Real Murcia Imperial",
-   "participant2Name": "Valencia Mestalla",
-   "tournamentName": "Spain - Segunda Federacion",
-   "tournamentId": 215547,
-   "sportName": "Soccer"
-  },
-  "score": 0.726
  },
  "pin:1641974846": {
   "tm": {
@@ -5114,27 +5114,6 @@
    "score": 1.0
   }
  },
- "pin:1642177733": {
-  "tm": null,
-  "fx": {
-   "fixtureId": "pin:1642177733",
-   "startTime": "2026-12-13T17:35:00Z",
-   "participant1Name": "Santiago Lora",
-   "participant2Name": "Pedro Liborio",
-   "tournamentName": "ATP Challenger",
-   "tournamentId": 0,
-   "sportName": "Tennis"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5731402,
-   "name": "Santiago Lora - P. Liborio",
-   "score": 1.0,
-   "home": "Santiago Lora",
-   "away": "P. Liborio",
-   "tournament": "La Paz-selejtező, férfi egyes"
-  }
- },
  "pin:1642177767": {
   "tm": null,
   "fx": {
@@ -5142,8 +5121,8 @@
    "startTime": "2026-12-14T04:00:00Z",
    "participant1Name": "Naoya Honda",
    "participant2Name": "Josip Simundza",
-   "tournamentName": "ATP Challenger",
-   "tournamentId": 0,
+   "tournamentName": "ATP Challenger Nonthaburi - Qualifiers",
+   "tournamentId": 233710,
    "sportName": "Tennis"
   },
   "score": 1.0,
@@ -5153,6 +5132,27 @@
    "score": 1.0,
    "home": "Naoya Honda",
    "away": "J. Simundza",
+   "tournament": "Nonthaburi-sel., férfi egyes"
+  }
+ },
+ "pin:1642179514": {
+  "tm": null,
+  "fx": {
+   "fixtureId": "pin:1642179514",
+   "startTime": "2026-12-14T04:30:00Z",
+   "participant1Name": "Jesse Delaney",
+   "participant2Name": "Kunanan Pantaratorn",
+   "tournamentName": "ATP Challenger Nonthaburi - Qualifiers",
+   "tournamentId": 233710,
+   "sportName": "Tennis"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5731878,
+   "name": "Jesse Delaney - K. Pantaratorn",
+   "score": 1.0,
+   "home": "Jesse Delaney",
+   "away": "K. Pantaratorn",
    "tournament": "Nonthaburi-sel., férfi egyes"
   }
  },
