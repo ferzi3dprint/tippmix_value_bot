@@ -1,220 +1,5 @@
 [
  {
-  "time": "2026-12-12T09:04:41.373506+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {
-    "pinnodds:Soccer": 798
-   },
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 618
-  },
-  "top_ev": [
-   "+1.2% Real Union Tenerife – Villaverde Norte · 1X2: Real Union Tenerife győz @1.15 (fair 1.137)",
-   "+0.3% LNZ Cserkaszi – Bukovina Csernovtszi · Gólszám 2: Több @1.4 (fair 1.396)",
-   "+0.2% Truong Tuoi Dong Nai – Ninh Binh · Gólszám 3: Kevesebb @1.63 (fair 1.627)",
-   "-0.2% Lamphun Warrior – Prachuap · Gólszám 2: Több @1.51 (fair 1.513)",
-   "-0.3% LNZ Cserkaszi – Bukovina Csernovtszi · Gólszám 2.5: Több @1.8 (fair 1.805)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 1,
-  "fast": true,
-  "fixtures_checked": 27,
-  "fixtures_both": 22,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 12,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "+2.8% Truong Tuoi Dong Nai – Ninh Binh · Gólszám 2.5: Kevesebb @2.17 (fair 2.111)",
-   "+1.0% Erzurumspor – Kasimpasa · Gólszám 2.75: Kevesebb @1.67 (fair 1.653)",
-   "+0.5% Erzurumspor – Kasimpasa · Gólszám 3.5: Kevesebb @1.33 (fair 1.324)",
-   "+0.2% Erzurumspor – Kasimpasa · Gólszám 2.25: Kevesebb @2.14 (fair 2.135)",
-   "+0.1% Erzurumspor – Kasimpasa · Gólszám 2.5: Kevesebb @1.85 (fair 1.847)"
-  ],
-  "snapshots": 27,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-12T09:09:41.373778+00:00",
-  "mode": "hu",
-  "settled": 1,
-  "rechecked": 1,
-  "boosts": 0,
-  "kit_prefetch": {},
-  "classic": {
-   "events": 978,
-   "paired": 519,
-   "classic_only": 34
-  },
-  "tippmix_matches": 2153,
-  "pinnacle_fixtures": 1417,
-  "paired": 932,
-  "by_sport": {
-   "Soccer": [
-    943,
-    552
-   ],
-   "Tennis": [
-    87,
-    0
-   ],
-   "Basketball": [
-    543,
-    306
-   ],
-   "Ice Hockey": [
-    128,
-    62
-   ],
-   "Handball": [
-    94,
-    0
-   ],
-   "Volleyball": [
-    177,
-    0
-   ],
-   "Table Tennis": [
-    26,
-    0
-   ],
-   "Cricket": [
-    34,
-    0
-   ],
-   "Badminton": [
-    14,
-    0
-   ],
-   "Darts": [
-    16,
-    0
-   ],
-   "Futsal": [
-    11,
-    0
-   ],
-   "Waterpolo": [
-    24,
-    0
-   ],
-   "ESport Counter-Strike": [
-    7,
-    0
-   ],
-   "ESport Dota": [
-    5,
-    0
-   ],
-   "ESport League of Legends": [
-    0,
-    0
-   ],
-   "eSoccer": [
-    37,
-    0
-   ],
-   "eBasketball": [
-    3,
-    0
-   ],
-   "American Football": [
-    0,
-    12
-   ],
-   "Boxing": [
-    0,
-    0
-   ],
-   "MMA": [
-    0,
-    0
-   ],
-   "Snooker": [
-    0,
-    0
-   ],
-   "Rugby": [
-    0,
-    0
-   ],
-   "Aussie Rules": [
-    0,
-    0
-   ],
-   "Squash": [
-    0,
-    0
-   ],
-   "Baseball": [
-    0,
-    0
-   ],
-   "Beach Volley": [
-    4,
-    0
-   ],
-   "Bandy": [
-    0,
-    0
-   ],
-   "Floorball": [
-    0,
-    0
-   ]
-  },
-  "live_ref": {
-   "kit": {
-    "pinnapi:Basketball": 439
-   },
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 920
-  },
-  "top_ev": [
-   "+9.9% Al-Arabi Irbid – Ramtha · Gólszám 2: Több @1.77 (fair 1.61)",
-   "+9.2% Trnava – Ruzomberok · 1X2: Ruzomberok győz @5.25 (fair 4.81)",
-   "+8.8% Al-Shabab Kuvait – Al-Arabi (KUW) · Gólszám 3: Kevesebb @1.96 (fair 1.802)",
-   "+8.6% Inter Kashi FC – Northeast Utd. · Gólszám 3: Több @2.85 (fair 2.624)",
-   "+8.5% Sturm Graz 2 – SV Austria Salzburg · Gólszám 3: Több @2.13 (fair 1.964)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 3,
-  "fast": false,
-  "fixtures_checked": 200,
-  "fixtures_both": 162,
-  "rejected_mismatch": 0,
-  "candidates": 33,
-  "steam_fixtures": 0,
-  "classic_checked": 135,
-  "classic_candidates": 20,
-  "top_ev_classic": [
-   "+14.4% Trnava – Ruzomberok · 1X2: Ruzomberok győz @5.5 (fair 4.81)",
-   "+8.9% Al-Shabab Kuvait – Al-Arabi (KUW) · Gólszám 3.5: Kevesebb @1.65 (fair 1.514)",
-   "+8.9% Al-Shabab Kuvait – Al-Arabi (KUW) · Gólszám 2.5: Kevesebb @2.56 (fair 2.35)",
-   "+7.0% Roma – Internazionale · Gólszám 3: Kevesebb @2.03 (fair 1.896)",
-   "+6.4% Al-Ettifaq – Al-Hazem · Gólszám 3: Kevesebb @1.79 (fair 1.683)"
-  ],
-  "replayed": 0,
-  "replay_due": 0,
-  "replay_bets": 0,
-  "snapshots": 0,
-  "placed": 1,
-  "not_executable": 0,
-  "api_calls": 4,
-  "free_calls": 0
- },
- {
   "time": "2026-12-12T09:15:49.181184+00:00",
   "mode": "hu",
   "settled": 0,
@@ -20873,6 +20658,92 @@
   "replay_bets": 0,
   "snapshots": 0,
   "placed": 0,
+  "not_executable": 0,
+  "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-13T10:17:32.595612+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 786
+  },
+  "top_ev": [
+   "-0.2% FK BSK Banja Luka – Borac Banja Luka · 1X2: Borac Banja Luka győz @1.15 (fair 1.153)",
+   "-0.5% Sporting CP 2 – Académica · 1X2: Sporting CP 2 győz @1.95 (fair 1.959)",
+   "-0.5% Lazio – Roma · Ázsiai hendikep: Roma (+0.5) @1.39 (fair 1.397)",
+   "-0.7% PSV – Telstar · 1X2: PSV győz @1.15 (fair 1.158)",
+   "-0.9% Crystal Palace – Manchester City · 1X2: Manchester City győz @1.1 (fair 1.11)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 8,
+  "fast": true,
+  "fixtures_checked": 163,
+  "fixtures_both": 128,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 47,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "+0.1% Granada – Ath. Bilbao · Gólszám 3.25: Kevesebb @1.46 (fair 1.458)",
+   "-0.6% Sassuolo – Lazio · Gólszám 3.5: Kevesebb @1.46 (fair 1.469)",
+   "-0.8% Granada – Ath. Bilbao · Gólszám 3: Kevesebb @1.57 (fair 1.583)",
+   "-0.9% Sassuolo – Lazio · Gólszám 3.25: Kevesebb @1.56 (fair 1.574)",
+   "-0.9% Sporting CP 2 – Académica · Gólszám 3.5: Kevesebb @1.36 (fair 1.373)"
+  ],
+  "snapshots": 163,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-13T10:22:32.596225+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 1,
+  "live_ref": {
+   "kit": {
+    "pinnodds:Soccer": 900
+   },
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 781
+  },
+  "top_ev": [
+   "+1.6% Lazio – Roma · Ázsiai hendikep: Roma (+0.5) @1.39 (fair 1.368)",
+   "+0.7% Lazio – Roma · Ázsiai hendikep: Roma (-0) @1.62 (fair 1.609)",
+   "+0.5% Szileksz Kratovo – Arsimi · Ázsiai hendikep: Szileksz Kratovo (-1.5) @1.92 (fair 1.91)",
+   "+0.0% PSV – Telstar · Gólszám 2.5: Több @1.21 (fair 1.21)",
+   "-0.1% Lazio – Roma · 1X2: Roma győz @2.23 (fair 2.233)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 8,
+  "fast": true,
+  "fixtures_checked": 163,
+  "fixtures_both": 128,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 47,
+  "classic_candidates": 2,
+  "top_ev_classic": [
+   "+5.7% Shaanxi Loongs Brave Tigers – Qingdao Eagles · Hendikep (hosszabbítással): Shaanxi Loongs Brave Tigers (-11.5) @1.91 (fair 1.807)",
+   "+3.7% Shaanxi Loongs Brave Tigers – Qingdao Eagles · Hendikep (hosszabbítással): Shaanxi Loongs Brave Tigers (-10.5) @1.76 (fair 1.697)",
+   "+0.1% Granada – Ath. Bilbao · Gólszám 3.25: Kevesebb @1.46 (fair 1.458)",
+   "-0.4% Shaanxi Loongs Brave Tigers – Qingdao Eagles · Győztes (hosszabbítással): Shaanxi Loongs Brave Tigers győz @1.12 (fair 1.124)",
+   "-0.6% Sassuolo – Lazio · Gólszám 3.5: Kevesebb @1.46 (fair 1.469)"
+  ],
+  "snapshots": 163,
+  "placed": 1,
   "not_executable": 0,
   "api_calls": 3,
   "free_calls": 0
