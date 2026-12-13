@@ -1,47 +1,5 @@
 [
  {
-  "time": "2026-12-12T10:18:04.564894+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 2,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 916
-  },
-  "top_ev": [
-   "+17.5% U20Lukko – U20Kiekko-Espoo · Győztes (hosszabbítással): U20Kiekko-Espoo győz @2.62 (fair 2.23)",
-   "+17.0% Hai Phong – Bac Ninh · Ázsiai hendikep: Bac Ninh (-0) @3.3 (fair 2.82)",
-   "+16.4% Hai Phong – Bac Ninh · 1X2: Bac Ninh győz @4.4 (fair 3.78)",
-   "+15.9% U20Mountfield HK – U20Sparta Praha · Hendikep (rendes játékidő): U20Mountfield HK (+0) @2.36 (fair 2.037)",
-   "+9.0% Hai Phong – Bac Ninh · Ázsiai hendikep: Bac Ninh (+0.5) @2.06 (fair 1.891)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 1,
-  "fast": true,
-  "fixtures_checked": 55,
-  "fixtures_both": 41,
-  "rejected_mismatch": 0,
-  "candidates": 3,
-  "steam_fixtures": 0,
-  "classic_checked": 32,
-  "classic_candidates": 4,
-  "top_ev_classic": [
-   "+8.5% Hai Phong – Bac Ninh · 1X2: Bac Ninh győz @4.1 (fair 3.78)",
-   "+4.9% ASA Aarhus – Köge · Ázsiai hendikep: Köge (-1.75) @1.47 (fair 1.401)",
-   "+3.0% Zhejiang Golden Bulls – Liaoning Flying Leopards · Győztes (hosszabbítással): Zhejiang Golden Bulls győz @1.33 (fair 1.291)",
-   "+3.0% ASA Aarhus – Köge · Ázsiai hendikep: Köge (-2.25) @1.79 (fair 1.738)",
-   "+1.8% Midtjylland – Hjörring · Gólszám 3: Kevesebb @1.7 (fair 1.669)"
-  ],
-  "snapshots": 55,
-  "placed": 2,
-  "not_executable": 0,
-  "api_calls": 3,
-  "free_calls": 0
- },
- {
   "time": "2026-12-12T10:23:04.565268+00:00",
   "mode": "hu",
   "settled": 0,
@@ -20759,6 +20717,50 @@
    "-1.6% Al-Khaleej Khor Fakkan – Ajman · Gólszám 4.5: Kevesebb @1.2 (fair 1.219)",
    "-1.7% FK BSK Banja Luka – Borac Banja Luka · Gólszám 2.5: Kevesebb @2.2 (fair 2.239)",
    "-1.7% Manchester Utd. – Brighton · Gólszám 3.25: Kevesebb @1.54 (fair 1.567)"
+  ],
+  "snapshots": 111,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-13T11:24:21.704797+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "soccer": 997,
+    "tennis": 80,
+    "paired": 0
+   },
+   "live_fixtures": 510
+  },
+  "top_ev": [
+   "+4.7% FK BSK Banja Luka – Borac Banja Luka · Ázsiai hendikep: FK BSK Banja Luka (+2) @1.64 (fair 1.566)",
+   "+1.0% Atl. Madrid – Valencia · 1X2: Atl. Madrid győz @1.43 (fair 1.416)",
+   "-0.3% Stade Tunisien – Esperance de Tunis · 1X2: Döntetlen @2.62 (fair 2.628)",
+   "-0.8% Al-Zawraa – Newroz · Gólszám 2: Több @1.72 (fair 1.734)",
+   "-0.9% Atl. Madrid – Valencia · Ázsiai hendikep: Atl. Madrid (-0.5) @1.4 (fair 1.412)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 21,
+  "fast": true,
+  "fixtures_checked": 111,
+  "fixtures_both": 86,
+  "rejected_mismatch": 0,
+  "candidates": 1,
+  "steam_fixtures": 0,
+  "classic_checked": 36,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "+1.4% FK BSK Banja Luka – Borac Banja Luka · Gólszám 3.5: Kevesebb @1.49 (fair 1.469)",
+   "+0.0% FK BSK Banja Luka – Borac Banja Luka · Gólszám 2.5: Kevesebb @2.24 (fair 2.239)",
+   "-1.1% Manchester Utd. – Brighton · Gólszám 3.5: Kevesebb @1.45 (fair 1.466)",
+   "-1.3% Garudayaksa – Dewa Utd. · Gólszám 4.5: Kevesebb @1.21 (fair 1.226)",
+   "-1.5% FK BSK Banja Luka – Borac Banja Luka · 1X2: Borac Banja Luka győz @1.18 (fair 1.198)"
   ],
   "snapshots": 111,
   "placed": 0,
