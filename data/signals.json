@@ -10248,11 +10248,11 @@
   "band": "1.50–1.80",
   "trigger": "normál",
   "bet": false,
-  "closing_fair_prob": 0.59734,
-  "closing_fair_odds": 1.674,
-  "closing_sharp_odds": 1.591,
-  "closing_at": "2026-12-12T04:57:10.126925+00:00",
-  "clv": 0.05729
+  "closing_fair_prob": 0.48531,
+  "closing_fair_odds": 2.061,
+  "closing_sharp_odds": 1.934,
+  "closing_at": "2026-12-13T04:51:26.377169+00:00",
+  "clv": -0.14101
  },
  {
   "fixture_id": "pin:1641812267",
@@ -10270,11 +10270,11 @@
   "band": "1.80–2.10",
   "trigger": "normál",
   "bet": false,
-  "closing_fair_prob": 0.50218,
-  "closing_fair_odds": 1.991,
-  "closing_sharp_odds": 1.877,
-  "closing_at": "2026-12-12T04:57:10.126925+00:00",
-  "clv": 0.03951
+  "closing_fair_prob": 0.39479,
+  "closing_fair_odds": 2.533,
+  "closing_sharp_odds": 2.28,
+  "closing_at": "2026-12-13T04:51:26.377169+00:00",
+  "clv": -0.18278
  },
  {
   "fixture_id": "pin:1641812267",
@@ -10292,11 +10292,11 @@
   "band": "1.80–2.10",
   "trigger": "normál",
   "bet": false,
-  "closing_fair_prob": 0.55789,
-  "closing_fair_odds": 1.792,
-  "closing_sharp_odds": 1.694,
-  "closing_at": "2026-12-12T04:57:10.126925+00:00",
-  "clv": 0.05441
+  "closing_fair_prob": 0.44005,
+  "closing_fair_odds": 2.272,
+  "closing_sharp_odds": 2.1,
+  "closing_at": "2026-12-13T04:51:26.377169+00:00",
+  "clv": -0.16831
  },
  {
   "fixture_id": "pin:1641812267",
@@ -10314,11 +10314,11 @@
   "band": "1.50–1.80",
   "trigger": "normál",
   "bet": false,
-  "closing_fair_prob": 0.62868,
-  "closing_fair_odds": 1.591,
-  "closing_sharp_odds": 1.51,
-  "closing_at": "2026-12-12T04:57:10.126925+00:00",
-  "clv": 0.06875
+  "closing_fair_prob": 0.4955,
+  "closing_fair_odds": 2.018,
+  "closing_sharp_odds": 1.9,
+  "closing_at": "2026-12-13T04:51:26.377169+00:00",
+  "clv": -0.15765
  },
  {
   "fixture_id": "pin:1641797886",
@@ -10508,7 +10508,12 @@
   "ev": 0.02491,
   "band": "1.30–1.50",
   "trigger": "normál",
-  "bet": false
+  "bet": false,
+  "closing_fair_prob": 0.59019,
+  "closing_fair_odds": 1.694,
+  "closing_sharp_odds": 1.598,
+  "closing_at": "2026-12-13T04:51:26.377169+00:00",
+  "clv": -0.12062
  },
  {
   "fixture_id": "pin:1641812267",
@@ -15308,5 +15313,22 @@
   "closing_sharp_odds": 1.694,
   "closing_at": "2026-12-12T15:39:49.936796+00:00",
   "clv": -0.10561
+ },
+ {
+  "fixture_id": "pin:1641819694",
+  "market_id": 1088,
+  "outcome_id": 1088,
+  "first_at": "2026-12-13T04:51:26.377169+00:00",
+  "start": "2026-12-13T12:00:00Z",
+  "home": "FK BSK Banja Luka",
+  "away": "Borac Banja Luka",
+  "tournament": "Bosnyák bajnokság",
+  "label": "Ázsiai hendikep: FK BSK Banja Luka (+2)",
+  "odds": 1.89,
+  "fair_prob": 0.54838,
+  "ev": 0.03644,
+  "band": "1.80–2.10",
+  "trigger": "normál",
+  "bet": false
  }
 ]
