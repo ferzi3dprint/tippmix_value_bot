@@ -10335,7 +10335,12 @@
   "ev": 0.06687,
   "band": "1.80–2.10",
   "trigger": "normál",
-  "bet": false
+  "bet": false,
+  "closing_fair_prob": 0.4542,
+  "closing_fair_odds": 2.202,
+  "closing_sharp_odds": 2.13,
+  "closing_at": "2026-12-13T05:11:56.120152+00:00",
+  "clv": -0.05526
  },
  {
   "fixture_id": "pin:1641797886",
@@ -10352,7 +10357,12 @@
   "ev": 0.0412,
   "band": "1.30–1.50",
   "trigger": "normál",
-  "bet": false
+  "bet": false,
+  "closing_fair_prob": 0.66205,
+  "closing_fair_odds": 1.51,
+  "closing_sharp_odds": 1.471,
+  "closing_at": "2026-12-13T05:11:56.120152+00:00",
+  "clv": -0.01354
  },
  {
   "fixture_id": "pin:1641755138",
@@ -15328,6 +15338,40 @@
   "fair_prob": 0.54838,
   "ev": 0.03644,
   "band": "1.80–2.10",
+  "trigger": "normál",
+  "bet": false
+ },
+ {
+  "fixture_id": "pin:1641797886",
+  "market_id": 108,
+  "outcome_id": 108,
+  "first_at": "2026-12-13T05:11:56.120152+00:00",
+  "start": "2026-12-13T14:00:00Z",
+  "home": "Jablonec",
+  "away": "Bohemians 1905",
+  "tournament": "Cseh bajnokság",
+  "label": "Gólszám 1.5: Több",
+  "odds": 1.29,
+  "fair_prob": 0.79175,
+  "ev": 0.02136,
+  "band": "1.00–1.30",
+  "trigger": "normál",
+  "bet": false
+ },
+ {
+  "fixture_id": "pin:1641797886",
+  "market_id": 10168,
+  "outcome_id": 10168,
+  "first_at": "2026-12-13T05:11:56.120152+00:00",
+  "start": "2026-12-13T14:00:00Z",
+  "home": "Jablonec",
+  "away": "Bohemians 1905",
+  "tournament": "Cseh bajnokság",
+  "label": "Gólszám 2: Több",
+  "odds": 1.44,
+  "fair_prob": 0.71222,
+  "ev": 0.0256,
+  "band": "1.30–1.50",
   "trigger": "normál",
   "bet": false
  }
