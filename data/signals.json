@@ -10251,7 +10251,7 @@
   "closing_fair_prob": 0.52644,
   "closing_fair_odds": 1.9,
   "closing_sharp_odds": 1.813,
-  "closing_at": "2026-12-13T11:34:21.705500+00:00",
+  "closing_at": "2026-12-13T11:54:21.705619+00:00",
   "clv": -0.0682
  },
  {
@@ -10273,7 +10273,7 @@
   "closing_fair_prob": 0.46707,
   "closing_fair_odds": 2.141,
   "closing_sharp_odds": 2.01,
-  "closing_at": "2026-12-13T11:34:21.705500+00:00",
+  "closing_at": "2026-12-13T11:54:21.705619+00:00",
   "clv": -0.03316
  },
  {
@@ -10295,7 +10295,7 @@
   "closing_fair_prob": 0.51954,
   "closing_fair_odds": 1.925,
   "closing_sharp_odds": 1.8333,
-  "closing_at": "2026-12-13T11:34:21.705500+00:00",
+  "closing_at": "2026-12-13T11:54:21.705619+00:00",
   "clv": -0.01808
  },
  {
@@ -10317,7 +10317,7 @@
   "closing_fair_prob": 0.58469,
   "closing_fair_odds": 1.71,
   "closing_sharp_odds": 1.632,
-  "closing_at": "2026-12-13T11:34:21.705500+00:00",
+  "closing_at": "2026-12-13T11:54:21.705619+00:00",
   "clv": -0.00602
  },
  {
@@ -10339,7 +10339,7 @@
   "closing_fair_prob": 0.42709,
   "closing_fair_odds": 2.341,
   "closing_sharp_odds": 2.19,
-  "closing_at": "2026-12-13T11:34:21.705500+00:00",
+  "closing_at": "2026-12-13T11:54:21.705619+00:00",
   "clv": -0.11165
  },
  {
@@ -10361,7 +10361,7 @@
   "closing_fair_prob": 0.60432,
   "closing_fair_odds": 1.655,
   "closing_sharp_odds": 1.546,
-  "closing_at": "2026-12-13T11:34:21.705500+00:00",
+  "closing_at": "2026-12-13T11:54:21.705619+00:00",
   "clv": -0.09956
  },
  {
@@ -10522,7 +10522,7 @@
   "closing_fair_prob": 0.62761,
   "closing_fair_odds": 1.593,
   "closing_sharp_odds": 1.52,
-  "closing_at": "2026-12-13T11:34:21.705500+00:00",
+  "closing_at": "2026-12-13T11:54:21.705619+00:00",
   "clv": -0.06486
  },
  {
@@ -10544,7 +10544,7 @@
   "closing_fair_prob": 0.31499,
   "closing_fair_odds": 3.175,
   "closing_sharp_odds": 2.8,
-  "closing_at": "2026-12-13T11:34:21.705500+00:00",
+  "closing_at": "2026-12-13T11:54:21.705619+00:00",
   "clv": -0.02354
  },
  {
@@ -15348,7 +15348,7 @@
   "closing_fair_prob": 0.57185,
   "closing_fair_odds": 1.749,
   "closing_sharp_odds": 1.666,
-  "closing_at": "2026-12-13T11:34:21.705500+00:00",
+  "closing_at": "2026-12-13T11:39:21.706142+00:00",
   "clv": 0.08079
  },
  {
@@ -15370,7 +15370,7 @@
   "closing_fair_prob": 0.78833,
   "closing_fair_odds": 1.268,
   "closing_sharp_odds": 1.211,
-  "closing_at": "2026-12-13T11:34:21.705500+00:00",
+  "closing_at": "2026-12-13T11:54:21.705619+00:00",
   "clv": 0.01695
  },
  {
@@ -15516,6 +15516,23 @@
   "fair_prob": 0.72344,
   "ev": 0.02005,
   "band": "1.30–1.50",
+  "trigger": "normál",
+  "bet": false
+ },
+ {
+  "fixture_id": "pin:1641819767",
+  "market_id": 151,
+  "outcome_id": 152,
+  "first_at": "2026-12-13T11:54:21.705619+00:00",
+  "start": "2026-12-13T14:15:00Z",
+  "home": "Slovan Bratislava",
+  "away": "Zilina",
+  "tournament": "Szlovák bajnokság",
+  "label": "Győztes (hosszabbítással): Zilina győz",
+  "odds": 2.4,
+  "fair_prob": 0.43349,
+  "ev": 0.04038,
+  "band": "2.10–2.50",
   "trigger": "normál",
   "bet": false
  }
