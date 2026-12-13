@@ -12713,7 +12713,7 @@
  {
   "id": "6e73a19428",
   "placed_at": "2026-12-13T16:11:52.437114+00:00",
-  "status": "open",
+  "status": "settled",
   "exec_status": "ok",
   "fixture_id": "pin:1641857899",
   "sport": "Ice Hockey",
@@ -12755,7 +12755,12 @@
   "closing_fair_odds": 1.965,
   "closing_sharp_odds": 1.84,
   "closing_at": "2026-12-13T16:34:03.603322+00:00",
-  "clv": 0.04322
+  "clv": 0.04322,
+  "result": "LOSE",
+  "payout": 0.0,
+  "profit": -1100.0,
+  "settled_at": "2026-12-13T22:59:36.761267+00:00",
+  "settled_by": "tippmix"
  },
  {
   "id": "3b0cd0a557",
