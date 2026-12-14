@@ -1,49 +1,5 @@
 [
  {
-  "time": "2026-12-13T07:37:32.592099+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {
-    "pinnodds:Soccer": 891
-   },
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 589
-  },
-  "top_ev": [
-   "-2.1% Hertha Wels – St. Pölten · 1X2: St. Pölten győz @1.82 (fair 1.859)",
-   "-2.5% Western Sydney Wanderers – Wellington Phoenix · Gólszám 1.5: Több @1.2 (fair 1.231)",
-   "-2.6% Western Sydney Wanderers – Wellington Phoenix · 1X2: Western Sydney Wanderers győz @1.9 (fair 1.95)",
-   "-3.1% Western Sydney Wanderers – Wellington Phoenix · Ázsiai hendikep: Western Sydney Wanderers (+0.5) @1.26 (fair 1.301)",
-   "-3.3% Hertha Wels – St. Pölten · Gólszám 4.5: Kevesebb @1.14 (fair 1.179)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 4,
-  "fast": true,
-  "fixtures_checked": 23,
-  "fixtures_both": 11,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 5,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-0.8% A. Kucmova – Min Liu · Győztes: A. Kucmova győz @1.03 (fair 1.039)",
-   "-2.2% Hertha Wels – St. Pölten · Gólszám 3.5: Kevesebb @1.42 (fair 1.451)",
-   "-2.3% Hertha Wels – St. Pölten · Gólszám 3.25: Kevesebb @1.51 (fair 1.545)",
-   "-3.1% Hertha Wels – St. Pölten · Gólszám 3: Kevesebb @1.63 (fair 1.683)",
-   "-3.4% Western Sydney Wanderers – Wellington Phoenix · Gólszám 4.5: Kevesebb @1.18 (fair 1.222)"
-  ],
-  "snapshots": 23,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-13T07:42:32.592159+00:00",
   "mode": "hu",
   "settled": 0,
@@ -22259,6 +22215,36 @@
   "placed": 0,
   "not_executable": 0,
   "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-14T08:44:59.203240+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 21
+  },
+  "top_ev": [],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 7,
+  "fixtures_both": 0,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 0,
+  "classic_candidates": 0,
+  "top_ev_classic": [],
+  "snapshots": 7,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
   "free_calls": 0
  }
 ]
