@@ -15802,7 +15802,7 @@
   "closing_fair_prob": 0.68586,
   "closing_fair_odds": 1.458,
   "closing_sharp_odds": 1.4,
-  "closing_at": "2026-12-14T08:39:59.203059+00:00",
+  "closing_at": "2026-12-14T10:20:24.320609+00:00",
   "clv": 0.02192
  },
  {
@@ -15821,11 +15821,11 @@
   "band": "1.80–2.10",
   "trigger": "normál",
   "bet": true,
-  "closing_fair_prob": 0.55411,
+  "closing_fair_prob": 0.55406,
   "closing_fair_odds": 1.805,
-  "closing_sharp_odds": 1.714,
-  "closing_at": "2026-12-14T08:39:59.203059+00:00",
-  "clv": 0.04174
+  "closing_sharp_odds": 1.7143,
+  "closing_at": "2026-12-14T10:20:24.320609+00:00",
+  "clv": 0.04163
  },
  {
   "fixture_id": "pin:1642029361",
@@ -15848,5 +15848,22 @@
   "closing_sharp_odds": 1.826,
   "closing_at": "2026-12-14T08:39:59.203059+00:00",
   "clv": -0.02957
+ },
+ {
+  "fixture_id": "pin:1641826477",
+  "market_id": 1012,
+  "outcome_id": 1012,
+  "first_at": "2026-12-14T10:20:24.320609+00:00",
+  "start": "2026-12-14T15:00:00Z",
+  "home": "Inter Lagos",
+  "away": "Rivers Utd.",
+  "tournament": "Nigériai bajnokság",
+  "label": "Gólszám 3.5: Több",
+  "odds": 2.08,
+  "fair_prob": 0.5,
+  "ev": 0.04,
+  "band": "1.80–2.10",
+  "trigger": "normál",
+  "bet": true
  }
 ]
