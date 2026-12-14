@@ -1,306 +1,5 @@
 [
  {
-  "time": "2026-12-13T08:22:32.593126+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {
-    "pinnodds:Soccer": 910
-   },
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 797
-  },
-  "top_ev": [
-   "-1.7% Marsaxlokk – Floriana · Gólszám 2: Több @1.31 (fair 1.333)",
-   "-2.4% Hertha Wels – St. Pölten · 1X2: St. Pölten győz @1.82 (fair 1.865)",
-   "-3.2% Elazigspor – Musspor · Gólszám 2: Több @1.31 (fair 1.353)",
-   "-3.3% Hertha Wels – St. Pölten · Gólszám 4.5: Kevesebb @1.14 (fair 1.178)",
-   "-3.3% 1461 Trabzon – Beyoglu Yeni Carsi · Gólszám 2: Több @1.38 (fair 1.427)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 13,
-  "fast": true,
-  "fixtures_checked": 41,
-  "fixtures_both": 32,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 8,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-2.0% Hertha Wels – St. Pölten · Gólszám 3.5: Kevesebb @1.42 (fair 1.449)",
-   "-2.1% Hertha Wels – St. Pölten · Gólszám 3.25: Kevesebb @1.51 (fair 1.542)",
-   "-2.9% Hertha Wels – St. Pölten · Gólszám 3: Kevesebb @1.63 (fair 1.678)",
-   "-3.3% Szpartak Várna – Dobrudzsa Dobrics · Ázsiai hendikep: Szpartak Várna (-2.5) @2.02 (fair 2.088)",
-   "-3.4% Yankey Engineering – Taoyuan Pilots · Győztes (hosszabbítással): Yankey Engineering győz @1.32 (fair 1.367)"
-  ],
-  "snapshots": 41,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-13T08:27:32.593669+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {
-    "pinnapi:Cricket": 3
-   },
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 594
-  },
-  "top_ev": [
-   "+3.1% Trabzonspor – Fenerbahce · Ázsiai hendikep: Fenerbahce (-1) @1.95 (fair 1.891)",
-   "-1.7% Marsaxlokk – Floriana · Gólszám 2: Több @1.31 (fair 1.333)",
-   "-2.4% Hertha Wels – St. Pölten · 1X2: St. Pölten győz @1.82 (fair 1.865)",
-   "-3.2% Elazigspor – Musspor · Gólszám 2: Több @1.31 (fair 1.353)",
-   "-3.3% Hertha Wels – St. Pölten · Gólszám 4.5: Kevesebb @1.14 (fair 1.178)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 13,
-  "fast": true,
-  "fixtures_checked": 41,
-  "fixtures_both": 32,
-  "rejected_mismatch": 0,
-  "candidates": 1,
-  "steam_fixtures": 0,
-  "classic_checked": 4,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-2.0% Hertha Wels – St. Pölten · Gólszám 3.5: Kevesebb @1.42 (fair 1.449)",
-   "-2.1% Hertha Wels – St. Pölten · Gólszám 3.25: Kevesebb @1.51 (fair 1.542)",
-   "-2.9% Hertha Wels – St. Pölten · Gólszám 3: Kevesebb @1.63 (fair 1.678)",
-   "-3.3% Szpartak Várna – Dobrudzsa Dobrics · Ázsiai hendikep: Szpartak Várna (-2.5) @2.02 (fair 2.088)",
-   "-3.8% Hertha Wels – St. Pölten · Gólszám 2.75: Kevesebb @1.85 (fair 1.924)"
-  ],
-  "snapshots": 41,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-13T08:32:32.593242+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "boosts": 0,
-  "kit_prefetch": {},
-  "classic": {
-   "events": 619,
-   "paired": 337,
-   "classic_only": 35
-  },
-  "tippmix_matches": 1448,
-  "pinnacle_fixtures": 1437,
-  "paired": 896,
-  "by_sport": {
-   "Soccer": [
-    719,
-    589
-   ],
-   "Tennis": [
-    58,
-    9
-   ],
-   "Basketball": [
-    276,
-    205
-   ],
-   "Ice Hockey": [
-    76,
-    74
-   ],
-   "Handball": [
-    43,
-    0
-   ],
-   "Volleyball": [
-    106,
-    0
-   ],
-   "Table Tennis": [
-    41,
-    0
-   ],
-   "Cricket": [
-    14,
-    1
-   ],
-   "Badminton": [
-    6,
-    0
-   ],
-   "Darts": [
-    27,
-    0
-   ],
-   "Futsal": [
-    13,
-    0
-   ],
-   "Waterpolo": [
-    13,
-    0
-   ],
-   "ESport Counter-Strike": [
-    8,
-    0
-   ],
-   "ESport Dota": [
-    10,
-    0
-   ],
-   "ESport League of Legends": [
-    0,
-    0
-   ],
-   "eSoccer": [
-    36,
-    0
-   ],
-   "eBasketball": [
-    2,
-    0
-   ],
-   "American Football": [
-    0,
-    13
-   ],
-   "Boxing": [
-    0,
-    0
-   ],
-   "MMA": [
-    0,
-    0
-   ],
-   "Snooker": [
-    0,
-    0
-   ],
-   "Rugby": [
-    0,
-    5
-   ],
-   "Aussie Rules": [
-    0,
-    0
-   ],
-   "Squash": [
-    0,
-    0
-   ],
-   "Baseball": [
-    0,
-    0
-   ],
-   "Beach Volley": [
-    0,
-    0
-   ],
-   "Bandy": [
-    0,
-    0
-   ],
-   "Floorball": [
-    0,
-    0
-   ]
-  },
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 595
-  },
-  "top_ev": [
-   "+1.2% Atl. Madrid – Valencia · Ázsiai hendikep: Valencia (+2) @1.38 (fair 1.364)",
-   "-0.1% Antoniano – Las Palmas 2 · Ázsiai hendikep: Antoniano (+0) @1.34 (fair 1.341)",
-   "-0.7% Lazio – Roma · Ázsiai hendikep: Roma (+0.5) @1.39 (fair 1.4)",
-   "-1.1% Crystal Palace – Manchester City · 1X2: Manchester City győz @1.12 (fair 1.132)",
-   "-1.2% Lazio – Roma · Gólszám 2: Több @1.28 (fair 1.296)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 27,
-  "fast": false,
-  "fixtures_checked": 200,
-  "fixtures_both": 199,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 52,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "+0.2% Granada – Ath. Bilbao · Gólszám 3.25: Kevesebb @1.46 (fair 1.457)",
-   "-0.6% Crystal Palace – Manchester City · Gólszám 4.75: Kevesebb @1.44 (fair 1.449)",
-   "-0.7% Sporting CP 2 – Académica · Gólszám 3.5: Kevesebb @1.35 (fair 1.359)",
-   "-0.7% Boluspor – Istanbulspor · Gólszám 3: Kevesebb @1.48 (fair 1.491)",
-   "-0.7% Granada – Ath. Bilbao · Gólszám 3: Kevesebb @1.57 (fair 1.582)"
-  ],
-  "replayed": 0,
-  "replay_due": 0,
-  "replay_bets": 0,
-  "snapshots": 0,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 3,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-13T08:37:32.593374+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {
-    "pinnodds:Soccer": 904
-   },
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 590
-  },
-  "top_ev": [
-   "+10.0% SSD Ferentino Calcio – Real San Basilio 1960 · Gólszám 3: Több @2.22 (fair 2.018)",
-   "-1.1% Bandirmaspor – Kayserispor · 1X2: Kayserispor győz @1.66 (fair 1.679)",
-   "-1.4% Eibar 2 – Sestao River · 1X2: Döntetlen @3.0 (fair 3.043)",
-   "-1.7% St. Andrews FC – Zurrieq · Gólszám 3: Kevesebb @1.58 (fair 1.607)",
-   "-1.7% Marsaxlokk – Floriana · Gólszám 2: Több @1.31 (fair 1.333)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 13,
-  "fast": true,
-  "fixtures_checked": 59,
-  "fixtures_both": 50,
-  "rejected_mismatch": 0,
-  "candidates": 1,
-  "steam_fixtures": 0,
-  "classic_checked": 8,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-0.7% Boluspor – Istanbulspor · Gólszám 3: Kevesebb @1.48 (fair 1.491)",
-   "-0.9% Boluspor – Istanbulspor · Gólszám 3.5: Kevesebb @1.33 (fair 1.342)",
-   "-1.9% Bandirmaspor – Kayserispor · Ázsiai hendikep: Kayserispor (-0.5) @1.65 (fair 1.682)",
-   "-2.0% Hertha Wels – St. Pölten · Gólszám 3.5: Kevesebb @1.42 (fair 1.449)",
-   "-2.1% Hertha Wels – St. Pölten · Gólszám 3.25: Kevesebb @1.51 (fair 1.542)"
-  ],
-  "snapshots": 59,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-13T08:42:32.593453+00:00",
   "mode": "hu",
   "settled": 0,
@@ -22226,6 +21925,305 @@
    "-1.6% Doncaster – Oxford Utd. · Gólszám 4.5: Kevesebb @1.19 (fair 1.21)",
    "-1.7% Adelaide Utd. – Brisbane Roar · Gólszám 4.5: Kevesebb @1.24 (fair 1.261)",
    "-1.9% Adelaide Utd. – Brisbane Roar · Gólszám 3.25: Kevesebb @1.75 (fair 1.783)"
+  ],
+  "replayed": 0,
+  "replay_due": 0,
+  "replay_bets": 0,
+  "snapshots": 0,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-14T09:25:24.319330+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 157
+  },
+  "top_ev": [
+   "-1.7% Obolon Kijev – Episzentr Kamjanec-Podilszkij · 1X2: Episzentr Kamjanec-Podilszkij győz @2.16 (fair 2.198)",
+   "-2.3% Ararat-Armenia – Ararat Jereván · 1X2: Ararat-Armenia győz @1.22 (fair 1.249)",
+   "-2.7% Obolon Kijev – Episzentr Kamjanec-Podilszkij · Ázsiai hendikep: Episzentr Kamjanec-Podilszkij (-0) @1.49 (fair 1.532)",
+   "-3.3% Obolon Kijev – Episzentr Kamjanec-Podilszkij · Ázsiai hendikep: Episzentr Kamjanec-Podilszkij (+0.5) @1.27 (fair 1.313)",
+   "-3.7% Van Csarencavan – Alashkert Jereván · Gólszám 3.5: Kevesebb @1.44 (fair 1.496)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 3,
+  "fast": true,
+  "fixtures_checked": 10,
+  "fixtures_both": 7,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 3,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-2.3% Ararat-Armenia – Ararat Jereván · 1X2: Ararat-Armenia győz @1.22 (fair 1.249)",
+   "-2.4% Van Csarencavan – Alashkert Jereván · Gólszám 3.5: Kevesebb @1.46 (fair 1.496)",
+   "-3.4% Obolon Kijev – Episzentr Kamjanec-Podilszkij · Ázsiai hendikep: Episzentr Kamjanec-Podilszkij (-0.25) @1.8 (fair 1.863)",
+   "-4.1% Obolon Kijev – Episzentr Kamjanec-Podilszkij · Gólszám 3: Kevesebb @1.27 (fair 1.324)",
+   "-4.5% Obolon Kijev – Episzentr Kamjanec-Podilszkij · Gólszám 2.75: Kevesebb @1.42 (fair 1.487)"
+  ],
+  "snapshots": 10,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-14T09:30:24.319531+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnapi:Basketball": 126
+   },
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 218
+  },
+  "top_ev": [
+   "-1.7% Obolon Kijev – Episzentr Kamjanec-Podilszkij · 1X2: Episzentr Kamjanec-Podilszkij győz @2.16 (fair 2.198)",
+   "-2.3% Ararat-Armenia – Ararat Jereván · 1X2: Ararat-Armenia győz @1.22 (fair 1.249)",
+   "-2.7% Obolon Kijev – Episzentr Kamjanec-Podilszkij · Ázsiai hendikep: Episzentr Kamjanec-Podilszkij (-0) @1.49 (fair 1.532)",
+   "-3.3% Obolon Kijev – Episzentr Kamjanec-Podilszkij · Ázsiai hendikep: Episzentr Kamjanec-Podilszkij (+0.5) @1.27 (fair 1.313)",
+   "-3.7% Van Csarencavan – Alashkert Jereván · Gólszám 3.5: Kevesebb @1.44 (fair 1.496)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 3,
+  "fast": true,
+  "fixtures_checked": 11,
+  "fixtures_both": 7,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 4,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-2.3% Ararat-Armenia – Ararat Jereván · 1X2: Ararat-Armenia győz @1.22 (fair 1.249)",
+   "-2.4% Van Csarencavan – Alashkert Jereván · Gólszám 3.5: Kevesebb @1.46 (fair 1.496)",
+   "-3.4% Obolon Kijev – Episzentr Kamjanec-Podilszkij · Ázsiai hendikep: Episzentr Kamjanec-Podilszkij (-0.25) @1.8 (fair 1.863)",
+   "-4.1% Obolon Kijev – Episzentr Kamjanec-Podilszkij · Gólszám 3: Kevesebb @1.27 (fair 1.324)",
+   "-4.5% Obolon Kijev – Episzentr Kamjanec-Podilszkij · Gólszám 2.75: Kevesebb @1.42 (fair 1.487)"
+  ],
+  "snapshots": 11,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-14T09:35:24.320753+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnodds:Soccer": 559
+   },
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 218
+  },
+  "top_ev": [
+   "-2.3% Ararat-Armenia – Ararat Jereván · 1X2: Ararat-Armenia győz @1.22 (fair 1.249)",
+   "-3.3% Van Csarencavan – Alashkert Jereván · Gólszám 3.5: Kevesebb @1.41 (fair 1.458)",
+   "-3.6% Obolon Kijev – Episzentr Kamjanec-Podilszkij · 1X2: Episzentr Kamjanec-Podilszkij győz @2.16 (fair 2.241)",
+   "-4.0% Obolon Kijev – Episzentr Kamjanec-Podilszkij · Ázsiai hendikep: Episzentr Kamjanec-Podilszkij (+0.5) @1.27 (fair 1.323)",
+   "-4.2% Obolon Kijev – Episzentr Kamjanec-Podilszkij · Ázsiai hendikep: Episzentr Kamjanec-Podilszkij (-0) @1.49 (fair 1.556)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 3,
+  "fast": true,
+  "fixtures_checked": 17,
+  "fixtures_both": 7,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 10,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "+0.3% Liaoning Flying Leopards – Tianjin Pioneers · Összpontszám (hosszabbítással) 192.5: Több @1.85 (fair 1.845)",
+   "-0.7% Guangzhou Loong Lions – Beijing Royal Fighters · Összpontszám (hosszabbítással) 175.5: Több @1.75 (fair 1.762)",
+   "-1.2% Van Csarencavan – Alashkert Jereván · Gólszám 3.5: Kevesebb @1.44 (fair 1.458)",
+   "-1.5% Guangzhou Loong Lions – Beijing Royal Fighters · Összpontszám (hosszabbítással) 176.5: Több @1.82 (fair 1.848)",
+   "-2.0% Liaoning Flying Leopards – Tianjin Pioneers · Összpontszám (hosszabbítással) 190.5: Több @1.72 (fair 1.756)"
+  ],
+  "snapshots": 17,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-14T09:40:24.321008+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "boosts": 0,
+  "kit_prefetch": {},
+  "classic": {
+   "events": 293,
+   "paired": 103,
+   "classic_only": 22
+  },
+  "tippmix_matches": 456,
+  "pinnacle_fixtures": 958,
+  "paired": 260,
+  "by_sport": {
+   "Soccer": [
+    165,
+    138
+   ],
+   "Tennis": [
+    62,
+    16
+   ],
+   "Basketball": [
+    90,
+    77
+   ],
+   "Ice Hockey": [
+    29,
+    25
+   ],
+   "Handball": [
+    8,
+    0
+   ],
+   "Volleyball": [
+    14,
+    0
+   ],
+   "Table Tennis": [
+    16,
+    0
+   ],
+   "Cricket": [
+    15,
+    3
+   ],
+   "Badminton": [
+    0,
+    0
+   ],
+   "Darts": [
+    26,
+    0
+   ],
+   "Futsal": [
+    1,
+    0
+   ],
+   "Waterpolo": [
+    4,
+    0
+   ],
+   "ESport Counter-Strike": [
+    12,
+    0
+   ],
+   "ESport Dota": [
+    7,
+    0
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    3,
+    0
+   ],
+   "eBasketball": [
+    4,
+    0
+   ],
+   "American Football": [
+    0,
+    1
+   ],
+   "Boxing": [
+    0,
+    0
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    0
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    0,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    0,
+    0
+   ]
+  },
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 218
+  },
+  "top_ev": [
+   "+2.8% Inter Lagos – Rivers Utd. · Gólszám 3.5: Több @2.19 (fair 2.131)",
+   "+1.9% Inter Lagos – Rivers Utd. · Gólszám 3: Több @1.75 (fair 1.718)",
+   "-0.3% Kifiszia – OFI · Gólszám 1.5: Több @1.35 (fair 1.353)",
+   "-0.5% Benfica – Braga · 1X2: Benfica győz @1.41 (fair 1.417)",
+   "-0.7% Espanyol – Celta Vigo · Ázsiai hendikep: Espanyol (+0.5) @1.46 (fair 1.47)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 17,
+  "fast": false,
+  "fixtures_checked": 119,
+  "fixtures_both": 82,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 62,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "+2.3% Inter Lagos – Rivers Utd. · Gólszám 3.5: Több @2.18 (fair 2.131)",
+   "+0.8% Liaoning Flying Leopards – Tianjin Pioneers · Összpontszám (hosszabbítással) 192.5: Több @1.86 (fair 1.845)",
+   "+0.2% Nordsjaelland – Lyngby · Gólszám 4: Kevesebb @1.44 (fair 1.437)",
+   "-0.6% Nordsjaelland – Lyngby · Gólszám 3.75: Kevesebb @1.6 (fair 1.61)",
+   "-0.7% Guangzhou Loong Lions – Beijing Royal Fighters · Összpontszám (hosszabbítással) 175.5: Több @1.75 (fair 1.762)"
   ],
   "replayed": 0,
   "replay_due": 0,
