@@ -1,26 +1,26 @@
 {
  "last": {
   "1": "2026-12-14T08:19:59.202653+00:00",
-  "2": "2026-12-14T08:04:59.202344+00:00",
+  "2": "2026-12-14T08:34:59.202920+00:00",
   "3": "2026-12-14T08:19:59.202653+00:00",
   "4": "2026-12-14T00:49:36.763791+00:00",
   "5": "2026-12-14T01:04:36.765055+00:00",
   "7": "2026-12-14T05:24:59.198607+00:00",
   "9": "2026-12-13T20:59:03.608964+00:00",
-  "13": "2026-12-14T01:19:36.765148+00:00",
+  "13": "2026-12-14T08:34:59.202920+00:00",
   "14": "2026-12-14T07:29:59.201718+00:00",
   "15": "2026-12-14T00:19:36.763656+00:00"
  },
  "usage": {
   "pinnapi": {
    "day": "2026-12-14",
-   "n": 33,
-   "at": "2026-12-14T08:19:59.202653+00:00"
+   "n": 34,
+   "at": "2026-12-14T08:34:59.202920+00:00"
   },
   "pinnodds": {
    "day": "2026-12-14",
-   "n": 33,
-   "at": "2026-12-14T08:19:59.202653+00:00"
+   "n": 34,
+   "at": "2026-12-14T08:34:59.202920+00:00"
   }
  },
  "events": {
@@ -5043,13 +5043,76 @@
    ]
   },
   "Tennis": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
+   "t": "2026-12-14T08:34:59.202920+00:00",
    "data": [
     {
      "fixtureId": "pin:1642170260",
      "startTime": "2026-12-14T14:00:00Z",
      "participant1Name": "Joanna Garland",
      "participant2Name": "Lucie Nguyen Tan",
+     "tournamentName": "WTA",
+     "tournamentId": 0,
+     "sportName": "Tennis"
+    },
+    {
+     "fixtureId": "pin:1642170261",
+     "startTime": "2026-12-15T10:00:00Z",
+     "participant1Name": "Samira De Stefano",
+     "participant2Name": "Ekaterine Gorgodze",
+     "tournamentName": "WTA",
+     "tournamentId": 0,
+     "sportName": "Tennis"
+    },
+    {
+     "fixtureId": "pin:1642170262",
+     "startTime": "2026-12-15T10:00:00Z",
+     "participant1Name": "Anna-Lena Friedsam",
+     "participant2Name": "Tamara Korpatsch",
+     "tournamentName": "WTA",
+     "tournamentId": 0,
+     "sportName": "Tennis"
+    },
+    {
+     "fixtureId": "pin:1642170263",
+     "startTime": "2026-12-15T10:00:00Z",
+     "participant1Name": "Greet Minnen",
+     "participant2Name": "Gina Feistel",
+     "tournamentName": "WTA",
+     "tournamentId": 0,
+     "sportName": "Tennis"
+    },
+    {
+     "fixtureId": "pin:1642170264",
+     "startTime": "2026-12-15T10:00:00Z",
+     "participant1Name": "Mia Ristic",
+     "participant2Name": "Polina Iatcenko",
+     "tournamentName": "WTA",
+     "tournamentId": 0,
+     "sportName": "Tennis"
+    },
+    {
+     "fixtureId": "pin:1642170352",
+     "startTime": "2026-12-15T10:00:00Z",
+     "participant1Name": "Julia Avdeeva",
+     "participant2Name": "Shuai Zhang",
+     "tournamentName": "WTA",
+     "tournamentId": 0,
+     "sportName": "Tennis"
+    },
+    {
+     "fixtureId": "pin:1642170353",
+     "startTime": "2026-12-15T10:00:00Z",
+     "participant1Name": "Ekaterina Alexandrova",
+     "participant2Name": "Weronika Falkowska",
+     "tournamentName": "WTA",
+     "tournamentId": 0,
+     "sportName": "Tennis"
+    },
+    {
+     "fixtureId": "pin:1642174778",
+     "startTime": "2026-12-15T10:00:00Z",
+     "participant1Name": "Sara Sorribes Tormo",
+     "participant2Name": "Elsa Jacquemot",
      "tournamentName": "WTA",
      "tournamentId": 0,
      "sportName": "Tennis"
@@ -5064,11 +5127,38 @@
      "sportName": "Tennis"
     },
     {
+     "fixtureId": "pin:1642174780",
+     "startTime": "2026-12-15T10:00:00Z",
+     "participant1Name": "Amandine Monnot",
+     "participant2Name": "Jessika Ponchet",
+     "tournamentName": "WTA",
+     "tournamentId": 0,
+     "sportName": "Tennis"
+    },
+    {
      "fixtureId": "pin:1642174781",
      "startTime": "2026-12-14T12:00:00Z",
      "participant1Name": "Emma Lene",
      "participant2Name": "Maria Timofeeva",
      "tournamentName": "WTA",
+     "tournamentId": 0,
+     "sportName": "Tennis"
+    },
+    {
+     "fixtureId": "pin:1642174782",
+     "startTime": "2026-12-15T10:00:00Z",
+     "participant1Name": "Alice Tubello",
+     "participant2Name": "Jil Teichmann",
+     "tournamentName": "WTA",
+     "tournamentId": 0,
+     "sportName": "Tennis"
+    },
+    {
+     "fixtureId": "pin:1642174852",
+     "startTime": "2026-12-15T14:00:00Z",
+     "participant1Name": "Keshav Chopra",
+     "participant2Name": "Luis Carlos Alvarez",
+     "tournamentName": "ATP Challenger",
      "tournamentId": 0,
      "sportName": "Tennis"
     },
@@ -5091,6 +5181,33 @@
      "sportName": "Tennis"
     },
     {
+     "fixtureId": "pin:1642174858",
+     "startTime": "2026-12-15T09:00:00Z",
+     "participant1Name": "Stefano Travaglia",
+     "participant2Name": "Kenta Miyoshi",
+     "tournamentName": "ATP Challenger",
+     "tournamentId": 0,
+     "sportName": "Tennis"
+    },
+    {
+     "fixtureId": "pin:1642177306",
+     "startTime": "2026-12-15T14:00:00Z",
+     "participant1Name": "Murkel Dellien",
+     "participant2Name": "Luciano Emanuel Ambrogi",
+     "tournamentName": "ATP Challenger",
+     "tournamentId": 0,
+     "sportName": "Tennis"
+    },
+    {
+     "fixtureId": "pin:1642177307",
+     "startTime": "2026-12-15T14:00:00Z",
+     "participant1Name": "Franco Agamenone",
+     "participant2Name": "Alex Hernandez",
+     "tournamentName": "ATP Challenger",
+     "tournamentId": 0,
+     "sportName": "Tennis"
+    },
+    {
      "fixtureId": "pin:1642177308",
      "startTime": "2026-12-14T18:00:00Z",
      "participant1Name": "Juan Pablo Ficovich",
@@ -5100,10 +5217,46 @@
      "sportName": "Tennis"
     },
     {
+     "fixtureId": "pin:1642177309",
+     "startTime": "2026-12-15T14:00:00Z",
+     "participant1Name": "Juan Sebastian Osorio",
+     "participant2Name": "Boris Arias",
+     "tournamentName": "ATP Challenger",
+     "tournamentId": 0,
+     "sportName": "Tennis"
+    },
+    {
      "fixtureId": "pin:1642177310",
      "startTime": "2026-12-14T18:00:00Z",
      "participant1Name": "Samuel Heredia",
      "participant2Name": "Preston Brown",
+     "tournamentName": "ATP Challenger",
+     "tournamentId": 0,
+     "sportName": "Tennis"
+    },
+    {
+     "fixtureId": "pin:1642177314",
+     "startTime": "2026-12-15T09:00:00Z",
+     "participant1Name": "Ivan Marrero Curbelo",
+     "participant2Name": "Buvaysar Gadamauri",
+     "tournamentName": "ATP Challenger",
+     "tournamentId": 0,
+     "sportName": "Tennis"
+    },
+    {
+     "fixtureId": "pin:1642177340",
+     "startTime": "2026-12-15T13:00:00Z",
+     "participant1Name": "Gonzalo Villanueva",
+     "participant2Name": "Nicolas Zanellato",
+     "tournamentName": "ATP Challenger",
+     "tournamentId": 0,
+     "sportName": "Tennis"
+    },
+    {
+     "fixtureId": "pin:1642177341",
+     "startTime": "2026-12-14T19:00:00Z",
+     "participant1Name": "Joaquin Aguilar Cardozo",
+     "participant2Name": "Joaquin Rodriguez",
      "tournamentName": "ATP Challenger",
      "tournamentId": 0,
      "sportName": "Tennis"
@@ -5163,10 +5316,64 @@
      "sportName": "Tennis"
     },
     {
+     "fixtureId": "pin:1642177739",
+     "startTime": "2026-12-15T14:00:00Z",
+     "participant1Name": "Radu David Turcanu",
+     "participant2Name": "Alan Magadan",
+     "tournamentName": "ATP Challenger",
+     "tournamentId": 0,
+     "sportName": "Tennis"
+    },
+    {
+     "fixtureId": "pin:1642177740",
+     "startTime": "2026-12-15T14:00:00Z",
+     "participant1Name": "Valerio Aboian",
+     "participant2Name": "Ryan Dickerson",
+     "tournamentName": "ATP Challenger",
+     "tournamentId": 0,
+     "sportName": "Tennis"
+    },
+    {
      "fixtureId": "pin:1642177745",
      "startTime": "2026-12-14T13:30:00Z",
      "participant1Name": "Federico Arnaboldi",
      "participant2Name": "Benjamin Willwerth",
+     "tournamentName": "ATP Challenger",
+     "tournamentId": 0,
+     "sportName": "Tennis"
+    },
+    {
+     "fixtureId": "pin:1642177746",
+     "startTime": "2026-12-15T09:00:00Z",
+     "participant1Name": "Francesco Forti",
+     "participant2Name": "Gabriel Debru",
+     "tournamentName": "ATP Challenger",
+     "tournamentId": 0,
+     "sportName": "Tennis"
+    },
+    {
+     "fixtureId": "pin:1642177747",
+     "startTime": "2026-12-15T09:00:00Z",
+     "participant1Name": "Izan Almazan Valiente",
+     "participant2Name": "Alejo Sanchez Quilez",
+     "tournamentName": "ATP Challenger",
+     "tournamentId": 0,
+     "sportName": "Tennis"
+    },
+    {
+     "fixtureId": "pin:1642177748",
+     "startTime": "2026-12-15T09:00:00Z",
+     "participant1Name": "Juan Cruz Martin Manzano",
+     "participant2Name": "Arthur Cazaux",
+     "tournamentName": "ATP Challenger",
+     "tournamentId": 0,
+     "sportName": "Tennis"
+    },
+    {
+     "fixtureId": "pin:1642177749",
+     "startTime": "2026-12-15T09:00:00Z",
+     "participant1Name": "Oleksii Krutykh",
+     "participant2Name": "Daniel Rincon",
      "tournamentName": "ATP Challenger",
      "tournamentId": 0,
      "sportName": "Tennis"
@@ -5181,10 +5388,28 @@
      "sportName": "Tennis"
     },
     {
+     "fixtureId": "pin:1642177773",
+     "startTime": "2026-12-15T13:00:00Z",
+     "participant1Name": "Daniel Dutra da Silva",
+     "participant2Name": "Santiago Rodriguez Taverna",
+     "tournamentName": "ATP Challenger",
+     "tournamentId": 0,
+     "sportName": "Tennis"
+    },
+    {
      "fixtureId": "pin:1642177774",
      "startTime": "2026-12-15T13:00:00Z",
      "participant1Name": "Alvaro Guillen Meza",
      "participant2Name": "Carlos Eduardo Lino",
+     "tournamentName": "ATP Challenger",
+     "tournamentId": 0,
+     "sportName": "Tennis"
+    },
+    {
+     "fixtureId": "pin:1642177775",
+     "startTime": "2026-12-15T13:00:00Z",
+     "participant1Name": "Federico Aguilar Cardozo",
+     "participant2Name": "Juan Estevez",
      "tournamentName": "ATP Challenger",
      "tournamentId": 0,
      "sportName": "Tennis"
@@ -5212,6 +5437,15 @@
      "startTime": "2026-12-15T04:00:00Z",
      "participant1Name": "Mitsuki Wei Kang Leong",
      "participant2Name": "Pawit Sornlaksup",
+     "tournamentName": "ATP Challenger",
+     "tournamentId": 0,
+     "sportName": "Tennis"
+    },
+    {
+     "fixtureId": "pin:1642179486",
+     "startTime": "2026-12-15T14:00:00Z",
+     "participant1Name": "Diego Munoz",
+     "participant2Name": "Mateus Alves",
      "tournamentName": "ATP Challenger",
      "tournamentId": 0,
      "sportName": "Tennis"
@@ -5379,24 +5613,6 @@
      "sportName": "Tennis"
     },
     {
-     "fixtureId": "pin:1642197703",
-     "startTime": "2026-12-14T17:00:00Z",
-     "participant1Name": "Victor Bini",
-     "participant2Name": "Manuel Mouilleron Salvo",
-     "tournamentName": "ATP Challenger",
-     "tournamentId": 0,
-     "sportName": "Tennis"
-    },
-    {
-     "fixtureId": "pin:1642199393",
-     "startTime": "2026-12-14T13:00:00Z",
-     "participant1Name": "Yanaki Milev",
-     "participant2Name": "Giulio Perego",
-     "tournamentName": "ATP Challenger",
-     "tournamentId": 0,
-     "sportName": "Tennis"
-    },
-    {
      "fixtureId": "pin:1642197689",
      "startTime": "2026-12-14T16:00:00Z",
      "participant1Name": "Lawrence Bataljin",
@@ -5406,209 +5622,11 @@
      "sportName": "Tennis"
     },
     {
-     "fixtureId": "pin:1642177340",
-     "startTime": "2026-12-15T13:00:00Z",
-     "participant1Name": "Gonzalo Villanueva",
-     "participant2Name": "Nicolas Zanellato",
+     "fixtureId": "pin:1642197703",
+     "startTime": "2026-12-14T17:00:00Z",
+     "participant1Name": "Victor Bini",
+     "participant2Name": "Manuel Mouilleron Salvo",
      "tournamentName": "ATP Challenger",
-     "tournamentId": 0,
-     "sportName": "Tennis"
-    },
-    {
-     "fixtureId": "pin:1642177341",
-     "startTime": "2026-12-14T19:00:00Z",
-     "participant1Name": "Joaquin Aguilar Cardozo",
-     "participant2Name": "Joaquin Rodriguez",
-     "tournamentName": "ATP Challenger",
-     "tournamentId": 0,
-     "sportName": "Tennis"
-    },
-    {
-     "fixtureId": "pin:1642177773",
-     "startTime": "2026-12-15T13:00:00Z",
-     "participant1Name": "Daniel Dutra da Silva",
-     "participant2Name": "Santiago Rodriguez Taverna",
-     "tournamentName": "ATP Challenger",
-     "tournamentId": 0,
-     "sportName": "Tennis"
-    },
-    {
-     "fixtureId": "pin:1642177775",
-     "startTime": "2026-12-15T13:00:00Z",
-     "participant1Name": "Federico Aguilar Cardozo",
-     "participant2Name": "Juan Estevez",
-     "tournamentName": "ATP Challenger",
-     "tournamentId": 0,
-     "sportName": "Tennis"
-    },
-    {
-     "fixtureId": "pin:1642174778",
-     "startTime": "2026-12-15T10:00:00Z",
-     "participant1Name": "Sara Sorribes Tormo",
-     "participant2Name": "Elsa Jacquemot",
-     "tournamentName": "WTA",
-     "tournamentId": 0,
-     "sportName": "Tennis"
-    },
-    {
-     "fixtureId": "pin:1642170352",
-     "startTime": "2026-12-15T10:00:00Z",
-     "participant1Name": "Julia Avdeeva",
-     "participant2Name": "Shuai Zhang",
-     "tournamentName": "WTA",
-     "tournamentId": 0,
-     "sportName": "Tennis"
-    },
-    {
-     "fixtureId": "pin:1642170261",
-     "startTime": "2026-12-15T10:00:00Z",
-     "participant1Name": "Samira De Stefano",
-     "participant2Name": "Ekaterine Gorgodze",
-     "tournamentName": "WTA",
-     "tournamentId": 0,
-     "sportName": "Tennis"
-    },
-    {
-     "fixtureId": "pin:1642174780",
-     "startTime": "2026-12-15T10:00:00Z",
-     "participant1Name": "Amandine Monnot",
-     "participant2Name": "Jessika Ponchet",
-     "tournamentName": "WTA",
-     "tournamentId": 0,
-     "sportName": "Tennis"
-    },
-    {
-     "fixtureId": "pin:1642170262",
-     "startTime": "2026-12-15T10:00:00Z",
-     "participant1Name": "Anna-Lena Friedsam",
-     "participant2Name": "Tamara Korpatsch",
-     "tournamentName": "WTA",
-     "tournamentId": 0,
-     "sportName": "Tennis"
-    },
-    {
-     "fixtureId": "pin:1642170263",
-     "startTime": "2026-12-15T10:00:00Z",
-     "participant1Name": "Greet Minnen",
-     "participant2Name": "Gina Feistel",
-     "tournamentName": "WTA",
-     "tournamentId": 0,
-     "sportName": "Tennis"
-    },
-    {
-     "fixtureId": "pin:1642170353",
-     "startTime": "2026-12-15T10:00:00Z",
-     "participant1Name": "Ekaterina Alexandrova",
-     "participant2Name": "Weronika Falkowska",
-     "tournamentName": "WTA",
-     "tournamentId": 0,
-     "sportName": "Tennis"
-    },
-    {
-     "fixtureId": "pin:1642174782",
-     "startTime": "2026-12-15T10:00:00Z",
-     "participant1Name": "Alice Tubello",
-     "participant2Name": "Jil Teichmann",
-     "tournamentName": "WTA",
-     "tournamentId": 0,
-     "sportName": "Tennis"
-    },
-    {
-     "fixtureId": "pin:1642170264",
-     "startTime": "2026-12-15T10:00:00Z",
-     "participant1Name": "Mia Ristic",
-     "participant2Name": "Polina Iatcenko",
-     "tournamentName": "WTA",
-     "tournamentId": 0,
-     "sportName": "Tennis"
-    },
-    {
-     "fixtureId": "pin:1642177746",
-     "startTime": "2026-12-15T09:00:00Z",
-     "participant1Name": "Francesco Forti",
-     "participant2Name": "Gabriel Debru",
-     "tournamentName": "ATP Challenger",
-     "tournamentId": 0,
-     "sportName": "Tennis"
-    },
-    {
-     "fixtureId": "pin:1642177314",
-     "startTime": "2026-12-15T09:00:00Z",
-     "participant1Name": "Ivan Marrero Curbelo",
-     "participant2Name": "Buvaysar Gadamauri",
-     "tournamentName": "ATP Challenger",
-     "tournamentId": 0,
-     "sportName": "Tennis"
-    },
-    {
-     "fixtureId": "pin:1642177747",
-     "startTime": "2026-12-15T09:00:00Z",
-     "participant1Name": "Izan Almazan Valiente",
-     "participant2Name": "Alejo Sanchez Quilez",
-     "tournamentName": "ATP Challenger",
-     "tournamentId": 0,
-     "sportName": "Tennis"
-    },
-    {
-     "fixtureId": "pin:1642177748",
-     "startTime": "2026-12-15T09:00:00Z",
-     "participant1Name": "Juan Cruz Martin Manzano",
-     "participant2Name": "Arthur Cazaux",
-     "tournamentName": "ATP Challenger",
-     "tournamentId": 0,
-     "sportName": "Tennis"
-    },
-    {
-     "fixtureId": "pin:1642177749",
-     "startTime": "2026-12-15T09:00:00Z",
-     "participant1Name": "Oleksii Krutykh",
-     "participant2Name": "Daniel Rincon",
-     "tournamentName": "ATP Challenger",
-     "tournamentId": 0,
-     "sportName": "Tennis"
-    },
-    {
-     "fixtureId": "pin:1642174858",
-     "startTime": "2026-12-15T09:00:00Z",
-     "participant1Name": "Stefano Travaglia",
-     "participant2Name": "Kenta Miyoshi",
-     "tournamentName": "ATP Challenger",
-     "tournamentId": 0,
-     "sportName": "Tennis"
-    },
-    {
-     "fixtureId": "pin:1642177740",
-     "startTime": "2026-12-15T14:00:00Z",
-     "participant1Name": "Valerio Aboian",
-     "participant2Name": "Ryan Dickerson",
-     "tournamentName": "ATP Challenger",
-     "tournamentId": 0,
-     "sportName": "Tennis"
-    },
-    {
-     "fixtureId": "pin:1642177306",
-     "startTime": "2026-12-15T14:00:00Z",
-     "participant1Name": "Murkel Dellien",
-     "participant2Name": "Luciano Emanuel Ambrogi",
-     "tournamentName": "ATP Challenger",
-     "tournamentId": 0,
-     "sportName": "Tennis"
-    },
-    {
-     "fixtureId": "pin:1642201641",
-     "startTime": "2026-12-14T22:00:00Z",
-     "participant1Name": "Chihiro Muramatsu",
-     "participant2Name": "Natsuho Arakawa",
-     "tournamentName": "ITF Women",
-     "tournamentId": 0,
-     "sportName": "Tennis"
-    },
-    {
-     "fixtureId": "pin:1642199453",
-     "startTime": "2026-12-14T22:00:00Z",
-     "participant1Name": "Junhan Zhang",
-     "participant2Name": "Valentina Ivanov",
-     "tournamentName": "ITF Women",
      "tournamentId": 0,
      "sportName": "Tennis"
     },
@@ -5622,24 +5640,6 @@
      "sportName": "Tennis"
     },
     {
-     "fixtureId": "pin:1642199444",
-     "startTime": "2026-12-14T09:00:00Z",
-     "participant1Name": "Weronika Falkowska / Isabelle Haverlag",
-     "participant2Name": "Julia Avdeeva / Polina Iatcenko",
-     "tournamentName": "WTA Doubles",
-     "tournamentId": 0,
-     "sportName": "Tennis"
-    },
-    {
-     "fixtureId": "pin:1642177739",
-     "startTime": "2026-12-15T14:00:00Z",
-     "participant1Name": "Radu David Turcanu",
-     "participant2Name": "Alan Magadan",
-     "tournamentName": "ATP Challenger",
-     "tournamentId": 0,
-     "sportName": "Tennis"
-    },
-    {
      "fixtureId": "pin:1642197746",
      "startTime": "2026-12-14T22:00:00Z",
      "participant1Name": "Naoko Eto",
@@ -5649,47 +5649,20 @@
      "sportName": "Tennis"
     },
     {
-     "fixtureId": "pin:1642177307",
-     "startTime": "2026-12-15T14:00:00Z",
-     "participant1Name": "Franco Agamenone",
-     "participant2Name": "Alex Hernandez",
+     "fixtureId": "pin:1642199393",
+     "startTime": "2026-12-14T13:00:00Z",
+     "participant1Name": "Yanaki Milev",
+     "participant2Name": "Giulio Perego",
      "tournamentName": "ATP Challenger",
      "tournamentId": 0,
      "sportName": "Tennis"
     },
     {
-     "fixtureId": "pin:1642201642",
-     "startTime": "2026-12-14T21:00:00Z",
-     "participant1Name": "Emily Dunn",
-     "participant2Name": "Tahlia Kokkinis",
-     "tournamentName": "ITF Women",
-     "tournamentId": 0,
-     "sportName": "Tennis"
-    },
-    {
-     "fixtureId": "pin:1642199451",
-     "startTime": "2026-12-14T21:00:00Z",
-     "participant1Name": "Chen Dong",
-     "participant2Name": "Ashton McLeod",
-     "tournamentName": "ITF Men",
-     "tournamentId": 0,
-     "sportName": "Tennis"
-    },
-    {
-     "fixtureId": "pin:1642177309",
-     "startTime": "2026-12-15T14:00:00Z",
-     "participant1Name": "Juan Sebastian Osorio",
-     "participant2Name": "Boris Arias",
-     "tournamentName": "ATP Challenger",
-     "tournamentId": 0,
-     "sportName": "Tennis"
-    },
-    {
-     "fixtureId": "pin:1642201640",
-     "startTime": "2026-12-14T21:00:00Z",
-     "participant1Name": "Eric Tripathi",
-     "participant2Name": "Toshiki Karigyo",
-     "tournamentName": "ITF Men",
+     "fixtureId": "pin:1642199444",
+     "startTime": "2026-12-14T09:00:00Z",
+     "participant1Name": "Weronika Falkowska / Isabelle Haverlag",
+     "participant2Name": "Julia Avdeeva / Polina Iatcenko",
+     "tournamentName": "WTA Doubles",
      "tournamentId": 0,
      "sportName": "Tennis"
     },
@@ -5703,11 +5676,11 @@
      "sportName": "Tennis"
     },
     {
-     "fixtureId": "pin:1642179486",
-     "startTime": "2026-12-15T14:00:00Z",
-     "participant1Name": "Diego Munoz",
-     "participant2Name": "Mateus Alves",
-     "tournamentName": "ATP Challenger",
+     "fixtureId": "pin:1642199451",
+     "startTime": "2026-12-14T21:00:00Z",
+     "participant1Name": "Chen Dong",
+     "participant2Name": "Ashton McLeod",
+     "tournamentName": "ITF Men",
      "tournamentId": 0,
      "sportName": "Tennis"
     },
@@ -5721,11 +5694,38 @@
      "sportName": "Tennis"
     },
     {
-     "fixtureId": "pin:1642174852",
-     "startTime": "2026-12-15T14:00:00Z",
-     "participant1Name": "Keshav Chopra",
-     "participant2Name": "Luis Carlos Alvarez",
-     "tournamentName": "ATP Challenger",
+     "fixtureId": "pin:1642199453",
+     "startTime": "2026-12-14T22:00:00Z",
+     "participant1Name": "Junhan Zhang",
+     "participant2Name": "Valentina Ivanov",
+     "tournamentName": "ITF Women",
+     "tournamentId": 0,
+     "sportName": "Tennis"
+    },
+    {
+     "fixtureId": "pin:1642201640",
+     "startTime": "2026-12-14T21:00:00Z",
+     "participant1Name": "Eric Tripathi",
+     "participant2Name": "Toshiki Karigyo",
+     "tournamentName": "ITF Men",
+     "tournamentId": 0,
+     "sportName": "Tennis"
+    },
+    {
+     "fixtureId": "pin:1642201641",
+     "startTime": "2026-12-14T22:00:00Z",
+     "participant1Name": "Chihiro Muramatsu",
+     "participant2Name": "Natsuho Arakawa",
+     "tournamentName": "ITF Women",
+     "tournamentId": 0,
+     "sportName": "Tennis"
+    },
+    {
+     "fixtureId": "pin:1642201642",
+     "startTime": "2026-12-14T21:00:00Z",
+     "participant1Name": "Emily Dunn",
+     "participant2Name": "Tahlia Kokkinis",
+     "tournamentName": "ITF Women",
      "tournamentId": 0,
      "sportName": "Tennis"
     }
@@ -8618,8 +8618,26 @@
    ]
   },
   "Cricket": {
-   "t": "2026-12-14T01:19:36.765148+00:00",
+   "t": "2026-12-14T08:34:59.202920+00:00",
    "data": [
+    {
+     "fixtureId": "pin:1642110877",
+     "startTime": "2026-12-15T03:00:00Z",
+     "participant1Name": "New Zealand",
+     "participant2Name": "Bangladesh",
+     "tournamentName": "International - T20I Women",
+     "tournamentId": 0,
+     "sportName": "Cricket"
+    },
+    {
+     "fixtureId": "pin:1642113895",
+     "startTime": "2026-12-15T04:00:00Z",
+     "participant1Name": "Sri Lanka",
+     "participant2Name": "Australia",
+     "tournamentName": "International - ODI Women",
+     "tournamentId": 0,
+     "sportName": "Cricket"
+    },
     {
      "fixtureId": "pin:1642190986",
      "startTime": "2026-12-14T14:30:00Z",
@@ -8627,15 +8645,6 @@
      "participant2Name": "Dubai Capitals",
      "tournamentName": "International League T20",
      "tournamentId": 224268,
-     "sportName": "Cricket"
-    },
-    {
-     "fixtureId": "pin:1642196775",
-     "startTime": "2026-12-14T01:30:00Z",
-     "participant1Name": "Indonesia",
-     "participant2Name": "Cambodia",
-     "tournamentName": "International - T20I",
-     "tournamentId": 0,
      "sportName": "Cricket"
     },
     {
@@ -88339,3726 +88348,6 @@
     ]
    ]
   },
-  "pin:1642170260": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 1.0325,
-      "away": 13.23
-     }
-    ],
-    [
-     "ou",
-     17.0,
-     {
-      "over": 1.8621,
-      "under": 1.9524
-     }
-    ],
-    [
-     "ou",
-     16.5,
-     {
-      "over": 1.6849,
-      "under": 2.18
-     }
-    ],
-    [
-     "ou",
-     17.5,
-     {
-      "over": 2.08,
-      "under": 1.7519
-     }
-    ]
-   ]
-  },
-  "pin:1642174779": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 5.68,
-      "away": 1.1435
-     }
-    ],
-    [
-     "ou",
-     18.0,
-     {
-      "over": 1.6579,
-      "under": 2.23
-     }
-    ],
-    [
-     "ou",
-     19.0,
-     {
-      "over": 1.9524,
-      "under": 1.8696
-     }
-    ],
-    [
-     "ou",
-     20.0,
-     {
-      "over": 2.25,
-      "under": 1.6452
-     }
-    ],
-    [
-     "ou",
-     18.5,
-     {
-      "over": 1.8065,
-      "under": 2.01
-     }
-    ],
-    [
-     "ou",
-     19.5,
-     {
-      "over": 2.09,
-      "under": 1.7407
-     }
-    ]
-   ]
-  },
-  "pin:1642174781": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 6.87,
-      "away": 1.0975
-     }
-    ],
-    [
-     "ou",
-     18.0,
-     {
-      "over": 1.7634,
-      "under": 2.07
-     }
-    ],
-    [
-     "ou",
-     19.0,
-     {
-      "over": 2.11,
-      "under": 1.7299
-     }
-    ],
-    [
-     "ou",
-     17.5,
-     {
-      "over": 1.625,
-      "under": 2.29
-     }
-    ],
-    [
-     "ou",
-     18.5,
-     {
-      "over": 1.9615,
-      "under": 1.8547
-     }
-    ],
-    [
-     "ou",
-     19.5,
-     {
-      "over": 2.25,
-      "under": 1.6452
-     }
-    ]
-   ]
-  },
-  "pin:1642174856": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 7.6,
-      "away": 1.0825
-     }
-    ],
-    [
-     "ou",
-     18.5,
-     {
-      "over": 2.0,
-      "under": 1.8264
-     }
-    ]
-   ]
-  },
-  "pin:1642174857": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 1.5025,
-      "away": 2.62
-     }
-    ],
-    [
-     "ou",
-     21.0,
-     {
-      "over": 1.6135,
-      "under": 2.31
-     }
-    ],
-    [
-     "ou",
-     22.0,
-     {
-      "over": 1.8547,
-      "under": 1.9709
-     }
-    ],
-    [
-     "ou",
-     23.0,
-     {
-      "over": 2.17,
-      "under": 1.6944
-     }
-    ],
-    [
-     "ou",
-     21.5,
-     {
-      "over": 1.7143,
-      "under": 2.14
-     }
-    ],
-    [
-     "ou",
-     22.5,
-     {
-      "over": 2.01,
-      "under": 1.8
-     }
-    ]
-   ]
-  },
-  "pin:1642177308": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 1.1546,
-      "away": 5.4
-     }
-    ],
-    [
-     "ou",
-     20.0,
-     {
-      "over": 1.8,
-      "under": 2.01
-     }
-    ],
-    [
-     "ou",
-     21.0,
-     {
-      "over": 2.06,
-      "under": 1.7634
-     }
-    ],
-    [
-     "ou",
-     19.5,
-     {
-      "over": 1.6897,
-      "under": 2.17
-     }
-    ],
-    [
-     "ou",
-     20.5,
-     {
-      "over": 1.9524,
-      "under": 1.8621
-     }
-    ],
-    [
-     "ou",
-     21.5,
-     {
-      "over": 2.18,
-      "under": 1.6897
-     }
-    ]
-   ]
-  },
-  "pin:1642177310": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 1.1145,
-      "away": 6.4
-     }
-    ],
-    [
-     "ou",
-     19.0,
-     {
-      "over": 1.6944,
-      "under": 2.17
-     }
-    ],
-    [
-     "ou",
-     20.0,
-     {
-      "over": 2.0,
-      "under": 1.8065
-     }
-    ],
-    [
-     "ou",
-     18.5,
-     {
-      "over": 1.6135,
-      "under": 2.31
-     }
-    ],
-    [
-     "ou",
-     19.5,
-     {
-      "over": 1.8197,
-      "under": 2.01
-     }
-    ],
-    [
-     "ou",
-     20.5,
-     {
-      "over": 2.21,
-      "under": 1.6667
-     }
-    ]
-   ]
-  },
-  "pin:1642177342": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 1.1575,
-      "away": 5.6
-     }
-    ],
-    [
-     "ou",
-     19.0,
-     {
-      "over": 1.6061,
-      "under": 2.35
-     }
-    ],
-    [
-     "ou",
-     20.0,
-     {
-      "over": 1.8264,
-      "under": 2.0
-     }
-    ],
-    [
-     "ou",
-     21.0,
-     {
-      "over": 2.1,
-      "under": 1.7519
-     }
-    ],
-    [
-     "ou",
-     19.5,
-     {
-      "over": 1.7042,
-      "under": 2.17
-     }
-    ],
-    [
-     "ou",
-     20.5,
-     {
-      "over": 1.9901,
-      "under": 1.8547
-     }
-    ],
-    [
-     "ou",
-     21.5,
-     {
-      "over": 2.21,
-      "under": 1.6803
-     }
-    ]
-   ]
-  },
-  "pin:1642177343": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 7.44,
-      "away": 1.0945
-     }
-    ],
-    [
-     "ou",
-     18.5,
-     {
-      "over": 1.9901,
-      "under": 1.8547
-     }
-    ]
-   ]
-  },
-  "pin:1642177353": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 1.1984,
-      "away": 4.69
-     }
-    ],
-    [
-     "ou",
-     19.0,
-     {
-      "over": 1.4785,
-      "under": 2.66
-     }
-    ],
-    [
-     "ou",
-     20.0,
-     {
-      "over": 1.8264,
-      "under": 2.0
-     }
-    ],
-    [
-     "ou",
-     21.0,
-     {
-      "over": 2.13,
-      "under": 1.7143
-     }
-    ],
-    [
-     "ou",
-     19.5,
-     {
-      "over": 1.6803,
-      "under": 2.19
-     }
-    ],
-    [
-     "ou",
-     20.5,
-     {
-      "over": 1.9901,
-      "under": 1.8197
-     }
-    ]
-   ]
-  },
-  "pin:1642177354": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 2.13,
-      "away": 1.7299
-     }
-    ],
-    [
-     "ou",
-     22.0,
-     {
-      "over": 1.8197,
-      "under": 1.9901
-     }
-    ],
-    [
-     "ou",
-     23.0,
-     {
-      "over": 2.08,
-      "under": 1.7519
-     }
-    ],
-    [
-     "ou",
-     21.5,
-     {
-      "over": 1.7042,
-      "under": 2.15
-     }
-    ],
-    [
-     "ou",
-     22.5,
-     {
-      "over": 1.9615,
-      "under": 1.8547
-     }
-    ],
-    [
-     "ou",
-     23.5,
-     {
-      "over": 2.19,
-      "under": 1.6803
-     }
-    ]
-   ]
-  },
-  "pin:1642177737": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 1.1815,
-      "away": 4.98
-     }
-    ],
-    [
-     "ou",
-     19.0,
-     {
-      "over": 1.6667,
-      "under": 2.21
-     }
-    ],
-    [
-     "ou",
-     20.0,
-     {
-      "over": 1.9709,
-      "under": 1.8547
-     }
-    ],
-    [
-     "ou",
-     21.0,
-     {
-      "over": 2.26,
-      "under": 1.6452
-     }
-    ],
-    [
-     "ou",
-     19.5,
-     {
-      "over": 1.813,
-      "under": 2.0
-     }
-    ],
-    [
-     "ou",
-     20.5,
-     {
-      "over": 2.12,
-      "under": 1.7194
-     }
-    ]
-   ]
-  },
-  "pin:1642177738": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 1.7246,
-      "away": 2.14
-     }
-    ],
-    [
-     "ou",
-     22.0,
-     {
-      "over": 1.7752,
-      "under": 2.05
-     }
-    ],
-    [
-     "ou",
-     23.0,
-     {
-      "over": 2.06,
-      "under": 1.7634
-     }
-    ],
-    [
-     "ou",
-     21.5,
-     {
-      "over": 1.6579,
-      "under": 2.23
-     }
-    ],
-    [
-     "ou",
-     22.5,
-     {
-      "over": 1.9346,
-      "under": 1.885
-     }
-    ],
-    [
-     "ou",
-     23.5,
-     {
-      "over": 2.19,
-      "under": 1.6803
-     }
-    ]
-   ]
-  },
-  "pin:1642177745": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 1.9901,
-      "away": 1.8403
-     }
-    ],
-    [
-     "ou",
-     21.0,
-     {
-      "over": 1.6757,
-      "under": 2.2
-     }
-    ],
-    [
-     "ou",
-     22.0,
-     {
-      "over": 1.9009,
-      "under": 1.9174
-     }
-    ],
-    [
-     "ou",
-     23.0,
-     {
-      "over": 2.17,
-      "under": 1.6944
-     }
-    ],
-    [
-     "ou",
-     21.5,
-     {
-      "over": 1.7692,
-      "under": 2.05
-     }
-    ],
-    [
-     "ou",
-     22.5,
-     {
-      "over": 2.04,
-      "under": 1.7813
-     }
-    ]
-   ]
-  },
-  "pin:1642177750": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 1.3049,
-      "away": 3.55
-     }
-    ],
-    [
-     "ou",
-     20.0,
-     {
-      "over": 1.7692,
-      "under": 2.06
-     }
-    ],
-    [
-     "ou",
-     21.0,
-     {
-      "over": 2.01,
-      "under": 1.8065
-     }
-    ],
-    [
-     "ou",
-     19.5,
-     {
-      "over": 1.6757,
-      "under": 2.2
-     }
-    ],
-    [
-     "ou",
-     20.5,
-     {
-      "over": 1.8929,
-      "under": 1.9259
-     }
-    ],
-    [
-     "ou",
-     21.5,
-     {
-      "over": 2.13,
-      "under": 1.7194
-     }
-    ]
-   ]
-  },
-  "pin:1642177774": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 1.0335,
-      "away": 14.54
-     }
-    ],
-    [
-     "ou",
-     17.0,
-     {
-      "over": 1.9259,
-      "under": 1.9091
-     }
-    ]
-   ]
-  },
-  "pin:1642177776": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 1.1704,
-      "away": 5.47
-     }
-    ],
-    [
-     "ou",
-     18.0,
-     {
-      "over": 1.6494,
-      "under": 2.26
-     }
-    ],
-    [
-     "ou",
-     19.0,
-     {
-      "over": 1.9709,
-      "under": 1.8621
-     }
-    ],
-    [
-     "ou",
-     20.0,
-     {
-      "over": 2.33,
-      "under": 1.6173
-     }
-    ],
-    [
-     "ou",
-     18.5,
-     {
-      "over": 1.8197,
-      "under": 2.01
-     }
-    ],
-    [
-     "ou",
-     19.5,
-     {
-      "over": 2.13,
-      "under": 1.7299
-     }
-    ]
-   ]
-  },
-  "pin:1642177787": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 1.5747,
-      "away": 2.43
-     }
-    ],
-    [
-     "ou",
-     22.0,
-     {
-      "over": 1.813,
-      "under": 2.0
-     }
-    ],
-    [
-     "ou",
-     23.0,
-     {
-      "over": 2.12,
-      "under": 1.7246
-     }
-    ],
-    [
-     "ou",
-     21.5,
-     {
-      "over": 1.6849,
-      "under": 2.18
-     }
-    ],
-    [
-     "ou",
-     22.5,
-     {
-      "over": 1.9804,
-      "under": 1.8403
-     }
-    ],
-    [
-     "ou",
-     23.5,
-     {
-      "over": 2.26,
-      "under": 1.6452
-     }
-    ]
-   ]
-  },
-  "pin:1642177789": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 1.5376,
-      "away": 2.51
-     }
-    ],
-    [
-     "ou",
-     20.0,
-     {
-      "over": 1.7463,
-      "under": 2.09
-     }
-    ],
-    [
-     "ou",
-     21.0,
-     {
-      "over": 1.9804,
-      "under": 1.8333
-     }
-    ],
-    [
-     "ou",
-     19.5,
-     {
-      "over": 1.6579,
-      "under": 2.23
-     }
-    ],
-    [
-     "ou",
-     20.5,
-     {
-      "over": 1.8772,
-      "under": 1.9434
-     }
-    ],
-    [
-     "ou",
-     21.5,
-     {
-      "over": 2.09,
-      "under": 1.7463
-     }
-    ]
-   ]
-  },
-  "pin:1642179500": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 1.2755,
-      "away": 3.79
-     }
-    ],
-    [
-     "ou",
-     21.0,
-     {
-      "over": 1.8197,
-      "under": 1.9901
-     }
-    ],
-    [
-     "ou",
-     22.0,
-     {
-      "over": 2.09,
-      "under": 1.7407
-     }
-    ],
-    [
-     "ou",
-     20.5,
-     {
-      "over": 1.7353,
-      "under": 2.11
-     }
-    ],
-    [
-     "ou",
-     21.5,
-     {
-      "over": 1.9346,
-      "under": 1.885
-     }
-    ],
-    [
-     "ou",
-     22.5,
-     {
-      "over": 2.25,
-      "under": 1.6452
-     }
-    ]
-   ]
-  },
-  "pin:1642180868": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 2.4,
-      "away": 1.5618
-     }
-    ],
-    [
-     "ou",
-     21.0,
-     {
-      "over": 1.6173,
-      "under": 2.26
-     }
-    ],
-    [
-     "ou",
-     22.0,
-     {
-      "over": 1.8475,
-      "under": 1.9346
-     }
-    ],
-    [
-     "ou",
-     23.0,
-     {
-      "over": 2.14,
-      "under": 1.6897
-     }
-    ],
-    [
-     "ou",
-     21.5,
-     {
-      "over": 1.7194,
-      "under": 2.09
-     }
-    ],
-    [
-     "ou",
-     22.5,
-     {
-      "over": 1.9901,
-      "under": 1.7874
-     }
-    ]
-   ]
-  },
-  "pin:1642180899": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 2.06,
-      "away": 1.7519
-     }
-    ],
-    [
-     "ou",
-     22.0,
-     {
-      "over": 1.5155,
-      "under": 2.49
-     }
-    ],
-    [
-     "ou",
-     23.0,
-     {
-      "over": 1.8264,
-      "under": 1.9709
-     }
-    ],
-    [
-     "ou",
-     24.0,
-     {
-      "over": 2.0,
-      "under": 1.7874
-     }
-    ],
-    [
-     "ou",
-     22.5,
-     {
-      "over": 1.6897,
-      "under": 2.14
-     }
-    ],
-    [
-     "ou",
-     23.5,
-     {
-      "over": 1.9804,
-      "under": 1.8
-     }
-    ]
-   ]
-  },
-  "pin:1642190993": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 1.0795,
-      "away": 7.8
-     }
-    ],
-    [
-     "ou",
-     17.5,
-     {
-      "over": 1.9009,
-      "under": 1.9009
-     }
-    ]
-   ]
-  },
-  "pin:1642190994": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 1.5682,
-      "away": 2.39
-     }
-    ],
-    [
-     "ou",
-     21.0,
-     {
-      "over": 1.5952,
-      "under": 2.3
-     }
-    ],
-    [
-     "ou",
-     22.0,
-     {
-      "over": 1.7407,
-      "under": 2.05
-     }
-    ],
-    [
-     "ou",
-     23.0,
-     {
-      "over": 2.02,
-      "under": 1.7692
-     }
-    ],
-    [
-     "ou",
-     21.5,
-     {
-      "over": 1.6329,
-      "under": 2.23
-     }
-    ],
-    [
-     "ou",
-     22.5,
-     {
-      "over": 1.9009,
-      "under": 1.885
-     }
-    ],
-    [
-     "ou",
-     23.5,
-     {
-      "over": 2.14,
-      "under": 1.6849
-     }
-    ]
-   ]
-  },
-  "pin:1642192860": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 1.0585,
-      "away": 9.38
-     }
-    ],
-    [
-     "ou",
-     17.5,
-     {
-      "over": 1.8929,
-      "under": 1.9091
-     }
-    ]
-   ]
-  },
-  "pin:1642196777": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 1.3559,
-      "away": 3.22
-     }
-    ],
-    [
-     "ou",
-     19.0,
-     {
-      "over": 1.6623,
-      "under": 2.2
-     }
-    ],
-    [
-     "ou",
-     20.0,
-     {
-      "over": 1.9524,
-      "under": 1.8547
-     }
-    ],
-    [
-     "ou",
-     21.0,
-     {
-      "over": 2.22,
-      "under": 1.6494
-     }
-    ],
-    [
-     "ou",
-     19.5,
-     {
-      "over": 1.813,
-      "under": 1.9804
-     }
-    ],
-    [
-     "ou",
-     20.5,
-     {
-      "over": 2.08,
-      "under": 1.7407
-     }
-    ]
-   ]
-  },
-  "pin:1642196778": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 8.03,
-      "away": 1.0675
-     }
-    ],
-    [
-     "ou",
-     18.5,
-     {
-      "over": 1.9804,
-      "under": 1.813
-     }
-    ]
-   ]
-  },
-  "pin:1642196813": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 1.9174,
-      "away": 1.8696
-     }
-    ],
-    [
-     "ou",
-     21.0,
-     {
-      "over": 1.6024,
-      "under": 2.29
-     }
-    ],
-    [
-     "ou",
-     22.0,
-     {
-      "over": 1.8264,
-      "under": 1.9615
-     }
-    ],
-    [
-     "ou",
-     23.0,
-     {
-      "over": 2.11,
-      "under": 1.7092
-     }
-    ],
-    [
-     "ou",
-     21.5,
-     {
-      "over": 1.6993,
-      "under": 2.12
-     }
-    ],
-    [
-     "ou",
-     22.5,
-     {
-      "over": 1.9709,
-      "under": 1.8065
-     }
-    ]
-   ]
-  },
-  "pin:1642196828": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 1.4673,
-      "away": 2.52
-     }
-    ],
-    [
-     "ou",
-     20.0,
-     {
-      "over": 1.641,
-      "under": 2.24
-     }
-    ],
-    [
-     "ou",
-     21.0,
-     {
-      "over": 1.8772,
-      "under": 1.9259
-     }
-    ],
-    [
-     "ou",
-     22.0,
-     {
-      "over": 2.13,
-      "under": 1.7042
-     }
-    ],
-    [
-     "ou",
-     20.5,
-     {
-      "over": 1.7752,
-      "under": 2.03
-     }
-    ],
-    [
-     "ou",
-     21.5,
-     {
-      "over": 1.9709,
-      "under": 1.8197
-     }
-    ]
-   ]
-  },
-  "pin:1642196837": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 1.2193,
-      "away": 4.39
-     }
-    ],
-    [
-     "ou",
-     19.0,
-     {
-      "over": 1.6329,
-      "under": 2.28
-     }
-    ],
-    [
-     "ou",
-     20.0,
-     {
-      "over": 1.9009,
-      "under": 1.9174
-     }
-    ],
-    [
-     "ou",
-     21.0,
-     {
-      "over": 2.17,
-      "under": 1.6944
-     }
-    ],
-    [
-     "ou",
-     19.5,
-     {
-      "over": 1.7576,
-      "under": 2.07
-     }
-    ],
-    [
-     "ou",
-     20.5,
-     {
-      "over": 2.05,
-      "under": 1.7752
-     }
-    ]
-   ]
-  },
-  "pin:1642197515": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 1.5464,
-      "away": 2.49
-     }
-    ],
-    [
-     "ou",
-     20.0,
-     {
-      "over": 1.6711,
-      "under": 2.18
-     }
-    ],
-    [
-     "ou",
-     21.0,
-     {
-      "over": 1.9091,
-      "under": 1.8929
-     }
-    ],
-    [
-     "ou",
-     22.0,
-     {
-      "over": 2.17,
-      "under": 1.6803
-     }
-    ],
-    [
-     "ou",
-     20.5,
-     {
-      "over": 1.8065,
-      "under": 1.9901
-     }
-    ],
-    [
-     "ou",
-     21.5,
-     {
-      "over": 2.01,
-      "under": 1.7937
-     }
-    ]
-   ]
-  },
-  "pin:1642197558": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 1.2375,
-      "away": 4.02
-     }
-    ],
-    [
-     "ou",
-     21.0,
-     {
-      "over": 1.7634,
-      "under": 2.03
-     }
-    ],
-    [
-     "ou",
-     22.0,
-     {
-      "over": 2.04,
-      "under": 1.7519
-     }
-    ],
-    [
-     "ou",
-     20.5,
-     {
-      "over": 1.6757,
-      "under": 2.15
-     }
-    ],
-    [
-     "ou",
-     21.5,
-     {
-      "over": 1.8772,
-      "under": 1.9091
-     }
-    ],
-    [
-     "ou",
-     22.5,
-     {
-      "over": 2.22,
-      "under": 1.641
-     }
-    ]
-   ]
-  },
-  "pin:1642197559": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 1.1376,
-      "away": 6.01
-     }
-    ],
-    [
-     "ou",
-     18.0,
-     {
-      "over": 1.8621,
-      "under": 1.9804
-     }
-    ],
-    [
-     "ou",
-     17.5,
-     {
-      "over": 1.7042,
-      "under": 2.17
-     }
-    ],
-    [
-     "ou",
-     18.5,
-     {
-      "over": 2.04,
-      "under": 1.7937
-     }
-    ]
-   ]
-  },
-  "pin:1642197560": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 1.4464,
-      "away": 2.73
-     }
-    ],
-    [
-     "ou",
-     22.0,
-     {
-      "over": 1.7874,
-      "under": 1.9901
-     }
-    ],
-    [
-     "ou",
-     23.0,
-     {
-      "over": 2.0,
-      "under": 1.7813
-     }
-    ],
-    [
-     "ou",
-     21.5,
-     {
-      "over": 1.6993,
-      "under": 2.12
-     }
-    ],
-    [
-     "ou",
-     22.5,
-     {
-      "over": 1.9091,
-      "under": 1.8772
-     }
-    ],
-    [
-     "ou",
-     23.5,
-     {
-      "over": 2.1,
-      "under": 1.7092
-     }
-    ]
-   ]
-  },
-  "pin:1642197574": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 1.1626,
-      "away": 4.99
-     }
-    ],
-    [
-     "ou",
-     20.0,
-     {
-      "over": 1.6536,
-      "under": 2.19
-     }
-    ],
-    [
-     "ou",
-     21.0,
-     {
-      "over": 1.8696,
-      "under": 1.9174
-     }
-    ],
-    [
-     "ou",
-     22.0,
-     {
-      "over": 2.08,
-      "under": 1.7246
-     }
-    ],
-    [
-     "ou",
-     20.5,
-     {
-      "over": 1.7874,
-      "under": 1.9901
-     }
-    ],
-    [
-     "ou",
-     21.5,
-     {
-      "over": 1.9434,
-      "under": 1.8333
-     }
-    ]
-   ]
-  },
-  "pin:1642197576": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 2.44,
-      "away": 1.5464
-     }
-    ],
-    [
-     "ou",
-     21.0,
-     {
-      "over": 1.6803,
-      "under": 2.15
-     }
-    ],
-    [
-     "ou",
-     22.0,
-     {
-      "over": 1.9009,
-      "under": 1.885
-     }
-    ],
-    [
-     "ou",
-     23.0,
-     {
-      "over": 2.16,
-      "under": 1.6711
-     }
-    ],
-    [
-     "ou",
-     21.5,
-     {
-      "over": 1.7692,
-      "under": 2.02
-     }
-    ],
-    [
-     "ou",
-     22.5,
-     {
-      "over": 2.03,
-      "under": 1.7634
-     }
-    ]
-   ]
-  },
-  "pin:1642197679": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 1.3597,
-      "away": 3.2
-     }
-    ],
-    [
-     "ou",
-     20.0,
-     {
-      "over": 1.7463,
-      "under": 2.08
-     }
-    ],
-    [
-     "ou",
-     21.0,
-     {
-      "over": 1.9709,
-      "under": 1.8403
-     }
-    ],
-    [
-     "ou",
-     22.0,
-     {
-      "over": 2.21,
-      "under": 1.6667
-     }
-    ],
-    [
-     "ou",
-     19.5,
-     {
-      "over": 1.6623,
-      "under": 2.22
-     }
-    ],
-    [
-     "ou",
-     20.5,
-     {
-      "over": 1.8696,
-      "under": 1.9524
-     }
-    ],
-    [
-     "ou",
-     21.5,
-     {
-      "over": 2.08,
-      "under": 1.7519
-     }
-    ]
-   ]
-  },
-  "pin:1642197703": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 1.5025,
-      "away": 2.56
-     }
-    ],
-    [
-     "ou",
-     20.0,
-     {
-      "over": 1.6494,
-      "under": 2.2
-     }
-    ],
-    [
-     "ou",
-     21.0,
-     {
-      "over": 1.8772,
-      "under": 1.9091
-     }
-    ],
-    [
-     "ou",
-     22.0,
-     {
-      "over": 2.13,
-      "under": 1.6897
-     }
-    ],
-    [
-     "ou",
-     20.5,
-     {
-      "over": 1.7813,
-      "under": 2.0
-     }
-    ],
-    [
-     "ou",
-     21.5,
-     {
-      "over": 1.9804,
-      "under": 1.8
-     }
-    ]
-   ]
-  },
-  "pin:1642199393": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 1.6494,
-      "away": 2.22
-     }
-    ],
-    [
-     "ou",
-     21.0,
-     {
-      "over": 1.6757,
-      "under": 2.16
-     }
-    ],
-    [
-     "ou",
-     22.0,
-     {
-      "over": 1.9174,
-      "under": 1.8696
-     }
-    ],
-    [
-     "ou",
-     23.0,
-     {
-      "over": 2.2,
-      "under": 1.6494
-     }
-    ],
-    [
-     "ou",
-     21.5,
-     {
-      "over": 1.7752,
-      "under": 2.01
-     }
-    ],
-    [
-     "ou",
-     22.5,
-     {
-      "over": 2.06,
-      "under": 1.7407
-     }
-    ]
-   ]
-  },
-  "pin:1642197689": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 1.6944,
-      "away": 2.19
-     }
-    ],
-    [
-     "ou",
-     20.0,
-     {
-      "over": 1.7874,
-      "under": 2.01
-     }
-    ],
-    [
-     "ou",
-     21.0,
-     {
-      "over": 2.04,
-      "under": 1.7692
-     }
-    ],
-    [
-     "ou",
-     19.5,
-     {
-      "over": 1.6897,
-      "under": 2.15
-     }
-    ],
-    [
-     "ou",
-     20.5,
-     {
-      "over": 1.9346,
-      "under": 1.8621
-     }
-    ],
-    [
-     "ou",
-     21.5,
-     {
-      "over": 2.15,
-      "under": 1.6897
-     }
-    ]
-   ]
-  },
-  "pin:1642177340": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 1.1704,
-      "away": 5.45
-     }
-    ],
-    [
-     "ou",
-     19.0,
-     {
-      "over": 1.7194,
-      "under": 2.15
-     }
-    ],
-    [
-     "ou",
-     20.0,
-     {
-      "over": 2.02,
-      "under": 1.8065
-     }
-    ],
-    [
-     "ou",
-     18.5,
-     {
-      "over": 1.6098,
-      "under": 2.34
-     }
-    ],
-    [
-     "ou",
-     19.5,
-     {
-      "over": 1.8929,
-      "under": 1.9434
-     }
-    ],
-    [
-     "ou",
-     20.5,
-     {
-      "over": 2.17,
-      "under": 1.7042
-     }
-    ]
-   ]
-  },
-  "pin:1642177341": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 1.2825,
-      "away": 3.86
-     }
-    ],
-    [
-     "ou",
-     19.0,
-     {
-      "over": 1.6369,
-      "under": 2.29
-     }
-    ],
-    [
-     "ou",
-     20.0,
-     {
-      "over": 1.9174,
-      "under": 1.9174
-     }
-    ],
-    [
-     "ou",
-     21.0,
-     {
-      "over": 2.18,
-      "under": 1.6993
-     }
-    ],
-    [
-     "ou",
-     19.5,
-     {
-      "over": 1.7813,
-      "under": 2.06
-     }
-    ],
-    [
-     "ou",
-     20.5,
-     {
-      "over": 2.05,
-      "under": 1.7874
-     }
-    ]
-   ]
-  },
-  "pin:1642177773": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 3.62,
-      "away": 1.3115
-     }
-    ],
-    [
-     "ou",
-     21.0,
-     {
-      "over": 1.8547,
-      "under": 1.9615
-     }
-    ],
-    [
-     "ou",
-     22.0,
-     {
-      "over": 2.11,
-      "under": 1.7407
-     }
-    ],
-    [
-     "ou",
-     20.5,
-     {
-      "over": 1.7692,
-      "under": 2.07
-     }
-    ],
-    [
-     "ou",
-     21.5,
-     {
-      "over": 1.9615,
-      "under": 1.8696
-     }
-    ],
-    [
-     "ou",
-     22.5,
-     {
-      "over": 2.26,
-      "under": 1.6536
-     }
-    ]
-   ]
-  },
-  "pin:1642177775": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 3.29,
-      "away": 1.361
-     }
-    ],
-    [
-     "ou",
-     19.0,
-     {
-      "over": 1.6024,
-      "under": 2.36
-     }
-    ],
-    [
-     "ou",
-     20.0,
-     {
-      "over": 1.8621,
-      "under": 1.9709
-     }
-    ],
-    [
-     "ou",
-     21.0,
-     {
-      "over": 2.12,
-      "under": 1.7353
-     }
-    ],
-    [
-     "ou",
-     19.5,
-     {
-      "over": 1.7407,
-      "under": 2.11
-     }
-    ],
-    [
-     "ou",
-     20.5,
-     {
-      "over": 2.0,
-      "under": 1.8264
-     }
-    ]
-   ]
-  },
-  "pin:1642174778": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 2.62,
-      "away": 1.5025
-     }
-    ],
-    [
-     "ou",
-     21.0,
-     {
-      "over": 1.813,
-      "under": 2.0
-     }
-    ],
-    [
-     "ou",
-     22.0,
-     {
-      "over": 2.04,
-      "under": 1.7752
-     }
-    ],
-    [
-     "ou",
-     20.5,
-     {
-      "over": 1.7353,
-      "under": 2.1
-     }
-    ],
-    [
-     "ou",
-     21.5,
-     {
-      "over": 1.9174,
-      "under": 1.9009
-     }
-    ],
-    [
-     "ou",
-     22.5,
-     {
-      "over": 2.18,
-      "under": 1.6897
-     }
-    ]
-   ]
-  },
-  "pin:1642170352": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 4.56,
-      "away": 1.2075
-     }
-    ],
-    [
-     "ou",
-     19.0,
-     {
-      "over": 1.7813,
-      "under": 2.04
-     }
-    ],
-    [
-     "ou",
-     20.0,
-     {
-      "over": 2.08,
-      "under": 1.7519
-     }
-    ],
-    [
-     "ou",
-     18.5,
-     {
-      "over": 1.6711,
-      "under": 2.21
-     }
-    ],
-    [
-     "ou",
-     19.5,
-     {
-      "over": 1.9434,
-      "under": 1.8772
-     }
-    ],
-    [
-     "ou",
-     20.5,
-     {
-      "over": 2.23,
-      "under": 1.6579
-     }
-    ]
-   ]
-  },
-  "pin:1642170261": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 1.2653,
-      "away": 3.88
-     }
-    ],
-    [
-     "ou",
-     19.0,
-     {
-      "over": 1.7042,
-      "under": 2.15
-     }
-    ],
-    [
-     "ou",
-     20.0,
-     {
-      "over": 1.9901,
-      "under": 1.8197
-     }
-    ],
-    [
-     "ou",
-     18.5,
-     {
-      "over": 1.5952,
-      "under": 2.36
-     }
-    ],
-    [
-     "ou",
-     19.5,
-     {
-      "over": 1.8772,
-      "under": 1.9434
-     }
-    ],
-    [
-     "ou",
-     20.5,
-     {
-      "over": 2.11,
-      "under": 1.7299
-     }
-    ]
-   ]
-  },
-  "pin:1642174780": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 4.69,
-      "away": 1.1984
-     }
-    ],
-    [
-     "ou",
-     19.0,
-     {
-      "over": 1.6849,
-      "under": 2.19
-     }
-    ],
-    [
-     "ou",
-     20.0,
-     {
-      "over": 2.02,
-      "under": 1.7937
-     }
-    ],
-    [
-     "ou",
-     18.5,
-     {
-      "over": 1.5682,
-      "under": 2.41
-     }
-    ],
-    [
-     "ou",
-     19.5,
-     {
-      "over": 1.8696,
-      "under": 1.9524
-     }
-    ],
-    [
-     "ou",
-     20.5,
-     {
-      "over": 2.19,
-      "under": 1.6803
-     }
-    ]
-   ]
-  },
-  "pin:1642170262": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 1.9259,
-      "away": 1.8929
-     }
-    ],
-    [
-     "ou",
-     21.0,
-     {
-      "over": 1.7813,
-      "under": 2.04
-     }
-    ],
-    [
-     "ou",
-     22.0,
-     {
-      "over": 2.0,
-      "under": 1.813
-     }
-    ],
-    [
-     "ou",
-     20.5,
-     {
-      "over": 1.6993,
-      "under": 2.16
-     }
-    ],
-    [
-     "ou",
-     21.5,
-     {
-      "over": 1.8929,
-      "under": 1.9259
-     }
-    ],
-    [
-     "ou",
-     22.5,
-     {
-      "over": 2.12,
-      "under": 1.7246
-     }
-    ]
-   ]
-  },
-  "pin:1642170263": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 1.0805,
-      "away": 7.73
-     }
-    ],
-    [
-     "ou",
-     17.0,
-     {
-      "over": 1.5747,
-      "under": 2.4
-     }
-    ],
-    [
-     "ou",
-     18.0,
-     {
-      "over": 1.9709,
-      "under": 1.8475
-     }
-    ],
-    [
-     "ou",
-     19.0,
-     {
-      "over": 2.4,
-      "under": 1.5747
-     }
-    ],
-    [
-     "ou",
-     17.5,
-     {
-      "over": 1.7937,
-      "under": 2.02
-     }
-    ],
-    [
-     "ou",
-     18.5,
-     {
-      "over": 2.16,
-      "under": 1.6993
-     }
-    ]
-   ]
-  },
-  "pin:1642170353": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 1.0755,
-      "away": 8.03
-     }
-    ],
-    [
-     "ou",
-     18.0,
-     {
-      "over": 1.6897,
-      "under": 2.17
-     }
-    ],
-    [
-     "ou",
-     19.0,
-     {
-      "over": 1.9901,
-      "under": 1.8333
-     }
-    ],
-    [
-     "ou",
-     20.0,
-     {
-      "over": 2.32,
-      "under": 1.6098
-     }
-    ],
-    [
-     "ou",
-     18.5,
-     {
-      "over": 1.813,
-      "under": 2.0
-     }
-    ],
-    [
-     "ou",
-     19.5,
-     {
-      "over": 2.17,
-      "under": 1.6944
-     }
-    ]
-   ]
-  },
-  "pin:1642174782": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 2.63,
-      "away": 1.5
-     }
-    ],
-    [
-     "ou",
-     20.0,
-     {
-      "over": 1.7143,
-      "under": 2.14
-     }
-    ],
-    [
-     "ou",
-     21.0,
-     {
-      "over": 1.9524,
-      "under": 1.8547
-     }
-    ],
-    [
-     "ou",
-     19.5,
-     {
-      "over": 1.6135,
-      "under": 2.31
-     }
-    ],
-    [
-     "ou",
-     20.5,
-     {
-      "over": 1.8696,
-      "under": 1.9524
-     }
-    ],
-    [
-     "ou",
-     21.5,
-     {
-      "over": 2.05,
-      "under": 1.7752
-     }
-    ]
-   ]
-  },
-  "pin:1642170264": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 2.36,
-      "away": 1.6024
-     }
-    ],
-    [
-     "ou",
-     20.0,
-     {
-      "over": 1.6711,
-      "under": 2.2
-     }
-    ],
-    [
-     "ou",
-     21.0,
-     {
-      "over": 1.9259,
-      "under": 1.8929
-     }
-    ],
-    [
-     "ou",
-     22.0,
-     {
-      "over": 2.18,
-      "under": 1.6849
-     }
-    ],
-    [
-     "ou",
-     20.5,
-     {
-      "over": 1.8333,
-      "under": 1.9804
-     }
-    ],
-    [
-     "ou",
-     21.5,
-     {
-      "over": 2.02,
-      "under": 1.8
-     }
-    ]
-   ]
-  },
-  "pin:1642177746": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 3.29,
-      "away": 1.3436
-     }
-    ],
-    [
-     "ou",
-     21.0,
-     {
-      "over": 1.6757,
-      "under": 2.2
-     }
-    ],
-    [
-     "ou",
-     22.0,
-     {
-      "over": 1.9174,
-      "under": 1.9009
-     }
-    ],
-    [
-     "ou",
-     23.0,
-     {
-      "over": 2.22,
-      "under": 1.6623
-     }
-    ],
-    [
-     "ou",
-     21.5,
-     {
-      "over": 1.7634,
-      "under": 2.06
-     }
-    ],
-    [
-     "ou",
-     22.5,
-     {
-      "over": 2.08,
-      "under": 1.7519
-     }
-    ]
-   ]
-  },
-  "pin:1642177314": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 5.61,
-      "away": 1.1456
-     }
-    ],
-    [
-     "ou",
-     19.0,
-     {
-      "over": 1.7299,
-      "under": 2.11
-     }
-    ],
-    [
-     "ou",
-     20.0,
-     {
-      "over": 2.04,
-      "under": 1.7813
-     }
-    ],
-    [
-     "ou",
-     18.5,
-     {
-      "over": 1.6211,
-      "under": 2.3
-     }
-    ],
-    [
-     "ou",
-     19.5,
-     {
-      "over": 1.8929,
-      "under": 1.9259
-     }
-    ],
-    [
-     "ou",
-     20.5,
-     {
-      "over": 2.19,
-      "under": 1.6757
-     }
-    ]
-   ]
-  },
-  "pin:1642177747": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 3.03,
-      "away": 1.3922
-     }
-    ],
-    [
-     "ou",
-     20.0,
-     {
-      "over": 1.6452,
-      "under": 2.25
-     }
-    ],
-    [
-     "ou",
-     21.0,
-     {
-      "over": 1.885,
-      "under": 1.9259
-     }
-    ],
-    [
-     "ou",
-     22.0,
-     {
-      "over": 2.15,
-      "under": 1.7042
-     }
-    ],
-    [
-     "ou",
-     20.5,
-     {
-      "over": 1.7874,
-      "under": 2.03
-     }
-    ],
-    [
-     "ou",
-     21.5,
-     {
-      "over": 1.9804,
-      "under": 1.8264
-     }
-    ]
-   ]
-  },
-  "pin:1642177748": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 10.02,
-      "away": 1.0525
-     }
-    ],
-    [
-     "ou",
-     18.0,
-     {
-      "over": 1.7299,
-      "under": 2.11
-     }
-    ],
-    [
-     "ou",
-     19.0,
-     {
-      "over": 2.19,
-      "under": 1.6849
-     }
-    ],
-    [
-     "ou",
-     17.5,
-     {
-      "over": 1.625,
-      "under": 2.29
-     }
-    ],
-    [
-     "ou",
-     18.5,
-     {
-      "over": 1.885,
-      "under": 1.9346
-     }
-    ],
-    [
-     "ou",
-     19.5,
-     {
-      "over": 2.5,
-      "under": 1.5348
-     }
-    ]
-   ]
-  },
-  "pin:1642177749": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 3.57,
-      "away": 1.3021
-     }
-    ],
-    [
-     "ou",
-     21.0,
-     {
-      "over": 1.8,
-      "under": 2.01
-     }
-    ],
-    [
-     "ou",
-     22.0,
-     {
-      "over": 2.08,
-      "under": 1.7463
-     }
-    ],
-    [
-     "ou",
-     20.5,
-     {
-      "over": 1.7092,
-      "under": 2.14
-     }
-    ],
-    [
-     "ou",
-     21.5,
-     {
-      "over": 1.9174,
-      "under": 1.9009
-     }
-    ],
-    [
-     "ou",
-     22.5,
-     {
-      "over": 2.25,
-      "under": 1.6452
-     }
-    ]
-   ]
-  },
-  "pin:1642174858": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 1.8621,
-      "away": 1.9615
-     }
-    ],
-    [
-     "ou",
-     22.0,
-     {
-      "over": 1.7299,
-      "under": 2.11
-     }
-    ],
-    [
-     "ou",
-     23.0,
-     {
-      "over": 2.0,
-      "under": 1.813
-     }
-    ],
-    [
-     "ou",
-     21.5,
-     {
-      "over": 1.625,
-      "under": 2.29
-     }
-    ],
-    [
-     "ou",
-     22.5,
-     {
-      "over": 1.885,
-      "under": 1.9346
-     }
-    ],
-    [
-     "ou",
-     23.5,
-     {
-      "over": 2.12,
-      "under": 1.7246
-     }
-    ]
-   ]
-  },
-  "pin:1642177740": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 1.1175,
-      "away": 6.27
-     }
-    ],
-    [
-     "ou",
-     19.0,
-     {
-      "over": 1.6329,
-      "under": 2.27
-     }
-    ],
-    [
-     "ou",
-     20.0,
-     {
-      "over": 1.885,
-      "under": 1.9346
-     }
-    ],
-    [
-     "ou",
-     21.0,
-     {
-      "over": 2.14,
-      "under": 1.7092
-     }
-    ],
-    [
-     "ou",
-     19.5,
-     {
-      "over": 1.7576,
-      "under": 2.07
-     }
-    ],
-    [
-     "ou",
-     20.5,
-     {
-      "over": 2.02,
-      "under": 1.7937
-     }
-    ]
-   ]
-  },
-  "pin:1642177306": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 2.63,
-      "away": 1.5
-     }
-    ],
-    [
-     "ou",
-     22.0,
-     {
-      "over": 1.8,
-      "under": 2.01
-     }
-    ],
-    [
-     "ou",
-     23.0,
-     {
-      "over": 1.9901,
-      "under": 1.8197
-     }
-    ],
-    [
-     "ou",
-     21.5,
-     {
-      "over": 1.7143,
-      "under": 2.14
-     }
-    ],
-    [
-     "ou",
-     22.5,
-     {
-      "over": 1.9174,
-      "under": 1.9009
-     }
-    ],
-    [
-     "ou",
-     23.5,
-     {
-      "over": 2.07,
-      "under": 1.7576
-     }
-    ]
-   ]
-  },
-  "pin:1642201641": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 1.1506,
-      "away": 5.11
-     }
-    ],
-    [
-     "ou",
-     18.0,
-     {
-      "over": 1.4695,
-      "under": 2.57
-     }
-    ],
-    [
-     "ou",
-     19.0,
-     {
-      "over": 1.8475,
-      "under": 1.9091
-     }
-    ],
-    [
-     "ou",
-     20.0,
-     {
-      "over": 2.22,
-      "under": 1.6135
-     }
-    ],
-    [
-     "ou",
-     18.5,
-     {
-      "over": 1.6849,
-      "under": 2.1
-     }
-    ],
-    [
-     "ou",
-     19.5,
-     {
-      "over": 2.03,
-      "under": 1.7299
-     }
-    ],
-    [
-     "ou",
-     20.5,
-     {
-      "over": 2.18,
-      "under": 1.6135
-     }
-    ]
-   ]
-  },
-  "pin:1642199453": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 2.75,
-      "away": 1.4237
-     }
-    ],
-    [
-     "ou",
-     20.0,
-     {
-      "over": 1.7874,
-      "under": 1.9615
-     }
-    ],
-    [
-     "ou",
-     21.0,
-     {
-      "over": 2.06,
-      "under": 1.7143
-     }
-    ],
-    [
-     "ou",
-     19.5,
-     {
-      "over": 1.6757,
-      "under": 2.11
-     }
-    ],
-    [
-     "ou",
-     20.5,
-     {
-      "over": 1.9434,
-      "under": 1.8197
-     }
-    ],
-    [
-     "ou",
-     21.5,
-     {
-      "over": 2.18,
-      "under": 1.641
-     }
-    ]
-   ]
-  },
-  "pin:1642197745": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 3.7,
-      "away": 1.2558
-     }
-    ],
-    [
-     "ou",
-     21.0,
-     {
-      "over": 1.7407,
-      "under": 2.02
-     }
-    ],
-    [
-     "ou",
-     22.0,
-     {
-      "over": 1.9434,
-      "under": 1.8065
-     }
-    ],
-    [
-     "ou",
-     20.5,
-     {
-      "over": 1.6711,
-      "under": 2.13
-     }
-    ],
-    [
-     "ou",
-     21.5,
-     {
-      "over": 1.8333,
-      "under": 1.9259
-     }
-    ],
-    [
-     "ou",
-     22.5,
-     {
-      "over": 2.06,
-      "under": 1.7143
-     }
-    ]
-   ]
-  },
-  "pin:1642199444": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 1.2105,
-      "away": 4.03
-     }
-    ]
-   ]
-  },
-  "pin:1642177739": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 1.9091,
-      "away": 1.9091
-     }
-    ],
-    [
-     "ou",
-     21.0,
-     {
-      "over": 1.7092,
-      "under": 2.14
-     }
-    ],
-    [
-     "ou",
-     22.0,
-     {
-      "over": 1.9346,
-      "under": 1.885
-     }
-    ],
-    [
-     "ou",
-     23.0,
-     {
-      "over": 2.18,
-      "under": 1.6849
-     }
-    ],
-    [
-     "ou",
-     21.5,
-     {
-      "over": 1.8065,
-      "under": 2.01
-     }
-    ],
-    [
-     "ou",
-     22.5,
-     {
-      "over": 2.06,
-      "under": 1.7634
-     }
-    ]
-   ]
-  },
-  "pin:1642197746": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 20.69,
-      "away": 1.0125
-     }
-    ],
-    [
-     "ou",
-     16.0,
-     {
-      "over": 1.7519,
-      "under": 2.02
-     }
-    ],
-    [
-     "ou",
-     17.0,
-     {
-      "over": 1.7407,
-      "under": 2.04
-     }
-    ]
-   ]
-  },
-  "pin:1642177307": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 1.3745,
-      "away": 3.12
-     }
-    ],
-    [
-     "ou",
-     21.0,
-     {
-      "over": 1.8333,
-      "under": 1.9804
-     }
-    ],
-    [
-     "ou",
-     22.0,
-     {
-      "over": 2.08,
-      "under": 1.7519
-     }
-    ],
-    [
-     "ou",
-     20.5,
-     {
-      "over": 1.7463,
-      "under": 2.09
-     }
-    ],
-    [
-     "ou",
-     21.5,
-     {
-      "over": 1.9434,
-      "under": 1.8772
-     }
-    ],
-    [
-     "ou",
-     22.5,
-     {
-      "over": 2.21,
-      "under": 1.6667
-     }
-    ]
-   ]
-  },
-  "pin:1642201642": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 17.12,
-      "away": 1.0185
-     }
-    ],
-    [
-     "ou",
-     16.5,
-     {
-      "over": 2.01,
-      "under": 1.7634
-     }
-    ]
-   ]
-  },
-  "pin:1642199451": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 1.2907,
-      "away": 3.43
-     }
-    ],
-    [
-     "ou",
-     20.0,
-     {
-      "over": 1.6993,
-      "under": 2.08
-     }
-    ],
-    [
-     "ou",
-     21.0,
-     {
-      "over": 1.9259,
-      "under": 1.8197
-     }
-    ],
-    [
-     "ou",
-     19.5,
-     {
-      "over": 1.6098,
-      "under": 2.23
-     }
-    ],
-    [
-     "ou",
-     20.5,
-     {
-      "over": 1.8333,
-      "under": 1.9259
-     }
-    ],
-    [
-     "ou",
-     21.5,
-     {
-      "over": 2.03,
-      "under": 1.7353
-     }
-    ]
-   ]
-  },
-  "pin:1642177309": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 1.1524,
-      "away": 5.46
-     }
-    ],
-    [
-     "ou",
-     20.0,
-     {
-      "over": 1.6667,
-      "under": 2.21
-     }
-    ],
-    [
-     "ou",
-     21.0,
-     {
-      "over": 1.8696,
-      "under": 1.9524
-     }
-    ],
-    [
-     "ou",
-     22.0,
-     {
-      "over": 2.12,
-      "under": 1.7246
-     }
-    ],
-    [
-     "ou",
-     20.5,
-     {
-      "over": 1.7937,
-      "under": 2.03
-     }
-    ],
-    [
-     "ou",
-     21.5,
-     {
-      "over": 1.9434,
-      "under": 1.8547
-     }
-    ]
-   ]
-  },
-  "pin:1642201640": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 2.84,
-      "away": 1.4016
-     }
-    ],
-    [
-     "ou",
-     20.0,
-     {
-      "over": 1.7937,
-      "under": 1.9524
-     }
-    ],
-    [
-     "ou",
-     21.0,
-     {
-      "over": 2.06,
-      "under": 1.7092
-     }
-    ],
-    [
-     "ou",
-     19.5,
-     {
-      "over": 1.6623,
-      "under": 2.13
-     }
-    ],
-    [
-     "ou",
-     20.5,
-     {
-      "over": 1.9615,
-      "under": 1.8
-     }
-    ],
-    [
-     "ou",
-     21.5,
-     {
-      "over": 2.16,
-      "under": 1.6494
-     }
-    ]
-   ]
-  },
-  "pin:1642199450": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 2.87,
-      "away": 1.3937
-     }
-    ],
-    [
-     "ou",
-     20.0,
-     {
-      "over": 1.6289,
-      "under": 2.2
-     }
-    ],
-    [
-     "ou",
-     21.0,
-     {
-      "over": 1.8621,
-      "under": 1.8929
-     }
-    ],
-    [
-     "ou",
-     22.0,
-     {
-      "over": 2.11,
-      "under": 1.6803
-     }
-    ],
-    [
-     "ou",
-     20.5,
-     {
-      "over": 1.7634,
-      "under": 1.9901
-     }
-    ],
-    [
-     "ou",
-     21.5,
-     {
-      "over": 1.9524,
-      "under": 1.7937
-     }
-    ]
-   ]
-  },
-  "pin:1642179486": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 13.04,
-      "away": 1.0335
-     }
-    ],
-    [
-     "ou",
-     19.0,
-     {
-      "over": 2.03,
-      "under": 1.8
-     }
-    ]
-   ]
-  },
-  "pin:1642199452": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 7.1,
-      "away": 1.0875
-     }
-    ],
-    [
-     "ou",
-     19.0,
-     {
-      "over": 1.8621,
-      "under": 1.8929
-     }
-    ]
-   ]
-  },
-  "pin:1642174852": {
-   "t": "2026-12-14T08:04:59.202344+00:00",
-   "src": "pinnapi",
-   "mk": [
-    [
-     "main",
-     0.0,
-     {
-      "home": 8.81,
-      "away": 1.0655
-     }
-    ],
-    [
-     "ou",
-     18.5,
-     {
-      "over": 1.9615,
-      "under": 1.8621
-     }
-    ]
-   ]
-  },
   "pin:1641925443": {
    "t": "2026-12-14T08:19:59.202653+00:00",
    "src": "pinnodds",
@@ -114739,6 +111028,3774 @@
      {
       "home": 1.423,
       "away": 2.54
+     }
+    ]
+   ]
+  },
+  "pin:1642110877": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnapi",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.0335,
+      "away": 11.35
+     }
+    ]
+   ]
+  },
+  "pin:1642113895": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnapi",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 8.92,
+      "away": 1.0545
+     }
+    ]
+   ]
+  },
+  "pin:1642190986": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnapi",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.7813,
+      "away": 1.9709
+     }
+    ]
+   ]
+  },
+  "pin:1642196832": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnapi",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.4329,
+      "away": 2.81
+     }
+    ]
+   ]
+  },
+  "pin:1642170260": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.032,
+      "away": 13.23
+     }
+    ],
+    [
+     "ou",
+     16.5,
+     {
+      "over": 1.684,
+      "under": 2.18
+     }
+    ],
+    [
+     "ou",
+     17.0,
+     {
+      "over": 1.862,
+      "under": 1.952
+     }
+    ],
+    [
+     "ou",
+     17.5,
+     {
+      "over": 2.08,
+      "under": 1.751
+     }
+    ]
+   ]
+  },
+  "pin:1642170261": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.265,
+      "away": 3.88
+     }
+    ],
+    [
+     "ou",
+     18.5,
+     {
+      "over": 1.595,
+      "under": 2.36
+     }
+    ],
+    [
+     "ou",
+     19.0,
+     {
+      "over": 1.704,
+      "under": 2.15
+     }
+    ],
+    [
+     "ou",
+     19.5,
+     {
+      "over": 1.877,
+      "under": 1.943
+     }
+    ],
+    [
+     "ou",
+     20.0,
+     {
+      "over": 1.99,
+      "under": 1.819
+     }
+    ],
+    [
+     "ou",
+     20.5,
+     {
+      "over": 2.11,
+      "under": 1.729
+     }
+    ]
+   ]
+  },
+  "pin:1642170262": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.925,
+      "away": 1.892
+     }
+    ],
+    [
+     "ou",
+     20.5,
+     {
+      "over": 1.699,
+      "under": 2.16
+     }
+    ],
+    [
+     "ou",
+     21.0,
+     {
+      "over": 1.781,
+      "under": 2.04
+     }
+    ],
+    [
+     "ou",
+     21.5,
+     {
+      "over": 1.892,
+      "under": 1.925
+     }
+    ],
+    [
+     "ou",
+     22.0,
+     {
+      "over": 2.0,
+      "under": 1.813
+     }
+    ],
+    [
+     "ou",
+     22.5,
+     {
+      "over": 2.12,
+      "under": 1.724
+     }
+    ]
+   ]
+  },
+  "pin:1642170263": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.08,
+      "away": 7.73
+     }
+    ],
+    [
+     "ou",
+     17.0,
+     {
+      "over": 1.574,
+      "under": 2.4
+     }
+    ],
+    [
+     "ou",
+     17.5,
+     {
+      "over": 1.793,
+      "under": 2.02
+     }
+    ],
+    [
+     "ou",
+     18.0,
+     {
+      "over": 1.97,
+      "under": 1.847
+     }
+    ],
+    [
+     "ou",
+     18.5,
+     {
+      "over": 2.16,
+      "under": 1.699
+     }
+    ],
+    [
+     "ou",
+     19.0,
+     {
+      "over": 2.4,
+      "under": 1.574
+     }
+    ]
+   ]
+  },
+  "pin:1642170264": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 2.36,
+      "away": 1.602
+     }
+    ],
+    [
+     "ou",
+     20.0,
+     {
+      "over": 1.671,
+      "under": 2.2
+     }
+    ],
+    [
+     "ou",
+     20.5,
+     {
+      "over": 1.833,
+      "under": 1.98
+     }
+    ],
+    [
+     "ou",
+     21.0,
+     {
+      "over": 1.925,
+      "under": 1.892
+     }
+    ],
+    [
+     "ou",
+     21.5,
+     {
+      "over": 2.02,
+      "under": 1.8
+     }
+    ],
+    [
+     "ou",
+     22.0,
+     {
+      "over": 2.18,
+      "under": 1.684
+     }
+    ]
+   ]
+  },
+  "pin:1642170352": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 4.56,
+      "away": 1.207
+     }
+    ],
+    [
+     "ou",
+     18.5,
+     {
+      "over": 1.671,
+      "under": 2.21
+     }
+    ],
+    [
+     "ou",
+     19.0,
+     {
+      "over": 1.781,
+      "under": 2.04
+     }
+    ],
+    [
+     "ou",
+     19.5,
+     {
+      "over": 1.943,
+      "under": 1.877
+     }
+    ],
+    [
+     "ou",
+     20.0,
+     {
+      "over": 2.08,
+      "under": 1.751
+     }
+    ],
+    [
+     "ou",
+     20.5,
+     {
+      "over": 2.23,
+      "under": 1.657
+     }
+    ]
+   ]
+  },
+  "pin:1642170353": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.075,
+      "away": 8.03
+     }
+    ],
+    [
+     "ou",
+     18.0,
+     {
+      "over": 1.689,
+      "under": 2.17
+     }
+    ],
+    [
+     "ou",
+     18.5,
+     {
+      "over": 1.813,
+      "under": 2.0
+     }
+    ],
+    [
+     "ou",
+     19.0,
+     {
+      "over": 1.99,
+      "under": 1.833
+     }
+    ],
+    [
+     "ou",
+     19.5,
+     {
+      "over": 2.17,
+      "under": 1.694
+     }
+    ],
+    [
+     "ou",
+     20.0,
+     {
+      "over": 2.32,
+      "under": 1.609
+     }
+    ]
+   ]
+  },
+  "pin:1642174778": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 2.62,
+      "away": 1.502
+     }
+    ],
+    [
+     "ou",
+     20.5,
+     {
+      "over": 1.735,
+      "under": 2.1
+     }
+    ],
+    [
+     "ou",
+     21.0,
+     {
+      "over": 1.813,
+      "under": 2.0
+     }
+    ],
+    [
+     "ou",
+     21.5,
+     {
+      "over": 1.917,
+      "under": 1.9
+     }
+    ],
+    [
+     "ou",
+     22.0,
+     {
+      "over": 2.04,
+      "under": 1.775
+     }
+    ],
+    [
+     "ou",
+     22.5,
+     {
+      "over": 2.18,
+      "under": 1.689
+     }
+    ]
+   ]
+  },
+  "pin:1642174779": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 5.68,
+      "away": 1.143
+     }
+    ],
+    [
+     "ou",
+     18.0,
+     {
+      "over": 1.657,
+      "under": 2.23
+     }
+    ],
+    [
+     "ou",
+     18.5,
+     {
+      "over": 1.806,
+      "under": 2.01
+     }
+    ],
+    [
+     "ou",
+     19.0,
+     {
+      "over": 1.952,
+      "under": 1.869
+     }
+    ],
+    [
+     "ou",
+     19.5,
+     {
+      "over": 2.09,
+      "under": 1.74
+     }
+    ],
+    [
+     "ou",
+     20.0,
+     {
+      "over": 2.25,
+      "under": 1.645
+     }
+    ]
+   ]
+  },
+  "pin:1642174780": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 4.69,
+      "away": 1.198
+     }
+    ],
+    [
+     "ou",
+     18.5,
+     {
+      "over": 1.568,
+      "under": 2.41
+     }
+    ],
+    [
+     "ou",
+     19.0,
+     {
+      "over": 1.684,
+      "under": 2.19
+     }
+    ],
+    [
+     "ou",
+     19.5,
+     {
+      "over": 1.869,
+      "under": 1.952
+     }
+    ],
+    [
+     "ou",
+     20.0,
+     {
+      "over": 2.02,
+      "under": 1.793
+     }
+    ],
+    [
+     "ou",
+     20.5,
+     {
+      "over": 2.19,
+      "under": 1.68
+     }
+    ]
+   ]
+  },
+  "pin:1642174781": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 6.99,
+      "away": 1.099
+     }
+    ],
+    [
+     "ou",
+     17.5,
+     {
+      "over": 1.628,
+      "under": 2.3
+     }
+    ],
+    [
+     "ou",
+     18.0,
+     {
+      "over": 1.769,
+      "under": 2.07
+     }
+    ],
+    [
+     "ou",
+     18.5,
+     {
+      "over": 1.97,
+      "under": 1.862
+     }
+    ],
+    [
+     "ou",
+     19.0,
+     {
+      "over": 2.12,
+      "under": 1.74
+     }
+    ],
+    [
+     "ou",
+     19.5,
+     {
+      "over": 2.26,
+      "under": 1.653
+     }
+    ]
+   ]
+  },
+  "pin:1642174782": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 2.63,
+      "away": 1.5
+     }
+    ],
+    [
+     "ou",
+     19.5,
+     {
+      "over": 1.613,
+      "under": 2.31
+     }
+    ],
+    [
+     "ou",
+     20.0,
+     {
+      "over": 1.714,
+      "under": 2.14
+     }
+    ],
+    [
+     "ou",
+     20.5,
+     {
+      "over": 1.869,
+      "under": 1.952
+     }
+    ],
+    [
+     "ou",
+     21.0,
+     {
+      "over": 1.952,
+      "under": 1.854
+     }
+    ],
+    [
+     "ou",
+     21.5,
+     {
+      "over": 2.05,
+      "under": 1.775
+     }
+    ]
+   ]
+  },
+  "pin:1642174852": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 8.81,
+      "away": 1.065
+     }
+    ],
+    [
+     "ou",
+     18.5,
+     {
+      "over": 1.961,
+      "under": 1.862
+     }
+    ]
+   ]
+  },
+  "pin:1642174856": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 7.6,
+      "away": 1.082
+     }
+    ],
+    [
+     "ou",
+     18.5,
+     {
+      "over": 2.0,
+      "under": 1.826
+     }
+    ]
+   ]
+  },
+  "pin:1642174857": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.487,
+      "away": 2.66
+     }
+    ],
+    [
+     "ou",
+     21.0,
+     {
+      "over": 1.625,
+      "under": 2.29
+     }
+    ],
+    [
+     "ou",
+     21.5,
+     {
+      "over": 1.724,
+      "under": 2.12
+     }
+    ],
+    [
+     "ou",
+     22.0,
+     {
+      "over": 1.869,
+      "under": 1.952
+     }
+    ],
+    [
+     "ou",
+     22.5,
+     {
+      "over": 2.03,
+      "under": 1.787
+     }
+    ],
+    [
+     "ou",
+     23.0,
+     {
+      "over": 2.19,
+      "under": 1.68
+     }
+    ]
+   ]
+  },
+  "pin:1642174858": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.862,
+      "away": 1.961
+     }
+    ],
+    [
+     "ou",
+     21.5,
+     {
+      "over": 1.625,
+      "under": 2.29
+     }
+    ],
+    [
+     "ou",
+     22.0,
+     {
+      "over": 1.729,
+      "under": 2.11
+     }
+    ],
+    [
+     "ou",
+     22.5,
+     {
+      "over": 1.884,
+      "under": 1.934
+     }
+    ],
+    [
+     "ou",
+     23.0,
+     {
+      "over": 2.0,
+      "under": 1.813
+     }
+    ],
+    [
+     "ou",
+     23.5,
+     {
+      "over": 2.12,
+      "under": 1.724
+     }
+    ]
+   ]
+  },
+  "pin:1642177306": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 2.63,
+      "away": 1.5
+     }
+    ],
+    [
+     "ou",
+     21.5,
+     {
+      "over": 1.714,
+      "under": 2.14
+     }
+    ],
+    [
+     "ou",
+     22.0,
+     {
+      "over": 1.8,
+      "under": 2.01
+     }
+    ],
+    [
+     "ou",
+     22.5,
+     {
+      "over": 1.917,
+      "under": 1.9
+     }
+    ],
+    [
+     "ou",
+     23.0,
+     {
+      "over": 1.99,
+      "under": 1.819
+     }
+    ],
+    [
+     "ou",
+     23.5,
+     {
+      "over": 2.07,
+      "under": 1.757
+     }
+    ]
+   ]
+  },
+  "pin:1642177307": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.374,
+      "away": 3.12
+     }
+    ],
+    [
+     "ou",
+     20.5,
+     {
+      "over": 1.746,
+      "under": 2.09
+     }
+    ],
+    [
+     "ou",
+     21.0,
+     {
+      "over": 1.833,
+      "under": 1.98
+     }
+    ],
+    [
+     "ou",
+     21.5,
+     {
+      "over": 1.943,
+      "under": 1.877
+     }
+    ],
+    [
+     "ou",
+     22.0,
+     {
+      "over": 2.08,
+      "under": 1.751
+     }
+    ],
+    [
+     "ou",
+     22.5,
+     {
+      "over": 2.21,
+      "under": 1.666
+     }
+    ]
+   ]
+  },
+  "pin:1642177308": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.154,
+      "away": 5.4
+     }
+    ],
+    [
+     "ou",
+     19.5,
+     {
+      "over": 1.689,
+      "under": 2.17
+     }
+    ],
+    [
+     "ou",
+     20.0,
+     {
+      "over": 1.8,
+      "under": 2.01
+     }
+    ],
+    [
+     "ou",
+     20.5,
+     {
+      "over": 1.952,
+      "under": 1.862
+     }
+    ],
+    [
+     "ou",
+     21.0,
+     {
+      "over": 2.06,
+      "under": 1.763
+     }
+    ],
+    [
+     "ou",
+     21.5,
+     {
+      "over": 2.18,
+      "under": 1.689
+     }
+    ]
+   ]
+  },
+  "pin:1642177309": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.152,
+      "away": 5.46
+     }
+    ],
+    [
+     "ou",
+     20.0,
+     {
+      "over": 1.666,
+      "under": 2.21
+     }
+    ],
+    [
+     "ou",
+     20.5,
+     {
+      "over": 1.793,
+      "under": 2.03
+     }
+    ],
+    [
+     "ou",
+     21.0,
+     {
+      "over": 1.869,
+      "under": 1.952
+     }
+    ],
+    [
+     "ou",
+     21.5,
+     {
+      "over": 1.943,
+      "under": 1.854
+     }
+    ],
+    [
+     "ou",
+     22.0,
+     {
+      "over": 2.12,
+      "under": 1.724
+     }
+    ]
+   ]
+  },
+  "pin:1642177310": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.114,
+      "away": 6.4
+     }
+    ],
+    [
+     "ou",
+     18.5,
+     {
+      "over": 1.613,
+      "under": 2.31
+     }
+    ],
+    [
+     "ou",
+     19.0,
+     {
+      "over": 1.694,
+      "under": 2.17
+     }
+    ],
+    [
+     "ou",
+     19.5,
+     {
+      "over": 1.819,
+      "under": 2.01
+     }
+    ],
+    [
+     "ou",
+     20.0,
+     {
+      "over": 2.0,
+      "under": 1.806
+     }
+    ],
+    [
+     "ou",
+     20.5,
+     {
+      "over": 2.21,
+      "under": 1.666
+     }
+    ]
+   ]
+  },
+  "pin:1642177314": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 5.61,
+      "away": 1.145
+     }
+    ],
+    [
+     "ou",
+     18.5,
+     {
+      "over": 1.621,
+      "under": 2.3
+     }
+    ],
+    [
+     "ou",
+     19.0,
+     {
+      "over": 1.729,
+      "under": 2.11
+     }
+    ],
+    [
+     "ou",
+     19.5,
+     {
+      "over": 1.892,
+      "under": 1.925
+     }
+    ],
+    [
+     "ou",
+     20.0,
+     {
+      "over": 2.04,
+      "under": 1.781
+     }
+    ],
+    [
+     "ou",
+     20.5,
+     {
+      "over": 2.19,
+      "under": 1.675
+     }
+    ]
+   ]
+  },
+  "pin:1642177340": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.17,
+      "away": 5.45
+     }
+    ],
+    [
+     "ou",
+     18.5,
+     {
+      "over": 1.609,
+      "under": 2.34
+     }
+    ],
+    [
+     "ou",
+     19.0,
+     {
+      "over": 1.719,
+      "under": 2.15
+     }
+    ],
+    [
+     "ou",
+     19.5,
+     {
+      "over": 1.892,
+      "under": 1.943
+     }
+    ],
+    [
+     "ou",
+     20.0,
+     {
+      "over": 2.02,
+      "under": 1.806
+     }
+    ],
+    [
+     "ou",
+     20.5,
+     {
+      "over": 2.17,
+      "under": 1.704
+     }
+    ]
+   ]
+  },
+  "pin:1642177341": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.282,
+      "away": 3.86
+     }
+    ],
+    [
+     "ou",
+     19.0,
+     {
+      "over": 1.636,
+      "under": 2.29
+     }
+    ],
+    [
+     "ou",
+     19.5,
+     {
+      "over": 1.781,
+      "under": 2.06
+     }
+    ],
+    [
+     "ou",
+     20.0,
+     {
+      "over": 1.917,
+      "under": 1.917
+     }
+    ],
+    [
+     "ou",
+     20.5,
+     {
+      "over": 2.05,
+      "under": 1.787
+     }
+    ],
+    [
+     "ou",
+     21.0,
+     {
+      "over": 2.18,
+      "under": 1.699
+     }
+    ]
+   ]
+  },
+  "pin:1642177342": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.157,
+      "away": 5.6
+     }
+    ],
+    [
+     "ou",
+     19.0,
+     {
+      "over": 1.606,
+      "under": 2.35
+     }
+    ],
+    [
+     "ou",
+     19.5,
+     {
+      "over": 1.704,
+      "under": 2.17
+     }
+    ],
+    [
+     "ou",
+     20.0,
+     {
+      "over": 1.826,
+      "under": 2.0
+     }
+    ],
+    [
+     "ou",
+     20.5,
+     {
+      "over": 1.99,
+      "under": 1.854
+     }
+    ],
+    [
+     "ou",
+     21.0,
+     {
+      "over": 2.1,
+      "under": 1.751
+     }
+    ],
+    [
+     "ou",
+     21.5,
+     {
+      "over": 2.21,
+      "under": 1.68
+     }
+    ]
+   ]
+  },
+  "pin:1642177343": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 7.44,
+      "away": 1.094
+     }
+    ],
+    [
+     "ou",
+     18.5,
+     {
+      "over": 1.99,
+      "under": 1.854
+     }
+    ]
+   ]
+  },
+  "pin:1642177353": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.198,
+      "away": 4.69
+     }
+    ],
+    [
+     "ou",
+     19.0,
+     {
+      "over": 1.478,
+      "under": 2.66
+     }
+    ],
+    [
+     "ou",
+     19.5,
+     {
+      "over": 1.68,
+      "under": 2.19
+     }
+    ],
+    [
+     "ou",
+     20.0,
+     {
+      "over": 1.826,
+      "under": 2.0
+     }
+    ],
+    [
+     "ou",
+     20.5,
+     {
+      "over": 1.99,
+      "under": 1.819
+     }
+    ],
+    [
+     "ou",
+     21.0,
+     {
+      "over": 2.13,
+      "under": 1.714
+     }
+    ]
+   ]
+  },
+  "pin:1642177354": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 2.13,
+      "away": 1.729
+     }
+    ],
+    [
+     "ou",
+     21.5,
+     {
+      "over": 1.704,
+      "under": 2.15
+     }
+    ],
+    [
+     "ou",
+     22.0,
+     {
+      "over": 1.819,
+      "under": 1.99
+     }
+    ],
+    [
+     "ou",
+     22.5,
+     {
+      "over": 1.961,
+      "under": 1.854
+     }
+    ],
+    [
+     "ou",
+     23.0,
+     {
+      "over": 2.08,
+      "under": 1.751
+     }
+    ],
+    [
+     "ou",
+     23.5,
+     {
+      "over": 2.19,
+      "under": 1.68
+     }
+    ]
+   ]
+  },
+  "pin:1642177737": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.181,
+      "away": 4.98
+     }
+    ],
+    [
+     "ou",
+     19.0,
+     {
+      "over": 1.666,
+      "under": 2.21
+     }
+    ],
+    [
+     "ou",
+     19.5,
+     {
+      "over": 1.813,
+      "under": 2.0
+     }
+    ],
+    [
+     "ou",
+     20.0,
+     {
+      "over": 1.97,
+      "under": 1.854
+     }
+    ],
+    [
+     "ou",
+     20.5,
+     {
+      "over": 2.12,
+      "under": 1.719
+     }
+    ],
+    [
+     "ou",
+     21.0,
+     {
+      "over": 2.26,
+      "under": 1.645
+     }
+    ]
+   ]
+  },
+  "pin:1642177738": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.724,
+      "away": 2.14
+     }
+    ],
+    [
+     "ou",
+     21.5,
+     {
+      "over": 1.657,
+      "under": 2.23
+     }
+    ],
+    [
+     "ou",
+     22.0,
+     {
+      "over": 1.775,
+      "under": 2.05
+     }
+    ],
+    [
+     "ou",
+     22.5,
+     {
+      "over": 1.934,
+      "under": 1.884
+     }
+    ],
+    [
+     "ou",
+     23.0,
+     {
+      "over": 2.06,
+      "under": 1.763
+     }
+    ],
+    [
+     "ou",
+     23.5,
+     {
+      "over": 2.19,
+      "under": 1.68
+     }
+    ]
+   ]
+  },
+  "pin:1642177739": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.909,
+      "away": 1.909
+     }
+    ],
+    [
+     "ou",
+     21.0,
+     {
+      "over": 1.709,
+      "under": 2.14
+     }
+    ],
+    [
+     "ou",
+     21.5,
+     {
+      "over": 1.806,
+      "under": 2.01
+     }
+    ],
+    [
+     "ou",
+     22.0,
+     {
+      "over": 1.934,
+      "under": 1.884
+     }
+    ],
+    [
+     "ou",
+     22.5,
+     {
+      "over": 2.06,
+      "under": 1.763
+     }
+    ],
+    [
+     "ou",
+     23.0,
+     {
+      "over": 2.18,
+      "under": 1.684
+     }
+    ]
+   ]
+  },
+  "pin:1642177740": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.117,
+      "away": 6.27
+     }
+    ],
+    [
+     "ou",
+     19.0,
+     {
+      "over": 1.632,
+      "under": 2.27
+     }
+    ],
+    [
+     "ou",
+     19.5,
+     {
+      "over": 1.757,
+      "under": 2.07
+     }
+    ],
+    [
+     "ou",
+     20.0,
+     {
+      "over": 1.884,
+      "under": 1.934
+     }
+    ],
+    [
+     "ou",
+     20.5,
+     {
+      "over": 2.02,
+      "under": 1.793
+     }
+    ],
+    [
+     "ou",
+     21.0,
+     {
+      "over": 2.14,
+      "under": 1.709
+     }
+    ]
+   ]
+  },
+  "pin:1642177745": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.99,
+      "away": 1.84
+     }
+    ],
+    [
+     "ou",
+     21.0,
+     {
+      "over": 1.675,
+      "under": 2.2
+     }
+    ],
+    [
+     "ou",
+     21.5,
+     {
+      "over": 1.769,
+      "under": 2.05
+     }
+    ],
+    [
+     "ou",
+     22.0,
+     {
+      "over": 1.9,
+      "under": 1.917
+     }
+    ],
+    [
+     "ou",
+     22.5,
+     {
+      "over": 2.04,
+      "under": 1.781
+     }
+    ],
+    [
+     "ou",
+     23.0,
+     {
+      "over": 2.17,
+      "under": 1.694
+     }
+    ]
+   ]
+  },
+  "pin:1642177746": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 3.29,
+      "away": 1.343
+     }
+    ],
+    [
+     "ou",
+     21.0,
+     {
+      "over": 1.675,
+      "under": 2.2
+     }
+    ],
+    [
+     "ou",
+     21.5,
+     {
+      "over": 1.763,
+      "under": 2.06
+     }
+    ],
+    [
+     "ou",
+     22.0,
+     {
+      "over": 1.917,
+      "under": 1.9
+     }
+    ],
+    [
+     "ou",
+     22.5,
+     {
+      "over": 2.08,
+      "under": 1.751
+     }
+    ],
+    [
+     "ou",
+     23.0,
+     {
+      "over": 2.22,
+      "under": 1.662
+     }
+    ]
+   ]
+  },
+  "pin:1642177747": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 3.03,
+      "away": 1.392
+     }
+    ],
+    [
+     "ou",
+     20.0,
+     {
+      "over": 1.645,
+      "under": 2.25
+     }
+    ],
+    [
+     "ou",
+     20.5,
+     {
+      "over": 1.787,
+      "under": 2.03
+     }
+    ],
+    [
+     "ou",
+     21.0,
+     {
+      "over": 1.884,
+      "under": 1.925
+     }
+    ],
+    [
+     "ou",
+     21.5,
+     {
+      "over": 1.98,
+      "under": 1.826
+     }
+    ],
+    [
+     "ou",
+     22.0,
+     {
+      "over": 2.15,
+      "under": 1.704
+     }
+    ]
+   ]
+  },
+  "pin:1642177748": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 10.02,
+      "away": 1.052
+     }
+    ],
+    [
+     "ou",
+     17.5,
+     {
+      "over": 1.625,
+      "under": 2.29
+     }
+    ],
+    [
+     "ou",
+     18.0,
+     {
+      "over": 1.729,
+      "under": 2.11
+     }
+    ],
+    [
+     "ou",
+     18.5,
+     {
+      "over": 1.884,
+      "under": 1.934
+     }
+    ],
+    [
+     "ou",
+     19.0,
+     {
+      "over": 2.19,
+      "under": 1.684
+     }
+    ],
+    [
+     "ou",
+     19.5,
+     {
+      "over": 2.5,
+      "under": 1.534
+     }
+    ]
+   ]
+  },
+  "pin:1642177749": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 3.57,
+      "away": 1.302
+     }
+    ],
+    [
+     "ou",
+     20.5,
+     {
+      "over": 1.709,
+      "under": 2.14
+     }
+    ],
+    [
+     "ou",
+     21.0,
+     {
+      "over": 1.8,
+      "under": 2.01
+     }
+    ],
+    [
+     "ou",
+     21.5,
+     {
+      "over": 1.917,
+      "under": 1.9
+     }
+    ],
+    [
+     "ou",
+     22.0,
+     {
+      "over": 2.08,
+      "under": 1.746
+     }
+    ],
+    [
+     "ou",
+     22.5,
+     {
+      "over": 2.25,
+      "under": 1.645
+     }
+    ]
+   ]
+  },
+  "pin:1642177750": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.304,
+      "away": 3.55
+     }
+    ],
+    [
+     "ou",
+     19.5,
+     {
+      "over": 1.675,
+      "under": 2.2
+     }
+    ],
+    [
+     "ou",
+     20.0,
+     {
+      "over": 1.769,
+      "under": 2.06
+     }
+    ],
+    [
+     "ou",
+     20.5,
+     {
+      "over": 1.892,
+      "under": 1.925
+     }
+    ],
+    [
+     "ou",
+     21.0,
+     {
+      "over": 2.01,
+      "under": 1.806
+     }
+    ],
+    [
+     "ou",
+     21.5,
+     {
+      "over": 2.13,
+      "under": 1.719
+     }
+    ]
+   ]
+  },
+  "pin:1642177773": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 3.62,
+      "away": 1.311
+     }
+    ],
+    [
+     "ou",
+     20.5,
+     {
+      "over": 1.769,
+      "under": 2.07
+     }
+    ],
+    [
+     "ou",
+     21.0,
+     {
+      "over": 1.854,
+      "under": 1.961
+     }
+    ],
+    [
+     "ou",
+     21.5,
+     {
+      "over": 1.961,
+      "under": 1.869
+     }
+    ],
+    [
+     "ou",
+     22.0,
+     {
+      "over": 2.11,
+      "under": 1.74
+     }
+    ],
+    [
+     "ou",
+     22.5,
+     {
+      "over": 2.26,
+      "under": 1.653
+     }
+    ]
+   ]
+  },
+  "pin:1642177774": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.033,
+      "away": 14.54
+     }
+    ],
+    [
+     "ou",
+     17.0,
+     {
+      "over": 1.925,
+      "under": 1.909
+     }
+    ]
+   ]
+  },
+  "pin:1642177775": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 3.29,
+      "away": 1.361
+     }
+    ],
+    [
+     "ou",
+     19.0,
+     {
+      "over": 1.602,
+      "under": 2.36
+     }
+    ],
+    [
+     "ou",
+     19.5,
+     {
+      "over": 1.74,
+      "under": 2.11
+     }
+    ],
+    [
+     "ou",
+     20.0,
+     {
+      "over": 1.862,
+      "under": 1.97
+     }
+    ],
+    [
+     "ou",
+     20.5,
+     {
+      "over": 2.0,
+      "under": 1.826
+     }
+    ],
+    [
+     "ou",
+     21.0,
+     {
+      "over": 2.12,
+      "under": 1.735
+     }
+    ]
+   ]
+  },
+  "pin:1642177776": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.17,
+      "away": 5.47
+     }
+    ],
+    [
+     "ou",
+     18.0,
+     {
+      "over": 1.649,
+      "under": 2.26
+     }
+    ],
+    [
+     "ou",
+     18.5,
+     {
+      "over": 1.819,
+      "under": 2.01
+     }
+    ],
+    [
+     "ou",
+     19.0,
+     {
+      "over": 1.97,
+      "under": 1.862
+     }
+    ],
+    [
+     "ou",
+     19.5,
+     {
+      "over": 2.13,
+      "under": 1.729
+     }
+    ],
+    [
+     "ou",
+     20.0,
+     {
+      "over": 2.33,
+      "under": 1.617
+     }
+    ]
+   ]
+  },
+  "pin:1642177787": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.574,
+      "away": 2.43
+     }
+    ],
+    [
+     "ou",
+     21.5,
+     {
+      "over": 1.684,
+      "under": 2.18
+     }
+    ],
+    [
+     "ou",
+     22.0,
+     {
+      "over": 1.813,
+      "under": 2.0
+     }
+    ],
+    [
+     "ou",
+     22.5,
+     {
+      "over": 1.98,
+      "under": 1.84
+     }
+    ],
+    [
+     "ou",
+     23.0,
+     {
+      "over": 2.12,
+      "under": 1.724
+     }
+    ],
+    [
+     "ou",
+     23.5,
+     {
+      "over": 2.26,
+      "under": 1.645
+     }
+    ]
+   ]
+  },
+  "pin:1642177789": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.537,
+      "away": 2.51
+     }
+    ],
+    [
+     "ou",
+     19.5,
+     {
+      "over": 1.657,
+      "under": 2.23
+     }
+    ],
+    [
+     "ou",
+     20.0,
+     {
+      "over": 1.746,
+      "under": 2.09
+     }
+    ],
+    [
+     "ou",
+     20.5,
+     {
+      "over": 1.877,
+      "under": 1.943
+     }
+    ],
+    [
+     "ou",
+     21.0,
+     {
+      "over": 1.98,
+      "under": 1.833
+     }
+    ],
+    [
+     "ou",
+     21.5,
+     {
+      "over": 2.09,
+      "under": 1.746
+     }
+    ]
+   ]
+  },
+  "pin:1642179486": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 13.04,
+      "away": 1.033
+     }
+    ],
+    [
+     "ou",
+     19.0,
+     {
+      "over": 2.03,
+      "under": 1.8
+     }
+    ]
+   ]
+  },
+  "pin:1642179500": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.275,
+      "away": 3.79
+     }
+    ],
+    [
+     "ou",
+     20.5,
+     {
+      "over": 1.735,
+      "under": 2.11
+     }
+    ],
+    [
+     "ou",
+     21.0,
+     {
+      "over": 1.819,
+      "under": 1.99
+     }
+    ],
+    [
+     "ou",
+     21.5,
+     {
+      "over": 1.934,
+      "under": 1.884
+     }
+    ],
+    [
+     "ou",
+     22.0,
+     {
+      "over": 2.09,
+      "under": 1.74
+     }
+    ],
+    [
+     "ou",
+     22.5,
+     {
+      "over": 2.25,
+      "under": 1.645
+     }
+    ]
+   ]
+  },
+  "pin:1642180868": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 2.15,
+      "away": 1.689
+     }
+    ],
+    [
+     "ou",
+     21.0,
+     {
+      "over": 1.609,
+      "under": 2.27
+     }
+    ],
+    [
+     "ou",
+     21.5,
+     {
+      "over": 1.709,
+      "under": 2.1
+     }
+    ],
+    [
+     "ou",
+     22.0,
+     {
+      "over": 1.84,
+      "under": 1.943
+     }
+    ],
+    [
+     "ou",
+     22.5,
+     {
+      "over": 1.99,
+      "under": 1.793
+     }
+    ],
+    [
+     "ou",
+     23.0,
+     {
+      "over": 2.13,
+      "under": 1.689
+     }
+    ]
+   ]
+  },
+  "pin:1642180899": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 2.05,
+      "away": 1.763
+     }
+    ],
+    [
+     "ou",
+     23.5,
+     {
+      "over": 1.84,
+      "under": 1.934
+     }
+    ],
+    [
+     "ou",
+     24.0,
+     {
+      "over": 1.854,
+      "under": 1.917
+     }
+    ],
+    [
+     "ou",
+     24.5,
+     {
+      "over": 1.877,
+      "under": 1.909
+     }
+    ],
+    [
+     "ou",
+     25.0,
+     {
+      "over": 1.934,
+      "under": 1.833
+     }
+    ],
+    [
+     "ou",
+     25.5,
+     {
+      "over": 2.01,
+      "under": 1.775
+     }
+    ]
+   ]
+  },
+  "pin:1642190993": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.079,
+      "away": 7.8
+     }
+    ],
+    [
+     "ou",
+     17.5,
+     {
+      "over": 1.9,
+      "under": 1.9
+     }
+    ]
+   ]
+  },
+  "pin:1642190994": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.617,
+      "away": 2.28
+     }
+    ],
+    [
+     "ou",
+     21.5,
+     {
+      "over": 1.598,
+      "under": 2.3
+     }
+    ],
+    [
+     "ou",
+     22.0,
+     {
+      "over": 1.699,
+      "under": 2.12
+     }
+    ],
+    [
+     "ou",
+     22.5,
+     {
+      "over": 1.854,
+      "under": 1.934
+     }
+    ],
+    [
+     "ou",
+     23.0,
+     {
+      "over": 1.952,
+      "under": 1.819
+     }
+    ],
+    [
+     "ou",
+     23.5,
+     {
+      "over": 2.07,
+      "under": 1.729
+     }
+    ]
+   ]
+  },
+  "pin:1642192860": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.059,
+      "away": 9.3
+     }
+    ],
+    [
+     "ou",
+     18.0,
+     {
+      "over": 1.98,
+      "under": 1.826
+     }
+    ]
+   ]
+  },
+  "pin:1642196777": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.355,
+      "away": 3.22
+     }
+    ],
+    [
+     "ou",
+     19.0,
+     {
+      "over": 1.662,
+      "under": 2.2
+     }
+    ],
+    [
+     "ou",
+     19.5,
+     {
+      "over": 1.813,
+      "under": 1.98
+     }
+    ],
+    [
+     "ou",
+     20.0,
+     {
+      "over": 1.952,
+      "under": 1.854
+     }
+    ],
+    [
+     "ou",
+     20.5,
+     {
+      "over": 2.08,
+      "under": 1.74
+     }
+    ],
+    [
+     "ou",
+     21.0,
+     {
+      "over": 2.22,
+      "under": 1.649
+     }
+    ]
+   ]
+  },
+  "pin:1642196778": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 8.03,
+      "away": 1.067
+     }
+    ],
+    [
+     "ou",
+     18.5,
+     {
+      "over": 1.98,
+      "under": 1.813
+     }
+    ]
+   ]
+  },
+  "pin:1642196813": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.917,
+      "away": 1.869
+     }
+    ],
+    [
+     "ou",
+     21.0,
+     {
+      "over": 1.602,
+      "under": 2.29
+     }
+    ],
+    [
+     "ou",
+     21.5,
+     {
+      "over": 1.699,
+      "under": 2.12
+     }
+    ],
+    [
+     "ou",
+     22.0,
+     {
+      "over": 1.826,
+      "under": 1.961
+     }
+    ],
+    [
+     "ou",
+     22.5,
+     {
+      "over": 1.97,
+      "under": 1.806
+     }
+    ],
+    [
+     "ou",
+     23.0,
+     {
+      "over": 2.11,
+      "under": 1.709
+     }
+    ]
+   ]
+  },
+  "pin:1642196828": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.418,
+      "away": 2.67
+     }
+    ],
+    [
+     "ou",
+     19.5,
+     {
+      "over": 1.671,
+      "under": 2.18
+     }
+    ],
+    [
+     "ou",
+     20.0,
+     {
+      "over": 1.787,
+      "under": 2.01
+     }
+    ],
+    [
+     "ou",
+     20.5,
+     {
+      "over": 1.943,
+      "under": 1.862
+     }
+    ],
+    [
+     "ou",
+     21.0,
+     {
+      "over": 2.05,
+      "under": 1.757
+     }
+    ],
+    [
+     "ou",
+     21.5,
+     {
+      "over": 2.17,
+      "under": 1.68
+     }
+    ],
+    [
+     "ou",
+     22.0,
+     {
+      "over": 2.13,
+      "under": 1.704
+     }
+    ]
+   ]
+  },
+  "pin:1642196837": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.219,
+      "away": 4.39
+     }
+    ],
+    [
+     "ou",
+     19.0,
+     {
+      "over": 1.632,
+      "under": 2.28
+     }
+    ],
+    [
+     "ou",
+     19.5,
+     {
+      "over": 1.757,
+      "under": 2.07
+     }
+    ],
+    [
+     "ou",
+     20.0,
+     {
+      "over": 1.9,
+      "under": 1.917
+     }
+    ],
+    [
+     "ou",
+     20.5,
+     {
+      "over": 2.05,
+      "under": 1.775
+     }
+    ],
+    [
+     "ou",
+     21.0,
+     {
+      "over": 2.17,
+      "under": 1.694
+     }
+    ]
+   ]
+  },
+  "pin:1642197515": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.546,
+      "away": 2.49
+     }
+    ],
+    [
+     "ou",
+     20.0,
+     {
+      "over": 1.671,
+      "under": 2.18
+     }
+    ],
+    [
+     "ou",
+     20.5,
+     {
+      "over": 1.806,
+      "under": 1.99
+     }
+    ],
+    [
+     "ou",
+     21.0,
+     {
+      "over": 1.909,
+      "under": 1.892
+     }
+    ],
+    [
+     "ou",
+     21.5,
+     {
+      "over": 2.01,
+      "under": 1.793
+     }
+    ],
+    [
+     "ou",
+     22.0,
+     {
+      "over": 2.17,
+      "under": 1.68
+     }
+    ]
+   ]
+  },
+  "pin:1642197558": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.237,
+      "away": 4.02
+     }
+    ],
+    [
+     "ou",
+     20.5,
+     {
+      "over": 1.675,
+      "under": 2.15
+     }
+    ],
+    [
+     "ou",
+     21.0,
+     {
+      "over": 1.763,
+      "under": 2.03
+     }
+    ],
+    [
+     "ou",
+     21.5,
+     {
+      "over": 1.877,
+      "under": 1.909
+     }
+    ],
+    [
+     "ou",
+     22.0,
+     {
+      "over": 2.04,
+      "under": 1.751
+     }
+    ],
+    [
+     "ou",
+     22.5,
+     {
+      "over": 2.22,
+      "under": 1.641
+     }
+    ]
+   ]
+  },
+  "pin:1642197559": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.137,
+      "away": 6.01
+     }
+    ],
+    [
+     "ou",
+     17.5,
+     {
+      "over": 1.704,
+      "under": 2.17
+     }
+    ],
+    [
+     "ou",
+     18.0,
+     {
+      "over": 1.862,
+      "under": 1.98
+     }
+    ],
+    [
+     "ou",
+     18.5,
+     {
+      "over": 2.04,
+      "under": 1.793
+     }
+    ]
+   ]
+  },
+  "pin:1642197560": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.446,
+      "away": 2.73
+     }
+    ],
+    [
+     "ou",
+     21.5,
+     {
+      "over": 1.699,
+      "under": 2.12
+     }
+    ],
+    [
+     "ou",
+     22.0,
+     {
+      "over": 1.787,
+      "under": 1.99
+     }
+    ],
+    [
+     "ou",
+     22.5,
+     {
+      "over": 1.909,
+      "under": 1.877
+     }
+    ],
+    [
+     "ou",
+     23.0,
+     {
+      "over": 2.0,
+      "under": 1.781
+     }
+    ],
+    [
+     "ou",
+     23.5,
+     {
+      "over": 2.1,
+      "under": 1.709
+     }
+    ]
+   ]
+  },
+  "pin:1642197574": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.162,
+      "away": 4.99
+     }
+    ],
+    [
+     "ou",
+     20.0,
+     {
+      "over": 1.653,
+      "under": 2.19
+     }
+    ],
+    [
+     "ou",
+     20.5,
+     {
+      "over": 1.787,
+      "under": 1.99
+     }
+    ],
+    [
+     "ou",
+     21.0,
+     {
+      "over": 1.869,
+      "under": 1.917
+     }
+    ],
+    [
+     "ou",
+     21.5,
+     {
+      "over": 1.943,
+      "under": 1.833
+     }
+    ],
+    [
+     "ou",
+     22.0,
+     {
+      "over": 2.08,
+      "under": 1.724
+     }
+    ]
+   ]
+  },
+  "pin:1642197576": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 2.44,
+      "away": 1.546
+     }
+    ],
+    [
+     "ou",
+     21.0,
+     {
+      "over": 1.68,
+      "under": 2.15
+     }
+    ],
+    [
+     "ou",
+     21.5,
+     {
+      "over": 1.769,
+      "under": 2.02
+     }
+    ],
+    [
+     "ou",
+     22.0,
+     {
+      "over": 1.9,
+      "under": 1.884
+     }
+    ],
+    [
+     "ou",
+     22.5,
+     {
+      "over": 2.03,
+      "under": 1.763
+     }
+    ],
+    [
+     "ou",
+     23.0,
+     {
+      "over": 2.16,
+      "under": 1.671
+     }
+    ]
+   ]
+  },
+  "pin:1642197679": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.414,
+      "away": 2.93
+     }
+    ],
+    [
+     "ou",
+     19.5,
+     {
+      "over": 1.662,
+      "under": 2.22
+     }
+    ],
+    [
+     "ou",
+     20.0,
+     {
+      "over": 1.714,
+      "under": 2.13
+     }
+    ],
+    [
+     "ou",
+     20.5,
+     {
+      "over": 1.826,
+      "under": 1.98
+     }
+    ],
+    [
+     "ou",
+     21.0,
+     {
+      "over": 1.934,
+      "under": 1.884
+     }
+    ],
+    [
+     "ou",
+     21.5,
+     {
+      "over": 2.03,
+      "under": 1.787
+     }
+    ],
+    [
+     "ou",
+     22.0,
+     {
+      "over": 2.19,
+      "under": 1.684
+     }
+    ]
+   ]
+  },
+  "pin:1642197689": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.694,
+      "away": 2.19
+     }
+    ],
+    [
+     "ou",
+     19.5,
+     {
+      "over": 1.689,
+      "under": 2.15
+     }
+    ],
+    [
+     "ou",
+     20.0,
+     {
+      "over": 1.787,
+      "under": 2.01
+     }
+    ],
+    [
+     "ou",
+     20.5,
+     {
+      "over": 1.934,
+      "under": 1.862
+     }
+    ],
+    [
+     "ou",
+     21.0,
+     {
+      "over": 2.04,
+      "under": 1.769
+     }
+    ],
+    [
+     "ou",
+     21.5,
+     {
+      "over": 2.15,
+      "under": 1.689
+     }
+    ]
+   ]
+  },
+  "pin:1642197703": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.471,
+      "away": 2.65
+     }
+    ],
+    [
+     "ou",
+     20.0,
+     {
+      "over": 1.653,
+      "under": 2.2
+     }
+    ],
+    [
+     "ou",
+     20.5,
+     {
+      "over": 1.781,
+      "under": 2.0
+     }
+    ],
+    [
+     "ou",
+     21.0,
+     {
+      "over": 1.884,
+      "under": 1.9
+     }
+    ],
+    [
+     "ou",
+     21.5,
+     {
+      "over": 1.98,
+      "under": 1.8
+     }
+    ],
+    [
+     "ou",
+     22.0,
+     {
+      "over": 2.14,
+      "under": 1.684
+     }
+    ]
+   ]
+  },
+  "pin:1642197745": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 3.7,
+      "away": 1.255
+     }
+    ],
+    [
+     "ou",
+     20.5,
+     {
+      "over": 1.671,
+      "under": 2.13
+     }
+    ],
+    [
+     "ou",
+     21.0,
+     {
+      "over": 1.74,
+      "under": 2.02
+     }
+    ],
+    [
+     "ou",
+     21.5,
+     {
+      "over": 1.833,
+      "under": 1.925
+     }
+    ],
+    [
+     "ou",
+     22.0,
+     {
+      "over": 1.943,
+      "under": 1.806
+     }
+    ],
+    [
+     "ou",
+     22.5,
+     {
+      "over": 2.06,
+      "under": 1.714
+     }
+    ]
+   ]
+  },
+  "pin:1642197746": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 20.69,
+      "away": 1.012
+     }
+    ],
+    [
+     "ou",
+     16.0,
+     {
+      "over": 1.751,
+      "under": 2.02
+     }
+    ],
+    [
+     "ou",
+     17.0,
+     {
+      "over": 1.74,
+      "under": 2.04
+     }
+    ]
+   ]
+  },
+  "pin:1642199393": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.649,
+      "away": 2.22
+     }
+    ],
+    [
+     "ou",
+     21.0,
+     {
+      "over": 1.675,
+      "under": 2.16
+     }
+    ],
+    [
+     "ou",
+     21.5,
+     {
+      "over": 1.775,
+      "under": 2.01
+     }
+    ],
+    [
+     "ou",
+     22.0,
+     {
+      "over": 1.917,
+      "under": 1.869
+     }
+    ],
+    [
+     "ou",
+     22.5,
+     {
+      "over": 2.06,
+      "under": 1.74
+     }
+    ],
+    [
+     "ou",
+     23.0,
+     {
+      "over": 2.2,
+      "under": 1.649
+     }
+    ]
+   ]
+  },
+  "pin:1642199444": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.21,
+      "away": 4.03
+     }
+    ]
+   ]
+  },
+  "pin:1642199450": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 2.87,
+      "away": 1.393
+     }
+    ],
+    [
+     "ou",
+     20.0,
+     {
+      "over": 1.628,
+      "under": 2.2
+     }
+    ],
+    [
+     "ou",
+     20.5,
+     {
+      "over": 1.763,
+      "under": 1.99
+     }
+    ],
+    [
+     "ou",
+     21.0,
+     {
+      "over": 1.862,
+      "under": 1.892
+     }
+    ],
+    [
+     "ou",
+     21.5,
+     {
+      "over": 1.952,
+      "under": 1.793
+     }
+    ],
+    [
+     "ou",
+     22.0,
+     {
+      "over": 2.11,
+      "under": 1.68
+     }
+    ]
+   ]
+  },
+  "pin:1642199451": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.29,
+      "away": 3.43
+     }
+    ],
+    [
+     "ou",
+     19.5,
+     {
+      "over": 1.609,
+      "under": 2.23
+     }
+    ],
+    [
+     "ou",
+     20.0,
+     {
+      "over": 1.699,
+      "under": 2.08
+     }
+    ],
+    [
+     "ou",
+     20.5,
+     {
+      "over": 1.833,
+      "under": 1.925
+     }
+    ],
+    [
+     "ou",
+     21.0,
+     {
+      "over": 1.925,
+      "under": 1.819
+     }
+    ],
+    [
+     "ou",
+     21.5,
+     {
+      "over": 2.03,
+      "under": 1.735
+     }
+    ]
+   ]
+  },
+  "pin:1642199452": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 7.1,
+      "away": 1.087
+     }
+    ],
+    [
+     "ou",
+     19.0,
+     {
+      "over": 1.862,
+      "under": 1.892
+     }
+    ]
+   ]
+  },
+  "pin:1642199453": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 2.75,
+      "away": 1.423
+     }
+    ],
+    [
+     "ou",
+     19.5,
+     {
+      "over": 1.675,
+      "under": 2.11
+     }
+    ],
+    [
+     "ou",
+     20.0,
+     {
+      "over": 1.787,
+      "under": 1.961
+     }
+    ],
+    [
+     "ou",
+     20.5,
+     {
+      "over": 1.943,
+      "under": 1.819
+     }
+    ],
+    [
+     "ou",
+     21.0,
+     {
+      "over": 2.06,
+      "under": 1.714
+     }
+    ],
+    [
+     "ou",
+     21.5,
+     {
+      "over": 2.18,
+      "under": 1.641
+     }
+    ]
+   ]
+  },
+  "pin:1642201640": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 2.84,
+      "away": 1.401
+     }
+    ],
+    [
+     "ou",
+     19.5,
+     {
+      "over": 1.662,
+      "under": 2.13
+     }
+    ],
+    [
+     "ou",
+     20.0,
+     {
+      "over": 1.793,
+      "under": 1.952
+     }
+    ],
+    [
+     "ou",
+     20.5,
+     {
+      "over": 1.961,
+      "under": 1.8
+     }
+    ],
+    [
+     "ou",
+     21.0,
+     {
+      "over": 2.06,
+      "under": 1.709
+     }
+    ],
+    [
+     "ou",
+     21.5,
+     {
+      "over": 2.16,
+      "under": 1.649
+     }
+    ]
+   ]
+  },
+  "pin:1642201641": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 1.15,
+      "away": 5.11
+     }
+    ],
+    [
+     "ou",
+     18.0,
+     {
+      "over": 1.469,
+      "under": 2.57
+     }
+    ],
+    [
+     "ou",
+     18.5,
+     {
+      "over": 1.684,
+      "under": 2.1
+     }
+    ],
+    [
+     "ou",
+     19.0,
+     {
+      "over": 1.847,
+      "under": 1.909
+     }
+    ],
+    [
+     "ou",
+     19.5,
+     {
+      "over": 2.03,
+      "under": 1.729
+     }
+    ],
+    [
+     "ou",
+     20.0,
+     {
+      "over": 2.22,
+      "under": 1.613
+     }
+    ]
+   ]
+  },
+  "pin:1642201642": {
+   "t": "2026-12-14T08:34:59.202920+00:00",
+   "src": "pinnodds",
+   "mk": [
+    [
+     "main",
+     0.0,
+     {
+      "home": 17.12,
+      "away": 1.018
+     }
+    ],
+    [
+     "ou",
+     16.5,
+     {
+      "over": 2.01,
+      "under": 1.763
      }
     ]
    ]

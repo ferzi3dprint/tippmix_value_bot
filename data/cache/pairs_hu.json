@@ -1,54 +1,4 @@
 {
- "pin:1641846033": {
-  "tm": {
-   "id": "321384358083633152",
-   "sport": "Labdarúgás",
-   "name": "PSIM Yogyakarta - Arema Malang",
-   "home": "PSIM Yogyakarta",
-   "away": "Arema Malang",
-   "home_pid": "1439457",
-   "away_pid": "59047",
-   "tournament": "Indonéz bajnokság",
-   "category": "Indonézia",
-   "tm_sport_id": "1",
-   "start": "2026-12-14T08:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641846033",
-   "startTime": "2026-12-14T08:30:00Z",
-   "participant1Name": "PSIM Yogyakarta",
-   "participant2Name": "Arema FC",
-   "tournamentName": "Indonesia - Super League",
-   "tournamentId": 199211,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
- "pin:1641842842": {
-  "tm": {
-   "id": "321384358014427136",
-   "sport": "Labdarúgás",
-   "name": "Persita Tangerang - Bhayangkara Lampung",
-   "home": "Persita Tangerang",
-   "away": "Bhayangkara Lampung",
-   "home_pid": "640173",
-   "away_pid": "1436702",
-   "tournament": "Indonéz bajnokság",
-   "category": "Indonézia",
-   "tm_sport_id": "1",
-   "start": "2026-12-14T08:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641842842",
-   "startTime": "2026-12-14T08:30:00Z",
-   "participant1Name": "Persita Tangerang",
-   "participant2Name": "Bhayangkara",
-   "tournamentName": "Indonesia - Super League",
-   "tournamentId": 199211,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
  "pin:1641842849": {
   "tm": {
    "id": "322553606660235264",
@@ -177,7 +127,12 @@
    "tournamentId": 1742,
    "sportName": "Soccer"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5636913,
+   "name": "Van Csarencavan - Alashkert Jereván",
+   "score": 1.0
+  }
  },
  "pin:1641849790": {
   "tm": {
@@ -202,7 +157,12 @@
    "tournamentId": 1742,
    "sportName": "Soccer"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5636912,
+   "name": "Ararat-Armenia - Ararat Jereván",
+   "score": 1.0
+  }
  },
  "pin:1641849764": {
   "tm": {
@@ -227,7 +187,12 @@
    "tournamentId": 199211,
    "sportName": "Soccer"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5636928,
+   "name": "Persib Bandung - PSS Sleman",
+   "score": 1.0
+  }
  },
  "pin:1641846083": {
   "tm": {
@@ -252,7 +217,12 @@
    "tournamentId": 199211,
    "sportName": "Soccer"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5636927,
+   "name": "Persik Kediri - Persijap Jepara",
+   "score": 1.0
+  }
  },
  "pin:1641846086": {
   "tm": {
@@ -327,7 +297,12 @@
    "tournamentId": 10600,
    "sportName": "Soccer"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5634503,
+   "name": "Al-Saqer - Al-Zlfe",
+   "score": 0.86
+  }
  },
  "pin:1641849767": {
   "tm": {
@@ -402,7 +377,12 @@
    "tournamentId": 10600,
    "sportName": "Soccer"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5634043,
+   "name": "Al-Tai - Al-Najma",
+   "score": 1.0
+  }
  },
  "pin:1642177323": {
   "tm": {
@@ -767,7 +747,12 @@
    "tournamentId": 10380,
    "sportName": "Soccer"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5636911,
+   "name": "Al-Kuwait - Al-Fahaheel",
+   "score": 1.0
+  }
  },
  "pin:1641937652": {
   "tm": {
@@ -952,7 +937,12 @@
    "tournamentId": 7167,
    "sportName": "Soccer"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5635985,
+   "name": "Neftcsi Baku - Imisli FK",
+   "score": 1.0
+  }
  },
  "pin:1641937653": {
   "tm": {
@@ -1082,7 +1072,12 @@
    "tournamentId": 0,
    "sportName": "Soccer"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5633340,
+   "name": "Al-Sadd - Al-Rayyan",
+   "score": 1.0
+  }
  },
  "pin:1641834767": {
   "tm": {
@@ -1107,7 +1102,12 @@
    "tournamentId": 10380,
    "sportName": "Soccer"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5636910,
+   "name": "Al-Sahel (KUW) - Al-Jahra",
+   "score": 1.0
+  }
  },
  "pin:1641855768": {
   "tm": {
@@ -1547,7 +1547,12 @@
    "tournamentId": 9885,
    "sportName": "Soccer"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5656523,
+   "name": "Al-Ahly (EGY) - Asyut Petroleum",
+   "score": 1.0
+  }
  },
  "pin:1641842809": {
   "tm": {
@@ -2297,7 +2302,12 @@
    "tournamentId": 0,
    "sportName": "Soccer"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5652889,
+   "name": "Chanmari FC - Gokulam Kerala",
+   "score": 1.0
+  }
  },
  "pin:1641883313": {
   "tm": {
@@ -2347,7 +2357,12 @@
    "tournamentId": 0,
    "sportName": "Soccer"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5652985,
+   "name": "Nagaland United SC - Sreenidi Deccan",
+   "score": 1.0
+  }
  },
  "pin:1641886298": {
   "tm": {
@@ -3289,31 +3304,6 @@
   },
   "score": 1.0
  },
- "pin:1642033926": {
-  "tm": {
-   "id": "322593081175121920",
-   "sport": "Labdarúgás",
-   "name": "Nongkseh SCC - Citadel Godavari Legends",
-   "home": "Nongkseh SCC",
-   "away": "Citadel Godavari Legends",
-   "home_pid": "253613324511862784",
-   "away_pid": "302018340631908352",
-   "tournament": "Indiai I-League 3",
-   "category": "India",
-   "tm_sport_id": "1",
-   "start": "2026-12-14T08:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1642033926",
-   "startTime": "2026-12-14T08:30:00Z",
-   "participant1Name": "Nongkseh",
-   "participant2Name": "Godavari",
-   "tournamentName": "India - I-League 3",
-   "tournamentId": 296108,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
  "pin:1642174833": {
   "tm": {
    "id": "322562555517149184",
@@ -3335,31 +3325,6 @@
    "participant2Name": "NITA FA",
    "tournamentName": "India - League Women",
    "tournamentId": 233892,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
- "pin:1642177303": {
-  "tm": {
-   "id": "322567629404446720",
-   "sport": "Labdarúgás",
-   "name": "Oil India - Jwlwi United",
-   "home": "Oil India",
-   "away": "Jwlwi United",
-   "home_pid": "224621310380232704",
-   "away_pid": "322026259373694976",
-   "tournament": "Indiai Guwahati Premier League",
-   "category": "India",
-   "tm_sport_id": "1",
-   "start": "2026-12-14T08:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1642177303",
-   "startTime": "2026-12-14T08:30:00Z",
-   "participant1Name": "Oil India",
-   "participant2Name": "Jwlwi United",
-   "tournamentName": "India - Guwahati Premier League",
-   "tournamentId": 0,
    "sportName": "Soccer"
   },
   "score": 1.0
@@ -3542,7 +3507,12 @@
    "tournamentId": 7167,
    "sportName": "Soccer"
   },
-  "score": 0.9
+  "score": 0.9,
+  "cl": {
+   "id": 5635986,
+   "name": "Turan Tovuz - Araz Naxcivan",
+   "score": 1.0
+  }
  },
  "pin:1641842862": {
   "tm": {
@@ -3977,7 +3947,12 @@
    "tournamentId": 303,
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5636934,
+   "name": "Guangzhou - Beijing Royal Fighters",
+   "score": 1.0
+  }
  },
  "pin:1641842878": {
   "tm": {
@@ -4087,7 +4062,12 @@
    "tournamentId": 297,
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5636502,
+   "name": "Rilszki Szportiszt - Sumen",
+   "score": 1.0
+  }
  },
  "pin:1641849817": {
   "tm": {
@@ -4327,7 +4307,12 @@
    "tournamentId": 487,
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5656469,
+   "name": "Detroit - Brooklyn",
+   "score": 1.0
+  }
  },
  "pin:1641413662": {
   "tm": {
@@ -4352,7 +4337,12 @@
    "tournamentId": 487,
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5656502,
+   "name": "Orlando - Philadelphia",
+   "score": 1.0
+  }
  },
  "pin:1641413663": {
   "tm": {
@@ -4377,7 +4367,12 @@
    "tournamentId": 487,
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5656482,
+   "name": "Charlotte - Toronto",
+   "score": 1.0
+  }
  },
  "pin:1641415912": {
   "tm": {
@@ -4402,7 +4397,12 @@
    "tournamentId": 487,
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5656477,
+   "name": "Boston - Washington",
+   "score": 1.0
+  }
  },
  "pin:1641994238": {
   "tm": {
@@ -4452,7 +4452,12 @@
    "tournamentId": 487,
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5656465,
+   "name": "Memphis - Golden State",
+   "score": 1.0
+  }
  },
  "pin:1641423797": {
   "tm": {
@@ -4477,7 +4482,12 @@
    "tournamentId": 487,
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5656490,
+   "name": "Dallas - Milwaukee",
+   "score": 1.0
+  }
  },
  "pin:1641423795": {
   "tm": {
@@ -4502,7 +4512,12 @@
    "tournamentId": 487,
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5656476,
+   "name": "Chicago - Miami",
+   "score": 1.0
+  }
  },
  "pin:1641413664": {
   "tm": {
@@ -4527,7 +4542,12 @@
    "tournamentId": 487,
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5656494,
+   "name": "Houston - New York",
+   "score": 1.0
+  }
  },
  "pin:1641415909": {
   "tm": {
@@ -4552,7 +4572,12 @@
    "tournamentId": 487,
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5656478,
+   "name": "Phoenix - Atlanta",
+   "score": 1.0
+  }
  },
  "pin:1641423802": {
   "tm": {
@@ -4577,7 +4602,12 @@
    "tournamentId": 487,
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5656474,
+   "name": "Utah - Minnesota",
+   "score": 1.0
+  }
  },
  "pin:1641935512": {
   "tm": {
@@ -4627,7 +4657,12 @@
    "tournamentId": 487,
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5656472,
+   "name": "LA Lakers - New Orleans",
+   "score": 1.0
+  }
  },
  "pin:1641937645": {
   "tm": {
@@ -4702,7 +4737,12 @@
    "tournamentId": 282,
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5656463,
+   "name": "Canberra Capitals - Sydney Flames",
+   "score": 1.0
+  }
  },
  "pin:1641915931": {
   "tm": {
@@ -5377,7 +5417,12 @@
    "tournamentId": 439,
    "sportName": "Basketball"
   },
-  "score": 0.886
+  "score": 0.886,
+  "cl": {
+   "id": 5637175,
+   "name": "Lavrio - Kronosz Agiou Dimitriou",
+   "score": 0.905
+  }
  },
  "pin:1641974815": {
   "tm": {
@@ -5612,7 +5657,12 @@
    "tournamentId": 1316,
    "sportName": "Ice Hockey"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5637188,
+   "name": "Frederikshavn - Rödovre",
+   "score": 1.0
+  }
  },
  "pin:1641901419": {
   "tm": {
@@ -6094,6 +6144,31 @@
   },
   "score": 1.0
  },
+ "pin:1642110877": {
+  "tm": {
+   "id": "322190553638838272",
+   "sport": "Krikett",
+   "name": "Új-Zéland - Banglades",
+   "home": "Új-Zéland",
+   "away": "Banglades",
+   "home_pid": "660541",
+   "away_pid": "154325365314080768",
+   "tournament": "T20 Series, női",
+   "category": "Világ",
+   "tm_sport_id": "26",
+   "start": "2026-12-15T03:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642110877",
+   "startTime": "2026-12-15T03:00:00Z",
+   "participant1Name": "New Zealand",
+   "participant2Name": "Bangladesh",
+   "tournamentName": "International - T20I Women",
+   "tournamentId": 0,
+   "sportName": "Cricket"
+  },
+  "score": 1.0
+ },
  "pin:1642190986": {
   "tm": {
    "id": "322072551438229504",
@@ -6229,6 +6304,48 @@
    "tournament": "Blumenau, férfi egyes"
   }
  },
+ "pin:1642177308": {
+  "tm": null,
+  "fx": {
+   "fixtureId": "pin:1642177308",
+   "startTime": "2026-12-14T18:00:00Z",
+   "participant1Name": "Juan Pablo Ficovich",
+   "participant2Name": "Juan Sebastian Gomez",
+   "tournamentName": "ATP Challenger",
+   "tournamentId": 0,
+   "sportName": "Tennis"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5731907,
+   "name": "J.P. Ficovich - J.S. Gomez",
+   "score": 1.0,
+   "home": "J.P. Ficovich",
+   "away": "J.S. Gomez",
+   "tournament": "La Paz 2, Bolivia"
+  }
+ },
+ "pin:1642177737": {
+  "tm": null,
+  "fx": {
+   "fixtureId": "pin:1642177737",
+   "startTime": "2026-12-14T20:00:00Z",
+   "participant1Name": "Andrey Chepelev",
+   "participant2Name": "Agustin Eduardo Cuellar Lorberg",
+   "tournamentName": "ATP Challenger",
+   "tournamentId": 0,
+   "sportName": "Tennis"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5731921,
+   "name": "A. Chepelev - A.E. Cuellar Lorberg",
+   "score": 1.0,
+   "home": "A. Chepelev",
+   "away": "A.E. Cuellar Lorberg",
+   "tournament": "La Paz, férfi egyes"
+  }
+ },
  "pin:1642177342": {
   "tm": null,
   "fx": {
@@ -6353,6 +6470,27 @@
    "home": "Val. Basel",
    "away": "N. Hollender",
    "tournament": "La Paz-selejtező, férfi egyes"
+  }
+ },
+ "pin:1642177310": {
+  "tm": null,
+  "fx": {
+   "fixtureId": "pin:1642177310",
+   "startTime": "2026-12-14T18:00:00Z",
+   "participant1Name": "Samuel Heredia",
+   "participant2Name": "Preston Brown",
+   "tournamentName": "ATP Challenger",
+   "tournamentId": 0,
+   "sportName": "Tennis"
+  },
+  "score": 0.837,
+  "cl": {
+   "id": 5731927,
+   "name": "Sam. Heredia - Pre. Brown",
+   "score": 0.837,
+   "home": "Sam. Heredia",
+   "away": "Pre. Brown",
+   "tournament": "La Paz, férfi egyes"
   }
  },
  "pin:1642177776": {
