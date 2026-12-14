@@ -2359,6 +2359,31 @@
   },
   "score": 1.0
  },
+ "pin:1642177714": {
+  "tm": {
+   "id": "322562386612527104",
+   "sport": "Labdarúgás",
+   "name": "Indian Air Force - Noida City",
+   "home": "Indian Air Force",
+   "away": "Noida City",
+   "home_pid": "1272080",
+   "away_pid": "268391713211551744",
+   "tournament": "Indiai Delhi Premier League",
+   "category": "India",
+   "tm_sport_id": "1",
+   "start": "2026-12-14T06:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642177714",
+   "startTime": "2026-12-14T06:30:00Z",
+   "participant1Name": "Indian Air Force",
+   "participant2Name": "Noida City FC",
+   "tournamentName": "India - Super League",
+   "tournamentId": 10083,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
  "pin:1641841016": {
   "tm": {
    "id": "322562124522004480",
@@ -2380,31 +2405,6 @@
    "participant2Name": "Jubilo Iwata",
    "tournamentName": "Japan - J League U21",
    "tournamentId": 294942,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
- "pin:1641925437": {
-  "tm": {
-   "id": "322592228416495616",
-   "sport": "Labdarúgás",
-   "name": "Academia Quintana - Metropolitan FA",
-   "home": "Academia Quintana",
-   "away": "Metropolitan FA",
-   "home_pid": "155190596257136640",
-   "away_pid": "243820907947749376",
-   "tournament": "Puerto Ricó-i bajnokság",
-   "category": "Puerto Rico",
-   "tm_sport_id": "1",
-   "start": "2026-12-14T00:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641925437",
-   "startTime": "2026-12-14T00:30:00Z",
-   "participant1Name": "Academia Quintana",
-   "participant2Name": "Metropolitan",
-   "tournamentName": "Puerto Rico - National League",
-   "tournamentId": 0,
    "sportName": "Soccer"
   },
   "score": 1.0
@@ -4444,6 +4444,86 @@
   },
   "score": 0.724
  },
+ "pin:1642196832": {
+  "tm": {
+   "id": "322593246814478336",
+   "sport": "Krikett",
+   "name": "West Indies - Pakisztán",
+   "home": "West Indies",
+   "away": "Pakisztán",
+   "home_pid": "142727960100655104",
+   "away_pid": "142727952132526080",
+   "tournament": "ODI Series, női",
+   "category": "Világ",
+   "tm_sport_id": "26",
+   "start": "2026-12-15T18:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642196832",
+   "startTime": "2026-12-15T18:00:00Z",
+   "participant1Name": "West Indies",
+   "participant2Name": "Pakistan",
+   "tournamentName": "International - ODI Women",
+   "tournamentId": 0,
+   "sportName": "Cricket"
+  },
+  "score": 1.0
+ },
+ "pin:1642190986": {
+  "tm": {
+   "id": "322072551438229504",
+   "sport": "Krikett",
+   "name": "Abu Dhabi Knight Riders - Dubai Capitals",
+   "home": "Abu Dhabi Knight Riders",
+   "away": "Dubai Capitals",
+   "home_pid": "192846080663252992",
+   "away_pid": "192846032881741824",
+   "tournament": "EAE International League T20",
+   "category": "Egyesült Arab Emirátusok",
+   "tm_sport_id": "26",
+   "start": "2026-12-14T14:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642190986",
+   "startTime": "2026-12-14T14:30:00Z",
+   "participant1Name": "Abu Dhabi Knight Riders",
+   "participant2Name": "Dubai Capitals",
+   "tournamentName": "International League T20",
+   "tournamentId": 224268,
+   "sportName": "Cricket"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5636894,
+   "name": "Abu Dhabi Knight Riders - Dubai Capitals",
+   "score": 1.0
+  }
+ },
+ "pin:1642196775": {
+  "tm": {
+   "id": "322570750224572416",
+   "sport": "Krikett",
+   "name": "Indonézia - Kambodzsa",
+   "home": "Indonézia",
+   "away": "Kambodzsa",
+   "home_pid": "221197668485058560",
+   "away_pid": "216378851114242048",
+   "tournament": "T20 Series",
+   "category": "Világ",
+   "tm_sport_id": "26",
+   "start": "2026-12-14T01:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642196775",
+   "startTime": "2026-12-14T01:30:00Z",
+   "participant1Name": "Indonesia",
+   "participant2Name": "Cambodia",
+   "tournamentName": "International - T20I",
+   "tournamentId": 0,
+   "sportName": "Cricket"
+  },
+  "score": 0.794
+ },
  "pin:1642177767": {
   "tm": null,
   "fx": {
@@ -4504,6 +4584,27 @@
    "score": 1.0,
    "home": "V.H. Remondy Pagotto",
    "away": "N. Kicker",
+   "tournament": "Blumenau, férfi egyes"
+  }
+ },
+ "pin:1642177342": {
+  "tm": null,
+  "fx": {
+   "fixtureId": "pin:1642177342",
+   "startTime": "2026-12-14T21:30:00Z",
+   "participant1Name": "Pedro Boscardin Dias",
+   "participant2Name": "Rafael Tosetto",
+   "tournamentName": "ATP Challenger",
+   "tournamentId": 0,
+   "sportName": "Tennis"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5731760,
+   "name": "P. Boscardin Dias - R. Tosetto",
+   "score": 1.0,
+   "home": "P. Boscardin Dias",
+   "away": "R. Tosetto",
    "tournament": "Blumenau, férfi egyes"
   }
  },
