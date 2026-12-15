@@ -1,359 +1,5 @@
 [
  {
-  "time": "2026-12-13T18:44:03.605279+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {
-    "pinnodds:American Football": 43
-   },
-   "pinnfeed": {
-    "soccer": 544,
-    "tennis": 36,
-    "paired": 0
-   },
-   "live_fixtures": 181
-  },
-  "top_ev": [
-   "-0.1% Porto – Estrela Amadora · 1X2: Porto győz @1.14 (fair 1.141)",
-   "-0.2% Porto – Estrela Amadora · Ázsiai hendikep: Estrela Amadora (+3) @1.31 (fair 1.313)",
-   "-0.3% Real Madrid – Osasuna · Gólszám 4.5: Kevesebb @1.5 (fair 1.505)",
-   "-0.7% Napoli – Milan · Ázsiai hendikep: Napoli (+0.5) @1.4 (fair 1.409)",
-   "-0.7% Real Madrid – Osasuna · 1X2: Real Madrid győz @1.12 (fair 1.128)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 4,
-  "fast": true,
-  "fixtures_checked": 28,
-  "fixtures_both": 20,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 16,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-0.9% Porto – Estrela Amadora · Gólszám 4.5: Kevesebb @1.25 (fair 1.261)",
-   "-1.2% Real Madrid – Osasuna · Gólszám 4.75: Kevesebb @1.37 (fair 1.386)",
-   "-1.3% USA – Jamaika · Gólszám 5.5: Kevesebb @1.13 (fair 1.145)",
-   "-2.3% Real Madrid – Osasuna · Gólszám 4.5: Kevesebb @1.47 (fair 1.505)",
-   "-2.3% Porto – Estrela Amadora · Gólszám 3.5: Kevesebb @1.61 (fair 1.649)"
-  ],
-  "snapshots": 40,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-13T18:49:03.605937+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "soccer": 543,
-    "tennis": 36,
-    "paired": 0
-   },
-   "live_fixtures": 178
-  },
-  "top_ev": [
-   "-0.0% Porto – Estrela Amadora · 1X2: Porto győz @1.14 (fair 1.14)",
-   "-0.2% Porto – Estrela Amadora · Ázsiai hendikep: Estrela Amadora (+3) @1.31 (fair 1.313)",
-   "-0.3% Real Madrid – Osasuna · Gólszám 4.5: Kevesebb @1.5 (fair 1.505)",
-   "-0.7% Napoli – Milan · Ázsiai hendikep: Napoli (+0.5) @1.4 (fair 1.409)",
-   "-0.7% Real Madrid – Osasuna · 1X2: Real Madrid győz @1.12 (fair 1.128)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 4,
-  "fast": true,
-  "fixtures_checked": 28,
-  "fixtures_both": 20,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 16,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-0.9% Porto – Estrela Amadora · Gólszám 4.5: Kevesebb @1.25 (fair 1.261)",
-   "-1.2% Real Madrid – Osasuna · Gólszám 4.75: Kevesebb @1.37 (fair 1.386)",
-   "-1.3% USA – Jamaika · Gólszám 5.5: Kevesebb @1.13 (fair 1.145)",
-   "-2.1% Lyon – Marseille · Gólszám 3.5: Kevesebb @1.43 (fair 1.46)",
-   "-2.3% Real Madrid – Osasuna · Gólszám 4.5: Kevesebb @1.47 (fair 1.505)"
-  ],
-  "snapshots": 40,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-13T18:54:03.605549+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "boosts": 0,
-  "kit_prefetch": {},
-  "classic": {
-   "events": 225,
-   "paired": 92,
-   "classic_only": 12
-  },
-  "tippmix_matches": 498,
-  "pinnacle_fixtures": 652,
-  "paired": 182,
-  "by_sport": {
-   "Soccer": [
-    146,
-    107
-   ],
-   "Tennis": [
-    43,
-    2
-   ],
-   "Basketball": [
-    86,
-    66
-   ],
-   "Ice Hockey": [
-    24,
-    3
-   ],
-   "Handball": [
-    5,
-    0
-   ],
-   "Volleyball": [
-    25,
-    0
-   ],
-   "Table Tennis": [
-    23,
-    0
-   ],
-   "Cricket": [
-    23,
-    0
-   ],
-   "Badminton": [
-    0,
-    0
-   ],
-   "Darts": [
-    23,
-    0
-   ],
-   "Futsal": [
-    4,
-    0
-   ],
-   "Waterpolo": [
-    4,
-    0
-   ],
-   "ESport Counter-Strike": [
-    5,
-    0
-   ],
-   "ESport Dota": [
-    3,
-    0
-   ],
-   "ESport League of Legends": [
-    0,
-    0
-   ],
-   "eSoccer": [
-    70,
-    0
-   ],
-   "eBasketball": [
-    14,
-    0
-   ],
-   "American Football": [
-    0,
-    4
-   ],
-   "Boxing": [
-    0,
-    0
-   ],
-   "MMA": [
-    0,
-    0
-   ],
-   "Snooker": [
-    0,
-    0
-   ],
-   "Rugby": [
-    0,
-    0
-   ],
-   "Aussie Rules": [
-    0,
-    0
-   ],
-   "Squash": [
-    0,
-    0
-   ],
-   "Baseball": [
-    0,
-    0
-   ],
-   "Beach Volley": [
-    0,
-    0
-   ],
-   "Bandy": [
-    0,
-    0
-   ],
-   "Floorball": [
-    0,
-    0
-   ]
-  },
-  "live_ref": {
-   "kit": {
-    "pinnapi:Basketball": 117,
-    "pinnodds:Ice Hockey": 3
-   },
-   "pinnfeed": {
-    "soccer": 543,
-    "tennis": 36,
-    "paired": 0
-   },
-   "live_fixtures": 182
-  },
-  "top_ev": [
-   "-0.0% Porto – Estrela Amadora · 1X2: Porto győz @1.14 (fair 1.14)",
-   "-0.2% Porto – Estrela Amadora · Ázsiai hendikep: Estrela Amadora (+3) @1.31 (fair 1.313)",
-   "-0.3% Real Madrid – Osasuna · Gólszám 4.5: Kevesebb @1.5 (fair 1.505)",
-   "-0.7% Napoli – Milan · Ázsiai hendikep: Napoli (+0.5) @1.4 (fair 1.409)",
-   "-0.7% Real Madrid – Osasuna · 1X2: Real Madrid győz @1.12 (fair 1.128)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 9,
-  "fast": false,
-  "fixtures_checked": 72,
-  "fixtures_both": 36,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 40,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-0.9% Porto – Estrela Amadora · Gólszám 4.5: Kevesebb @1.25 (fair 1.261)",
-   "-1.2% Real Madrid – Osasuna · Gólszám 4.75: Kevesebb @1.37 (fair 1.386)",
-   "-1.3% Universidad Catolica – LDU Quito · Gólszám 3.5: Kevesebb @1.41 (fair 1.428)",
-   "-1.3% USA – Jamaika · Gólszám 5.5: Kevesebb @1.13 (fair 1.145)",
-   "-1.7% Macara Ambato – Aucas · Gólszám 3.5: Kevesebb @1.22 (fair 1.241)"
-  ],
-  "replayed": 0,
-  "replay_due": 0,
-  "replay_bets": 0,
-  "snapshots": 0,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 3,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-13T18:59:03.606074+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "soccer": 543,
-    "tennis": 36,
-    "paired": 0
-   },
-   "live_fixtures": 182
-  },
-  "top_ev": [
-   "-0.0% Porto – Estrela Amadora · 1X2: Porto győz @1.14 (fair 1.14)",
-   "-0.2% Porto – Estrela Amadora · Ázsiai hendikep: Estrela Amadora (+3) @1.31 (fair 1.313)",
-   "-0.3% Real Madrid – Osasuna · Gólszám 4.5: Kevesebb @1.5 (fair 1.505)",
-   "-0.6% Lyon – Marseille · Ázsiai hendikep: Lyon (+0.5) @1.39 (fair 1.398)",
-   "-0.7% Napoli – Milan · Ázsiai hendikep: Napoli (+0.5) @1.4 (fair 1.409)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 4,
-  "fast": true,
-  "fixtures_checked": 26,
-  "fixtures_both": 20,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 16,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-0.9% Porto – Estrela Amadora · Gólszám 4.5: Kevesebb @1.25 (fair 1.261)",
-   "-1.2% Real Madrid – Osasuna · Gólszám 4.75: Kevesebb @1.37 (fair 1.386)",
-   "-1.3% USA – Jamaika · Gólszám 5.5: Kevesebb @1.13 (fair 1.145)",
-   "-1.7% Real Madrid – Osasuna · Gólszám 4.5: Kevesebb @1.48 (fair 1.505)",
-   "-2.1% Real Madrid – Osasuna · Gólszám 4.25: Kevesebb @1.57 (fair 1.604)"
-  ],
-  "snapshots": 26,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-13T19:04:03.606019+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {
-    "pinnodds:Soccer": 475
-   },
-   "pinnfeed": {
-    "soccer": 534,
-    "tennis": 34,
-    "paired": 0
-   },
-   "live_fixtures": 177
-  },
-  "top_ev": [
-   "-0.0% Porto – Estrela Amadora · 1X2: Porto győz @1.14 (fair 1.14)",
-   "-0.3% Porto – Estrela Amadora · Ázsiai hendikep: Estrela Amadora (+3) @1.31 (fair 1.314)",
-   "-0.8% Napoli – Milan · Ázsiai hendikep: Napoli (+0.5) @1.4 (fair 1.411)",
-   "-0.8% Real Madrid – Osasuna · 1X2: Real Madrid győz @1.12 (fair 1.129)",
-   "-0.9% Porto – Estrela Amadora · Gólszám 4.5: Kevesebb @1.25 (fair 1.261)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 5,
-  "fast": true,
-  "fixtures_checked": 35,
-  "fixtures_both": 25,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 20,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-0.9% Porto – Estrela Amadora · Gólszám 4.5: Kevesebb @1.25 (fair 1.261)",
-   "-1.3% USA – Jamaika · Gólszám 5.5: Kevesebb @1.13 (fair 1.145)",
-   "-1.8% Real Madrid – Osasuna · Gólszám 4.75: Kevesebb @1.38 (fair 1.405)",
-   "-2.4% Porto – Estrela Amadora · Gólszám 3.5: Kevesebb @1.61 (fair 1.65)",
-   "-2.8% USA – Jamaika · Gólszám 4.5: Kevesebb @1.32 (fair 1.358)"
-  ],
-  "snapshots": 35,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-13T19:09:03.605794+00:00",
   "mode": "hu",
   "settled": 0,
@@ -21284,6 +20930,302 @@
   "classic_checked": 0,
   "classic_candidates": 0,
   "top_ev_classic": [],
+  "replayed": 0,
+  "replay_due": 0,
+  "replay_bets": 0,
+  "snapshots": 0,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-15T00:46:57.865093+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 0
+  },
+  "top_ev": [],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 0,
+  "fixtures_both": 0,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 0,
+  "classic_candidates": 0,
+  "top_ev_classic": [],
+  "snapshots": 0,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-15T00:51:57.865359+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 0
+  },
+  "top_ev": [],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 0,
+  "fixtures_both": 0,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 0,
+  "classic_candidates": 0,
+  "top_ev_classic": [],
+  "snapshots": 0,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-15T00:56:57.865786+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 0
+  },
+  "top_ev": [],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 0,
+  "fixtures_both": 0,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 0,
+  "classic_candidates": 0,
+  "top_ev_classic": [],
+  "snapshots": 0,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-15T01:01:57.865684+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnapi:Soccer": 531
+   },
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 0
+  },
+  "top_ev": [],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 0,
+  "fixtures_both": 0,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 0,
+  "classic_candidates": 0,
+  "top_ev_classic": [],
+  "snapshots": 0,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-15T01:06:57.865316+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "boosts": 0,
+  "kit_prefetch": {
+   "pinnapi:Tennis": 126,
+   "pinnapi:American Football": 55
+  },
+  "classic": {
+   "events": 188,
+   "paired": 31,
+   "classic_only": 9
+  },
+  "tippmix_matches": 817,
+  "pinnacle_fixtures": 713,
+  "paired": 133,
+  "by_sport": {
+   "Soccer": [
+    165,
+    107
+   ],
+   "Tennis": [
+    209,
+    25
+   ],
+   "Basketball": [
+    177,
+    0
+   ],
+   "Ice Hockey": [
+    77,
+    0
+   ],
+   "Handball": [
+    13,
+    0
+   ],
+   "Volleyball": [
+    12,
+    0
+   ],
+   "Table Tennis": [
+    9,
+    0
+   ],
+   "Cricket": [
+    23,
+    0
+   ],
+   "Badminton": [
+    0,
+    0
+   ],
+   "Darts": [
+    31,
+    0
+   ],
+   "Futsal": [
+    4,
+    0
+   ],
+   "Waterpolo": [
+    11,
+    0
+   ],
+   "ESport Counter-Strike": [
+    46,
+    0
+   ],
+   "ESport Dota": [
+    3,
+    0
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    30,
+    0
+   ],
+   "eBasketball": [
+    7,
+    0
+   ],
+   "American Football": [
+    0,
+    1
+   ],
+   "Boxing": [
+    0,
+    0
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    0
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    0,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    0,
+    0
+   ]
+  },
+  "live_ref": {
+   "kit": {
+    "pinnodds:Tennis": 126
+   },
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 133
+  },
+  "top_ev": [
+   "+1.2% Cartagena – Sevilla · Gólszám 4.5: Kevesebb @1.22 (fair 1.206)",
+   "-0.6% CE Europa – Malaga · Gólszám 1.5: Több @1.24 (fair 1.248)",
+   "-0.7% América de Cali – Once Caldas · Ázsiai hendikep: América de Cali (+0) @1.4 (fair 1.41)",
+   "-0.8% Al-Shabbab – Al-Hala Muharraq · Gólszám 2: Több @1.47 (fair 1.481)",
+   "-1.0% Manchester City – Bradford · 1X2: Manchester City győz @1.11 (fair 1.122)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 5,
+  "fast": false,
+  "fixtures_checked": 132,
+  "fixtures_both": 124,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 39,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "+1.2% Cartagena – Sevilla · Gólszám 4.5: Kevesebb @1.22 (fair 1.206)",
+   "-0.4% Al-Ahli (KSA) – Al-Ettifaq · Gólszám 4.5: Kevesebb @1.33 (fair 1.335)",
+   "-0.6% Zaragoza – Barcelona · Gólszám 5.5: Kevesebb @1.28 (fair 1.288)",
+   "-1.2% Manchester City – Bradford · Gólszám 5.5: Kevesebb @1.24 (fair 1.255)",
+   "-1.2% Cartagena – Sevilla · Gólszám 3.5: Kevesebb @1.55 (fair 1.569)"
+  ],
   "replayed": 0,
   "replay_due": 0,
   "replay_bets": 0,
