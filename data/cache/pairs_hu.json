@@ -1,29 +1,4 @@
 {
- "pin:1641912292": {
-  "tm": {
-   "id": "322561834524680192",
-   "sport": "Labdarúgás",
-   "name": "U23Sporting CP - U23Famalicao",
-   "home": "U23Sporting CP",
-   "away": "U23Famalicao",
-   "home_pid": "152610590821662720",
-   "away_pid": "9995410534305792",
-   "tournament": "U23 Portugál bajnokság",
-   "category": "Portugália",
-   "tm_sport_id": "1",
-   "start": "2026-12-15T20:15:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641912292",
-   "startTime": "2026-12-15T20:15:00Z",
-   "participant1Name": "Sporting CP",
-   "participant2Name": "Famalicao",
-   "tournamentName": "Portugal - U23 Championship",
-   "tournamentId": 202276,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
  "pin:1642004230": {
   "tm": {
    "id": "322330621309427712",
@@ -1499,6 +1474,31 @@
   },
   "score": 1.0
  },
+ "pin:1642008716": {
+  "tm": {
+   "id": "322057138951233536",
+   "sport": "Labdarúgás",
+   "name": "Chapelton Maroons FC - Mount Pleasant FC",
+   "home": "Chapelton Maroons FC",
+   "away": "Mount Pleasant FC",
+   "home_pid": "248378693933199360",
+   "away_pid": "160113584123203584",
+   "tournament": "Jamaikai bajnokság",
+   "category": "Jamaika",
+   "tm_sport_id": "1",
+   "start": "2026-12-16T20:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642008716",
+   "startTime": "2026-12-16T20:00:00Z",
+   "participant1Name": "Chapelton",
+   "participant2Name": "Mount Pleasant",
+   "tournamentName": "Jamaica - Premier League",
+   "tournamentId": 10407,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
  "pin:1641916532": {
   "tm": {
    "id": "321611339682357248",
@@ -2173,31 +2173,6 @@
    "sportName": "Tennis"
   },
   "score": 0.963
- },
- "pin:1641912293": {
-  "tm": {
-   "id": "321528985182871552",
-   "sport": "Kosárlabda",
-   "name": "Oliveirense - Queluz",
-   "home": "Oliveirense",
-   "away": "Queluz",
-   "home_pid": "977228",
-   "away_pid": "187456609287458816",
-   "tournament": "Portugál bajnokság",
-   "category": "Portugália",
-   "tm_sport_id": "8",
-   "start": "2026-12-15T20:15:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641912293",
-   "startTime": "2026-12-15T20:15:00Z",
-   "participant1Name": "UD Oliveirense",
-   "participant2Name": "CA Queluz",
-   "tournamentName": "Portugal - Liga Portuguesa de Basquetebol",
-   "tournamentId": 517,
-   "sportName": "Basketball"
-  },
-  "score": 1.0
  },
  "pin:1642095549": {
   "tm": {
@@ -3568,6 +3543,31 @@
    "startTime": "2026-12-16T17:00:00Z",
    "participant1Name": "KK Parnu",
    "participant2Name": "Nitra Blue Wings",
+   "tournamentName": "FIBA - Europe Cup",
+   "tournamentId": 367,
+   "sportName": "Basketball"
+  },
+  "score": 1.0
+ },
+ "pin:1641974790": {
+  "tm": {
+   "id": "321619357499203584",
+   "sport": "Kosárlabda",
+   "name": "Keravnosz Nicosia - BC Vienna",
+   "home": "Keravnosz Nicosia",
+   "away": "BC Vienna",
+   "home_pid": "121308",
+   "away_pid": "463700",
+   "tournament": "FIBA Kupa, D csoport",
+   "category": "Európa",
+   "tm_sport_id": "8",
+   "start": "2026-12-16T17:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641974790",
+   "startTime": "2026-12-16T17:00:00Z",
+   "participant1Name": "Keravnos Strovolou Nicosia",
+   "participant2Name": "BC GGMT Vienna",
    "tournamentName": "FIBA - Europe Cup",
    "tournamentId": 367,
    "sportName": "Basketball"
@@ -5323,6 +5323,31 @@
    "sportName": "Basketball"
   },
   "score": 0.825
+ },
+ "pin:1641919723": {
+  "tm": {
+   "id": "321528993105911808",
+   "sport": "Kosárlabda",
+   "name": "Ferro Carril Oeste - Obera TC",
+   "home": "Ferro Carril Oeste",
+   "away": "Obera TC",
+   "home_pid": "153656265101492224",
+   "away_pid": "153471148668174336",
+   "tournament": "Argentin bajnokság",
+   "category": "Argentína",
+   "tm_sport_id": "8",
+   "start": "2026-12-15T23:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641919723",
+   "startTime": "2026-12-15T23:00:00Z",
+   "participant1Name": "Ferro",
+   "participant2Name": "Obera Tenis Club",
+   "tournamentName": "Argentina - Liga Nacional",
+   "tournamentId": 274,
+   "sportName": "Basketball"
+  },
+  "score": 0.816
  },
  "pin:1641970000": {
   "tm": {
