@@ -1,54 +1,4 @@
 {
- "pin:1641883359": {
-  "tm": {
-   "id": "322691307780775936",
-   "sport": "Labdarúgás",
-   "name": "Venda FA - Hope FC",
-   "home": "Venda FA",
-   "away": "Hope FC",
-   "home_pid": "186769938022715392",
-   "away_pid": "314852273168216064",
-   "tournament": "Dél-afrikai 2.",
-   "category": "Dél-Afrika",
-   "tm_sport_id": "1",
-   "start": "2026-12-15T13:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641883359",
-   "startTime": "2026-12-15T13:30:00Z",
-   "participant1Name": "Venda FC",
-   "participant2Name": "Hope FC",
-   "tournamentName": "South Africa - 1st Division",
-   "tournamentId": 212479,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
- "pin:1641897699": {
-  "tm": {
-   "id": "322681815598964736",
-   "sport": "Labdarúgás",
-   "name": "Upington City - Leicesterford City",
-   "home": "Upington City",
-   "away": "Leicesterford City",
-   "home_pid": "206230848989720576",
-   "away_pid": "279428084148604928",
-   "tournament": "Dél-afrikai 2.",
-   "category": "Dél-Afrika",
-   "tm_sport_id": "1",
-   "start": "2026-12-15T13:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641897699",
-   "startTime": "2026-12-15T13:30:00Z",
-   "participant1Name": "Upington City",
-   "participant2Name": "Leicesterford City",
-   "tournamentName": "South Africa - 1st Division",
-   "tournamentId": 212479,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
  "pin:1641886298": {
   "tm": {
    "id": "322561835609956352",
@@ -917,12 +867,7 @@
    "tournamentId": 9885,
    "sportName": "Soccer"
   },
-  "score": 1.0,
-  "cl": {
-   "id": 5656521,
-   "name": "Wadi Degla - Ceramica Cleopatra",
-   "score": 1.0
-  }
+  "score": 1.0
  },
  "pin:1641912263": {
   "tm": {
@@ -4787,7 +4732,12 @@
    "tournamentId": 317,
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5656588,
+   "name": "Holbaek-Stenhus - Naestved",
+   "score": 1.0
+  }
  },
  "pin:1641912245": {
   "tm": {
@@ -5862,7 +5812,12 @@
    "tournamentId": 493,
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5656728,
+   "name": "Charlotte 49ers - Iona Gaels",
+   "score": 1.0
+  }
  },
  "pin:1642095547": {
   "tm": {
@@ -5887,7 +5842,12 @@
    "tournamentId": 493,
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5656780,
+   "name": "Illinois Chicago Flames - Indiana State Sycamores",
+   "score": 1.0
+  }
  },
  "pin:1641935511": {
   "tm": {
@@ -5937,7 +5897,12 @@
    "tournamentId": 493,
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5656784,
+   "name": "Duquesne Dukes - Delaware Fightin Blue Hens",
+   "score": 1.0
+  }
  },
  "pin:1641935510": {
   "tm": {
@@ -6067,7 +6032,12 @@
    "tournamentId": 493,
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5656765,
+   "name": "Evansville Purple Aces - Drake Bulldogs",
+   "score": 1.0
+  }
  },
  "pin:1642100918": {
   "tm": {
@@ -6094,6 +6064,31 @@
   },
   "score": 1.0
  },
+ "pin:1642033869": {
+  "tm": {
+   "id": "322690481720991744",
+   "sport": "Kosárlabda",
+   "name": "Creighton Bluejays - Mount St. Mary's Mountaineers",
+   "home": "Creighton Bluejays",
+   "away": "Mount St. Mary's Mountaineers",
+   "home_pid": "38097",
+   "away_pid": "57499",
+   "tournament": "NCAA",
+   "category": "USA",
+   "tm_sport_id": "8",
+   "start": "2026-12-16T01:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642033869",
+   "startTime": "2026-12-16T01:00:00Z",
+   "participant1Name": "Creighton",
+   "participant2Name": "Mount St. Mary's",
+   "tournamentName": "NCAA",
+   "tournamentId": 493,
+   "sportName": "Basketball"
+  },
+  "score": 1.0
+ },
  "pin:1641985937": {
   "tm": {
    "id": "322690196506222592",
@@ -6113,6 +6108,31 @@
    "startTime": "2026-12-16T01:30:00Z",
    "participant1Name": "New Mexico State",
    "participant2Name": "Pacific",
+   "tournamentName": "NCAA",
+   "tournamentId": 493,
+   "sportName": "Basketball"
+  },
+  "score": 1.0
+ },
+ "pin:1642100924": {
+  "tm": {
+   "id": "322690033249230848",
+   "sport": "Kosárlabda",
+   "name": "Nebraska Omaha Mavericks - Sam Houston State Bearkats",
+   "home": "Nebraska Omaha Mavericks",
+   "away": "Sam Houston State Bearkats",
+   "home_pid": "790700",
+   "away_pid": "186961810949197824",
+   "tournament": "NCAA",
+   "category": "USA",
+   "tm_sport_id": "8",
+   "start": "2026-12-16T01:45:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642100924",
+   "startTime": "2026-12-16T01:45:00Z",
+   "participant1Name": "Nebraska Omaha",
+   "participant2Name": "Sam Houston State",
    "tournamentName": "NCAA",
    "tournamentId": 493,
    "sportName": "Basketball"
@@ -6247,7 +6267,12 @@
    "tournamentId": 5608,
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5727730,
+   "name": "TNT Tropang Giga - NLEX Road Warriors",
+   "score": 1.0
+  }
  },
  "pin:1641970308": {
   "tm": {
@@ -6772,7 +6797,12 @@
    "tournamentId": 293,
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5657080,
+   "name": "Cruzeiro - Mogi das Cruzes",
+   "score": 1.0
+  }
  },
  "pin:1641978898": {
   "tm": {
@@ -6797,7 +6827,12 @@
    "tournamentId": 293,
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5657079,
+   "name": "Bauru - Unifacisa",
+   "score": 1.0
+  }
  },
  "pin:1641897740": {
   "tm": {
@@ -7347,7 +7382,12 @@
    "tournamentId": 197844,
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5656955,
+   "name": "Szombathely - Antwerpen",
+   "score": 1.0
+  }
  },
  "pin:1641974793": {
   "tm": {
@@ -7402,7 +7442,12 @@
    "tournamentId": 197844,
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5657110,
+   "name": "Porto - Bnei Herzeliya",
+   "score": 1.0
+  }
  },
  "pin:1641970389": {
   "tm": {
@@ -7812,7 +7857,12 @@
    "tournamentId": 493,
    "sportName": "Basketball"
   },
-  "score": 0.767
+  "score": 0.767,
+  "cl": {
+   "id": 5656795,
+   "name": "East Tennessee State Bucs - Northern Kentucky Norse",
+   "score": 0.925
+  }
  },
  "pin:1642100586": {
   "tm": {
@@ -7837,7 +7887,12 @@
    "tournamentId": 493,
    "sportName": "Basketball"
   },
-  "score": 0.767
+  "score": 0.767,
+  "cl": {
+   "id": 5656800,
+   "name": "Arkansas Little Rock Trojans - Wisconsin Milwaukee Panthers",
+   "score": 0.943
+  }
  },
  "pin:1641969975": {
   "tm": {
@@ -7981,46 +8036,46 @@
    "tournament": "La Paz, férfi egyes"
   }
  },
- "pin:1642220410": {
+ "pin:1641970346": {
   "tm": null,
   "fx": {
-   "fixtureId": "pin:1642220410",
-   "startTime": "2026-12-15T16:30:00Z",
-   "participant1Name": "Gabriel Schenekenberg",
-   "participant2Name": "Joao Victor Couto Loureiro",
-   "tournamentName": "ATP Challenger Blumenau - R1",
-   "tournamentId": 218088,
-   "sportName": "Tennis"
+   "fixtureId": "pin:1641970346",
+   "startTime": "2026-12-16T17:00:00Z",
+   "participant1Name": "Gargzdai SC",
+   "participant2Name": "Nevezis",
+   "tournamentName": "Lithuania - Cup",
+   "tournamentId": 484,
+   "sportName": "Basketball"
   },
   "score": 1.0,
   "cl": {
-   "id": 5734159,
-   "name": "G. Schenekenberg - J.V.C. Loureiro",
+   "id": 5656929,
+   "name": "Gargzdu Gargzdai - Nevezis Kedainiai",
    "score": 1.0,
-   "home": "G. Schenekenberg",
-   "away": "J.V.C. Loureiro",
-   "tournament": "Blumenau, férfi egyes"
+   "home": "Gargzdu Gargzdai",
+   "away": "Nevezis Kedainiai",
+   "tournament": "Litván Kupa"
   }
  },
- "pin:1642231983": {
+ "pin:1642033881": {
   "tm": null,
   "fx": {
-   "fixtureId": "pin:1642231983",
-   "startTime": "2026-12-15T18:50:00Z",
-   "participant1Name": "Thiago Cigarran",
-   "participant2Name": "Tsz Fu Wong",
-   "tournamentName": "ATP Challenger Blumenau - R1",
-   "tournamentId": 218088,
-   "sportName": "Tennis"
+   "fixtureId": "pin:1642033881",
+   "startTime": "2026-12-16T01:00:00Z",
+   "participant1Name": "St. Thomas",
+   "participant2Name": "UC San Diego",
+   "tournamentName": "NCAA",
+   "tournamentId": 493,
+   "sportName": "Basketball"
   },
-  "score": 1.0,
+  "score": 0.767,
   "cl": {
-   "id": 5734189,
-   "name": "T. Cigarran - Tsz Fu Wong",
-   "score": 1.0,
-   "home": "T. Cigarran",
-   "away": "Tsz Fu Wong",
-   "tournament": "Blumenau, férfi egyes"
+   "id": 5656764,
+   "name": "St. Thomas Tommies - California San Diego Tritons",
+   "score": 0.767,
+   "home": "St. Thomas Tommies",
+   "away": "California San Diego Trit",
+   "tournament": "NCAA"
   }
  },
  "pin:1641916530": {
