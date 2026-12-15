@@ -1,47 +1,5 @@
 [
  {
-  "time": "2026-12-14T12:55:24.324332+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 150
-  },
-  "top_ev": [
-   "-1.8% Al-Kuwait – Al-Fahaheel · 1X2: Al-Kuwait győz @1.1 (fair 1.12)",
-   "-2.0% Kerala Blasters – Punjab FC · Gólszám 1.5: Több @1.27 (fair 1.296)",
-   "-2.9% Kerala Blasters – Punjab FC · Gólszám 2: Több @1.41 (fair 1.452)",
-   "-3.1% Ben Aknoun – MC Alger · 1X2: Döntetlen @2.95 (fair 3.046)",
-   "-4.6% Al-Kuwait – Al-Fahaheel · Gólszám 4: Kevesebb @1.59 (fair 1.666)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 10,
-  "fixtures_both": 7,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 4,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-2.7% Joao Goncalves – Tsz Fu Wong · Győztes: Joao Goncalves győz @1.04 (fair 1.069)",
-   "-2.7% Al-Kuwait – Al-Fahaheel · 1X2: Al-Kuwait győz @1.09 (fair 1.12)",
-   "-3.5% Ben Aknoun – MC Alger · Gólszám 2.5: Kevesebb @1.38 (fair 1.43)",
-   "-3.9% Kerala Blasters – Punjab FC · Gólszám 3.5: Kevesebb @1.35 (fair 1.405)",
-   "-4.6% Ben Aknoun – MC Alger · Gólszám 2.25: Kevesebb @1.47 (fair 1.54)"
-  ],
-  "snapshots": 10,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-14T13:00:24.324458+00:00",
   "mode": "hu",
   "settled": 0,
@@ -21367,6 +21325,44 @@
   "placed": 0,
   "not_executable": 0,
   "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-15T18:58:08.398044+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "soccer": 608,
+    "tennis": 162,
+    "paired": 0
+   },
+   "live_fixtures": 302
+  },
+  "top_ev": [
+   "+4.7% Doncaster – Oxford Utd. · Gólszám 3: Több @2.34 (fair 2.236)",
+   "+3.0% Doncaster – Oxford Utd. · Gólszám 2.75: Több @1.99 (fair 1.932)",
+   "+2.7% Manchester City – Bradford · Gólszám 4: Kevesebb @1.64 (fair 1.597)",
+   "+2.3% Manchester City – Bradford · Ázsiai hendikep: Bradford (+2) @2.22 (fair 2.17)",
+   "+2.1% Manchester City – Bradford · Gólszám 4.5: Kevesebb @1.44 (fair 1.41)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 1,
+  "fast": true,
+  "fixtures_checked": 45,
+  "fixtures_both": 31,
+  "rejected_mismatch": 0,
+  "candidates": 4,
+  "steam_fixtures": 0,
+  "classic_checked": 0,
+  "classic_candidates": 0,
+  "top_ev_classic": [],
+  "snapshots": 45,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
   "free_calls": 0
  }
 ]

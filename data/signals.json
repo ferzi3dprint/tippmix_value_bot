@@ -16105,7 +16105,7 @@
   "closing_fair_prob": 0.44729,
   "closing_fair_odds": 2.236,
   "closing_sharp_odds": 2.14,
-  "closing_at": "2026-12-15T18:53:08.397681+00:00",
+  "closing_at": "2026-12-15T18:58:08.398044+00:00",
   "clv": 0.04667
  },
  {
@@ -16127,7 +16127,7 @@
   "closing_fair_prob": 0.51773,
   "closing_fair_odds": 1.932,
   "closing_sharp_odds": 1.8696,
-  "closing_at": "2026-12-15T18:53:08.397681+00:00",
+  "closing_at": "2026-12-15T18:58:08.398044+00:00",
   "clv": 0.03027
  },
  {
@@ -16149,7 +16149,7 @@
   "closing_fair_prob": 0.70925,
   "closing_fair_odds": 1.41,
   "closing_sharp_odds": 1.3636,
-  "closing_at": "2026-12-15T18:53:08.397681+00:00",
+  "closing_at": "2026-12-15T18:58:08.398044+00:00",
   "clv": 0.02132
  },
  {
@@ -16166,6 +16166,28 @@
   "fair_prob": 0.62617,
   "ev": 0.03319,
   "band": "1.50–1.80",
+  "trigger": "normál",
+  "bet": false,
+  "closing_fair_prob": 0.62617,
+  "closing_fair_odds": 1.597,
+  "closing_sharp_odds": 1.5405,
+  "closing_at": "2026-12-15T18:58:08.398044+00:00",
+  "clv": 0.03319
+ },
+ {
+  "fixture_id": "pin:1639488953",
+  "market_id": 1048,
+  "outcome_id": 1049,
+  "first_at": "2026-12-15T18:58:08.398044+00:00",
+  "start": "2026-12-15T20:00:00Z",
+  "home": "Manchester City",
+  "away": "Bradford",
+  "tournament": "Angol Liga-kupa",
+  "label": "Ázsiai hendikep: Bradford (+3)",
+  "odds": 1.41,
+  "fair_prob": 0.7243,
+  "ev": 0.02126,
+  "band": "1.30–1.50",
   "trigger": "normál",
   "bet": false
  }
