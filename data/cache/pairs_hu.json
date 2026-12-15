@@ -2644,31 +2644,6 @@
   },
   "score": 1.0
  },
- "pin:1641978791": {
-  "tm": {
-   "id": "322685127799939072",
-   "sport": "Labdarúgás",
-   "name": "Fram - Fjölnir",
-   "home": "Fram",
-   "away": "Fjölnir",
-   "home_pid": "553",
-   "away_pid": "76981",
-   "tournament": "Izlandi Reykjavik Cup",
-   "category": "Izland",
-   "tm_sport_id": "1",
-   "start": "2026-12-15T18:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641978791",
-   "startTime": "2026-12-15T18:30:00Z",
-   "participant1Name": "Fram Reykjavik",
-   "participant2Name": "Fjolnir",
-   "tournamentName": "Iceland - Reykjavik Cup",
-   "tournamentId": 192494,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
  "pin:1641978761": {
   "tm": {
    "id": "321608818789261312",
@@ -3223,91 +3198,6 @@
    "sportName": "Tennis"
   },
   "score": 0.963
- },
- "pin:1641915930": {
-  "tm": {
-   "id": "322764368210108416",
-   "sport": "Kosárlabda",
-   "name": "Litomerice - CZ.Academy",
-   "home": "Litomerice",
-   "away": "CZ.Academy",
-   "home_pid": "148255571995316224",
-   "away_pid": "249986073240834048",
-   "tournament": "Cseh 2.",
-   "category": "Csehország",
-   "tm_sport_id": "8",
-   "start": "2026-12-15T18:15:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641915930",
-   "startTime": "2026-12-15T18:15:00Z",
-   "participant1Name": "Slavoj BK Litomerice",
-   "participant2Name": "CZ Academy",
-   "tournamentName": "Czech Republic - 1. Liga",
-   "tournamentId": 210239,
-   "sportName": "Basketball"
-  },
-  "score": 1.0
- },
- "pin:1641912252": {
-  "tm": {
-   "id": "321528993714085888",
-   "sport": "Kosárlabda",
-   "name": "Skyliners Frankfurt - London Lions",
-   "home": "Skyliners Frankfurt",
-   "away": "London Lions",
-   "home_pid": "10719",
-   "away_pid": "1215361",
-   "tournament": "Európa Kupa, B csoport",
-   "category": "Európa",
-   "tm_sport_id": "8",
-   "start": "2026-12-15T18:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641912252",
-   "startTime": "2026-12-15T18:30:00Z",
-   "participant1Name": "Skyliners Frankfurt",
-   "participant2Name": "London Lions",
-   "tournamentName": "Europe - Eurocup",
-   "tournamentId": 377,
-   "sportName": "Basketball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5656610,
-   "name": "Skyliners Frankfurt - London Lions",
-   "score": 1.0
-  }
- },
- "pin:1641915931": {
-  "tm": {
-   "id": "321528984318844928",
-   "sport": "Kosárlabda",
-   "name": "Donar Groningen - Kangoeroes Basket Mechelen",
-   "home": "Donar Groningen",
-   "away": "Kangoeroes Basket Mechelen",
-   "home_pid": "1572942",
-   "away_pid": "279907477248675840",
-   "tournament": "BNXT Liga",
-   "category": "Európa",
-   "tm_sport_id": "8",
-   "start": "2026-12-15T18:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641915931",
-   "startTime": "2026-12-15T18:30:00Z",
-   "participant1Name": "Donar Groningen",
-   "participant2Name": "Kangoeroes Mechelen",
-   "tournamentName": "Europe - BNXT League",
-   "tournamentId": 218837,
-   "sportName": "Basketball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5656623,
-   "name": "Donar Groningen - Mechelen",
-   "score": 1.0
-  }
  },
  "pin:1641912270": {
   "tm": {
@@ -7958,6 +7848,27 @@
    "score": 1.0,
    "home": "Pittsburgh",
    "away": "Tampa Bay",
+   "tournament": "NHL"
+  }
+ },
+ "pin:1641919731": {
+  "tm": null,
+  "fx": {
+   "fixtureId": "pin:1641919731",
+   "startTime": "2026-12-16T00:07:00Z",
+   "participant1Name": "Boston Bruins",
+   "participant2Name": "Florida Panthers",
+   "tournamentName": "NHL",
+   "tournamentId": 1456,
+   "sportName": "Ice Hockey"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5656862,
+   "name": "Boston - Florida",
+   "score": 1.0,
+   "home": "Boston",
+   "away": "Florida",
    "tournament": "NHL"
   }
  },
