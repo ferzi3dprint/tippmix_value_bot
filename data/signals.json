@@ -15799,11 +15799,11 @@
   "band": "1.30–1.50",
   "trigger": "normál",
   "bet": false,
-  "closing_fair_prob": 0.70515,
-  "closing_fair_odds": 1.418,
-  "closing_sharp_odds": 1.364,
-  "closing_at": "2026-12-15T14:50:58.618213+00:00",
-  "clv": 0.05067
+  "closing_fair_prob": 0.70823,
+  "closing_fair_odds": 1.412,
+  "closing_sharp_odds": 1.359,
+  "closing_at": "2026-12-15T15:30:58.620409+00:00",
+  "clv": 0.05527
  },
  {
   "fixture_id": "pin:1641901446",
@@ -15821,11 +15821,11 @@
   "band": "1.80–2.10",
   "trigger": "normál",
   "bet": true,
-  "closing_fair_prob": 0.58007,
-  "closing_fair_odds": 1.724,
-  "closing_sharp_odds": 1.645,
-  "closing_at": "2026-12-15T14:50:58.618213+00:00",
-  "clv": 0.09053
+  "closing_fair_prob": 0.58648,
+  "closing_fair_odds": 1.705,
+  "closing_sharp_odds": 1.628,
+  "closing_at": "2026-12-15T15:30:58.620409+00:00",
+  "clv": 0.10258
  },
  {
   "fixture_id": "pin:1642029361",
@@ -15904,11 +15904,11 @@
   "band": "1.80–2.10",
   "trigger": "normál",
   "bet": true,
-  "closing_fair_prob": 0.56774,
-  "closing_fair_odds": 1.761,
-  "closing_sharp_odds": 1.7143,
-  "closing_at": "2026-12-15T15:10:58.618870+00:00",
-  "clv": 0.15251
+  "closing_fair_prob": 0.57627,
+  "closing_fair_odds": 1.735,
+  "closing_sharp_odds": 1.6897,
+  "closing_at": "2026-12-15T15:30:58.620409+00:00",
+  "clv": 0.16982
  },
  {
   "fixture_id": "pin:1641876594",
@@ -15926,11 +15926,11 @@
   "band": "1.30–1.50",
   "trigger": "normál",
   "bet": false,
-  "closing_fair_prob": 0.76965,
-  "closing_fair_odds": 1.299,
-  "closing_sharp_odds": 1.27,
-  "closing_at": "2026-12-15T14:50:58.618213+00:00",
-  "clv": 0.14677
+  "closing_fair_prob": 0.77097,
+  "closing_fair_odds": 1.297,
+  "closing_sharp_odds": 1.268,
+  "closing_at": "2026-12-15T15:30:58.620409+00:00",
+  "clv": 0.14875
  },
  {
   "fixture_id": "pin:1642016009",
@@ -15953,5 +15953,22 @@
   "closing_sharp_odds": 1.8,
   "closing_at": "2026-12-15T11:50:58.615317+00:00",
   "clv": -0.08785
+ },
+ {
+  "fixture_id": "pin:1642044249",
+  "market_id": 10168,
+  "outcome_id": 10168,
+  "first_at": "2026-12-15T15:30:58.620409+00:00",
+  "start": "2026-12-15T16:00:00Z",
+  "home": "Al-Shabbab",
+  "away": "Al-Hala Muharraq",
+  "tournament": "Bahreini 2.",
+  "label": "Gólszám 2: Több",
+  "odds": 1.49,
+  "fair_prob": 0.6861,
+  "ev": 0.02229,
+  "band": "1.30–1.50",
+  "trigger": "normál",
+  "bet": true
  }
 ]
