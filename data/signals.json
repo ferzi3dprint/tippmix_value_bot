@@ -16105,7 +16105,7 @@
   "closing_fair_prob": 0.44729,
   "closing_fair_odds": 2.236,
   "closing_sharp_odds": 2.14,
-  "closing_at": "2026-12-15T18:48:08.397582+00:00",
+  "closing_at": "2026-12-15T18:53:08.397681+00:00",
   "clv": 0.04667
  },
  {
@@ -16123,7 +16123,12 @@
   "ev": 0.03027,
   "band": "1.80–2.10",
   "trigger": "normál",
-  "bet": false
+  "bet": false,
+  "closing_fair_prob": 0.51773,
+  "closing_fair_odds": 1.932,
+  "closing_sharp_odds": 1.8696,
+  "closing_at": "2026-12-15T18:53:08.397681+00:00",
+  "clv": 0.03027
  },
  {
   "fixture_id": "pin:1639488953",
@@ -16140,6 +16145,28 @@
   "ev": 0.02132,
   "band": "1.30–1.50",
   "trigger": "normál",
-  "bet": true
+  "bet": true,
+  "closing_fair_prob": 0.70925,
+  "closing_fair_odds": 1.41,
+  "closing_sharp_odds": 1.3636,
+  "closing_at": "2026-12-15T18:53:08.397681+00:00",
+  "clv": 0.02132
+ },
+ {
+  "fixture_id": "pin:1639488953",
+  "market_id": 10180,
+  "outcome_id": 10181,
+  "first_at": "2026-12-15T18:53:08.397681+00:00",
+  "start": "2026-12-15T20:00:00Z",
+  "home": "Manchester City",
+  "away": "Bradford",
+  "tournament": "Angol Liga-kupa",
+  "label": "Gólszám 4: Kevesebb",
+  "odds": 1.65,
+  "fair_prob": 0.62617,
+  "ev": 0.03319,
+  "band": "1.50–1.80",
+  "trigger": "normál",
+  "bet": false
  }
 ]
