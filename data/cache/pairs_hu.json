@@ -1,59 +1,4 @@
 {
- "pin:1641409751": {
-  "tm": {
-   "id": "321326535892082688",
-   "sport": "Labdarúgás",
-   "name": "Adelaide Utd. - Brisbane Roar",
-   "home": "Adelaide Utd.",
-   "away": "Brisbane Roar",
-   "home_pid": "50988",
-   "away_pid": "277393",
-   "tournament": "Ausztrál bajnokság",
-   "category": "Ausztrália",
-   "tm_sport_id": "1",
-   "start": "2026-12-15T08:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641409751",
-   "startTime": "2026-12-15T08:30:00Z",
-   "participant1Name": "Adelaide United",
-   "participant2Name": "Brisbane Roar",
-   "tournamentName": "Australia - A League",
-   "tournamentId": 1766,
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5477012,
-   "name": "Adelaide Utd. - Brisbane Roar",
-   "score": 1.0
-  }
- },
- "pin:1641883296": {
-  "tm": {
-   "id": "322660125632438272",
-   "sport": "Labdarúgás",
-   "name": "Dhaka Wanderers - Bangladesh Police",
-   "home": "Dhaka Wanderers",
-   "away": "Bangladesh Police",
-   "home_pid": "130033303526887424",
-   "away_pid": "7965539134369792",
-   "tournament": "Bangladesi Kupa",
-   "category": "Banglades",
-   "tm_sport_id": "1",
-   "start": "2026-12-15T08:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641883296",
-   "startTime": "2026-12-15T08:30:00Z",
-   "participant1Name": "Dhaka Wanderers",
-   "participant2Name": "Bangladesh Police",
-   "tournamentName": "Bangladesh - Federation Cup",
-   "tournamentId": 199229,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
  "pin:1642044248": {
   "tm": {
    "id": "322670828974055424",
@@ -4344,31 +4289,6 @@
   },
   "score": 1.0
  },
- "pin:1642220384": {
-  "tm": {
-   "id": "322678399896199168",
-   "sport": "Tenisz",
-   "name": "Sebastian Heinrich - William Repakis",
-   "home": "Sebastian Heinrich",
-   "away": "William Repakis",
-   "home_pid": "282094628700819456",
-   "away_pid": "321313527796146176",
-   "tournament": "Monasztir, férfi egyes",
-   "category": "ITF",
-   "tm_sport_id": "3",
-   "start": "2026-12-15T08:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1642220384",
-   "startTime": "2026-12-15T08:30:00Z",
-   "participant1Name": "Sebastian Heinrich",
-   "participant2Name": "William Repakis",
-   "tournamentName": "ITF Men Monastir 2 - R1",
-   "tournamentId": 218048,
-   "sportName": "Tennis"
-  },
-  "score": 1.0
- },
  "pin:1642220377": {
   "tm": {
    "id": "322731489012817920",
@@ -7704,6 +7624,116 @@
   },
   "score": 1.0
  },
+ "pin:1641901425": {
+  "tm": {
+   "id": "321528994171265024",
+   "sport": "Kosárlabda",
+   "name": "Mykonosz - VEF Riga",
+   "home": "Mykonosz",
+   "away": "VEF Riga",
+   "home_pid": "182698835824398336",
+   "away_pid": "43471",
+   "tournament": "FIBA Kupa, H csoport",
+   "category": "Európa",
+   "tm_sport_id": "8",
+   "start": "2026-12-15T17:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641901425",
+   "startTime": "2026-12-15T17:00:00Z",
+   "participant1Name": "AO Mykonos",
+   "participant2Name": "VEF Riga",
+   "tournamentName": "FIBA - Europe Cup",
+   "tournamentId": 367,
+   "sportName": "Basketball"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5656605,
+   "name": "Mykonosz - VEF Riga",
+   "score": 1.0
+  }
+ },
+ "pin:1641901444": {
+  "tm": {
+   "id": "321528994379931648",
+   "sport": "Kosárlabda",
+   "name": "Kalev/Cramo - Manchester Basketball",
+   "home": "Kalev/Cramo",
+   "away": "Manchester Basketball",
+   "home_pid": "810134",
+   "away_pid": "182853130542698496",
+   "tournament": "FIBA Kupa, F csoport",
+   "category": "Európa",
+   "tm_sport_id": "8",
+   "start": "2026-12-15T17:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641901444",
+   "startTime": "2026-12-15T17:30:00Z",
+   "participant1Name": "BC Kalev/Cramo",
+   "participant2Name": "Manchester Basketball",
+   "tournamentName": "FIBA - Europe Cup",
+   "tournamentId": 367,
+   "sportName": "Basketball"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5656606,
+   "name": "Kalev/Cramo - Manchester Basketball",
+   "score": 1.0
+  }
+ },
+ "pin:1641912271": {
+  "tm": {
+   "id": "321528994466963456",
+   "sport": "Kosárlabda",
+   "name": "Nancy - Szczecin",
+   "home": "Nancy",
+   "away": "Szczecin",
+   "home_pid": "38143",
+   "away_pid": "1054435",
+   "tournament": "FIBA Kupa, D csoport",
+   "category": "Európa",
+   "tm_sport_id": "8",
+   "start": "2026-12-15T19:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641912271",
+   "startTime": "2026-12-15T19:00:00Z",
+   "participant1Name": "Sluc Nancy Basket",
+   "participant2Name": "King Wilki Morskie Szczecin",
+   "tournamentName": "FIBA - Europe Cup",
+   "tournamentId": 367,
+   "sportName": "Basketball"
+  },
+  "score": 1.0
+ },
+ "pin:1641912281": {
+  "tm": {
+   "id": "321528994243616768",
+   "sport": "Kosárlabda",
+   "name": "Oostende - Zielona Gora",
+   "home": "Oostende",
+   "away": "Zielona Gora",
+   "home_pid": "36770",
+   "away_pid": "10403568714911744",
+   "tournament": "FIBA Kupa, B csoport",
+   "category": "Európa",
+   "tm_sport_id": "8",
+   "start": "2026-12-15T19:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641912281",
+   "startTime": "2026-12-15T19:30:00Z",
+   "participant1Name": "BC Oostende",
+   "participant2Name": "Zielona Gora",
+   "tournamentName": "FIBA - Europe Cup",
+   "tournamentId": 367,
+   "sportName": "Basketball"
+  },
+  "score": 1.0
+ },
  "pin:1641970389": {
   "tm": {
    "id": "321619341177069568",
@@ -7858,6 +7888,36 @@
    "sportName": "Basketball"
   },
   "score": 0.835
+ },
+ "pin:1641897793": {
+  "tm": {
+   "id": "321528994088427520",
+   "sport": "Kosárlabda",
+   "name": "Levice - Dinamo Bukarest",
+   "home": "Levice",
+   "away": "Dinamo Bukarest",
+   "home_pid": "1369593",
+   "away_pid": "1332135",
+   "tournament": "FIBA Kupa, B csoport",
+   "category": "Európa",
+   "tm_sport_id": "8",
+   "start": "2026-12-15T18:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641897793",
+   "startTime": "2026-12-15T18:00:00Z",
+   "participant1Name": "PK Patrioti Levice",
+   "participant2Name": "CS Dinamo Bucuresti",
+   "tournamentName": "FIBA - Europe Cup",
+   "tournamentId": 367,
+   "sportName": "Basketball"
+  },
+  "score": 0.835,
+  "cl": {
+   "id": 5656616,
+   "name": "Levice - Dinamo Bukarest",
+   "score": 1.0
+  }
  },
  "pin:1641901426": {
   "tm": {
@@ -8100,6 +8160,31 @@
    "participant2Name": "SKK Polonia Warszawa",
    "tournamentName": "Poland - BLK Women",
    "tournamentId": 210243,
+   "sportName": "Basketball"
+  },
+  "score": 0.767
+ },
+ "pin:1641915943": {
+  "tm": {
+   "id": "321528994310725632",
+   "sport": "Kosárlabda",
+   "name": "Chalon sur Saone - Bashkimi",
+   "home": "Chalon sur Saone",
+   "away": "Bashkimi",
+   "home_pid": "36778",
+   "away_pid": "119474910244425728",
+   "tournament": "FIBA Kupa, F csoport",
+   "category": "Európa",
+   "tm_sport_id": "8",
+   "start": "2026-12-15T19:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641915943",
+   "startTime": "2026-12-15T19:00:00Z",
+   "participant1Name": "Elan Chalon",
+   "participant2Name": "Bashkimi",
+   "tournamentName": "FIBA - Europe Cup",
+   "tournamentId": 367,
    "sportName": "Basketball"
   },
   "score": 0.767
@@ -8366,27 +8451,6 @@
    "home": "I. Marrero Curbelo",
    "away": "B. Gadamauri",
    "tournament": "Guanzate, férfi egyes"
-  }
- },
- "pin:1641901425": {
-  "tm": null,
-  "fx": {
-   "fixtureId": "pin:1641901425",
-   "startTime": "2026-12-15T17:00:00Z",
-   "participant1Name": "AO Mykonos",
-   "participant2Name": "VEF Riga",
-   "tournamentName": "FIBA - Europe Cup",
-   "tournamentId": 367,
-   "sportName": "Basketball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5656605,
-   "name": "Mykonosz - VEF Riga",
-   "score": 1.0,
-   "home": "Mykonosz",
-   "away": "VEF Riga",
-   "tournament": "FIBA Kupa, H csoport"
   }
  },
  "pin:1641916530": {
