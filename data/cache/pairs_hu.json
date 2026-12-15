@@ -474,31 +474,6 @@
    "score": 1.0
   }
  },
- "pin:1642044249": {
-  "tm": {
-   "id": "322314274647121920",
-   "sport": "Labdarúgás",
-   "name": "Al-Shabbab - Al-Hala Muharraq",
-   "home": "Al-Shabbab",
-   "away": "Al-Hala Muharraq",
-   "home_pid": "761591",
-   "away_pid": "68311",
-   "tournament": "Bahreini 2.",
-   "category": "Bahrein",
-   "tm_sport_id": "1",
-   "start": "2026-12-15T16:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1642044249",
-   "startTime": "2026-12-15T16:00:00Z",
-   "participant1Name": "Al-Shabab Manama",
-   "participant2Name": "Al Hala",
-   "tournamentName": "Bahrain - 2nd Division",
-   "tournamentId": 201167,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
  "pin:1642044250": {
   "tm": {
    "id": "322385653044158464",
@@ -518,6 +493,31 @@
    "startTime": "2026-12-15T16:00:00Z",
    "participant1Name": "Umm Al Hassam",
    "participant2Name": "Al Tadamun Buri",
+   "tournamentName": "Bahrain - 2nd Division",
+   "tournamentId": 201167,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "pin:1642044249": {
+  "tm": {
+   "id": "322314274647121920",
+   "sport": "Labdarúgás",
+   "name": "Al-Shabbab - Al-Hala Muharraq",
+   "home": "Al-Shabbab",
+   "away": "Al-Hala Muharraq",
+   "home_pid": "761591",
+   "away_pid": "68311",
+   "tournament": "Bahreini 2.",
+   "category": "Bahrein",
+   "tm_sport_id": "1",
+   "start": "2026-12-15T16:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642044249",
+   "startTime": "2026-12-15T16:00:00Z",
+   "participant1Name": "Al-Shabab Manama",
+   "participant2Name": "Al Hala",
    "tournamentName": "Bahrain - 2nd Division",
    "tournamentId": 201167,
    "sportName": "Soccer"
@@ -602,36 +602,6 @@
    "id": 5656538,
    "name": "Omonia Aradipposz - Omonia Nicosia",
    "score": 0.936
-  }
- },
- "pin:1641876627": {
-  "tm": {
-   "id": "321507951286231040",
-   "sport": "Labdarúgás",
-   "name": "Al-Ahli (KSA) - Al-Ettifaq",
-   "home": "Al-Ahli (KSA)",
-   "away": "Al-Ettifaq",
-   "home_pid": "53565",
-   "away_pid": "54113",
-   "tournament": "Szaúdi bajnokság",
-   "category": "Szaúd-Arábia",
-   "tm_sport_id": "1",
-   "start": "2026-12-15T17:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641876627",
-   "startTime": "2026-12-15T17:30:00Z",
-   "participant1Name": "Al-Ahli",
-   "participant2Name": "Al-Ettifaq",
-   "tournamentName": "Saudi Arabia - Pro League",
-   "tournamentId": 10419,
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5656539,
-   "name": "Al-Ahli (KSA) - Al-Ettifaq",
-   "score": 1.0
   }
  },
  "pin:1641901445": {
@@ -2074,31 +2044,6 @@
    "score": 1.0
   }
  },
- "pin:1641978857": {
-  "tm": {
-   "id": "321516780125233152",
-   "sport": "Labdarúgás",
-   "name": "Coleraine FC - Carrick Rangers",
-   "home": "Coleraine FC",
-   "away": "Carrick Rangers",
-   "home_pid": "1982",
-   "away_pid": "100202",
-   "tournament": "Észak-Ír Liga-kupa",
-   "category": "Észak-Írország",
-   "tm_sport_id": "1",
-   "start": "2026-12-16T19:45:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641978857",
-   "startTime": "2026-12-16T19:45:00Z",
-   "participant1Name": "Coleraine",
-   "participant2Name": "Carrick Rangers",
-   "tournamentName": "Northern Ireland - League Cup",
-   "tournamentId": 216406,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
  "pin:1641978856": {
   "tm": {
    "id": "321516780048687104",
@@ -2118,6 +2063,31 @@
    "startTime": "2026-12-16T19:45:00Z",
    "participant1Name": "Larne",
    "participant2Name": "Limavady United",
+   "tournamentName": "Northern Ireland - League Cup",
+   "tournamentId": 216406,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "pin:1641978857": {
+  "tm": {
+   "id": "321516780125233152",
+   "sport": "Labdarúgás",
+   "name": "Coleraine FC - Carrick Rangers",
+   "home": "Coleraine FC",
+   "away": "Carrick Rangers",
+   "home_pid": "1982",
+   "away_pid": "100202",
+   "tournament": "Észak-Ír Liga-kupa",
+   "category": "Észak-Írország",
+   "tm_sport_id": "1",
+   "start": "2026-12-16T19:45:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641978857",
+   "startTime": "2026-12-16T19:45:00Z",
+   "participant1Name": "Coleraine",
+   "participant2Name": "Carrick Rangers",
    "tournamentName": "Northern Ireland - League Cup",
    "tournamentId": 216406,
    "sportName": "Soccer"
@@ -3019,31 +2989,6 @@
   },
   "score": 1.0
  },
- "pin:1642220389": {
-  "tm": {
-   "id": "322651346446655488",
-   "sport": "Tenisz",
-   "name": "Nehal Naidoo - Corban Crowther",
-   "home": "Nehal Naidoo",
-   "away": "Corban Crowther",
-   "home_pid": "321976839423729664",
-   "away_pid": "165271387065339904",
-   "tournament": "Tauranga, férfi egyes",
-   "category": "ITF",
-   "tm_sport_id": "3",
-   "start": "2026-12-16T00:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1642220389",
-   "startTime": "2026-12-16T00:00:00Z",
-   "participant1Name": "Nehal Naidoo",
-   "participant2Name": "Corban Crowther",
-   "tournamentName": "ITF Men Tauranga - R1",
-   "tournamentId": 223464,
-   "sportName": "Tennis"
-  },
-  "score": 1.0
- },
  "pin:1642197757": {
   "tm": {
    "id": "322658146724159488",
@@ -3244,31 +3189,6 @@
   },
   "score": 1.0
  },
- "pin:1642228378": {
-  "tm": {
-   "id": "322651950452645888",
-   "sport": "Tenisz",
-   "name": "Aishi Das - Monique Barry",
-   "home": "Aishi Das",
-   "away": "Monique Barry",
-   "home_pid": "190556345639948288",
-   "away_pid": "10359727083622400",
-   "tournament": "Tauranga, női egyes",
-   "category": "ITF, női",
-   "tm_sport_id": "3",
-   "start": "2026-12-16T00:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1642228378",
-   "startTime": "2026-12-16T00:00:00Z",
-   "participant1Name": "Aishi Das",
-   "participant2Name": "Monique Barry",
-   "tournamentName": "ITF Women Tauranga - R1",
-   "tournamentId": 223454,
-   "sportName": "Tennis"
-  },
-  "score": 1.0
- },
  "pin:1642231947": {
   "tm": {
    "id": "322661712420478976",
@@ -3293,126 +3213,6 @@
    "sportName": "Tennis"
   },
   "score": 1.0
- },
- "pin:1641423802": {
-  "tm": {
-   "id": "321528982024560640",
-   "sport": "Kosárlabda",
-   "name": "Utah - Minnesota",
-   "home": "Utah",
-   "away": "Minnesota",
-   "home_pid": "2188",
-   "away_pid": "2186",
-   "tournament": "NBA",
-   "category": "USA",
-   "tm_sport_id": "8",
-   "start": "2026-12-15T02:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641423802",
-   "startTime": "2026-12-15T02:10:00Z",
-   "participant1Name": "Utah Jazz",
-   "participant2Name": "Minnesota Timberwolves",
-   "tournamentName": "NBA",
-   "tournamentId": 487,
-   "sportName": "Basketball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5656474,
-   "name": "Utah - Minnesota",
-   "score": 1.0
-  }
- },
- "pin:1641415909": {
-  "tm": {
-   "id": "321528982109495296",
-   "sport": "Kosárlabda",
-   "name": "Phoenix - Atlanta",
-   "home": "Phoenix",
-   "away": "Atlanta",
-   "home_pid": "2201",
-   "away_pid": "2190",
-   "tournament": "NBA",
-   "category": "USA",
-   "tm_sport_id": "8",
-   "start": "2026-12-15T02:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641415909",
-   "startTime": "2026-12-15T02:10:00Z",
-   "participant1Name": "Phoenix Suns",
-   "participant2Name": "Atlanta Hawks",
-   "tournamentName": "NBA",
-   "tournamentId": 487,
-   "sportName": "Basketball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5656478,
-   "name": "Phoenix - Atlanta",
-   "score": 1.0
-  }
- },
- "pin:1641935512": {
-  "tm": {
-   "id": "322609409622614016",
-   "sport": "Kosárlabda",
-   "name": "Utah Tech Trailblazers - Denver Pioneers",
-   "home": "Utah Tech Trailblazers",
-   "away": "Denver Pioneers",
-   "home_pid": "186962050609631232",
-   "away_pid": "38019",
-   "tournament": "NCAA",
-   "category": "USA",
-   "tm_sport_id": "8",
-   "start": "2026-12-15T02:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641935512",
-   "startTime": "2026-12-15T02:00:00Z",
-   "participant1Name": "Utah Tech",
-   "participant2Name": "Denver",
-   "tournamentName": "NCAA",
-   "tournamentId": 493,
-   "sportName": "Basketball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5656483,
-   "name": "Utah Tech Trailblazers - Denver Pioneers",
-   "score": 1.0
-  }
- },
- "pin:1642192732": {
-  "tm": {
-   "id": "322609905998569472",
-   "sport": "Kosárlabda",
-   "name": "Santa Clara Broncos - McNeese State Cowboys",
-   "home": "Santa Clara Broncos",
-   "away": "McNeese State Cowboys",
-   "home_pid": "186961818971852800",
-   "away_pid": "181151",
-   "tournament": "NCAA",
-   "category": "USA",
-   "tm_sport_id": "8",
-   "start": "2026-12-15T02:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1642192732",
-   "startTime": "2026-12-15T02:00:00Z",
-   "participant1Name": "Santa Clara",
-   "participant2Name": "McNeese State",
-   "tournamentName": "NCAA",
-   "tournamentId": 493,
-   "sportName": "Basketball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5656489,
-   "name": "Santa Clara Broncos - McNeese State Cowboys",
-   "score": 1.0
-  }
  },
  "pin:1641423803": {
   "tm": {
@@ -4709,27 +4509,77 @@
   },
   "score": 1.0
  },
- "pin:1642110919": {
+ "pin:1642042405": {
   "tm": {
-   "id": "321528988990251008",
+   "id": "322423237337227264",
    "sport": "Kosárlabda",
-   "name": "Sloga Kraljevo - Vojvodina",
-   "home": "Sloga Kraljevo",
-   "away": "Vojvodina",
-   "home_pid": "10188956402454528",
-   "away_pid": "182314509205032960",
-   "tournament": "Szerb bajnokság",
-   "category": "Szerbia",
+   "name": "TNT Tropang Giga - NLEX Road Warriors",
+   "home": "TNT Tropang Giga",
+   "away": "NLEX Road Warriors",
+   "home_pid": "128944",
+   "away_pid": "921621",
+   "tournament": "Fülöp-szigeteki PBA Governors Cup",
+   "category": "Fülöp-szigetek",
    "tm_sport_id": "8",
-   "start": "2026-12-16T18:30:00+00:00"
+   "start": "2026-12-16T11:00:00+00:00"
   },
   "fx": {
-   "fixtureId": "pin:1642110919",
-   "startTime": "2026-12-16T18:30:00Z",
-   "participant1Name": "KK Sloga Kraljevo",
-   "participant2Name": "KK Vojvodina",
-   "tournamentName": "Serbia - Nasa Liga",
-   "tournamentId": 537,
+   "fixtureId": "pin:1642042405",
+   "startTime": "2026-12-16T11:00:00Z",
+   "participant1Name": "Tropang Giga",
+   "participant2Name": "NLEX Road Warriors",
+   "tournamentName": "Philippines - PBA Governors Cup",
+   "tournamentId": 5608,
+   "sportName": "Basketball"
+  },
+  "score": 1.0
+ },
+ "pin:1641970329": {
+  "tm": {
+   "id": "321619352456601600",
+   "sport": "Kosárlabda",
+   "name": "Kipina - Bisons Loimaa",
+   "home": "Kipina",
+   "away": "Bisons Loimaa",
+   "home_pid": "153892743159009280",
+   "away_pid": "150902612776140800",
+   "tournament": "Finn bajnokság",
+   "category": "Finnország",
+   "tm_sport_id": "8",
+   "start": "2026-12-16T16:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641970329",
+   "startTime": "2026-12-16T16:30:00Z",
+   "participant1Name": "Kipina Basket",
+   "participant2Name": "Bisons Loimaa",
+   "tournamentName": "Finland - Korisliiga",
+   "tournamentId": 408,
+   "sportName": "Basketball"
+  },
+  "score": 1.0
+ },
+ "pin:1641956166": {
+  "tm": {
+   "id": "321619352536293376",
+   "sport": "Kosárlabda",
+   "name": "Joensuun Kataja - Lahti",
+   "home": "Joensuun Kataja",
+   "away": "Lahti",
+   "home_pid": "183164181547110400",
+   "away_pid": "183387920023998464",
+   "tournament": "Finn bajnokság",
+   "category": "Finnország",
+   "tm_sport_id": "8",
+   "start": "2026-12-16T16:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641956166",
+   "startTime": "2026-12-16T16:30:00Z",
+   "participant1Name": "Kataja Basket Joensuu",
+   "participant2Name": "Lahti Basketball",
+   "tournamentName": "Finland - Korisliiga",
+   "tournamentId": 408,
    "sportName": "Basketball"
   },
   "score": 1.0
@@ -4759,27 +4609,27 @@
   },
   "score": 1.0
  },
- "pin:1641897740": {
+ "pin:1641974825": {
   "tm": {
-   "id": "321528983937163264",
+   "id": "321619358210138112",
    "sport": "Kosárlabda",
-   "name": "LCC Univ. - Rokiskis",
-   "home": "LCC Univ.",
-   "away": "Rokiskis",
-   "home_pid": "120102710378811392",
-   "away_pid": "316341087032647680",
-   "tournament": "Balti Liga, női",
-   "category": "Európa",
+   "name": "Horsens - Svendborg",
+   "home": "Horsens",
+   "away": "Svendborg",
+   "home_pid": "182947567835860992",
+   "away_pid": "182320490964111360",
+   "tournament": "Dán bajnokság",
+   "category": "Dánia",
    "tm_sport_id": "8",
-   "start": "2026-12-15T17:30:00+00:00"
+   "start": "2026-12-16T17:30:00+00:00"
   },
   "fx": {
-   "fixtureId": "pin:1641897740",
-   "startTime": "2026-12-15T17:30:00Z",
-   "participant1Name": "LCC",
-   "participant2Name": "Rokiskis",
-   "tournamentName": "Lithuania - LMKL Women",
-   "tournamentId": 210235,
+   "fixtureId": "pin:1641974825",
+   "startTime": "2026-12-16T17:30:00Z",
+   "participant1Name": "Horsens IC",
+   "participant2Name": "Svendborg Rabbits",
+   "tournamentName": "Denmark - Basketligaen",
+   "tournamentId": 317,
    "sportName": "Basketball"
   },
   "score": 1.0
@@ -4830,6 +4680,106 @@
    "participant2Name": "Kk Alkar Sinj",
    "tournamentName": "Europe - ENBL",
    "tournamentId": 223698,
+   "sportName": "Basketball"
+  },
+  "score": 1.0
+ },
+ "pin:1642110919": {
+  "tm": {
+   "id": "321528988990251008",
+   "sport": "Kosárlabda",
+   "name": "Sloga Kraljevo - Vojvodina",
+   "home": "Sloga Kraljevo",
+   "away": "Vojvodina",
+   "home_pid": "10188956402454528",
+   "away_pid": "182314509205032960",
+   "tournament": "Szerb bajnokság",
+   "category": "Szerbia",
+   "tm_sport_id": "8",
+   "start": "2026-12-16T18:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642110919",
+   "startTime": "2026-12-16T18:30:00Z",
+   "participant1Name": "KK Sloga Kraljevo",
+   "participant2Name": "KK Vojvodina",
+   "tournamentName": "Serbia - Nasa Liga",
+   "tournamentId": 537,
+   "sportName": "Basketball"
+  },
+  "score": 1.0
+ },
+ "pin:1641979904": {
+  "tm": {
+   "id": "321619340507029504",
+   "sport": "Kosárlabda",
+   "name": "Cruzeiro - Mogi Das Cruzes",
+   "home": "Cruzeiro",
+   "away": "Mogi Das Cruzes",
+   "home_pid": "198902285779234816",
+   "away_pid": "804795",
+   "tournament": "Brazil bajnokság",
+   "category": "Brazília",
+   "tm_sport_id": "8",
+   "start": "2026-12-16T22:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641979904",
+   "startTime": "2026-12-16T22:30:00Z",
+   "participant1Name": "Cruzeiro",
+   "participant2Name": "Mogi das Cruzes",
+   "tournamentName": "Brazil - Novo Basquete Brasil",
+   "tournamentId": 293,
+   "sportName": "Basketball"
+  },
+  "score": 1.0
+ },
+ "pin:1641978898": {
+  "tm": {
+   "id": "321619340554215424",
+   "sport": "Kosárlabda",
+   "name": "Bauru SP - UNIFACISA",
+   "home": "Bauru SP",
+   "away": "UNIFACISA",
+   "home_pid": "143611",
+   "away_pid": "183884507726794752",
+   "tournament": "Brazil bajnokság",
+   "category": "Brazília",
+   "tm_sport_id": "8",
+   "start": "2026-12-16T22:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641978898",
+   "startTime": "2026-12-16T22:30:00Z",
+   "participant1Name": "Bauru Basket SP",
+   "participant2Name": "Unifacisa",
+   "tournamentName": "Brazil - Novo Basquete Brasil",
+   "tournamentId": 293,
+   "sportName": "Basketball"
+  },
+  "score": 1.0
+ },
+ "pin:1641897740": {
+  "tm": {
+   "id": "321528983937163264",
+   "sport": "Kosárlabda",
+   "name": "LCC Univ. - Rokiskis",
+   "home": "LCC Univ.",
+   "away": "Rokiskis",
+   "home_pid": "120102710378811392",
+   "away_pid": "316341087032647680",
+   "tournament": "Balti Liga, női",
+   "category": "Európa",
+   "tm_sport_id": "8",
+   "start": "2026-12-15T17:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641897740",
+   "startTime": "2026-12-15T17:30:00Z",
+   "participant1Name": "LCC",
+   "participant2Name": "Rokiskis",
+   "tournamentName": "Lithuania - LMKL Women",
+   "tournamentId": 210235,
    "sportName": "Basketball"
   },
   "score": 1.0
@@ -4909,31 +4859,6 @@
   },
   "score": 1.0
  },
- "pin:1642174825": {
-  "tm": {
-   "id": "321619348938629120",
-   "sport": "Kosárlabda",
-   "name": "Gema Montecatini Terme - Ruvo di Puglia",
-   "home": "Gema Montecatini Terme",
-   "away": "Ruvo di Puglia",
-   "home_pid": "303389571832049664",
-   "away_pid": "6632704597311488",
-   "tournament": "Olasz 2.",
-   "category": "Olaszország",
-   "tm_sport_id": "8",
-   "start": "2026-12-16T19:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1642174825",
-   "startTime": "2026-12-16T19:30:00Z",
-   "participant1Name": "Gema Montecatini",
-   "participant2Name": "Tecnoswitch Ruvo di Puglia",
-   "tournamentName": "Italy - Serie A2",
-   "tournamentId": 474,
-   "sportName": "Basketball"
-  },
-  "score": 1.0
- },
  "pin:1642177285": {
   "tm": {
    "id": "321619348262297600",
@@ -4953,6 +4878,31 @@
    "startTime": "2026-12-16T19:30:00Z",
    "participant1Name": "Juvi Cremona Ferraroni",
    "participant2Name": "Rinascita Basket Rimini",
+   "tournamentName": "Italy - Serie A2",
+   "tournamentId": 474,
+   "sportName": "Basketball"
+  },
+  "score": 1.0
+ },
+ "pin:1642174825": {
+  "tm": {
+   "id": "321619348938629120",
+   "sport": "Kosárlabda",
+   "name": "Gema Montecatini Terme - Ruvo di Puglia",
+   "home": "Gema Montecatini Terme",
+   "away": "Ruvo di Puglia",
+   "home_pid": "303389571832049664",
+   "away_pid": "6632704597311488",
+   "tournament": "Olasz 2.",
+   "category": "Olaszország",
+   "tm_sport_id": "8",
+   "start": "2026-12-16T19:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642174825",
+   "startTime": "2026-12-16T19:30:00Z",
+   "participant1Name": "Gema Montecatini",
+   "participant2Name": "Tecnoswitch Ruvo di Puglia",
    "tournamentName": "Italy - Serie A2",
    "tournamentId": 474,
    "sportName": "Basketball"
@@ -5009,31 +4959,6 @@
   },
   "score": 1.0
  },
- "pin:1642177283": {
-  "tm": {
-   "id": "321619348341989376",
-   "sport": "Kosárlabda",
-   "name": "Vigevano - Juvecaserta",
-   "home": "Vigevano",
-   "away": "Juvecaserta",
-   "home_pid": "183621170632904704",
-   "away_pid": "186798349882544128",
-   "tournament": "Olasz 2.",
-   "category": "Olaszország",
-   "tm_sport_id": "8",
-   "start": "2026-12-16T20:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1642177283",
-   "startTime": "2026-12-16T20:00:00Z",
-   "participant1Name": "Elachem Vigevano 1955",
-   "participant2Name": "Juvecaserta 2021",
-   "tournamentName": "Italy - Serie A2",
-   "tournamentId": 474,
-   "sportName": "Basketball"
-  },
-  "score": 1.0
- },
  "pin:1642174827": {
   "tm": {
    "id": "321619348427972608",
@@ -5053,6 +4978,31 @@
    "startTime": "2026-12-16T20:00:00Z",
    "participant1Name": "Real Sebastiani Rieti",
    "participant2Name": "Basket Torino",
+   "tournamentName": "Italy - Serie A2",
+   "tournamentId": 474,
+   "sportName": "Basketball"
+  },
+  "score": 1.0
+ },
+ "pin:1642177283": {
+  "tm": {
+   "id": "321619348341989376",
+   "sport": "Kosárlabda",
+   "name": "Vigevano - Juvecaserta",
+   "home": "Vigevano",
+   "away": "Juvecaserta",
+   "home_pid": "183621170632904704",
+   "away_pid": "186798349882544128",
+   "tournament": "Olasz 2.",
+   "category": "Olaszország",
+   "tm_sport_id": "8",
+   "start": "2026-12-16T20:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642177283",
+   "startTime": "2026-12-16T20:00:00Z",
+   "participant1Name": "Elachem Vigevano 1955",
+   "participant2Name": "Juvecaserta 2021",
    "tournamentName": "Italy - Serie A2",
    "tournamentId": 474,
    "sportName": "Basketball"
@@ -5259,81 +5209,6 @@
   },
   "score": 1.0
  },
- "pin:1641978898": {
-  "tm": {
-   "id": "321619340554215424",
-   "sport": "Kosárlabda",
-   "name": "Bauru SP - UNIFACISA",
-   "home": "Bauru SP",
-   "away": "UNIFACISA",
-   "home_pid": "143611",
-   "away_pid": "183884507726794752",
-   "tournament": "Brazil bajnokság",
-   "category": "Brazília",
-   "tm_sport_id": "8",
-   "start": "2026-12-16T22:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641978898",
-   "startTime": "2026-12-16T22:30:00Z",
-   "participant1Name": "Bauru Basket SP",
-   "participant2Name": "Unifacisa",
-   "tournamentName": "Brazil - Novo Basquete Brasil",
-   "tournamentId": 293,
-   "sportName": "Basketball"
-  },
-  "score": 1.0
- },
- "pin:1641979904": {
-  "tm": {
-   "id": "321619340507029504",
-   "sport": "Kosárlabda",
-   "name": "Cruzeiro - Mogi Das Cruzes",
-   "home": "Cruzeiro",
-   "away": "Mogi Das Cruzes",
-   "home_pid": "198902285779234816",
-   "away_pid": "804795",
-   "tournament": "Brazil bajnokság",
-   "category": "Brazília",
-   "tm_sport_id": "8",
-   "start": "2026-12-16T22:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641979904",
-   "startTime": "2026-12-16T22:30:00Z",
-   "participant1Name": "Cruzeiro",
-   "participant2Name": "Mogi das Cruzes",
-   "tournamentName": "Brazil - Novo Basquete Brasil",
-   "tournamentId": 293,
-   "sportName": "Basketball"
-  },
-  "score": 1.0
- },
- "pin:1641974825": {
-  "tm": {
-   "id": "321619358210138112",
-   "sport": "Kosárlabda",
-   "name": "Horsens - Svendborg",
-   "home": "Horsens",
-   "away": "Svendborg",
-   "home_pid": "182947567835860992",
-   "away_pid": "182320490964111360",
-   "tournament": "Dán bajnokság",
-   "category": "Dánia",
-   "tm_sport_id": "8",
-   "start": "2026-12-16T17:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641974825",
-   "startTime": "2026-12-16T17:30:00Z",
-   "participant1Name": "Horsens IC",
-   "participant2Name": "Svendborg Rabbits",
-   "tournamentName": "Denmark - Basketligaen",
-   "tournamentId": 317,
-   "sportName": "Basketball"
-  },
-  "score": 1.0
- },
  "pin:1641970014": {
   "tm": {
    "id": "321619358104231936",
@@ -5359,31 +5234,6 @@
   },
   "score": 1.0
  },
- "pin:1641970329": {
-  "tm": {
-   "id": "321619352456601600",
-   "sport": "Kosárlabda",
-   "name": "Kipina - Bisons Loimaa",
-   "home": "Kipina",
-   "away": "Bisons Loimaa",
-   "home_pid": "153892743159009280",
-   "away_pid": "150902612776140800",
-   "tournament": "Finn bajnokság",
-   "category": "Finnország",
-   "tm_sport_id": "8",
-   "start": "2026-12-16T16:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641970329",
-   "startTime": "2026-12-16T16:30:00Z",
-   "participant1Name": "Kipina Basket",
-   "participant2Name": "Bisons Loimaa",
-   "tournamentName": "Finland - Korisliiga",
-   "tournamentId": 408,
-   "sportName": "Basketball"
-  },
-  "score": 1.0
- },
  "pin:1641956170": {
   "tm": {
    "id": "321619352384249856",
@@ -5405,56 +5255,6 @@
    "participant2Name": "Korihait Uusikaupunki",
    "tournamentName": "Finland - Korisliiga",
    "tournamentId": 408,
-   "sportName": "Basketball"
-  },
-  "score": 1.0
- },
- "pin:1641956166": {
-  "tm": {
-   "id": "321619352536293376",
-   "sport": "Kosárlabda",
-   "name": "Joensuun Kataja - Lahti",
-   "home": "Joensuun Kataja",
-   "away": "Lahti",
-   "home_pid": "183164181547110400",
-   "away_pid": "183387920023998464",
-   "tournament": "Finn bajnokság",
-   "category": "Finnország",
-   "tm_sport_id": "8",
-   "start": "2026-12-16T16:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641956166",
-   "startTime": "2026-12-16T16:30:00Z",
-   "participant1Name": "Kataja Basket Joensuu",
-   "participant2Name": "Lahti Basketball",
-   "tournamentName": "Finland - Korisliiga",
-   "tournamentId": 408,
-   "sportName": "Basketball"
-  },
-  "score": 1.0
- },
- "pin:1642042405": {
-  "tm": {
-   "id": "322423237337227264",
-   "sport": "Kosárlabda",
-   "name": "TNT Tropang Giga - NLEX Road Warriors",
-   "home": "TNT Tropang Giga",
-   "away": "NLEX Road Warriors",
-   "home_pid": "128944",
-   "away_pid": "921621",
-   "tournament": "Fülöp-szigeteki PBA Governors Cup",
-   "category": "Fülöp-szigetek",
-   "tm_sport_id": "8",
-   "start": "2026-12-16T11:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1642042405",
-   "startTime": "2026-12-16T11:00:00Z",
-   "participant1Name": "Tropang Giga",
-   "participant2Name": "NLEX Road Warriors",
-   "tournamentName": "Philippines - PBA Governors Cup",
-   "tournamentId": 5608,
    "sportName": "Basketball"
   },
   "score": 1.0
@@ -6054,6 +5854,27 @@
   },
   "score": 0.742
  },
+ "pin:1641876627": {
+  "tm": null,
+  "fx": {
+   "fixtureId": "pin:1641876627",
+   "startTime": "2026-12-15T17:30:00Z",
+   "participant1Name": "Al-Ahli",
+   "participant2Name": "Al-Ettifaq",
+   "tournamentName": "Saudi Arabia - Pro League",
+   "tournamentId": 10419,
+   "sportName": "Soccer"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5656539,
+   "name": "Al-Ahli (KSA) - Al-Ettifaq",
+   "score": 1.0,
+   "home": "Al-Ahli (KSA)",
+   "away": "Al-Ettifaq",
+   "tournament": "Szaúdi bajnokság"
+  }
+ },
  "pin:1641897784": {
   "tm": null,
   "fx": {
@@ -6222,25 +6043,214 @@
    "tournament": "Guanzate, férfi egyes"
   }
  },
- "pin:1641956107": {
+ "pin:1641883264": {
   "tm": null,
   "fx": {
-   "fixtureId": "pin:1641956107",
-   "startTime": "2026-12-15T02:00:00Z",
-   "participant1Name": "UC Davis",
-   "participant2Name": "California Baptist",
-   "tournamentName": "NCAA",
-   "tournamentId": 493,
-   "sportName": "Basketball"
+   "fixtureId": "pin:1641883264",
+   "startTime": "2026-12-15T03:00:00Z",
+   "participant1Name": "San Jose Sharks",
+   "participant2Name": "Vancouver Canucks",
+   "tournamentName": "NHL",
+   "tournamentId": 1456,
+   "sportName": "Ice Hockey"
   },
   "score": 1.0,
   "cl": {
-   "id": 5656503,
-   "name": "UC Davis Aggies - California Baptist Lancers",
+   "id": 5656512,
+   "name": "San Jose - Vancouver",
    "score": 1.0,
-   "home": "UC Davis Aggies",
-   "away": "California Baptist Lancer",
-   "tournament": "NCAA"
+   "home": "San Jose",
+   "away": "Vancouver",
+   "tournament": "NHL"
+  }
+ },
+ "pin:1641919732": {
+  "tm": null,
+  "fx": {
+   "fixtureId": "pin:1641919732",
+   "startTime": "2026-12-16T00:07:00Z",
+   "participant1Name": "Pittsburgh Penguins",
+   "participant2Name": "Tampa Bay Lightning",
+   "tournamentName": "NHL",
+   "tournamentId": 1456,
+   "sportName": "Ice Hockey"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5656856,
+   "name": "Pittsburgh - Tampa Bay",
+   "score": 1.0,
+   "home": "Pittsburgh",
+   "away": "Tampa Bay",
+   "tournament": "NHL"
+  }
+ },
+ "pin:1641916016": {
+  "tm": null,
+  "fx": {
+   "fixtureId": "pin:1641916016",
+   "startTime": "2026-12-16T00:07:00Z",
+   "participant1Name": "Buffalo Sabres",
+   "participant2Name": "Calgary Flames",
+   "tournamentName": "NHL",
+   "tournamentId": 1456,
+   "sportName": "Ice Hockey"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5656865,
+   "name": "Buffalo - Calgary",
+   "score": 1.0,
+   "home": "Buffalo",
+   "away": "Calgary",
+   "tournament": "NHL"
+  }
+ },
+ "pin:1641916539": {
+  "tm": null,
+  "fx": {
+   "fixtureId": "pin:1641916539",
+   "startTime": "2026-12-16T00:37:00Z",
+   "participant1Name": "Detroit Red Wings",
+   "participant2Name": "Los Angeles Kings",
+   "tournamentName": "NHL",
+   "tournamentId": 1456,
+   "sportName": "Ice Hockey"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5656854,
+   "name": "Detroit - Los Angeles",
+   "score": 1.0,
+   "home": "Detroit",
+   "away": "Los Angeles",
+   "tournament": "NHL"
+  }
+ },
+ "pin:1641919742": {
+  "tm": null,
+  "fx": {
+   "fixtureId": "pin:1641919742",
+   "startTime": "2026-12-16T01:07:00Z",
+   "participant1Name": "St. Louis Blues",
+   "participant2Name": "Winnipeg Jets",
+   "tournamentName": "NHL",
+   "tournamentId": 1456,
+   "sportName": "Ice Hockey"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5656853,
+   "name": "St. Louis - Winnipeg",
+   "score": 1.0,
+   "home": "St. Louis",
+   "away": "Winnipeg",
+   "tournament": "NHL"
+  }
+ },
+ "pin:1641916540": {
+  "tm": null,
+  "fx": {
+   "fixtureId": "pin:1641916540",
+   "startTime": "2026-12-16T01:07:00Z",
+   "participant1Name": "Nashville Predators",
+   "participant2Name": "Seattle Kraken",
+   "tournamentName": "NHL",
+   "tournamentId": 1456,
+   "sportName": "Ice Hockey"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5656858,
+   "name": "Nashville - Seattle",
+   "score": 1.0,
+   "home": "Nashville",
+   "away": "Seattle",
+   "tournament": "NHL"
+  }
+ },
+ "pin:1641916541": {
+  "tm": null,
+  "fx": {
+   "fixtureId": "pin:1641916541",
+   "startTime": "2026-12-16T01:07:00Z",
+   "participant1Name": "Minnesota Wild",
+   "participant2Name": "Toronto Maple Leafs",
+   "tournamentName": "NHL",
+   "tournamentId": 1456,
+   "sportName": "Ice Hockey"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5656864,
+   "name": "Minnesota - Toronto",
+   "score": 1.0,
+   "home": "Minnesota",
+   "away": "Toronto",
+   "tournament": "NHL"
+  }
+ },
+ "pin:1641919761": {
+  "tm": null,
+  "fx": {
+   "fixtureId": "pin:1641919761",
+   "startTime": "2026-12-16T02:37:00Z",
+   "participant1Name": "Dallas Stars",
+   "participant2Name": "Washington Capitals",
+   "tournamentName": "NHL",
+   "tournamentId": 1456,
+   "sportName": "Ice Hockey"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5656851,
+   "name": "Dallas - Washington",
+   "score": 1.0,
+   "home": "Dallas",
+   "away": "Washington",
+   "tournament": "NHL"
+  }
+ },
+ "pin:1641925149": {
+  "tm": null,
+  "fx": {
+   "fixtureId": "pin:1641925149",
+   "startTime": "2026-12-16T02:07:00Z",
+   "participant1Name": "Utah Mammoth",
+   "participant2Name": "New York Islanders",
+   "tournamentName": "NHL",
+   "tournamentId": 1456,
+   "sportName": "Ice Hockey"
+  },
+  "score": 0.86,
+  "cl": {
+   "id": 5656852,
+   "name": "Utah - NY Islanders",
+   "score": 0.86,
+   "home": "Utah",
+   "away": "NY Islanders",
+   "tournament": "NHL"
+  }
+ },
+ "pin:1641916015": {
+  "tm": null,
+  "fx": {
+   "fixtureId": "pin:1641916015",
+   "startTime": "2026-12-16T00:07:00Z",
+   "participant1Name": "New Jersey Devils",
+   "participant2Name": "New York Rangers",
+   "tournamentName": "NHL",
+   "tournamentId": 1456,
+   "sportName": "Ice Hockey"
+  },
+  "score": 0.785,
+  "cl": {
+   "id": 5656861,
+   "name": "New Jersey - NY Rangers",
+   "score": 0.785,
+   "home": "New Jersey",
+   "away": "NY Rangers",
+   "tournament": "NHL"
   }
  }
 }
