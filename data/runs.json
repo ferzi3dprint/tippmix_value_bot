@@ -1,41 +1,5 @@
 [
  {
-  "time": "2026-12-14T05:09:59.198025+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 171
-  },
-  "top_ev": [
-   "-8.5% Indian Air Force – Noida City · Gólszám 3: Kevesebb @1.7 (fair 1.857)",
-   "-9.2% Indian Air Force – Noida City · Gólszám 2.5: Több @1.55 (fair 1.708)",
-   "-9.3% Indian Air Force – Noida City · Ázsiai hendikep: Noida City (-0.5) @1.64 (fair 1.807)",
-   "-9.5% Indian Air Force – Noida City · Ázsiai hendikep: Indian Air Force (+1) @1.54 (fair 1.702)",
-   "-11.3% Indian Air Force – Noida City · Gólszám 2.5: Kevesebb @2.14 (fair 2.413)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 2,
-  "fast": true,
-  "fixtures_checked": 2,
-  "fixtures_both": 2,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "snapshots": 2,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-14T05:14:59.198218+00:00",
   "mode": "hu",
   "settled": 0,
@@ -21206,6 +21170,50 @@
   "replay_bets": 0,
   "snapshots": 0,
   "placed": 0,
+  "not_executable": 0,
+  "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-15T11:14:07.941698+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 1,
+  "live_ref": {
+   "kit": {
+    "pinnodds:Basketball": 202
+   },
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 327
+  },
+  "top_ev": [
+   "-2.4% KCB – Kenya Police FC · Ázsiai hendikep: KCB (+0) @1.44 (fair 1.475)",
+   "-2.6% Al-Bukayriyah – Jeddah · Ázsiai hendikep: Al-Bukayriyah (+0) @1.44 (fair 1.479)",
+   "-3.5% Al-Bukayriyah – Jeddah · Gólszám 1.5: Több @1.39 (fair 1.44)",
+   "-3.5% Kevin Pabisiak – Anirudh Rao · Győztes: Kevin Pabisiak győz @1.09 (fair 1.13)",
+   "-3.8% Al-Bukayriyah – Jeddah · Gólszám 2: Több @1.68 (fair 1.745)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 6,
+  "fast": true,
+  "fixtures_checked": 29,
+  "fixtures_both": 26,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 6,
+  "classic_candidates": 4,
+  "top_ev_classic": [
+   "+7.0% Shenzhen Leopards – Shandong Hi-Speed Kirin    · Győztes (hosszabbítással): Shandong Hi-Speed Kirin    győz @1.69 (fair 1.579)",
+   "+5.9% Shenzhen Leopards – Shandong Hi-Speed Kirin    · Hendikep (hosszabbítással): Shandong Hi-Speed Kirin    (-1.5) @1.76 (fair 1.661)",
+   "+5.7% Shenzhen Leopards – Shandong Hi-Speed Kirin    · Hendikep (hosszabbítással): Shandong Hi-Speed Kirin    (-2.5) @1.85 (fair 1.751)",
+   "+5.4% Shenzhen Leopards – Shandong Hi-Speed Kirin    · Hendikep (hosszabbítással): Shandong Hi-Speed Kirin    (-3.5) @1.98 (fair 1.879)",
+   "-0.3% Nagaland United SC – Sreenidi Deccan · Gólszám 3.5: Kevesebb @1.47 (fair 1.475)"
+  ],
+  "snapshots": 29,
+  "placed": 1,
   "not_executable": 0,
   "api_calls": 3,
   "free_calls": 0
