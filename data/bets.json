@@ -13667,7 +13667,7 @@
  {
   "id": "24936f39ce",
   "placed_at": "2026-12-15T18:48:08.397582+00:00",
-  "status": "open",
+  "status": "settled",
   "exec_status": "ok",
   "fixture_id": "pin:1639488953",
   "sport": "Soccer",
@@ -13708,6 +13708,11 @@
   "closing_fair_odds": 1.462,
   "closing_sharp_odds": 1.4115,
   "closing_at": "2026-12-15T19:23:08.399105+00:00",
-  "clv": -0.01538
+  "clv": -0.01538,
+  "result": "LOSE",
+  "payout": 0.0,
+  "profit": -1150.0,
+  "settled_at": "2026-12-15T23:13:57.421165+00:00",
+  "settled_by": "tippmix"
  }
 ]
