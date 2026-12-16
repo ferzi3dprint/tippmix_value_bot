@@ -1,47 +1,5 @@
 [
  {
-  "time": "2026-12-15T09:39:07.938558+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 320
-  },
-  "top_ev": [
-   "-2.2% Chanmari – Gokulam Kerala · Gólszám 2: Több @1.29 (fair 1.319)",
-   "-5.3% Chanmari – Gokulam Kerala · Ázsiai hendikep: Chanmari (+0.5) @1.4 (fair 1.479)",
-   "-5.3% U20Genoa – U20Cagliari · Ázsiai hendikep: U20Cagliari (+1) @1.42 (fair 1.5)",
-   "-5.9% U23Farense – U23FC Felgueiras 1932 · 1X2: U23FC Felgueiras 1932 győz @2.05 (fair 2.179)",
-   "-6.3% U20Genoa – U20Cagliari · Gólszám 3.5: Kevesebb @1.5 (fair 1.601)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 2,
-  "fast": true,
-  "fixtures_checked": 15,
-  "fixtures_both": 5,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 6,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "+0.1% Seoul SK Knights – Suwon KT Sonicboom · Hendikep (hosszabbítással): Seoul SK Knights (-1.5) @1.69 (fair 1.688)",
-   "+0.1% Seoul SK Knights – Suwon KT Sonicboom · Győztes (hosszabbítással): Seoul SK Knights győz @1.61 (fair 1.608)",
-   "-0.4% Seoul SK Knights – Suwon KT Sonicboom · Hendikep (hosszabbítással): Seoul SK Knights (-2.5) @1.78 (fair 1.787)",
-   "-1.2% Seoul SK Knights – Suwon KT Sonicboom · Hendikep (hosszabbítással): Seoul SK Knights (-3.5) @1.91 (fair 1.933)",
-   "-2.4% Shenzhen Leopards – Shandong Hi-Speed Kirin    · Összpontszám (hosszabbítással) 179.5: Kevesebb @1.74 (fair 1.783)"
-  ],
-  "snapshots": 15,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-15T09:44:07.938691+00:00",
   "mode": "hu",
   "settled": 0,
@@ -21927,6 +21885,50 @@
   "replay_bets": 0,
   "snapshots": 0,
   "placed": 0,
+  "not_executable": 0,
+  "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-16T10:23:20.845054+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 1,
+  "live_ref": {
+   "kit": {
+    "pinnodds:Basketball": 261
+   },
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 398
+  },
+  "top_ev": [
+   "+0.2% Borneo Samarinda – Ratchaburi · Gólszám 2: Több @1.42 (fair 1.417)",
+   "-0.1% Borneo Samarinda – Ratchaburi · 1X2: Döntetlen @3.1 (fair 3.105)",
+   "-0.2% Borneo Samarinda – Ratchaburi · Ázsiai hendikep: Borneo Samarinda (+0.5) @1.34 (fair 1.343)",
+   "-1.8% Borneo Samarinda – Ratchaburi · Ázsiai hendikep: Borneo Samarinda (+0) @1.6 (fair 1.629)",
+   "-1.9% Chennaiyin – Inter Kashi FC · 1X2: Chennaiyin győz @1.15 (fair 1.173)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 6,
+  "fast": true,
+  "fixtures_checked": 37,
+  "fixtures_both": 23,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 11,
+  "classic_candidates": 1,
+  "top_ev_classic": [
+   "+11.5% Guangzhou Loong Lions – Sichuan Blue Whales · Hendikep (hosszabbítással): Sichuan Blue Whales (+20.5) @1.9 (fair 1.704)",
+   "+0.6% Shanghai Sharks – Ningbo Rockets · Összpontszám (hosszabbítással) 180.5: Kevesebb @1.81 (fair 1.799)",
+   "-0.3% Shanghai Sharks – Ningbo Rockets · Összpontszám (hosszabbítással) 179.5: Kevesebb @1.88 (fair 1.886)",
+   "-1.2% Shaanxi Loongs Brave Tigers – Tianjin Pioneers · Hendikep (hosszabbítással): Tianjin Pioneers (+14.5) @1.65 (fair 1.67)",
+   "-1.2% Shaanxi Loongs Brave Tigers – Tianjin Pioneers · Hendikep (hosszabbítással): Tianjin Pioneers (+13.5) @1.75 (fair 1.772)"
+  ],
+  "snapshots": 37,
+  "placed": 1,
   "not_executable": 0,
   "api_calls": 3,
   "free_calls": 0
