@@ -1,43 +1,5 @@
 [
  {
-  "time": "2026-12-15T17:58:08.396244+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "soccer": 614,
-    "tennis": 161,
-    "paired": 0
-   },
-   "live_fixtures": 306
-  },
-  "top_ev": [
-   "-3.1% Dunfermline – Greenock Morton · 1X2: Dunfermline győz @1.24 (fair 1.279)",
-   "-3.1% Cove Rangers – East Kilbride · 1X2: East Kilbride győz @1.92 (fair 1.981)",
-   "-4.0% Doncaster – Oxford Utd. · 1X2: Oxford Utd. győz @2.19 (fair 2.281)",
-   "-4.3% Cove Rangers – East Kilbride · Gólszám 3: Több @1.88 (fair 1.964)",
-   "-4.9% Peterborough – Notts County · 1X2: Peterborough győz @2.45 (fair 2.577)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 1,
-  "fast": true,
-  "fixtures_checked": 66,
-  "fixtures_both": 32,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "snapshots": 66,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-15T18:03:08.396416+00:00",
   "mode": "hu",
   "settled": 0,
@@ -21981,6 +21943,50 @@
   "snapshots": 58,
   "placed": 2,
   "not_executable": 2,
+  "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-16T18:53:59.530414+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 1,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "soccer": 613,
+    "tennis": 167,
+    "paired": 0
+   },
+   "live_fixtures": 251
+  },
+  "top_ev": [
+   "+4.5% Liverpool – Bournemouth · Ázsiai hendikep: Liverpool (+0) @1.57 (fair 1.502)",
+   "+2.2% Liverpool – Bournemouth · Ázsiai hendikep: Liverpool (+0.5) @1.36 (fair 1.331)",
+   "+1.7% PSV – Vitesse · 1X2: PSV győz @1.05 (fair 1.032)",
+   "+1.5% Liverpool – Bournemouth · Ázsiai hendikep: Liverpool (+0.25) @1.42 (fair 1.399)",
+   "+1.2% Liverpool – Bournemouth · Ázsiai hendikep: Liverpool (-0.75) @2.34 (fair 2.312)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 2,
+  "fast": true,
+  "fixtures_checked": 58,
+  "fixtures_both": 26,
+  "rejected_mismatch": 0,
+  "candidates": 2,
+  "steam_fixtures": 0,
+  "classic_checked": 33,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "+0.8% HKK Zrinjski Mostar – Taltech Tallinn · Győztes (hosszabbítással): Taltech Tallinn győz @1.77 (fair 1.756)",
+   "+0.2% HKK Zrinjski Mostar – Taltech Tallinn · Hendikep (hosszabbítással): Taltech Tallinn (-1.5) @1.86 (fair 1.856)",
+   "-0.6% Sporting CP – Atletico CP · Gólszám 4.5: Kevesebb @1.4 (fair 1.409)",
+   "-0.6% PSV – Vitesse · Gólszám 4.5: Kevesebb @1.97 (fair 1.982)",
+   "-0.8% Bayern München – Barcelona · Gólszám 4.5: Kevesebb @1.47 (fair 1.482)"
+  ],
+  "snapshots": 58,
+  "placed": 1,
+  "not_executable": 0,
   "api_calls": 3,
   "free_calls": 0
  }
