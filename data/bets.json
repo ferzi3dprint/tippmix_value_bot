@@ -13718,7 +13718,7 @@
  {
   "id": "a5b2fc54ae",
   "placed_at": "2026-12-16T08:15:14.504342+00:00",
-  "status": "open",
+  "status": "settled",
   "exec_status": "ok",
   "fixture_id": "pin:1641978740",
   "sport": "Basketball",
@@ -13760,7 +13760,12 @@
   "closing_fair_odds": 2.147,
   "closing_sharp_odds": 2.03,
   "closing_at": "2026-12-16T18:38:59.529635+00:00",
-  "clv": -0.185
+  "clv": -0.185,
+  "result": "LOSE",
+  "payout": 0.0,
+  "profit": -1350.0,
+  "settled_at": "2026-12-16T22:05:04.222326+00:00",
+  "settled_by": "tippmix"
  },
  {
   "id": "d5646bcd3a",
@@ -13802,11 +13807,11 @@
   "expected_profit": 17.9,
   "exec_checked_at": "2026-12-16T09:43:15.553683+00:00",
   "exec_odds": 1.4,
-  "closing_fair_prob": 0.69342,
-  "closing_fair_odds": 1.442,
-  "closing_sharp_odds": 1.3861,
-  "closing_at": "2026-12-16T20:25:04.220743+00:00",
-  "clv": -0.02921
+  "closing_fair_prob": 0.69437,
+  "closing_fair_odds": 1.44,
+  "closing_sharp_odds": 1.3906,
+  "closing_at": "2026-12-16T22:05:04.222326+00:00",
+  "clv": -0.02788
  },
  {
   "id": "aac797edd0",
@@ -13946,7 +13951,7 @@
  {
   "id": "b6a84123e2",
   "placed_at": "2026-12-16T10:38:20.845408+00:00",
-  "status": "open",
+  "status": "settled",
   "exec_status": "ok",
   "fixture_id": "pin:1642100594",
   "sport": "Soccer",
@@ -13988,7 +13993,12 @@
   "closing_fair_odds": 2.051,
   "closing_sharp_odds": 1.9346,
   "closing_at": "2026-12-16T18:38:59.529635+00:00",
-  "clv": -0.0592
+  "clv": -0.0592,
+  "result": "LOSE",
+  "payout": 0.0,
+  "profit": -1050.0,
+  "settled_at": "2026-12-16T22:05:04.222326+00:00",
+  "settled_by": "tippmix"
  },
  {
   "id": "67037628c8",
@@ -14471,11 +14481,11 @@
   "channel": "classic",
   "exec_checked_at": "2026-12-16T17:08:50.053400+00:00",
   "exec_odds": 1.2,
-  "closing_fair_prob": 0.85001,
-  "closing_fair_odds": 1.176,
-  "closing_sharp_odds": 1.1486,
-  "closing_at": "2026-12-16T20:25:04.220743+00:00",
-  "clv": 0.02001
+  "closing_fair_prob": 0.84718,
+  "closing_fair_odds": 1.18,
+  "closing_sharp_odds": 1.1555,
+  "closing_at": "2026-12-16T22:05:04.222326+00:00",
+  "clv": 0.01661
  },
  {
   "id": "cb0873fa1d",
@@ -14567,7 +14577,7 @@
  {
   "id": "d2eeba6955",
   "placed_at": "2026-12-16T18:33:59.528705+00:00",
-  "status": "open",
+  "status": "settled",
   "exec_status": "ok",
   "fixture_id": "pin:1641978739",
   "sport": "Basketball",
@@ -14609,7 +14619,12 @@
   "closing_fair_odds": 1.74,
   "closing_sharp_odds": 1.6369,
   "closing_at": "2026-12-16T18:38:59.529635+00:00",
-  "clv": 0.04027
+  "clv": 0.04027,
+  "result": "WIN",
+  "payout": 2805.5,
+  "profit": 1255.5,
+  "settled_at": "2026-12-16T22:05:04.222326+00:00",
+  "settled_by": "tippmix"
  },
  {
   "id": "feb3c13099",
@@ -15010,7 +15025,49 @@
   "closing_fair_prob": 0.22148,
   "closing_fair_odds": 4.515,
   "closing_sharp_odds": 4.05,
-  "closing_at": "2026-12-16T21:45:04.222468+00:00",
+  "closing_at": "2026-12-16T22:05:04.222326+00:00",
   "clv": -0.03657
+ },
+ {
+  "id": "377f91cdcd",
+  "placed_at": "2026-12-16T22:05:04.222326+00:00",
+  "status": "open",
+  "exec_status": "ok",
+  "fixture_id": "pin:1641978898",
+  "sport": "Basketball",
+  "tournament": "Brazil bajnokság",
+  "home": "Bauru SP",
+  "away": "UNIFACISA",
+  "start": "2026-12-16T22:30:00Z",
+  "label": "Összpontszám (hosszabbítással) 158.5: Több",
+  "band": "1.80–2.10",
+  "stake": 1500,
+  "signal_odds": 1.82,
+  "signal_ev": 0.03994,
+  "link": "https://www.tippmix.hu/",
+  "tm_id": 5657079,
+  "tm_url": "https://www.tippmix.hu/",
+  "cl_id": 5657079,
+  "market_id": 11122,
+  "market": "Over Under (incl. overtime) 158.5",
+  "outcome_id": 11122,
+  "outcome": "Over",
+  "odds": 1.82,
+  "sharp_odds": 1.653,
+  "fair_prob": 0.57139,
+  "fair_odds": 1.75,
+  "ev": 0.03994,
+  "sharp_overround": 1.0723,
+  "line": 158.5,
+  "mtype": "totals",
+  "ref": "Pinnacle",
+  "steam": null,
+  "trigger": "normál",
+  "tm_tip": "Pontszám 158,5 → Több, mint 158,5 (esemény-kód 49801, tipp 2)",
+  "min_odds": 1.77,
+  "expected_profit": 59.91,
+  "channel": "classic",
+  "exec_checked_at": "2026-12-16T22:10:23.314117+00:00",
+  "exec_odds": 1.82
  }
 ]
