@@ -1,49 +1,5 @@
 [
  {
-  "time": "2026-12-15T08:59:07.937624+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {
-    "pinnodds:Tennis": 144
-   },
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 321
-  },
-  "top_ev": [
-   "-2.2% Chanmari – Gokulam Kerala · Gólszám 2: Több @1.29 (fair 1.319)",
-   "-5.3% Chanmari – Gokulam Kerala · Ázsiai hendikep: Chanmari (+0.5) @1.4 (fair 1.479)",
-   "-6.4% Chanmari – Gokulam Kerala · 1X2: Döntetlen @3.4 (fair 3.631)",
-   "-6.8% Chanmari – Gokulam Kerala · Ázsiai hendikep: Gokulam Kerala (+1) @1.21 (fair 1.298)",
-   "-6.8% Chanmari – Gokulam Kerala · Gólszám 3.5: Kevesebb @1.43 (fair 1.535)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 7,
-  "fixtures_both": 1,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 3,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-2.9% Chanmari – Gokulam Kerala · Gólszám 3.5: Kevesebb @1.49 (fair 1.535)",
-   "-3.1% Chanmari – Gokulam Kerala · Gólszám 3.25: Kevesebb @1.59 (fair 1.641)",
-   "-3.4% Chanmari – Gokulam Kerala · Gólszám 3: Kevesebb @1.74 (fair 1.801)",
-   "-4.3% Chanmari – Gokulam Kerala · Gólszám 2.75: Kevesebb @1.96 (fair 2.048)",
-   "-4.8% Chanmari – Gokulam Kerala · Gólszám 2.5: Kevesebb @2.18 (fair 2.289)"
-  ],
-  "snapshots": 7,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-15T09:04:07.939240+00:00",
   "mode": "hu",
   "settled": 0,
@@ -21931,6 +21887,48 @@
   "placed": 1,
   "not_executable": 0,
   "api_calls": 4,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-16T09:43:20.844225+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 1,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 416
+  },
+  "top_ev": [
+   "-0.6% U19Barcelona – U19UD Valle de Aranguren · Gólszám 4.5: Több @1.97 (fair 1.982)",
+   "-2.0% Chennaiyin – Inter Kashi FC · 1X2: Chennaiyin győz @1.15 (fair 1.173)",
+   "-2.5% Chennaiyin – Inter Kashi FC · Gólszám 1.5: Több @1.14 (fair 1.17)",
+   "-2.9% Chennaiyin – Inter Kashi FC · Gólszám 4.5: Kevesebb @1.24 (fair 1.277)",
+   "-2.9% Posta Rangers – Migori Youth · Ázsiai hendikep: Posta Rangers (+0) @1.57 (fair 1.617)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 8,
+  "fast": true,
+  "fixtures_checked": 46,
+  "fixtures_both": 21,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 22,
+  "classic_candidates": 2,
+  "top_ev_classic": [
+   "+6.0% Shaanxi Loongs Brave Tigers – Tianjin Pioneers · Hendikep (hosszabbítással): Shaanxi Loongs Brave Tigers (-14.5) @1.98 (fair 1.867)",
+   "+5.1% Shaanxi Loongs Brave Tigers – Tianjin Pioneers · Hendikep (hosszabbítással): Shaanxi Loongs Brave Tigers (-13.5) @1.84 (fair 1.751)",
+   "+2.5% Kobe Storks – Shimane · Hendikep (hosszabbítással): Kobe Storks (+6.5) @1.79 (fair 1.746)",
+   "+2.5% Kobe Storks – Shimane · Hendikep (hosszabbítással): Kobe Storks (+5.5) @1.93 (fair 1.883)",
+   "+1.5% Kobe Storks – Shimane · Hendikep (hosszabbítással): Kobe Storks (+7.5) @1.67 (fair 1.645)"
+  ],
+  "snapshots": 46,
+  "placed": 1,
+  "not_executable": 1,
+  "api_calls": 3,
   "free_calls": 0
  }
 ]
