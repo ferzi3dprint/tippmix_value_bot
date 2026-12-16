@@ -13759,7 +13759,7 @@
   "closing_fair_prob": 0.53204,
   "closing_fair_odds": 1.88,
   "closing_sharp_odds": 1.7937,
-  "closing_at": "2026-12-16T15:01:32.724320+00:00",
+  "closing_at": "2026-12-16T15:21:32.725042+00:00",
   "clv": -0.06893
  },
  {
@@ -13987,7 +13987,7 @@
   "closing_fair_prob": 0.48088,
   "closing_fair_odds": 2.08,
   "closing_sharp_odds": 1.9434,
-  "closing_at": "2026-12-16T15:01:32.724320+00:00",
+  "closing_at": "2026-12-16T15:21:32.725042+00:00",
   "clv": -0.07191
  },
  {
@@ -14230,7 +14230,7 @@
   "id": "e17ebbf4f4",
   "placed_at": "2026-12-16T15:16:32.724983+00:00",
   "status": "open",
-  "exec_status": "pending",
+  "exec_status": "moved",
   "fixture_id": "pin:1641974797",
   "sport": "Ice Hockey",
   "tournament": "Cseh bajnokság",
@@ -14250,11 +14250,11 @@
   "market": "Winner (incl. overtime and penalties)",
   "outcome_id": 151,
   "outcome": "1",
-  "odds": 1.5,
+  "odds": 1.49,
   "sharp_odds": 1.4184,
   "fair_prob": 0.68265,
   "fair_odds": 1.465,
-  "ev": 0.02398,
+  "ev": 0.01715,
   "sharp_overround": 1.0547,
   "line": 0.0,
   "mtype": "moneyline",
@@ -14263,6 +14263,13 @@
   "trigger": "normál",
   "tm_tip": "Ki nyeri? - Teljes esemény → Liberec",
   "min_odds": 1.48,
-  "expected_profit": 27.58
+  "expected_profit": 19.72,
+  "exec_checked_at": "2026-12-16T15:21:32.725042+00:00",
+  "exec_odds": 1.49,
+  "closing_fair_prob": 0.68265,
+  "closing_fair_odds": 1.465,
+  "closing_sharp_odds": 1.4184,
+  "closing_at": "2026-12-16T15:21:32.725042+00:00",
+  "clv": 0.01715
  }
 ]
