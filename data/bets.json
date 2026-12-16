@@ -13756,11 +13756,11 @@
   "channel": "classic",
   "exec_checked_at": "2026-12-16T08:20:45.591652+00:00",
   "exec_odds": 1.75,
-  "closing_fair_prob": 0.52757,
-  "closing_fair_odds": 1.895,
-  "closing_sharp_odds": 1.806,
-  "closing_at": "2026-12-16T14:21:41.125283+00:00",
-  "clv": -0.07676
+  "closing_fair_prob": 0.53215,
+  "closing_fair_odds": 1.879,
+  "closing_sharp_odds": 1.793,
+  "closing_at": "2026-12-16T14:41:32.723873+00:00",
+  "clv": -0.06873
  },
  {
   "id": "d5646bcd3a",
@@ -13853,7 +13853,7 @@
  {
   "id": "a132656449",
   "placed_at": "2026-12-16T10:23:20.845054+00:00",
-  "status": "open",
+  "status": "settled",
   "exec_status": "moved",
   "fixture_id": "pin:1641937637",
   "sport": "Basketball",
@@ -13895,7 +13895,12 @@
   "closing_fair_odds": 1.723,
   "closing_sharp_odds": 1.625,
   "closing_at": "2026-12-16T11:13:48.766340+00:00",
-  "clv": 0.08523
+  "clv": 0.08523,
+  "result": "WIN",
+  "payout": 6732.0,
+  "profit": 3132.0,
+  "settled_at": "2026-12-16T14:41:32.723873+00:00",
+  "settled_by": "tippmix"
  },
  {
   "id": "5c1ee2a14d",
@@ -13982,7 +13987,7 @@
   "closing_fair_prob": 0.48088,
   "closing_fair_odds": 2.08,
   "closing_sharp_odds": 1.9434,
-  "closing_at": "2026-12-16T14:21:41.125283+00:00",
+  "closing_at": "2026-12-16T14:41:32.723873+00:00",
   "clv": -0.07191
  },
  {
@@ -14034,7 +14039,7 @@
  {
   "id": "52883be92e",
   "placed_at": "2026-12-16T10:53:48.765234+00:00",
-  "status": "open",
+  "status": "settled",
   "exec_status": "ok",
   "fixture_id": "pin:1641937638",
   "sport": "Basketball",
@@ -14076,7 +14081,12 @@
   "closing_fair_odds": 1.856,
   "closing_sharp_odds": 1.74,
   "closing_at": "2026-12-16T11:13:48.766340+00:00",
-  "clv": 0.05604
+  "clv": 0.05604,
+  "result": "WIN",
+  "payout": 3430.0,
+  "profit": 1680.0,
+  "settled_at": "2026-12-16T14:41:32.723873+00:00",
+  "settled_by": "tippmix"
  },
  {
   "id": "c06d761d0b",
@@ -14208,7 +14218,7 @@
   "closing_fair_prob": 0.38116,
   "closing_fair_odds": 2.624,
   "closing_sharp_odds": 2.46,
-  "closing_at": "2026-12-16T14:21:41.125283+00:00",
+  "closing_at": "2026-12-16T14:41:32.723873+00:00",
   "clv": -0.12714
  }
 ]
