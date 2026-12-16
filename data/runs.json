@@ -1,47 +1,5 @@
 [
  {
-  "time": "2026-12-15T10:19:07.939464+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 318
-  },
-  "top_ev": [
-   "-1.7% KCB – Kenya Police FC · Ázsiai hendikep: KCB (+0) @1.45 (fair 1.475)",
-   "-4.4% U20Genoa – U20Cagliari · 1X2: U20Genoa győz @1.69 (fair 1.767)",
-   "-5.9% U20Genoa – U20Cagliari · Ázsiai hendikep: U20Genoa (+0) @1.29 (fair 1.371)",
-   "-5.9% U23Farense – U23FC Felgueiras 1932 · 1X2: U23FC Felgueiras 1932 győz @2.05 (fair 2.179)",
-   "-6.3% U23Farense – U23FC Felgueiras 1932 · Ázsiai hendikep: U23FC Felgueiras 1932 (+0.5) @1.33 (fair 1.42)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 3,
-  "fast": true,
-  "fixtures_checked": 15,
-  "fixtures_both": 11,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 3,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-5.0% Shenzhen Leopards – Shandong Hi-Speed Kirin    · Összpontszám (hosszabbítással) 178.5: Kevesebb @1.71 (fair 1.799)",
-   "-6.4% Shenzhen Leopards – Shandong Hi-Speed Kirin    · Összpontszám (hosszabbítással) 177.5: Kevesebb @1.78 (fair 1.902)",
-   "-6.5% Qingdao Eagles – Xinjiang Flying Tigers · Hendikep (hosszabbítással): Qingdao Eagles (-5.5) @1.66 (fair 1.775)",
-   "-7.8% Qingdao Eagles – Xinjiang Flying Tigers · Hendikep (hosszabbítással): Qingdao Eagles (-6.5) @1.77 (fair 1.919)",
-   "-7.9% Shenzhen Leopards – Shandong Hi-Speed Kirin    · Összpontszám (hosszabbítással) 176.5: Kevesebb @1.85 (fair 2.009)"
-  ],
-  "snapshots": 15,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-15T10:24:07.940317+00:00",
   "mode": "hu",
   "settled": 0,
@@ -21926,6 +21884,50 @@
   "snapshots": 0,
   "placed": 0,
   "not_executable": 0,
+  "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-16T11:03:48.765466+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 1,
+  "live_ref": {
+   "kit": {
+    "pinnapi:Soccer": 597
+   },
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 370
+  },
+  "top_ev": [
+   "+5.2% Borneo Samarinda – Ratchaburi · 1X2: Borneo Samarinda győz @2.11 (fair 2.006)",
+   "+3.2% Borneo Samarinda – Ratchaburi · Gólszám 2: Több @1.44 (fair 1.395)",
+   "+1.9% Borneo Samarinda – Ratchaburi · Ázsiai hendikep: Borneo Samarinda (-1) @3.1 (fair 3.043)",
+   "+1.5% Borneo Samarinda – Ratchaburi · Ázsiai hendikep: Borneo Samarinda (-0.5) @2.04 (fair 2.009)",
+   "-1.0% Borneo Samarinda – Ratchaburi · Gólszám 2.5: Több @1.86 (fair 1.879)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 3,
+  "fast": true,
+  "fixtures_checked": 34,
+  "fixtures_both": 19,
+  "rejected_mismatch": 0,
+  "candidates": 2,
+  "steam_fixtures": 0,
+  "classic_checked": 11,
+  "classic_candidates": 2,
+  "top_ev_classic": [
+   "+5.6% Shanghai Sharks – Ningbo Rockets · Hendikep (hosszabbítással): Ningbo Rockets (+24.5) @1.96 (fair 1.856)",
+   "+5.4% Shanghai Sharks – Ningbo Rockets · Hendikep (hosszabbítással): Ningbo Rockets (+25.5) @1.83 (fair 1.736)",
+   "+0.4% Guangzhou Loong Lions – Sichuan Blue Whales · Hendikep (hosszabbítással): Sichuan Blue Whales (+20.5) @1.73 (fair 1.723)",
+   "+0.0% Chennaiyin – Inter Kashi FC · Gólszám 4.5: Kevesebb @1.25 (fair 1.25)",
+   "-0.4% Guangzhou Loong Lions – Sichuan Blue Whales · Hendikep (hosszabbítással): Sichuan Blue Whales (+19.5) @1.82 (fair 1.828)"
+  ],
+  "snapshots": 34,
+  "placed": 1,
+  "not_executable": 1,
   "api_calls": 3,
   "free_calls": 0
  }
