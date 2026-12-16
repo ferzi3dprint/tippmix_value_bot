@@ -1,270 +1,5 @@
 [
  {
-  "time": "2026-12-15T03:56:57.869187+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {
-    "pinnodds:Soccer": 546
-   },
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 253
-  },
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 0,
-  "fixtures_both": 0,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "snapshots": 0,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-15T04:01:57.869724+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {
-    "pinnapi:Tennis": 126
-   },
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 253
-  },
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 0,
-  "fixtures_both": 0,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "snapshots": 0,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-15T04:06:57.869693+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 1,
-  "boosts": 0,
-  "kit_prefetch": {},
-  "classic": {
-   "events": 240,
-   "paired": 74,
-   "classic_only": 15
-  },
-  "tippmix_matches": 831,
-  "pinnacle_fixtures": 929,
-  "paired": 257,
-  "by_sport": {
-   "Soccer": [
-    172,
-    121
-   ],
-   "Tennis": [
-    162,
-    12
-   ],
-   "Basketball": [
-    174,
-    115
-   ],
-   "Ice Hockey": [
-    77,
-    9
-   ],
-   "Handball": [
-    13,
-    0
-   ],
-   "Volleyball": [
-    12,
-    0
-   ],
-   "Table Tennis": [
-    3,
-    0
-   ],
-   "Cricket": [
-    17,
-    0
-   ],
-   "Badminton": [
-    0,
-    0
-   ],
-   "Darts": [
-    31,
-    0
-   ],
-   "Futsal": [
-    4,
-    0
-   ],
-   "Waterpolo": [
-    14,
-    0
-   ],
-   "ESport Counter-Strike": [
-    48,
-    0
-   ],
-   "ESport Dota": [
-    5,
-    0
-   ],
-   "ESport League of Legends": [
-    0,
-    0
-   ],
-   "eSoccer": [
-    87,
-    0
-   ],
-   "eBasketball": [
-    12,
-    0
-   ],
-   "American Football": [
-    0,
-    0
-   ],
-   "Boxing": [
-    0,
-    0
-   ],
-   "MMA": [
-    0,
-    0
-   ],
-   "Snooker": [
-    0,
-    0
-   ],
-   "Rugby": [
-    0,
-    0
-   ],
-   "Aussie Rules": [
-    0,
-    0
-   ],
-   "Squash": [
-    0,
-    0
-   ],
-   "Baseball": [
-    0,
-    0
-   ],
-   "Beach Volley": [
-    0,
-    0
-   ],
-   "Bandy": [
-    0,
-    0
-   ],
-   "Floorball": [
-    0,
-    0
-   ]
-  },
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 248
-  },
-  "top_ev": [
-   "-1.9% Adelaide Utd. – Brisbane Roar · Gólszám 1.5: Több @1.17 (fair 1.193)",
-   "-2.2% Mayuka Aikawa – Tia Messerli · Győztes: Mayuka Aikawa győz @1.03 (fair 1.054)",
-   "-3.9% Adelaide Utd. – Brisbane Roar · Ázsiai hendikep: Brisbane Roar (+1) @1.29 (fair 1.342)",
-   "-3.9% Adelaide Utd. – Brisbane Roar · Gólszám 4.5: Kevesebb @1.21 (fair 1.26)",
-   "-4.3% Dhaka Wanderers – Bangladesh Police · Gólszám 4: Több @1.86 (fair 1.943)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 2,
-  "fast": false,
-  "fixtures_checked": 19,
-  "fixtures_both": 11,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 6,
-  "classic_candidates": 2,
-  "top_ev_classic": [
-   "+8.1% Canberra Capitals – Sydney Uni Flames · Hendikep (hosszabbítással): Sydney Uni Flames (-11.5) @1.98 (fair 1.831)",
-   "+7.8% Canberra Capitals – Sydney Uni Flames · Hendikep (hosszabbítással): Sydney Uni Flames (-10.5) @1.84 (fair 1.708)",
-   "-2.3% Adelaide Utd. – Brisbane Roar · Gólszám 4.5: Kevesebb @1.23 (fair 1.26)",
-   "-3.7% Adelaide Utd. – Brisbane Roar · Gólszám 3.5: Kevesebb @1.57 (fair 1.63)",
-   "-4.2% Adelaide Utd. – Brisbane Roar · Gólszám 3.25: Kevesebb @1.7 (fair 1.774)"
-  ],
-  "replayed": 0,
-  "replay_due": 0,
-  "replay_bets": 0,
-  "snapshots": 0,
-  "placed": 1,
-  "not_executable": 1,
-  "api_calls": 4,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-15T04:11:57.869634+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {
-    "pinnodds:Basketball": 197
-   },
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 247
-  },
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 0,
-  "fixtures_both": 0,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "snapshots": 0,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-15T04:16:57.869854+00:00",
   "mode": "hu",
   "settled": 0,
@@ -21933,6 +21668,286 @@
    "-0.8% Toyohashi Neophoenix – Akita · Hendikep (hosszabbítással): Akita (+9.5) @1.85 (fair 1.865)",
    "-0.9% Porto – Bnei Herzelia · Összpontszám (hosszabbítással) 162.5: Több @1.67 (fair 1.685)",
    "-1.0% Porto – Bnei Herzelia · Összpontszám (hosszabbítással) 163.5: Több @1.74 (fair 1.757)"
+  ],
+  "replayed": 0,
+  "replay_due": 0,
+  "replay_bets": 0,
+  "snapshots": 0,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-16T04:40:14.500877+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 365
+  },
+  "top_ev": [
+   "-4.6% On Yu Choi – Gaeul Jang · Játékszám 20.5: Kevesebb @1.73 (fair 1.814)",
+   "-5.9% Nib FC – Lideta Kefleketema FC · Gólszám 2: Több @1.7 (fair 1.807)",
+   "-6.2% Ying Zhang – Jiaqi Wang · Győztes: Jiaqi Wang győz @1.42 (fair 1.514)",
+   "-7.2% Yuka Matsumoto – Zeel Desai · Győztes: Zeel Desai győz @1.57 (fair 1.692)",
+   "-7.7% Elina Nepliy – Yuhan Liu · Győztes: Elina Nepliy győz @1.4 (fair 1.517)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 5,
+  "fixtures_both": 5,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 0,
+  "classic_candidates": 0,
+  "top_ev_classic": [],
+  "snapshots": 5,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-16T04:45:14.499647+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 365
+  },
+  "top_ev": [
+   "-4.6% On Yu Choi – Gaeul Jang · Játékszám 20.5: Kevesebb @1.73 (fair 1.814)",
+   "-5.9% Nib FC – Lideta Kefleketema FC · Gólszám 2: Több @1.7 (fair 1.807)",
+   "-6.2% Ying Zhang – Jiaqi Wang · Győztes: Jiaqi Wang győz @1.42 (fair 1.514)",
+   "-7.2% Yuka Matsumoto – Zeel Desai · Győztes: Zeel Desai győz @1.57 (fair 1.692)",
+   "-7.7% Elina Nepliy – Yuhan Liu · Győztes: Elina Nepliy győz @1.4 (fair 1.517)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 5,
+  "fixtures_both": 5,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 0,
+  "classic_candidates": 0,
+  "top_ev_classic": [],
+  "snapshots": 5,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-16T04:50:14.500205+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnapi:Basketball": 252,
+    "pinnodds:Tennis": 120
+   },
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 365
+  },
+  "top_ev": [
+   "-4.6% On Yu Choi – Gaeul Jang · Játékszám 20.5: Kevesebb @1.73 (fair 1.814)",
+   "-5.9% Nib FC – Lideta Kefleketema FC · Gólszám 2: Több @1.7 (fair 1.807)",
+   "-6.2% Ying Zhang – Jiaqi Wang · Győztes: Jiaqi Wang győz @1.42 (fair 1.514)",
+   "-7.2% Yuka Matsumoto – Zeel Desai · Győztes: Zeel Desai győz @1.57 (fair 1.692)",
+   "-7.7% Elina Nepliy – Yuhan Liu · Győztes: Elina Nepliy győz @1.4 (fair 1.517)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 5,
+  "fixtures_both": 5,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 0,
+  "classic_candidates": 0,
+  "top_ev_classic": [],
+  "snapshots": 5,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-16T04:55:14.499750+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "boosts": 0,
+  "kit_prefetch": {},
+  "classic": {
+   "events": 334,
+   "paired": 130,
+   "classic_only": 10
+  },
+  "tippmix_matches": 1047,
+  "pinnacle_fixtures": 977,
+  "paired": 368,
+  "by_sport": {
+   "Soccer": [
+    209,
+    134
+   ],
+   "Tennis": [
+    218,
+    43
+   ],
+   "Basketball": [
+    245,
+    191
+   ],
+   "Ice Hockey": [
+    83,
+    0
+   ],
+   "Handball": [
+    39,
+    0
+   ],
+   "Volleyball": [
+    48,
+    0
+   ],
+   "Table Tennis": [
+    6,
+    0
+   ],
+   "Cricket": [
+    21,
+    0
+   ],
+   "Badminton": [
+    0,
+    0
+   ],
+   "Darts": [
+    31,
+    0
+   ],
+   "Futsal": [
+    4,
+    0
+   ],
+   "Waterpolo": [
+    20,
+    0
+   ],
+   "ESport Counter-Strike": [
+    42,
+    0
+   ],
+   "ESport Dota": [
+    5,
+    0
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    65,
+    0
+   ],
+   "eBasketball": [
+    11,
+    0
+   ],
+   "American Football": [
+    0,
+    0
+   ],
+   "Boxing": [
+    0,
+    0
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    0
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    0,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    0,
+    0
+   ]
+  },
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 368
+  },
+  "top_ev": [
+   "-2.5% Kashima Antlers – Machida Zelvia · Gólszám 1.5: Több @1.33 (fair 1.364)",
+   "-2.9% Charlie Bazil – Ammar Elamin · Győztes: Ammar Elamin győz @1.11 (fair 1.143)",
+   "-3.1% Kashima Antlers – Machida Zelvia · Gólszám 2: Több @1.53 (fair 1.58)",
+   "-3.4% Gamba Osaka – Kashiwa Reysol · Gólszám 4.5: Kevesebb @1.17 (fair 1.211)",
+   "-3.4% Kashima Antlers – Machida Zelvia · Gólszám 1.75: Több @1.4 (fair 1.449)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 5,
+  "fast": false,
+  "fixtures_checked": 85,
+  "fixtures_both": 38,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 28,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-0.0% Nagasaki Velca – Altiri Chiba · Összpontszám (hosszabbítással) 160.5: Kevesebb @1.74 (fair 1.74)",
+   "-0.6% Toyohashi Neophoenix – Akita · Hendikep (hosszabbítással): Akita (+10.5) @1.72 (fair 1.73)",
+   "-1.0% Toyohashi Neophoenix – Akita · Hendikep (hosszabbítással): Akita (+9.5) @1.85 (fair 1.869)",
+   "-1.2% Nagasaki Velca – Altiri Chiba · Összpontszám (hosszabbítással) 159.5: Kevesebb @1.81 (fair 1.831)",
+   "-1.9% Körfez Basket – Valmiera · Győztes (hosszabbítással): Körfez Basket győz @1.09 (fair 1.111)"
   ],
   "replayed": 0,
   "replay_due": 0,
