@@ -16338,7 +16338,12 @@
   "ev": 0.04944,
   "band": "1.50–1.80",
   "trigger": "normál",
-  "bet": false
+  "bet": false,
+  "closing_fair_prob": 0.56051,
+  "closing_fair_odds": 1.784,
+  "closing_sharp_odds": 1.7143,
+  "closing_at": "2026-12-16T14:01:41.124248+00:00",
+  "clv": -0.06395
  },
  {
   "fixture_id": "pin:1641916494",
@@ -16355,7 +16360,12 @@
   "ev": 0.04271,
   "band": "1.80–2.10",
   "trigger": "normál",
-  "bet": false
+  "bet": false,
+  "closing_fair_prob": 0.48597,
+  "closing_fair_odds": 2.058,
+  "closing_sharp_odds": 1.9709,
+  "closing_at": "2026-12-16T14:01:41.124248+00:00",
+  "clv": -0.10095
  },
  {
   "fixture_id": "pin:1641916494",
@@ -16372,6 +16382,11 @@
   "ev": 0.08077,
   "band": "2.10–2.50",
   "trigger": "normál",
-  "bet": true
+  "bet": true,
+  "closing_fair_prob": 0.38116,
+  "closing_fair_odds": 2.624,
+  "closing_sharp_odds": 2.46,
+  "closing_at": "2026-12-16T14:01:41.124248+00:00",
+  "clv": -0.12714
  }
 ]
