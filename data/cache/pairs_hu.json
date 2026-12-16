@@ -1,59 +1,4 @@
 {
- "pin:1642240276": {
-  "tm": {
-   "id": "322738737793540096",
-   "sport": "Labdarúgás",
-   "name": "Mekelle 70 Enderta Kenema - Shashemene Kenema City",
-   "home": "Mekelle 70 Enderta Kenema",
-   "away": "Shashemene Kenema City",
-   "home_pid": "248804227360092160",
-   "away_pid": "217922976246550528",
-   "tournament": "Etiópiai 2., női",
-   "category": "Etiópia",
-   "tm_sport_id": "1",
-   "start": "2026-12-16T08:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1642240276",
-   "startTime": "2026-12-16T08:30:00Z",
-   "participant1Name": "Mekelle 70 Enderta",
-   "participant2Name": "Shashemene Kenema",
-   "tournamentName": "Ethiopia - Higher League",
-   "tournamentId": 242385,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
- "pin:1641937574": {
-  "tm": {
-   "id": "321564688932478976",
-   "sport": "Labdarúgás",
-   "name": "Persija Jakarta - Madura Utd.",
-   "home": "Persija Jakarta",
-   "away": "Madura Utd.",
-   "home_pid": "74381",
-   "away_pid": "807600",
-   "tournament": "Indonéz bajnokság",
-   "category": "Indonézia",
-   "tm_sport_id": "1",
-   "start": "2026-12-16T08:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641937574",
-   "startTime": "2026-12-16T08:30:00Z",
-   "participant1Name": "Persija Jakarta",
-   "participant2Name": "Madura United",
-   "tournamentName": "Indonesia - Super League",
-   "tournamentId": 199211,
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5656720,
-   "name": "Persija Jakarta - Madura Utd.",
-   "score": 1.0
-  }
- },
  "pin:1642041638": {
   "tm": {
    "id": "322780146067120128",
@@ -999,6 +944,31 @@
    "score": 1.0
   }
  },
+ "pin:1641935539": {
+  "tm": {
+   "id": "322714651112579072",
+   "sport": "Labdarúgás",
+   "name": "Sabayil - Baku Sporting",
+   "home": "Sabayil",
+   "away": "Baku Sporting",
+   "home_pid": "1497033",
+   "away_pid": "247899638064607232",
+   "tournament": "Azeri 2.",
+   "category": "Azerbajdzsán",
+   "tm_sport_id": "1",
+   "start": "2026-12-16T14:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641935539",
+   "startTime": "2026-12-16T14:30:00Z",
+   "participant1Name": "Sabail",
+   "participant2Name": "Baku Sporting",
+   "tournamentName": "Azerbaijan - Division 1",
+   "tournamentId": 201234,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
  "pin:1641970300": {
   "tm": {
    "id": "321683419820007424",
@@ -1778,6 +1748,31 @@
    "startTime": "2026-12-16T18:00:00Z",
    "participant1Name": "Arucas",
    "participant2Name": "Tenerife",
+   "tournamentName": "Spain - U19 League",
+   "tournamentId": 201069,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "pin:1642277613": {
+  "tm": {
+   "id": "322758241283022848",
+   "sport": "Labdarúgás",
+   "name": "U19Betis - U19Atletico Zabal",
+   "home": "U19Betis",
+   "away": "U19Atletico Zabal",
+   "home_pid": "2760555396202496",
+   "away_pid": "313501029307674624",
+   "tournament": "U19 Spanyol bajnokság",
+   "category": "Spanyolország",
+   "tm_sport_id": "1",
+   "start": "2026-12-16T18:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642277613",
+   "startTime": "2026-12-16T18:00:00Z",
+   "participant1Name": "Real Betis",
+   "participant2Name": "Atletico Zabal",
    "tournamentName": "Spain - U19 League",
    "tournamentId": 201069,
    "sportName": "Soccer"
@@ -4194,6 +4189,81 @@
   },
   "score": 1.0
  },
+ "pin:1641994216": {
+  "tm": {
+   "id": "322653871775227904",
+   "sport": "Labdarúgás",
+   "name": "Moik Baku - Khankendi FK",
+   "home": "Moik Baku",
+   "away": "Khankendi FK",
+   "home_pid": "185752782081413120",
+   "away_pid": "283503095532785664",
+   "tournament": "Azeri 2.",
+   "category": "Azerbajdzsán",
+   "tm_sport_id": "1",
+   "start": "2026-12-17T10:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641994216",
+   "startTime": "2026-12-17T10:00:00Z",
+   "participant1Name": "MOIK Baku",
+   "participant2Name": "Khankhedi",
+   "tournamentName": "Azerbaijan - Division 1",
+   "tournamentId": 201234,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "pin:1641994217": {
+  "tm": {
+   "id": "322811896133656576",
+   "sport": "Labdarúgás",
+   "name": "Zaqatala - Karvan",
+   "home": "Zaqatala",
+   "away": "Karvan",
+   "home_pid": "189020060921155584",
+   "away_pid": "214865133750603776",
+   "tournament": "Azeri 2.",
+   "category": "Azerbajdzsán",
+   "tm_sport_id": "1",
+   "start": "2026-12-17T10:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1641994217",
+   "startTime": "2026-12-17T10:00:00Z",
+   "participant1Name": "Zaqatala",
+   "participant2Name": "Karvan",
+   "tournamentName": "Azerbaijan - Division 1",
+   "tournamentId": 201234,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "pin:1642201671": {
+  "tm": {
+   "id": "322824837620899840",
+   "sport": "Labdarúgás",
+   "name": "Al-Muharraq - Al Khalidiyah",
+   "home": "Al-Muharraq",
+   "away": "Al Khalidiyah",
+   "home_pid": "1428951",
+   "away_pid": "122916377224859648",
+   "tournament": "Bahreini Szuper Kupa",
+   "category": "Bahrein",
+   "tm_sport_id": "1",
+   "start": "2026-12-17T16:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642201671",
+   "startTime": "2026-12-17T16:00:00Z",
+   "participant1Name": "Al-Muharraq",
+   "participant2Name": "Al-Khaldiya",
+   "tournamentName": "Bahrain - Super Cup",
+   "tournamentId": 202581,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
  "pin:1642253236": {
   "tm": {
    "id": "322760011507900416",
@@ -4290,31 +4360,6 @@
    "participant2Name": "Southern District",
    "tournamentName": "Hong Kong - U22 League",
    "tournamentId": 238630,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
- "pin:1641935460": {
-  "tm": {
-   "id": "322741571586957312",
-   "sport": "Labdarúgás",
-   "name": "Nusantara United - Batavia FC",
-   "home": "Nusantara United",
-   "away": "Batavia FC",
-   "home_pid": "181226566312841216",
-   "away_pid": "230289203564810240",
-   "tournament": "Indonéz 3.",
-   "category": "Indonézia",
-   "tm_sport_id": "1",
-   "start": "2026-12-16T08:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641935460",
-   "startTime": "2026-12-16T08:30:00Z",
-   "participant1Name": "Persikotas Nusantara",
-   "participant2Name": "Batavia FC",
-   "tournamentName": "Indonesia - Liga Nusantara",
-   "tournamentId": 283452,
    "sportName": "Soccer"
   },
   "score": 1.0
@@ -4628,6 +4673,56 @@
    "name": "Majees - Al-Shabab",
    "score": 1.0
   }
+ },
+ "pin:1642004178": {
+  "tm": {
+   "id": "322816971517272064",
+   "sport": "Labdarúgás",
+   "name": "Al-Nahda - Sohar",
+   "home": "Al-Nahda",
+   "away": "Sohar",
+   "home_pid": "183607941376561152",
+   "away_pid": "183608210716938240",
+   "tournament": "Ománi Szultán Kupa",
+   "category": "Omán",
+   "tm_sport_id": "1",
+   "start": "2026-12-17T12:50:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642004178",
+   "startTime": "2026-12-17T12:50:00Z",
+   "participant1Name": "Al-Nahda",
+   "participant2Name": "Sohar Club",
+   "tournamentName": "Oman - Cup",
+   "tournamentId": 2352,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "pin:1642016031": {
+  "tm": {
+   "id": "322816933899608064",
+   "sport": "Labdarúgás",
+   "name": "Al-Seeb - Oman FC",
+   "home": "Al-Seeb",
+   "away": "Oman FC",
+   "home_pid": "183135555399241728",
+   "away_pid": "194014026781585408",
+   "tournament": "Ománi Szultán Kupa",
+   "category": "Omán",
+   "tm_sport_id": "1",
+   "start": "2026-12-17T15:10:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642016031",
+   "startTime": "2026-12-17T15:10:00Z",
+   "participant1Name": "Al-Seeb",
+   "participant2Name": "Oman Club",
+   "tournamentName": "Oman - Cup",
+   "tournamentId": 2352,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
  },
  "pin:1642252791": {
   "tm": {
@@ -5144,6 +5239,31 @@
   },
   "score": 0.83
  },
+ "pin:1642231997": {
+  "tm": {
+   "id": "322703086826102784",
+   "sport": "Labdarúgás",
+   "name": "Cotonsport Garoua - PWD Bamenda",
+   "home": "Cotonsport Garoua",
+   "away": "PWD Bamenda",
+   "home_pid": "61608",
+   "away_pid": "1407598",
+   "tournament": "Kameruni bajnokság",
+   "category": "Kamerun",
+   "tm_sport_id": "1",
+   "start": "2026-12-16T14:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642231997",
+   "startTime": "2026-12-16T14:30:00Z",
+   "participant1Name": "Coton Sport",
+   "participant2Name": "PWD Bamenda",
+   "tournamentName": "Cameroon - Elite One",
+   "tournamentId": 1849,
+   "sportName": "Soccer"
+  },
+  "score": 0.8
+ },
  "pin:1641978878": {
   "tm": {
    "id": "322349994207158272",
@@ -5499,81 +5619,6 @@
   },
   "score": 1.0
  },
- "pin:1642220437": {
-  "tm": {
-   "id": "322687465605373952",
-   "sport": "Tenisz",
-   "name": "John Echeverria - Zangar Nurlanuly",
-   "home": "John Echeverria",
-   "away": "Zangar Nurlanuly",
-   "home_pid": "1511597",
-   "away_pid": "259633586787180544",
-   "tournament": "Monasztir, férfi egyes (M25)",
-   "category": "ITF",
-   "tm_sport_id": "3",
-   "start": "2026-12-16T08:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1642220437",
-   "startTime": "2026-12-16T08:30:00Z",
-   "participant1Name": "John Echeverria",
-   "participant2Name": "Zangar Nurlanuly",
-   "tournamentName": "ITF Men Monastir - R1",
-   "tournamentId": 209990,
-   "sportName": "Tennis"
-  },
-  "score": 1.0
- },
- "pin:1642252810": {
-  "tm": {
-   "id": "322768111177637888",
-   "sport": "Tenisz",
-   "name": "Kael Shalin Shah - Josh Manuel",
-   "home": "Kael Shalin Shah",
-   "away": "Josh Manuel",
-   "home_pid": "178870957895634944",
-   "away_pid": "270694380925489152",
-   "tournament": "Monasztir, férfi egyes (M25)",
-   "category": "ITF",
-   "tm_sport_id": "3",
-   "start": "2026-12-16T08:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1642252810",
-   "startTime": "2026-12-16T08:30:00Z",
-   "participant1Name": "Kael Shalin Shah",
-   "participant2Name": "Josh Manuel",
-   "tournamentName": "ITF Men Monastir - R1",
-   "tournamentId": 209990,
-   "sportName": "Tennis"
-  },
-  "score": 1.0
- },
- "pin:1642265562": {
-  "tm": {
-   "id": "322768111359041536",
-   "sport": "Tenisz",
-   "name": "Viktor Frydrych - Richard Antoni",
-   "home": "Viktor Frydrych",
-   "away": "Richard Antoni",
-   "home_pid": "175341485132140544",
-   "away_pid": "202059101184880640",
-   "tournament": "Monasztir, férfi egyes (M25)",
-   "category": "ITF",
-   "tm_sport_id": "3",
-   "start": "2026-12-16T08:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1642265562",
-   "startTime": "2026-12-16T08:30:00Z",
-   "participant1Name": "Viktor Frydrych",
-   "participant2Name": "Richard Antoni",
-   "tournamentName": "ITF Men Monastir - R1",
-   "tournamentId": 209990,
-   "sportName": "Tennis"
-  },
-  "score": 1.0
- },
  "pin:1642252809": {
   "tm": {
    "id": "322768110984699904",
@@ -5620,81 +5665,6 @@
    "participant2Name": "Luca Potenza",
    "tournamentName": "ITF Men Monastir - R1",
    "tournamentId": 209990,
-   "sportName": "Tennis"
-  },
-  "score": 1.0
- },
- "pin:1642253266": {
-  "tm": {
-   "id": "322770983299653632",
-   "sport": "Tenisz",
-   "name": "Roan Jones - Lukas Rohseano",
-   "home": "Roan Jones",
-   "away": "Lukas Rohseano",
-   "home_pid": "142628702180659200",
-   "away_pid": "143717019204767744",
-   "tournament": "Monasztir, férfi egyes",
-   "category": "ITF",
-   "tm_sport_id": "3",
-   "start": "2026-12-16T08:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1642253266",
-   "startTime": "2026-12-16T08:30:00Z",
-   "participant1Name": "Roan Jones",
-   "participant2Name": "Lukas Rohseano",
-   "tournamentName": "ITF Men Monastir 2 - R16",
-   "tournamentId": 218050,
-   "sportName": "Tennis"
-  },
-  "score": 1.0
- },
- "pin:1642244431": {
-  "tm": {
-   "id": "322770983487348736",
-   "sport": "Tenisz",
-   "name": "Nicolas Tepmahc - Isaac Nortey",
-   "home": "Nicolas Tepmahc",
-   "away": "Isaac Nortey",
-   "home_pid": "587862395351040",
-   "away_pid": "140404855485288448",
-   "tournament": "Monasztir, férfi egyes",
-   "category": "ITF",
-   "tm_sport_id": "3",
-   "start": "2026-12-16T08:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1642244431",
-   "startTime": "2026-12-16T08:30:00Z",
-   "participant1Name": "Nicolas Tepmahc",
-   "participant2Name": "Isaac Nortey",
-   "tournamentName": "ITF Men Monastir 2 - R16",
-   "tournamentId": 218050,
-   "sportName": "Tennis"
-  },
-  "score": 1.0
- },
- "pin:1642252804": {
-  "tm": {
-   "id": "322770983219961856",
-   "sport": "Tenisz",
-   "name": "Ryan Peniston - Theo Herrmann",
-   "home": "Ryan Peniston",
-   "away": "Theo Herrmann",
-   "home_pid": "952859",
-   "away_pid": "183026077513339392",
-   "tournament": "Monasztir, férfi egyes",
-   "category": "ITF",
-   "tm_sport_id": "3",
-   "start": "2026-12-16T08:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1642252804",
-   "startTime": "2026-12-16T08:30:00Z",
-   "participant1Name": "Ryan Peniston",
-   "participant2Name": "Theo Herrmann",
-   "tournamentName": "ITF Men Monastir 2 - R16",
-   "tournamentId": 218050,
    "sportName": "Tennis"
   },
   "score": 1.0
@@ -5795,81 +5765,6 @@
    "participant2Name": "Valentina Garcia Rojas",
    "tournamentName": "ITF Women Lima - R1",
    "tournamentId": 216167,
-   "sportName": "Tennis"
-  },
-  "score": 1.0
- },
- "pin:1642252815": {
-  "tm": {
-   "id": "322765731221544960",
-   "sport": "Tenisz",
-   "name": "Maja Pawelska - Isabel Pascual Montalvo",
-   "home": "Maja Pawelska",
-   "away": "Isabel Pascual Montalvo",
-   "home_pid": "212789744731574272",
-   "away_pid": "143077158900781056",
-   "tournament": "Monasztir, női egyes",
-   "category": "ITF, női",
-   "tm_sport_id": "3",
-   "start": "2026-12-16T08:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1642252815",
-   "startTime": "2026-12-16T08:30:00Z",
-   "participant1Name": "Maja Pawelska",
-   "participant2Name": "Isabel Pascual Montalvo",
-   "tournamentName": "ITF Women Monastir - R1",
-   "tournamentId": 202410,
-   "sportName": "Tennis"
-  },
-  "score": 1.0
- },
- "pin:1642253269": {
-  "tm": {
-   "id": "322738146329567232",
-   "sport": "Tenisz",
-   "name": "Abigayel Vosloo - Katarina Kujovic",
-   "home": "Abigayel Vosloo",
-   "away": "Katarina Kujovic",
-   "home_pid": "229278870206320640",
-   "away_pid": "245138881379954688",
-   "tournament": "Monasztir, női egyes",
-   "category": "ITF, női",
-   "tm_sport_id": "3",
-   "start": "2026-12-16T08:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1642253269",
-   "startTime": "2026-12-16T08:30:00Z",
-   "participant1Name": "Abigayel Vosloo",
-   "participant2Name": "Katarina Kujovic",
-   "tournamentName": "ITF Women Monastir - R1",
-   "tournamentId": 202410,
-   "sportName": "Tennis"
-  },
-  "score": 1.0
- },
- "pin:1642253272": {
-  "tm": {
-   "id": "322775218541109248",
-   "sport": "Tenisz",
-   "name": "Valeriia Artemeva - Andre Lukosiute",
-   "home": "Valeriia Artemeva",
-   "away": "Andre Lukosiute",
-   "home_pid": "236259662672334848",
-   "away_pid": "132938365910700032",
-   "tournament": "Monasztir, női egyes",
-   "category": "ITF, női",
-   "tm_sport_id": "3",
-   "start": "2026-12-16T08:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1642253272",
-   "startTime": "2026-12-16T08:30:00Z",
-   "participant1Name": "Valeriia Artemeva",
-   "participant2Name": "Andre Lukosiute",
-   "tournamentName": "ITF Women Monastir - R1",
-   "tournamentId": 202410,
    "sportName": "Tennis"
   },
   "score": 1.0
