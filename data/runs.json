@@ -1,336 +1,5 @@
 [
  {
-  "time": "2026-12-15T02:51:57.867733+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 225
-  },
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 5,
-  "fixtures_both": 0,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "snapshots": 5,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-15T02:56:57.868360+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {
-    "pinnodds:Tennis": 133
-   },
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 232
-  },
-  "top_ev": [
-   "-1.8% Yu Jun Lin – Minami Suzuki · Győztes: Yu Jun Lin győz @1.07 (fair 1.09)",
-   "-3.8% Yeri Hong – Na Hyun Kang · Győztes: Yeri Hong győz @1.09 (fair 1.133)",
-   "-6.4% Lee Pei-chi – Yingqun Sun · Győztes: Yingqun Sun győz @1.49 (fair 1.591)",
-   "-8.7% Lee Pei-chi – Yingqun Sun · Játékszám 20.5: Kevesebb @1.81 (fair 1.982)",
-   "-8.9% Lee Pei-chi – Yingqun Sun · Játékszám 20.5: Több @1.84 (fair 2.019)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 1,
-  "fast": true,
-  "fixtures_checked": 5,
-  "fixtures_both": 4,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 1,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-7.9% Hir. Moriya – Max. Jones · Játékszám 21.5: Több @1.64 (fair 1.781)",
-   "-8.0% Hir. Moriya – Max. Jones · Győztes: Max. Jones győz @1.6 (fair 1.739)",
-   "-9.1% Hir. Moriya – Max. Jones · Játékszám 22.5: Több @1.87 (fair 2.058)",
-   "-9.3% Hir. Moriya – Max. Jones · Játékszám 23.5: Kevesebb @1.59 (fair 1.753)",
-   "-10.2% Hir. Moriya – Max. Jones · Játékszám 23.5: Több @2.09 (fair 2.327)"
-  ],
-  "snapshots": 5,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-15T03:01:57.867789+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {
-    "pinnapi:Basketball": 173
-   },
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 232
-  },
-  "top_ev": [
-   "-1.8% Yu Jun Lin – Minami Suzuki · Győztes: Yu Jun Lin győz @1.07 (fair 1.09)",
-   "-3.8% Yeri Hong – Na Hyun Kang · Győztes: Yeri Hong győz @1.09 (fair 1.133)",
-   "-6.4% Lee Pei-chi – Yingqun Sun · Győztes: Yingqun Sun győz @1.49 (fair 1.591)",
-   "-8.7% Lee Pei-chi – Yingqun Sun · Játékszám 20.5: Kevesebb @1.81 (fair 1.982)",
-   "-8.9% Lee Pei-chi – Yingqun Sun · Játékszám 20.5: Több @1.84 (fair 2.019)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 1,
-  "fast": true,
-  "fixtures_checked": 5,
-  "fixtures_both": 4,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 1,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-7.9% Hir. Moriya – Max. Jones · Játékszám 21.5: Több @1.64 (fair 1.781)",
-   "-8.0% Hir. Moriya – Max. Jones · Győztes: Max. Jones győz @1.6 (fair 1.739)",
-   "-9.1% Hir. Moriya – Max. Jones · Játékszám 22.5: Több @1.87 (fair 2.058)",
-   "-9.3% Hir. Moriya – Max. Jones · Játékszám 23.5: Kevesebb @1.59 (fair 1.753)",
-   "-10.2% Hir. Moriya – Max. Jones · Játékszám 23.5: Több @2.09 (fair 2.327)"
-  ],
-  "snapshots": 5,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-15T03:06:57.869061+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "boosts": 0,
-  "kit_prefetch": {},
-  "classic": {
-   "events": 245,
-   "paired": 74,
-   "classic_only": 16
-  },
-  "tippmix_matches": 829,
-  "pinnacle_fixtures": 911,
-  "paired": 243,
-  "by_sport": {
-   "Soccer": [
-    172,
-    117
-   ],
-   "Tennis": [
-    181,
-    17
-   ],
-   "Basketball": [
-    174,
-    100
-   ],
-   "Ice Hockey": [
-    77,
-    9
-   ],
-   "Handball": [
-    13,
-    0
-   ],
-   "Volleyball": [
-    12,
-    0
-   ],
-   "Table Tennis": [
-    8,
-    0
-   ],
-   "Cricket": [
-    21,
-    0
-   ],
-   "Badminton": [
-    0,
-    0
-   ],
-   "Darts": [
-    31,
-    0
-   ],
-   "Futsal": [
-    4,
-    0
-   ],
-   "Waterpolo": [
-    14,
-    0
-   ],
-   "ESport Counter-Strike": [
-    47,
-    0
-   ],
-   "ESport Dota": [
-    5,
-    0
-   ],
-   "ESport League of Legends": [
-    0,
-    0
-   ],
-   "eSoccer": [
-    62,
-    0
-   ],
-   "eBasketball": [
-    8,
-    0
-   ],
-   "American Football": [
-    0,
-    0
-   ],
-   "Boxing": [
-    0,
-    0
-   ],
-   "MMA": [
-    0,
-    0
-   ],
-   "Snooker": [
-    0,
-    0
-   ],
-   "Rugby": [
-    0,
-    0
-   ],
-   "Aussie Rules": [
-    0,
-    0
-   ],
-   "Squash": [
-    0,
-    0
-   ],
-   "Baseball": [
-    0,
-    0
-   ],
-   "Beach Volley": [
-    0,
-    0
-   ],
-   "Bandy": [
-    0,
-    0
-   ],
-   "Floorball": [
-    0,
-    0
-   ]
-  },
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 233
-  },
-  "top_ev": [
-   "-1.8% Yu Jun Lin – Minami Suzuki · Győztes: Yu Jun Lin győz @1.07 (fair 1.09)",
-   "-2.2% Mayuka Aikawa – Tia Messerli · Győztes: Mayuka Aikawa győz @1.03 (fair 1.053)",
-   "-2.8% Adelaide Utd. – Brisbane Roar · Gólszám 1.5: Több @1.16 (fair 1.193)",
-   "-3.8% Yeri Hong – Na Hyun Kang · Győztes: Yeri Hong győz @1.09 (fair 1.133)",
-   "-3.9% Adelaide Utd. – Brisbane Roar · Gólszám 4.5: Kevesebb @1.21 (fair 1.26)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 2,
-  "fast": false,
-  "fixtures_checked": 116,
-  "fixtures_both": 15,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 25,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-2.3% Adelaide Utd. – Brisbane Roar · Gólszám 4.5: Kevesebb @1.23 (fair 1.26)",
-   "-2.4% Manresa – Bahcesehir Koleji · Összpontszám (hosszabbítással) 172.5: Több @1.72 (fair 1.763)",
-   "-2.5% Botafogo – Paulistano SP · Győztes (hosszabbítással): Paulistano SP győz @1.56 (fair 1.6)",
-   "-2.8% Canberra Capitals – Sydney Uni Flames · Hendikep (hosszabbítással): Sydney Uni Flames (-11.5) @1.78 (fair 1.831)",
-   "-2.8% Canberra Capitals – Sydney Uni Flames · Hendikep (hosszabbítással): Sydney Uni Flames (-10.5) @1.66 (fair 1.708)"
-  ],
-  "replayed": 0,
-  "replay_due": 0,
-  "replay_bets": 0,
-  "snapshots": 0,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 3,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-15T03:11:57.868580+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {
-    "pinnodds:Soccer": 545
-   },
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 233
-  },
-  "top_ev": [
-   "-1.8% Yu Jun Lin – Minami Suzuki · Győztes: Yu Jun Lin győz @1.07 (fair 1.09)",
-   "-3.8% Yeri Hong – Na Hyun Kang · Győztes: Yeri Hong győz @1.09 (fair 1.133)",
-   "-6.4% Lee Pei-chi – Yingqun Sun · Győztes: Yingqun Sun győz @1.49 (fair 1.591)",
-   "-8.7% Lee Pei-chi – Yingqun Sun · Játékszám 20.5: Kevesebb @1.81 (fair 1.982)",
-   "-8.9% Lee Pei-chi – Yingqun Sun · Játékszám 20.5: Több @1.84 (fair 2.019)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 1,
-  "fast": true,
-  "fixtures_checked": 5,
-  "fixtures_both": 4,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 1,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-7.9% Hir. Moriya – Max. Jones · Játékszám 21.5: Több @1.64 (fair 1.781)",
-   "-8.0% Hir. Moriya – Max. Jones · Győztes: Max. Jones győz @1.6 (fair 1.739)",
-   "-9.1% Hir. Moriya – Max. Jones · Játékszám 22.5: Több @1.87 (fair 2.058)",
-   "-9.3% Hir. Moriya – Max. Jones · Játékszám 23.5: Kevesebb @1.59 (fair 1.753)",
-   "-10.2% Hir. Moriya – Max. Jones · Játékszám 23.5: Több @2.09 (fair 2.327)"
-  ],
-  "snapshots": 5,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-15T03:16:57.868355+00:00",
   "mode": "hu",
   "settled": 0,
@@ -21949,6 +21618,334 @@
    "-1.8% Richards Bay – Orlando Pirates · Gólszám 3: Kevesebb @1.44 (fair 1.466)",
    "-2.2% Valencia – Emlak Konut · Győztes (hosszabbítással): Valencia győz @1.08 (fair 1.104)",
    "-2.3% Polokwane City – Lamontville Golden Arrows · Gólszám 2.75: Kevesebb @1.32 (fair 1.351)"
+  ],
+  "replayed": 0,
+  "replay_due": 0,
+  "replay_bets": 0,
+  "snapshots": 0,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-16T03:35:14.498355+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 356
+  },
+  "top_ev": [
+   "-4.6% On Yu Choi – Gaeul Jang · Játékszám 20.5: Kevesebb @1.73 (fair 1.814)",
+   "-5.7% Pranav Karthik – Chan-Yeong Oh · Győztes: Chan-Yeong Oh győz @1.19 (fair 1.262)",
+   "-6.2% Ying Zhang – Jiaqi Wang · Győztes: Jiaqi Wang győz @1.42 (fair 1.514)",
+   "-7.2% Yuka Matsumoto – Zeel Desai · Győztes: Zeel Desai győz @1.57 (fair 1.692)",
+   "-7.4% Hugo Car – Aaron Funk · Győztes: Aaron Funk győz @1.87 (fair 2.019)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 7,
+  "fixtures_both": 6,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 1,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-6.0% Portland – Denver · Hendikep (hosszabbítással): Portland (+4.5) @1.61 (fair 1.712)",
+   "-7.3% Portland – Denver · Hendikep (hosszabbítással): Portland (+3.5) @1.69 (fair 1.822)",
+   "-7.5% Portland – Denver · Hendikep (hosszabbítással): Denver (-1.5) @1.73 (fair 1.87)",
+   "-7.5% Portland – Denver · Összpontszám (hosszabbítással) 232.5: Több @1.67 (fair 1.806)",
+   "-7.9% Portland – Denver · Összpontszám (hosszabbítással) 233.5: Több @1.74 (fair 1.889)"
+  ],
+  "snapshots": 7,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-16T03:40:14.498503+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 356
+  },
+  "top_ev": [
+   "-4.6% On Yu Choi – Gaeul Jang · Játékszám 20.5: Kevesebb @1.73 (fair 1.814)",
+   "-6.2% Ying Zhang – Jiaqi Wang · Győztes: Jiaqi Wang győz @1.42 (fair 1.514)",
+   "-7.2% Yuka Matsumoto – Zeel Desai · Győztes: Zeel Desai győz @1.57 (fair 1.692)",
+   "-7.7% Elina Nepliy – Yuhan Liu · Győztes: Elina Nepliy győz @1.4 (fair 1.517)",
+   "-7.8% Yuka Matsumoto – Zeel Desai · Játékszám 20.5: Kevesebb @1.81 (fair 1.964)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 5,
+  "fixtures_both": 4,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 1,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-6.0% Portland – Denver · Hendikep (hosszabbítással): Portland (+4.5) @1.61 (fair 1.712)",
+   "-7.3% Portland – Denver · Hendikep (hosszabbítással): Portland (+3.5) @1.69 (fair 1.822)",
+   "-7.5% Portland – Denver · Hendikep (hosszabbítással): Denver (-1.5) @1.73 (fair 1.87)",
+   "-7.5% Portland – Denver · Összpontszám (hosszabbítással) 232.5: Több @1.67 (fair 1.806)",
+   "-7.9% Portland – Denver · Összpontszám (hosszabbítással) 233.5: Több @1.74 (fair 1.889)"
+  ],
+  "snapshots": 7,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-16T03:45:14.498120+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 165
+  },
+  "top_ev": [
+   "-4.6% On Yu Choi – Gaeul Jang · Játékszám 20.5: Kevesebb @1.73 (fair 1.814)",
+   "-6.2% Ying Zhang – Jiaqi Wang · Győztes: Jiaqi Wang győz @1.42 (fair 1.514)",
+   "-7.2% Yuka Matsumoto – Zeel Desai · Győztes: Zeel Desai győz @1.57 (fair 1.692)",
+   "-7.7% Elina Nepliy – Yuhan Liu · Győztes: Elina Nepliy győz @1.4 (fair 1.517)",
+   "-7.8% Yuka Matsumoto – Zeel Desai · Játékszám 20.5: Kevesebb @1.81 (fair 1.964)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 5,
+  "fixtures_both": 4,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 0,
+  "classic_candidates": 0,
+  "top_ev_classic": [],
+  "snapshots": 7,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-16T03:50:14.498882+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnapi:Basketball": 252,
+    "pinnodds:Tennis": 119
+   },
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 356
+  },
+  "top_ev": [
+   "-4.6% On Yu Choi – Gaeul Jang · Játékszám 20.5: Kevesebb @1.73 (fair 1.814)",
+   "-6.2% Ying Zhang – Jiaqi Wang · Győztes: Jiaqi Wang győz @1.42 (fair 1.514)",
+   "-7.2% Yuka Matsumoto – Zeel Desai · Győztes: Zeel Desai győz @1.57 (fair 1.692)",
+   "-7.7% Elina Nepliy – Yuhan Liu · Győztes: Elina Nepliy győz @1.4 (fair 1.517)",
+   "-7.8% Yuka Matsumoto – Zeel Desai · Játékszám 20.5: Kevesebb @1.81 (fair 1.964)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 4,
+  "fixtures_both": 4,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 0,
+  "classic_candidates": 0,
+  "top_ev_classic": [],
+  "snapshots": 7,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-16T03:55:14.498277+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "boosts": 0,
+  "kit_prefetch": {},
+  "classic": {
+   "events": 340,
+   "paired": 131,
+   "classic_only": 8
+  },
+  "tippmix_matches": 1075,
+  "pinnacle_fixtures": 963,
+  "paired": 360,
+  "by_sport": {
+   "Soccer": [
+    209,
+    125
+   ],
+   "Tennis": [
+    234,
+    43
+   ],
+   "Basketball": [
+    247,
+    192
+   ],
+   "Ice Hockey": [
+    83,
+    0
+   ],
+   "Handball": [
+    39,
+    0
+   ],
+   "Volleyball": [
+    48,
+    0
+   ],
+   "Table Tennis": [
+    4,
+    0
+   ],
+   "Cricket": [
+    21,
+    0
+   ],
+   "Badminton": [
+    0,
+    0
+   ],
+   "Darts": [
+    31,
+    0
+   ],
+   "Futsal": [
+    4,
+    0
+   ],
+   "Waterpolo": [
+    20,
+    0
+   ],
+   "ESport Counter-Strike": [
+    42,
+    0
+   ],
+   "ESport Dota": [
+    6,
+    0
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    78,
+    0
+   ],
+   "eBasketball": [
+    9,
+    0
+   ],
+   "American Football": [
+    0,
+    0
+   ],
+   "Boxing": [
+    0,
+    0
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    0
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    0,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    0,
+    0
+   ]
+  },
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 360
+  },
+  "top_ev": [
+   "-0.1% Arosa SC – Atl. Madrid · Gólszám 4.5: Kevesebb @1.44 (fair 1.441)",
+   "-0.7% Ipswich – Tottenham · Gólszám 4: Több @2.04 (fair 2.055)",
+   "-0.9% Atromitosz Periszteri – AEK Athén · 1X2: AEK Athén győz @1.49 (fair 1.504)",
+   "-1.0% Reus FC Reddis – Real Sociedad · 1X2: Real Sociedad győz @1.27 (fair 1.283)",
+   "-1.2% Girona – Alavés · Gólszám 1.5: Több @1.25 (fair 1.265)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 5,
+  "fast": false,
+  "fixtures_checked": 83,
+  "fixtures_both": 64,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 34,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-0.1% Mirandes – Deportivo A Coruna · 1X2: Mirandes győz @3.9 (fair 3.905)",
+   "-0.6% Mirandes – Deportivo A Coruna · Gólszám 4.5: Kevesebb @1.18 (fair 1.188)",
+   "-0.8% Arosa SC – Atl. Madrid · Gólszám 5.5: Kevesebb @1.17 (fair 1.18)",
+   "-0.9% Rayo Majadahonda – Osasuna · Gólszám 4.5: Kevesebb @1.16 (fair 1.17)",
+   "-1.0% Rayo Majadahonda – Osasuna · Gólszám 3.5: Kevesebb @1.43 (fair 1.445)"
   ],
   "replayed": 0,
   "replay_due": 0,
