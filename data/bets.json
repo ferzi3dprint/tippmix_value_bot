@@ -14183,7 +14183,7 @@
  {
   "id": "61078a3051",
   "placed_at": "2026-12-16T13:40:40.763087+00:00",
-  "status": "open",
+  "status": "settled",
   "exec_status": "ok",
   "fixture_id": "pin:1641916494",
   "sport": "Soccer",
@@ -14224,7 +14224,12 @@
   "closing_fair_odds": 2.871,
   "closing_sharp_odds": 2.66,
   "closing_at": "2026-12-16T17:38:59.527195+00:00",
-  "clv": -0.20227
+  "clv": -0.20227,
+  "result": "LOSE",
+  "payout": 0.0,
+  "profit": -1450.0,
+  "settled_at": "2026-12-16T21:05:04.221658+00:00",
+  "settled_by": "tippmix"
  },
  {
   "id": "e17ebbf4f4",
@@ -14326,7 +14331,7 @@
  {
   "id": "f15c5c151b",
   "placed_at": "2026-12-16T16:21:32.726212+00:00",
-  "status": "open",
+  "status": "settled",
   "exec_status": "ok",
   "fixture_id": "pin:1641925130",
   "sport": "Soccer",
@@ -14367,12 +14372,17 @@
   "closing_fair_odds": 2.602,
   "closing_sharp_odds": 2.39,
   "closing_at": "2026-12-16T17:38:59.527195+00:00",
-  "clv": -0.13533
+  "clv": -0.13533,
+  "result": "LOSE",
+  "payout": 0.0,
+  "profit": -1100.0,
+  "settled_at": "2026-12-16T21:05:04.221658+00:00",
+  "settled_by": "tippmix"
  },
  {
   "id": "87b9daadfb",
   "placed_at": "2026-12-16T16:27:47.968066+00:00",
-  "status": "open",
+  "status": "settled",
   "exec_status": "ok",
   "fixture_id": "pin:1641970009",
   "sport": "Ice Hockey",
@@ -14413,7 +14423,12 @@
   "closing_fair_odds": 1.965,
   "closing_sharp_odds": 1.84,
   "closing_at": "2026-12-16T17:38:59.527195+00:00",
-  "clv": -0.00258
+  "clv": -0.00258,
+  "result": "WIN",
+  "payout": 2254.0,
+  "profit": 1104.0,
+  "settled_at": "2026-12-16T21:05:04.221658+00:00",
+  "settled_by": "tippmix"
  },
  {
   "id": "6fb67b4e18",
@@ -14995,7 +15010,7 @@
   "closing_fair_prob": 0.22148,
   "closing_fair_odds": 4.515,
   "closing_sharp_odds": 4.05,
-  "closing_at": "2026-12-16T20:45:04.220576+00:00",
+  "closing_at": "2026-12-16T21:05:04.221658+00:00",
   "clv": -0.03657
  }
 ]
