@@ -19,7 +19,9 @@ async def main():
         await pg.screenshot(path="dom_before.png")
         out["title"] = await pg.title()
         # odds-gombok (a Playwright-lokátor a shadow DOM-on is átlát)
-        loc = pg.locator("text=/^\\s*\\d+,\\d{2}\\s*$/")
+        fr = next((f for f in pg.frames if "sports2." in f.url), pg.main_frame)
+        out["frames"] = [f.url[:160] for f in pg.frames]
+        loc = fr.locator("text=/^\\s*\\d+,\\d{2}\\s*$/")
         n = await loc.count(); out["n_odds"] = n
         info = []
         for i in range(min(n, 6)):
@@ -30,6 +32,9 @@ async def main():
         try:
             await loc.nth(0).click(timeout=5000); await pg.wait_for_timeout(3000)
             out["after_click_url"] = pg.url
+            out["frame_url_after"] = fr.url
+            out["frame_storage"] = await fr.evaluate("() => Object.fromEntries(Object.keys(localStorage).map(k=>[k, localStorage.getItem(k).slice(0,1500)]))")
+            out["frame_session"] = await fr.evaluate("() => Object.fromEntries(Object.keys(sessionStorage).map(k=>[k, sessionStorage.getItem(k).slice(0,1500)]))")
             out["storage"] = await pg.evaluate("() => Object.fromEntries(Object.keys(localStorage).map(k=>[k, localStorage.getItem(k).slice(0,1500)]))")
             out["session"] = await pg.evaluate("() => Object.fromEntries(Object.keys(sessionStorage).map(k=>[k, sessionStorage.getItem(k).slice(0,1500)]))")
             out["cookies"] = [c["name"] for c in await pg.context.cookies()]
