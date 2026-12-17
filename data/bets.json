@@ -13807,11 +13807,11 @@
   "expected_profit": 17.9,
   "exec_checked_at": "2026-12-16T09:43:15.553683+00:00",
   "exec_odds": 1.4,
-  "closing_fair_prob": 0.74701,
-  "closing_fair_odds": 1.339,
-  "closing_sharp_odds": 1.2933,
-  "closing_at": "2026-12-17T15:07:32.250599+00:00",
-  "clv": 0.04582
+  "closing_fair_prob": 0.75171,
+  "closing_fair_odds": 1.33,
+  "closing_sharp_odds": 1.2857,
+  "closing_at": "2026-12-17T15:47:32.252562+00:00",
+  "clv": 0.0524
  },
  {
   "id": "aac797edd0",
@@ -14481,11 +14481,11 @@
   "channel": "classic",
   "exec_checked_at": "2026-12-16T17:08:50.053400+00:00",
   "exec_odds": 1.2,
-  "closing_fair_prob": 0.81484,
-  "closing_fair_odds": 1.227,
-  "closing_sharp_odds": 1.1934,
-  "closing_at": "2026-12-17T15:07:32.250599+00:00",
-  "clv": -0.02219
+  "closing_fair_prob": 0.8114,
+  "closing_fair_odds": 1.232,
+  "closing_sharp_odds": 1.1984,
+  "closing_at": "2026-12-17T15:47:32.252562+00:00",
+  "clv": -0.02632
  },
  {
   "id": "cb0873fa1d",
@@ -15143,7 +15143,7 @@
   "closing_fair_prob": 0.36501,
   "closing_fair_odds": 2.74,
   "closing_sharp_odds": 2.45,
-  "closing_at": "2026-12-17T15:27:32.251182+00:00",
+  "closing_at": "2026-12-17T15:47:32.252562+00:00",
   "clv": -0.09842
  },
  {
@@ -15189,7 +15189,7 @@
   "closing_fair_prob": 0.75813,
   "closing_fair_odds": 1.319,
   "closing_sharp_odds": 1.2825,
-  "closing_at": "2026-12-17T15:27:32.251182+00:00",
+  "closing_at": "2026-12-17T15:47:32.252562+00:00",
   "clv": 0.02347
  },
  {
@@ -15412,10 +15412,52 @@
   "expected_profit": 105.02,
   "exec_checked_at": "2026-12-17T13:12:22.150245+00:00",
   "exec_odds": 1.47,
-  "closing_fair_prob": 0.64577,
-  "closing_fair_odds": 1.549,
+  "closing_fair_prob": 0.64516,
+  "closing_fair_odds": 1.55,
   "closing_sharp_odds": 1.5102,
-  "closing_at": "2026-12-17T15:07:32.250599+00:00",
-  "clv": -0.05072
+  "closing_at": "2026-12-17T15:47:32.252562+00:00",
+  "clv": -0.05162
+ },
+ {
+  "id": "cc5d9cebe0",
+  "placed_at": "2026-12-17T15:47:32.252562+00:00",
+  "status": "open",
+  "exec_status": "ok",
+  "fixture_id": "pin:1642029281",
+  "sport": "Ice Hockey",
+  "tournament": "PWHL, női",
+  "home": "Minnesota",
+  "away": "Vancouver",
+  "start": "2026-12-18T00:00:00Z",
+  "label": "Gólszám 4.5: Több",
+  "band": "1.80–2.10",
+  "stake": 1900,
+  "signal_odds": 1.97,
+  "signal_ev": 0.05971,
+  "link": "https://www.tippmix.hu/",
+  "tm_id": 5657580,
+  "tm_url": "https://www.tippmix.hu/",
+  "cl_id": 5657580,
+  "market_id": 1522,
+  "market": "Total 4.5",
+  "outcome_id": 1522,
+  "outcome": "Over",
+  "odds": 1.97,
+  "sharp_odds": 1.7519,
+  "fair_prob": 0.53792,
+  "fair_odds": 1.859,
+  "ev": 0.05971,
+  "sharp_overround": 1.0683,
+  "line": 4.5,
+  "mtype": "totals",
+  "ref": "Pinnacle",
+  "steam": null,
+  "trigger": "normál",
+  "tm_tip": "Gólszám 4,5 → Több, mint 4,5 (esemény-kód 11751, tipp 2)",
+  "min_odds": 1.88,
+  "expected_profit": 113.45,
+  "channel": "classic",
+  "exec_checked_at": "2026-12-17T15:52:28.003316+00:00",
+  "exec_odds": 1.97
  }
 ]
