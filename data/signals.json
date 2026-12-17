@@ -16212,11 +16212,11 @@
   "band": "1.30–1.50",
   "trigger": "normál",
   "bet": true,
-  "closing_fair_prob": 0.73569,
-  "closing_fair_odds": 1.359,
-  "closing_sharp_odds": 1.3115,
-  "closing_at": "2026-12-17T11:26:42.132089+00:00",
-  "clv": 0.03733
+  "closing_fair_prob": 0.73625,
+  "closing_fair_odds": 1.358,
+  "closing_sharp_odds": 1.311,
+  "closing_at": "2026-12-17T13:07:15.325040+00:00",
+  "clv": 0.03811
  },
  {
   "fixture_id": "pin:1642041634",
@@ -16922,7 +16922,12 @@
   "ev": 0.05778,
   "band": "1.80–2.10",
   "trigger": "normál",
-  "bet": false
+  "bet": false,
+  "closing_fair_prob": 0.5812,
+  "closing_fair_odds": 1.721,
+  "closing_sharp_odds": 1.621,
+  "closing_at": "2026-12-17T13:07:15.325040+00:00",
+  "clv": 0.05778
  },
  {
   "fixture_id": "pin:1642277588",
@@ -16938,6 +16943,28 @@
   "fair_prob": 0.41167,
   "ev": 0.09504,
   "band": "2.50–5.00",
+  "trigger": "normál",
+  "bet": true,
+  "closing_fair_prob": 0.41167,
+  "closing_fair_odds": 2.429,
+  "closing_sharp_odds": 2.2,
+  "closing_at": "2026-12-17T13:07:15.325040+00:00",
+  "clv": 0.09504
+ },
+ {
+  "fixture_id": "pin:1641979881",
+  "market_id": 1056,
+  "outcome_id": 1057,
+  "first_at": "2026-12-17T13:07:15.325040+00:00",
+  "start": "2026-12-17T20:00:00Z",
+  "home": "Jablonec",
+  "away": "Iberia 1999",
+  "tournament": "KL, csoportkör",
+  "label": "Ázsiai hendikep: Iberia 1999 (+2)",
+  "odds": 1.47,
+  "fair_prob": 0.71068,
+  "ev": 0.04469,
+  "band": "1.30–1.50",
   "trigger": "normál",
   "bet": true
  }
