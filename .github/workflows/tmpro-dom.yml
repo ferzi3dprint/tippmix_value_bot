@@ -13,7 +13,8 @@ jobs:
         with: {python-version: "3.12"}
       - run: pip install -q playwright && python -m playwright install --with-deps chromium
       - run: python tools/tmpro_dom.py "${{ inputs.url }}"
+      - run: python tools/test_userscript.py "${{ inputs.url }}" || true
       - run: |
           git config user.name bot; git config user.email bot@users.noreply.github.com
-          git checkout --orphan tmp-tmpro-dom; git rm -rfq --cached . ; git add -f dom_report.json dom_*.png
+          git checkout --orphan tmp-tmpro-dom; git rm -rfq --cached . ; git add -f dom_report.json dom_*.png us_report.json us_after.png || true
           git commit -qm dom; git push -f origin tmp-tmpro-dom
