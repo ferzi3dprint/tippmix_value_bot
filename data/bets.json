@@ -15464,16 +15464,16 @@
   "channel": "classic",
   "exec_checked_at": "2026-12-17T15:52:28.003316+00:00",
   "exec_odds": 1.97,
-  "closing_fair_prob": 0.53344,
-  "closing_fair_odds": 1.875,
-  "closing_sharp_odds": 1.7634,
-  "closing_at": "2026-12-17T22:08:22.083470+00:00",
-  "clv": 0.05089
+  "closing_fair_prob": 0.5335,
+  "closing_fair_odds": 1.874,
+  "closing_sharp_odds": 1.763,
+  "closing_at": "2026-12-17T22:28:22.083273+00:00",
+  "clv": 0.051
  },
  {
   "id": "b2975dc200",
   "placed_at": "2026-12-17T17:18:22.076674+00:00",
-  "status": "open",
+  "status": "settled",
   "exec_status": "ok",
   "fixture_id": "pin:1642016065",
   "sport": "Basketball",
@@ -15516,7 +15516,12 @@
   "closing_fair_odds": 1.973,
   "closing_sharp_odds": 1.8475,
   "closing_at": "2026-12-17T18:53:22.078595+00:00",
-  "clv": -0.0727
+  "clv": -0.0727,
+  "result": "WIN",
+  "payout": 3568.5,
+  "profit": 1618.5,
+  "settled_at": "2026-12-17T22:28:22.083273+00:00",
+  "settled_by": "tippmix"
  },
  {
   "id": "a8168566b5",
@@ -15695,11 +15700,11 @@
   "expected_profit": 220.95,
   "exec_checked_at": "2026-12-17T21:13:13.335588+00:00",
   "exec_odds": 1.69,
-  "closing_fair_prob": 0.56845,
-  "closing_fair_odds": 1.759,
-  "closing_sharp_odds": 1.6623,
-  "closing_at": "2026-12-17T22:08:22.083470+00:00",
-  "clv": -0.03931
+  "closing_fair_prob": 0.56457,
+  "closing_fair_odds": 1.771,
+  "closing_sharp_odds": 1.671,
+  "closing_at": "2026-12-17T22:28:22.083273+00:00",
+  "clv": -0.04587
  },
  {
   "id": "95e50a1769",
@@ -15742,10 +15747,10 @@
   "expected_profit": 52.73,
   "exec_checked_at": "2026-12-17T21:52:57.884855+00:00",
   "exec_odds": 2.31,
-  "closing_fair_prob": 0.45573,
-  "closing_fair_odds": 2.194,
-  "closing_sharp_odds": 2.03,
-  "closing_at": "2026-12-17T22:08:22.083470+00:00",
-  "clv": 0.05273
+  "closing_fair_prob": 0.44419,
+  "closing_fair_odds": 2.251,
+  "closing_sharp_odds": 2.08,
+  "closing_at": "2026-12-17T22:28:22.083273+00:00",
+  "clv": 0.02607
  }
 ]
