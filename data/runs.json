@@ -1,314 +1,5 @@
 [
  {
-  "time": "2026-12-16T19:14:22.347081+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 1,
-  "live_ref": {
-   "kit": {
-    "pinnodds:Soccer": 507
-   },
-   "pinnfeed": {
-    "soccer": 595,
-    "tennis": 164,
-    "paired": 0
-   },
-   "live_fixtures": 261
-  },
-  "top_ev": [
-   "+2.3% Coleraine FC – Carrick Rangers · 1X2: Coleraine FC győz @1.31 (fair 1.28)",
-   "+0.8% Larne – Limavady Utd. · 1X2: Larne győz @1.15 (fair 1.141)",
-   "+0.8% PSV – Vitesse · 1X2: PSV győz @1.07 (fair 1.062)",
-   "-0.2% Coleraine FC – Carrick Rangers · Ázsiai hendikep: Coleraine FC (-1) @1.41 (fair 1.412)",
-   "-0.2% PSV – Vitesse · Ázsiai hendikep: Vitesse (+3.5) @1.59 (fair 1.594)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 2,
-  "fast": true,
-  "fixtures_checked": 34,
-  "fixtures_both": 24,
-  "rejected_mismatch": 0,
-  "candidates": 1,
-  "steam_fixtures": 0,
-  "classic_checked": 21,
-  "classic_candidates": 3,
-  "top_ev_classic": [
-   "+4.4% PSV – Vitesse · Gólszám 5: Kevesebb @1.64 (fair 1.571)",
-   "+3.9% PSV – Vitesse · Gólszám 4.75: Kevesebb @1.81 (fair 1.741)",
-   "+3.7% PSV – Vitesse · Gólszám 4: Kevesebb @2.54 (fair 2.45)",
-   "+3.6% PSV – Vitesse · Gólszám 5.25: Kevesebb @1.54 (fair 1.487)",
-   "+3.4% PSV – Vitesse · Gólszám 4.25: Kevesebb @2.19 (fair 2.118)"
-  ],
-  "snapshots": 53,
-  "placed": 1,
-  "not_executable": 1,
-  "api_calls": 3,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-16T19:19:22.347069+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {
-    "pinnapi:Basketball": 253
-   },
-   "pinnfeed": {
-    "soccer": 594,
-    "tennis": 164,
-    "paired": 0
-   },
-   "live_fixtures": 261
-  },
-  "top_ev": [
-   "+2.4% AFC Whyteleafe – Burgess Hill Town · Ázsiai hendikep: Burgess Hill Town (-0) @2.03 (fair 1.982)",
-   "+1.6% Coleraine FC – Carrick Rangers · 1X2: Coleraine FC győz @1.3 (fair 1.28)",
-   "+1.0% PSV – Vitesse · 1X2: PSV győz @1.08 (fair 1.07)",
-   "+0.8% Larne – Limavady Utd. · 1X2: Larne győz @1.15 (fair 1.141)",
-   "-0.4% Manchester City – Austria Wien · 1X2: Manchester City győz @1.03 (fair 1.035)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 2,
-  "fast": true,
-  "fixtures_checked": 34,
-  "fixtures_both": 24,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 21,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-0.5% Arosa SC – Atl. Madrid · Gólszám 5.5: Kevesebb @1.22 (fair 1.227)",
-   "-0.8% Sporting CP – Atletico CP · Gólszám 4.5: Kevesebb @1.4 (fair 1.412)",
-   "-1.4% Manchester City – Austria Wien · 1X2: Manchester City győz @1.02 (fair 1.035)",
-   "-1.5% Roma – Real Madrid · Gólszám 4.5: Kevesebb @1.44 (fair 1.462)",
-   "-1.6% Coleraine FC – Carrick Rangers · 1X2: Coleraine FC győz @1.26 (fair 1.28)"
-  ],
-  "snapshots": 53,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-16T19:24:22.347402+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "boosts": 0,
-  "kit_prefetch": {},
-  "classic": {
-   "events": 300,
-   "paired": 129,
-   "classic_only": 19
-  },
-  "tippmix_matches": 725,
-  "pinnacle_fixtures": 1048,
-  "paired": 256,
-  "by_sport": {
-   "Soccer": [
-    124,
-    83
-   ],
-   "Tennis": [
-    167,
-    7
-   ],
-   "Basketball": [
-    154,
-    123
-   ],
-   "Ice Hockey": [
-    50,
-    43
-   ],
-   "Handball": [
-    9,
-    0
-   ],
-   "Volleyball": [
-    28,
-    0
-   ],
-   "Table Tennis": [
-    26,
-    0
-   ],
-   "Cricket": [
-    25,
-    0
-   ],
-   "Badminton": [
-    0,
-    0
-   ],
-   "Darts": [
-    11,
-    0
-   ],
-   "Futsal": [
-    5,
-    0
-   ],
-   "Waterpolo": [
-    16,
-    0
-   ],
-   "ESport Counter-Strike": [
-    13,
-    0
-   ],
-   "ESport Dota": [
-    1,
-    0
-   ],
-   "ESport League of Legends": [
-    0,
-    0
-   ],
-   "eSoccer": [
-    85,
-    0
-   ],
-   "eBasketball": [
-    11,
-    0
-   ],
-   "American Football": [
-    0,
-    0
-   ],
-   "Boxing": [
-    0,
-    0
-   ],
-   "MMA": [
-    0,
-    0
-   ],
-   "Snooker": [
-    0,
-    0
-   ],
-   "Rugby": [
-    0,
-    0
-   ],
-   "Aussie Rules": [
-    0,
-    0
-   ],
-   "Squash": [
-    0,
-    0
-   ],
-   "Baseball": [
-    0,
-    0
-   ],
-   "Beach Volley": [
-    0,
-    0
-   ],
-   "Bandy": [
-    0,
-    0
-   ],
-   "Floorball": [
-    0,
-    0
-   ]
-  },
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "soccer": 594,
-    "tennis": 164,
-    "paired": 0
-   },
-   "live_fixtures": 212
-  },
-  "top_ev": [
-   "+2.0% PSV – Vitesse · 1X2: PSV győz @1.09 (fair 1.069)",
-   "+1.6% Coleraine FC – Carrick Rangers · 1X2: Coleraine FC győz @1.3 (fair 1.28)",
-   "-0.1% Larne – Limavady Utd. · 1X2: Larne győz @1.14 (fair 1.141)",
-   "-0.3% Arosa SC – Atl. Madrid · 1X2: Atl. Madrid győz @1.08 (fair 1.083)",
-   "-0.4% Manchester City – Austria Wien · 1X2: Manchester City győz @1.03 (fair 1.035)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 2,
-  "fast": false,
-  "fixtures_checked": 106,
-  "fixtures_both": 27,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 63,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-0.5% Arosa SC – Atl. Madrid · Gólszám 5.5: Kevesebb @1.22 (fair 1.227)",
-   "-0.8% Sporting CP – Atletico CP · Gólszám 4.5: Kevesebb @1.4 (fair 1.412)",
-   "-1.4% Manchester City – Austria Wien · 1X2: Manchester City győz @1.02 (fair 1.035)",
-   "-1.5% Roma – Real Madrid · Gólszám 4.5: Kevesebb @1.44 (fair 1.462)",
-   "-1.6% Coleraine FC – Carrick Rangers · 1X2: Coleraine FC győz @1.26 (fair 1.28)"
-  ],
-  "replayed": 0,
-  "replay_due": 0,
-  "replay_bets": 0,
-  "snapshots": 0,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 3,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-16T19:29:22.347508+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {
-    "pinnodds:Ice Hockey": 188
-   },
-   "pinnfeed": {
-    "soccer": 594,
-    "tennis": 165,
-    "paired": 0
-   },
-   "live_fixtures": 255
-  },
-  "top_ev": [
-   "-0.2% Arosa SC – Atl. Madrid · 1X2: Atl. Madrid győz @1.08 (fair 1.082)",
-   "-0.4% Manchester City – Austria Wien · 1X2: Manchester City győz @1.03 (fair 1.035)",
-   "-0.7% Arosa SC – Atl. Madrid · Gólszám 2.5: Több @1.26 (fair 1.269)",
-   "-0.8% Roma – Real Madrid · Gólszám 4.5: Kevesebb @1.45 (fair 1.462)",
-   "-1.4% Sporting CP – Atletico CP · Gólszám 5.5: Kevesebb @1.15 (fair 1.166)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 2,
-  "fast": true,
-  "fixtures_checked": 24,
-  "fixtures_both": 18,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 18,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-0.5% Arosa SC – Atl. Madrid · Gólszám 5.5: Kevesebb @1.22 (fair 1.227)",
-   "-0.8% Sporting CP – Atletico CP · Gólszám 4.5: Kevesebb @1.4 (fair 1.412)",
-   "-1.4% Manchester City – Austria Wien · 1X2: Manchester City győz @1.02 (fair 1.035)",
-   "-1.5% Roma – Real Madrid · Gólszám 4.5: Kevesebb @1.44 (fair 1.462)",
-   "-1.8% PSV – Vitesse · Gólszám 5.25: Kevesebb @1.46 (fair 1.487)"
-  ],
-  "snapshots": 24,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-16T19:34:22.347499+00:00",
   "mode": "hu",
   "settled": 0,
@@ -22326,6 +22017,313 @@
    "-1.4% Ammanford – Barry Town · Gólszám 3: Kevesebb @1.82 (fair 1.846)",
    "-1.9% Benfica – Tondela · Gólszám 2.5: Több @1.28 (fair 1.305)",
    "-2.2% Flint Town United – Trefelin · Gólszám 3.5: Kevesebb @1.46 (fair 1.493)"
+  ],
+  "replayed": 0,
+  "replay_due": 0,
+  "replay_bets": 0,
+  "snapshots": 0,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-17T19:53:22.079731+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "soccer": 832,
+    "tennis": 76,
+    "paired": 0
+   },
+   "live_fixtures": 224
+  },
+  "top_ev": [
+   "-1.0% Benfica – Tondela · Gólszám 3.25: Több @1.6 (fair 1.616)",
+   "-1.1% Benfica – Tondela · 1X2: Benfica győz @1.08 (fair 1.092)",
+   "-1.5% Benfica – Tondela · Gólszám 5.5: Kevesebb @1.18 (fair 1.197)",
+   "-1.9% Benfica – Tondela · Gólszám 2.5: Több @1.28 (fair 1.305)",
+   "-2.3% Benfica – Tondela · Gólszám 4.5: Kevesebb @1.45 (fair 1.484)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 4,
+  "fixtures_both": 2,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 2,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-1.9% Benfica – Tondela · Gólszám 2.5: Több @1.28 (fair 1.305)",
+   "-2.3% Benfica – Tondela · Ázsiai hendikep: Benfica (-2.25) @1.63 (fair 1.669)",
+   "-2.9% Benfica – Tondela · Gólszám 3.25: Több @1.57 (fair 1.616)",
+   "-2.9% P. Boscardin Dias – G. Schenekenberg · Győztes: P. Boscardin Dias győz @1.03 (fair 1.061)",
+   "-3.0% Benfica – Tondela · 1X2: Benfica győz @1.06 (fair 1.092)"
+  ],
+  "snapshots": 4,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-17T19:58:22.079797+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "soccer": 832,
+    "tennis": 76,
+    "paired": 0
+   },
+   "live_fixtures": 224
+  },
+  "top_ev": [
+   "-1.1% Benfica – Tondela · 1X2: Benfica győz @1.08 (fair 1.092)",
+   "-1.5% Benfica – Tondela · Gólszám 5.5: Kevesebb @1.18 (fair 1.197)",
+   "-1.9% Benfica – Tondela · Gólszám 2.5: Több @1.28 (fair 1.305)",
+   "-2.3% Benfica – Tondela · Gólszám 4.5: Kevesebb @1.45 (fair 1.484)",
+   "-4.3% Xelajú MC – CSD Municipal · Ázsiai hendikep: Xelajú MC (+0.5) @1.23 (fair 1.285)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 4,
+  "fixtures_both": 2,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 2,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-1.0% Benfica – Tondela · Gólszám 4.5: Kevesebb @1.47 (fair 1.484)",
+   "-1.5% Benfica – Tondela · Gólszám 4.25: Kevesebb @1.56 (fair 1.583)",
+   "-2.9% P. Boscardin Dias – G. Schenekenberg · Győztes: P. Boscardin Dias győz @1.03 (fair 1.061)",
+   "-3.0% Benfica – Tondela · 1X2: Benfica győz @1.06 (fair 1.092)",
+   "-3.2% Benfica – Tondela · Gólszám 4: Kevesebb @1.68 (fair 1.735)"
+  ],
+  "snapshots": 4,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-17T20:03:22.080061+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnodds:Basketball": 441
+   },
+   "pinnfeed": {
+    "soccer": 785,
+    "tennis": 80,
+    "paired": 0
+   },
+   "live_fixtures": 256
+  },
+  "top_ev": [
+   "-0.6% Benfica – Tondela · Gólszám 5.5: Kevesebb @1.19 (fair 1.197)",
+   "-1.0% Benfica – Tondela · 1X2: Benfica győz @1.08 (fair 1.091)",
+   "-2.3% Benfica – Tondela · Gólszám 4.5: Kevesebb @1.45 (fair 1.484)",
+   "-2.7% Benfica – Tondela · Gólszám 2.5: Több @1.27 (fair 1.305)",
+   "-4.3% Xelajú MC – CSD Municipal · Ázsiai hendikep: Xelajú MC (+0.5) @1.23 (fair 1.285)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 5,
+  "fixtures_both": 2,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 2,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-1.0% Benfica – Tondela · Gólszám 4.5: Kevesebb @1.47 (fair 1.484)",
+   "-1.5% Benfica – Tondela · Gólszám 4.25: Kevesebb @1.56 (fair 1.583)",
+   "-2.9% Benfica – Tondela · 1X2: Benfica győz @1.06 (fair 1.091)",
+   "-3.2% Benfica – Tondela · Gólszám 4: Kevesebb @1.68 (fair 1.735)",
+   "-5.9% Benfica – Tondela · Ázsiai hendikep: Benfica (-2.25) @1.57 (fair 1.669)"
+  ],
+  "snapshots": 5,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-17T20:08:22.080136+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "boosts": 0,
+  "kit_prefetch": {},
+  "classic": {
+   "events": 330,
+   "paired": 159,
+   "classic_only": 16
+  },
+  "tippmix_matches": 852,
+  "pinnacle_fixtures": 1427,
+  "paired": 338,
+  "by_sport": {
+   "Soccer": [
+    184,
+    101
+   ],
+   "Tennis": [
+    129,
+    19
+   ],
+   "Basketball": [
+    163,
+    124
+   ],
+   "Ice Hockey": [
+    100,
+    90
+   ],
+   "Handball": [
+    21,
+    0
+   ],
+   "Volleyball": [
+    33,
+    0
+   ],
+   "Table Tennis": [
+    50,
+    0
+   ],
+   "Cricket": [
+    35,
+    3
+   ],
+   "Badminton": [
+    0,
+    0
+   ],
+   "Darts": [
+    21,
+    0
+   ],
+   "Futsal": [
+    3,
+    0
+   ],
+   "Waterpolo": [
+    4,
+    0
+   ],
+   "ESport Counter-Strike": [
+    12,
+    0
+   ],
+   "ESport Dota": [
+    1,
+    0
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    84,
+    0
+   ],
+   "eBasketball": [
+    12,
+    0
+   ],
+   "American Football": [
+    0,
+    1
+   ],
+   "Boxing": [
+    0,
+    0
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    0
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    0,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    0,
+    0
+   ]
+  },
+  "live_ref": {
+   "kit": {
+    "pinnapi:American Football": 53
+   },
+   "pinnfeed": {
+    "soccer": 785,
+    "tennis": 80,
+    "paired": 0
+   },
+   "live_fixtures": 244
+  },
+  "top_ev": [
+   "-1.0% Benfica – Tondela · 1X2: Benfica győz @1.08 (fair 1.091)",
+   "-1.5% Benfica – Tondela · Gólszám 5.5: Kevesebb @1.18 (fair 1.197)",
+   "-2.3% Benfica – Tondela · Gólszám 4.5: Kevesebb @1.45 (fair 1.484)",
+   "-2.7% Benfica – Tondela · Gólszám 2.5: Több @1.27 (fair 1.305)",
+   "-4.0% Hapoel Afula – Maccabi Achi Názáret · Ázsiai hendikep: Hapoel Afula (+0) @1.44 (fair 1.501)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 6,
+  "fast": false,
+  "fixtures_checked": 99,
+  "fixtures_both": 22,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 23,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-1.0% Benfica – Tondela · Gólszám 4.5: Kevesebb @1.47 (fair 1.484)",
+   "-1.5% Benfica – Tondela · Gólszám 4.25: Kevesebb @1.56 (fair 1.583)",
+   "-1.6% Olympique Akbou – ES Setif · Gólszám 2.25: Kevesebb @1.37 (fair 1.392)",
+   "-2.1% Olympique Akbou – ES Setif · Gólszám 2: Kevesebb @1.48 (fair 1.511)",
+   "-2.3% Indiana – Portland · Hendikep (hosszabbítással): Indiana (+4.5) @1.63 (fair 1.668)"
   ],
   "replayed": 0,
   "replay_due": 0,
