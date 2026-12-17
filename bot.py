@@ -286,8 +286,9 @@ def place(cands, bets, cfg, now, tours, channel="pro"):
              "label": outcome_label(fx, c), "band": odds_band(c["odds"]), "stake": stake,
              "signal_odds": c["odds"], "signal_ev": c["ev"], "link": fx.get("tm_url") or so.get("fixturePath"), "tm_id": fx.get("tm_id"), "tm_url": fx.get("tm_url"), "cl_id": fx.get("cl_id"), **c}
         b["trigger"] = "steam" if c.get("steam") else "normál"
-        b["tm_tip"] = ((((so.get("markets") or {}).get(str(c["market_id"])) or {}).get("outcomes") or {})
-                       .get(str(c["outcome_id"])) or {}).get("tm")
+        _o = ((((so.get("markets") or {}).get(str(c["market_id"])) or {}).get("outcomes") or {}).get(str(c["outcome_id"])) or {})
+        b["tm_tip"] = _o.get("tm")
+        b["tm_ids"] = _o.get("tm_ids")      # egykattintásos szelvény: a Tippmixpro kimenetel/ajánlat azonosítója
         b["min_odds"] = round((1 + (cfg.get("execution") or {}).get("min_ev_after_move", 0.01)) / c["fair_prob"], 2)
         b["expected_profit"] = round(stake * c["ev"], 2)
         if channel != "pro":

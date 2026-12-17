@@ -48,6 +48,10 @@ def bet_card(b, cfg):
     if classic:
         url = f"https://www.tippmix.hu/esemeny?id={b['tm_id']}" if b.get("tm_id") else "https://www.tippmix.hu/"
         buttons = [("🎰 Esemény megnyitása a tippmix.hu-n", url)]
+    elif b.get("tm_url") and b.get("tm_ids"):
+        # egy kattintás: a Ferzi-szelvény bővítmény a linkből a szelvényre teszi a tippet és beírja a tétet
+        one = f"{b['tm_url']}#ferzi={b['tm_ids']}&tet={int(b['stake'])}&odds={b.get('min_odds') or ''}"
+        buttons = [("⚡ Szelvényre teszi (1 kattintás)", one), ("🟢 Meccs megnyitása", b["tm_url"])]
     elif b.get("tm_url"):
         buttons = [("🟢 Meccs megnyitása a Tippmixpro-n", b["tm_url"])]
     else:

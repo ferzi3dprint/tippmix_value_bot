@@ -221,7 +221,7 @@ def parse_markets(recs, match, names=None):
         if not kind or m.get("isClosed") or m.get("isAvailable") is False:
             continue
         line = float(m["paramFloat1"]) if kind == "ou" and m.get("paramFloat1") is not None else 0.0
-        prices, tip_names = {}, {}
+        prices, tip_names, tip_ids = {}, {}, {}
         for oid in rel.get(m["id"], []):
             o, b = outcomes.get(oid), offers.get(oid)
             if not o or not b or not b.get("odds"):
@@ -251,12 +251,14 @@ def parse_markets(recs, match, names=None):
                 prices[key] = float(b["odds"])
                 if names is not None:
                     tip_names[key] = f"{m.get('name')} → {str(o.get('translatedName') or o.get('name') or '').strip()}"
+                    tip_ids[key] = f"{oid},{b.get('id') or ''}"   # Tippmixpro kimenetel- és ajánlat-azonosító (egykattintásos szelvényhez)
         if kind == "ah" and not ("home" in prices and "away" in prices):
             continue        # hendikepnél csak teljes pár (a vonalat a hazai kimenetel adja)
         if prices:
             out[(kind, line)] = prices
             if names is not None:
                 names[(kind, line)] = tip_names
+                names[("ids", kind, line)] = tip_ids
     return out
 
 
@@ -337,5 +339,6 @@ def to_op_book(tm_markets, sport, index, names=None):
         mid, outs = hit
         markets[str(mid)] = {"marketActive": True, "outcomes": {
             str(outs[k]): {"players": {"0": {"price": p, "active": True}},
-                           "tm": ((names or {}).get((kind, line)) or {}).get(k)} for k, p in prices.items() if k in outs}}
+                           "tm": ((names or {}).get((kind, line)) or {}).get(k),
+                           "tm_ids": ((names or {}).get(("ids", kind, line)) or {}).get(k)} for k, p in prices.items() if k in outs}}
     return {"bookmakerIsActive": True, "suspended": False, "markets": markets}
