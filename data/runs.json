@@ -1,311 +1,5 @@
 [
  {
-  "time": "2026-12-16T22:55:32.628778+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "soccer": 596,
-    "tennis": 174,
-    "paired": 0
-   },
-   "live_fixtures": 176
-  },
-  "top_ev": [
-   "-3.5% Atl. Bucaramanga – Independiente Santa Fe · Gólszám 2.75: Több @2.05 (fair 2.123)",
-   "-6.9% Atl. Bucaramanga – Independiente Santa Fe · 1X2: Atl. Bucaramanga győz @2.16 (fair 2.319)",
-   "-8.8% Atl. Bucaramanga – Independiente Santa Fe · 1X2: Döntetlen @3.3 (fair 3.618)",
-   "-9.3% Atl. Bucaramanga – Independiente Santa Fe · 1X2: Independiente Santa Fe győz @3.1 (fair 3.42)",
-   "-10.1% Atl. Bucaramanga – Independiente Santa Fe · Ázsiai hendikep: Independiente Santa Fe (+0.25) @1.79 (fair 1.991)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 53,
-  "fixtures_both": 2,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 29,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "+2.3% La Union Formosa – Quimsa · Hendikep (hosszabbítással): La Union Formosa (+5.5) @1.74 (fair 1.7)",
-   "-2.4% La Union Formosa – Quimsa · Összpontszám (hosszabbítással) 161.5: Kevesebb @1.8 (fair 1.845)",
-   "-2.6% La Union Formosa – Quimsa · Győztes (hosszabbítással): La Union Formosa győz @2.55 (fair 2.618)",
-   "-2.7% Tennessee Chattanooga Mocs – South Carolina State University Bulldogs · Győztes (hosszabbítással): Tennessee Chattanooga Mocs győz @1.08 (fair 1.11)",
-   "-2.9% Western Kentucky Hilltoppers – Lipscomb Bison · Győztes (hosszabbítással): Western Kentucky Hilltoppers győz @1.04 (fair 1.071)"
-  ],
-  "snapshots": 54,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-16T23:00:32.628759+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {
-    "pinnapi:Ice Hockey": 238,
-    "pinnodds:Cricket": 7
-   },
-   "pinnfeed": {
-    "soccer": 595,
-    "tennis": 172,
-    "paired": 0
-   },
-   "live_fixtures": 224
-  },
-  "top_ev": [
-   "-1.4% Medicine Hat Tigers – Kamloops Blazers · 1X2 (rendes játékidő): Kamloops Blazers győz @4.45 (fair 4.514)",
-   "-3.5% Atl. Bucaramanga – Independiente Santa Fe · Gólszám 2.75: Több @2.05 (fair 2.123)",
-   "-4.8% Boston – Montreal · 1X2 (rendes játékidő): Döntetlen @3.4 (fair 3.57)",
-   "-4.9% Boston – Montreal · Győztes (hosszabbítással): Montreal győz @1.66 (fair 1.745)",
-   "-5.6% Sudbury Wolves – Guelph Storm · 1X2 (rendes játékidő): Sudbury Wolves győz @5.25 (fair 5.559)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 61,
-  "fixtures_both": 11,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 38,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "+2.3% La Union Formosa – Quimsa · Hendikep (hosszabbítással): La Union Formosa (+5.5) @1.74 (fair 1.7)",
-   "-1.4% Boston – Montreal · Győztes (hosszabbítással): Montreal győz @1.72 (fair 1.745)",
-   "-2.0% Boston – Montreal · 1X2 (rendes játékidő): Döntetlen @3.5 (fair 3.57)",
-   "-2.4% La Union Formosa – Quimsa · Összpontszám (hosszabbítással) 161.5: Kevesebb @1.8 (fair 1.845)",
-   "-2.6% La Union Formosa – Quimsa · Győztes (hosszabbítással): La Union Formosa győz @2.55 (fair 2.618)"
-  ],
-  "snapshots": 62,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-16T23:05:32.628843+00:00",
-  "mode": "hu",
-  "settled": 4,
-  "rechecked": 0,
-  "boosts": 0,
-  "kit_prefetch": {},
-  "classic": {
-   "events": 238,
-   "paired": 102,
-   "classic_only": 19
-  },
-  "tippmix_matches": 969,
-  "pinnacle_fixtures": 1125,
-  "paired": 435,
-  "by_sport": {
-   "Soccer": [
-    195,
-    124
-   ],
-   "Tennis": [
-    210,
-    25
-   ],
-   "Basketball": [
-    202,
-    156
-   ],
-   "Ice Hockey": [
-    137,
-    123
-   ],
-   "Handball": [
-    20,
-    0
-   ],
-   "Volleyball": [
-    20,
-    0
-   ],
-   "Table Tennis": [
-    29,
-    0
-   ],
-   "Cricket": [
-    55,
-    7
-   ],
-   "Badminton": [
-    0,
-    0
-   ],
-   "Darts": [
-    26,
-    0
-   ],
-   "Futsal": [
-    4,
-    0
-   ],
-   "Waterpolo": [
-    8,
-    0
-   ],
-   "ESport Counter-Strike": [
-    21,
-    0
-   ],
-   "ESport Dota": [
-    5,
-    0
-   ],
-   "ESport League of Legends": [
-    0,
-    0
-   ],
-   "eSoccer": [
-    29,
-    0
-   ],
-   "eBasketball": [
-    8,
-    0
-   ],
-   "American Football": [
-    0,
-    0
-   ],
-   "Boxing": [
-    0,
-    0
-   ],
-   "MMA": [
-    0,
-    0
-   ],
-   "Snooker": [
-    0,
-    0
-   ],
-   "Rugby": [
-    0,
-    0
-   ],
-   "Aussie Rules": [
-    0,
-    0
-   ],
-   "Squash": [
-    0,
-    0
-   ],
-   "Baseball": [
-    0,
-    0
-   ],
-   "Beach Volley": [
-    0,
-    0
-   ],
-   "Bandy": [
-    0,
-    0
-   ],
-   "Floorball": [
-    0,
-    0
-   ]
-  },
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "soccer": 596,
-    "tennis": 172,
-    "paired": 0
-   },
-   "live_fixtures": 435
-  },
-  "top_ev": [
-   "+12.1% Peterborough Petes – Niagara IceDogs · 1X2 (rendes játékidő): Niagara IceDogs győz @6.0 (fair 5.352)",
-   "+2.9% Shawinigan Cataractes – Val-d'Or Foreurs · 1X2 (rendes játékidő): Shawinigan Cataractes győz @5.75 (fair 5.588)",
-   "+0.8% Medicine Hat Tigers – Kamloops Blazers · 1X2 (rendes játékidő): Kamloops Blazers győz @4.55 (fair 4.514)",
-   "-0.3% Al-Hilal (KSA) – Abha · 1X2: Al-Hilal (KSA) győz @1.05 (fair 1.054)",
-   "-2.5% Al-Riyadh – Al-Ittihad (KSA) · 1X2: Al-Ittihad (KSA) győz @1.47 (fair 1.507)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 5,
-  "fast": false,
-  "fixtures_checked": 200,
-  "fixtures_both": 96,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 66,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "+2.3% La Union Formosa – Quimsa · Hendikep (hosszabbítással): La Union Formosa (+5.5) @1.74 (fair 1.7)",
-   "-1.4% Boston – Montreal · Győztes (hosszabbítással): Montreal győz @1.72 (fair 1.745)",
-   "-2.0% Boston – Montreal · 1X2 (rendes játékidő): Döntetlen @3.5 (fair 3.57)",
-   "-2.4% Texas Longhorns – Memphis Tigers · Győztes (hosszabbítással): Texas Longhorns győz @1.04 (fair 1.065)",
-   "-2.4% La Union Formosa – Quimsa · Összpontszám (hosszabbítással) 161.5: Kevesebb @1.8 (fair 1.845)"
-  ],
-  "replayed": 0,
-  "replay_due": 0,
-  "replay_bets": 0,
-  "snapshots": 0,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 3,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-16T23:10:32.628258+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "soccer": 596,
-    "tennis": 172,
-    "paired": 0
-   },
-   "live_fixtures": 276
-  },
-  "top_ev": [
-   "+0.8% Medicine Hat Tigers – Kamloops Blazers · 1X2 (rendes játékidő): Kamloops Blazers győz @4.55 (fair 4.514)",
-   "-3.7% Boston – Montreal · Győztes (hosszabbítással): Montreal győz @1.68 (fair 1.745)",
-   "-4.8% Boston – Montreal · 1X2 (rendes játékidő): Döntetlen @3.4 (fair 3.57)",
-   "-5.6% Sudbury Wolves – Guelph Storm · 1X2 (rendes játékidő): Sudbury Wolves győz @5.25 (fair 5.559)",
-   "-6.0% Atl. Bucaramanga – Independiente Santa Fe · 1X2: Atl. Bucaramanga győz @2.18 (fair 2.319)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 62,
-  "fixtures_both": 10,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 6,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-1.4% Boston – Montreal · Győztes (hosszabbítással): Montreal győz @1.72 (fair 1.745)",
-   "-2.0% Boston – Montreal · 1X2 (rendes játékidő): Döntetlen @3.5 (fair 3.57)",
-   "-6.2% Philadelphia – NY Rangers · Hendikep (rendes játékidő): Philadelphia (+0.5) @1.34 (fair 1.428)",
-   "-6.3% Belleville – Laval · Hendikep (rendes játékidő): Belleville (+0.5) @1.57 (fair 1.675)",
-   "-6.3% Rochester – Syracuse · Győztes (hosszabbítással): Rochester győz @1.68 (fair 1.793)"
-  ],
-  "snapshots": 62,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-16T23:15:32.629053+00:00",
   "mode": "hu",
   "settled": 0,
@@ -22296,6 +21990,312 @@
   "placed": 1,
   "not_executable": 1,
   "api_calls": 4,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-17T23:34:31.120388+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "soccer": 822,
+    "tennis": 82,
+    "paired": 0
+   },
+   "live_fixtures": 644
+  },
+  "top_ev": [
+   "-2.1% Chen Dong – Jacob Bradshaw · Játékszám 20.5: Kevesebb @1.8 (fair 1.838)",
+   "-2.3% Vignesh Gogineni – Karl Lee · Játékszám 20.5: Kevesebb @1.61 (fair 1.649)",
+   "-3.8% Maximilian Marterer – Hugo Car · Győztes: Maximilian Marterer győz @1.08 (fair 1.122)",
+   "-4.3% Yuichiro Inui – Alexander Chang · Győztes: Alexander Chang győz @1.16 (fair 1.212)",
+   "-4.4% Vignesh Gogineni – Karl Lee · Győztes: Vignesh Gogineni győz @1.14 (fair 1.192)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 37,
+  "fixtures_both": 7,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 7,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-4.3% Howard Bison – North Carolina A&T Aggies · Győztes (hosszabbítással): Howard Bison győz @1.29 (fair 1.347)",
+   "-4.6% Howard Bison – North Carolina A&T Aggies · Hendikep (hosszabbítással): Howard Bison (-6.5) @1.77 (fair 1.855)",
+   "-5.1% Houston Christian Huskies – Nicholls State Colonels · Győztes (hosszabbítással): Houston Christian Huskies győz @1.17 (fair 1.233)",
+   "-5.4% Philadelphia – Dallas · Hendikep (hosszabbítással): Dallas (+9.5) @1.69 (fair 1.786)",
+   "-6.0% Indiana – Portland · Hendikep (hosszabbítással): Indiana (+4.5) @1.54 (fair 1.638)"
+  ],
+  "snapshots": 37,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-17T23:39:31.120732+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "soccer": 823,
+    "tennis": 82,
+    "paired": 0
+   },
+   "live_fixtures": 644
+  },
+  "top_ev": [
+   "-2.1% Chen Dong – Jacob Bradshaw · Játékszám 20.5: Kevesebb @1.8 (fair 1.838)",
+   "-2.3% Vignesh Gogineni – Karl Lee · Játékszám 20.5: Kevesebb @1.61 (fair 1.649)",
+   "-3.8% Maximilian Marterer – Hugo Car · Győztes: Maximilian Marterer győz @1.08 (fair 1.122)",
+   "-4.3% Yuichiro Inui – Alexander Chang · Győztes: Alexander Chang győz @1.16 (fair 1.212)",
+   "-4.4% Vignesh Gogineni – Karl Lee · Győztes: Vignesh Gogineni győz @1.14 (fair 1.192)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 37,
+  "fixtures_both": 7,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 7,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-4.3% Howard Bison – North Carolina A&T Aggies · Győztes (hosszabbítással): Howard Bison győz @1.29 (fair 1.347)",
+   "-4.6% Howard Bison – North Carolina A&T Aggies · Hendikep (hosszabbítással): Howard Bison (-6.5) @1.77 (fair 1.855)",
+   "-5.1% Houston Christian Huskies – Nicholls State Colonels · Győztes (hosszabbítással): Houston Christian Huskies győz @1.17 (fair 1.233)",
+   "-6.0% Indiana – Portland · Hendikep (hosszabbítással): Indiana (+4.5) @1.54 (fair 1.638)",
+   "-6.4% Philadelphia – Dallas · Győztes (hosszabbítással): Philadelphia győz @1.27 (fair 1.357)"
+  ],
+  "snapshots": 37,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-17T23:44:31.120779+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "soccer": 823,
+    "tennis": 82,
+    "paired": 0
+   },
+   "live_fixtures": 640
+  },
+  "top_ev": [
+   "-2.3% Vignesh Gogineni – Karl Lee · Játékszám 20.5: Kevesebb @1.61 (fair 1.649)",
+   "-3.8% Maximilian Marterer – Hugo Car · Győztes: Maximilian Marterer győz @1.08 (fair 1.122)",
+   "-4.3% Yuichiro Inui – Alexander Chang · Győztes: Alexander Chang győz @1.16 (fair 1.212)",
+   "-4.4% Vignesh Gogineni – Karl Lee · Győztes: Vignesh Gogineni győz @1.14 (fair 1.192)",
+   "-5.0% Vignesh Gogineni – Karl Lee · Játékszám 19.5: Kevesebb @1.82 (fair 1.916)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 25,
+  "fixtures_both": 6,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 6,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-4.3% Howard Bison – North Carolina A&T Aggies · Győztes (hosszabbítással): Howard Bison győz @1.29 (fair 1.347)",
+   "-4.6% Howard Bison – North Carolina A&T Aggies · Hendikep (hosszabbítással): Howard Bison (-6.5) @1.77 (fair 1.855)",
+   "-5.1% Houston Christian Huskies – Nicholls State Colonels · Győztes (hosszabbítással): Houston Christian Huskies győz @1.17 (fair 1.233)",
+   "-6.0% Indiana – Portland · Hendikep (hosszabbítással): Indiana (+4.5) @1.54 (fair 1.638)",
+   "-6.4% Philadelphia – Dallas · Győztes (hosszabbítással): Philadelphia győz @1.27 (fair 1.357)"
+  ],
+  "snapshots": 37,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-17T23:49:31.121542+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "boosts": 0,
+  "kit_prefetch": {},
+  "classic": {
+   "events": 299,
+   "paired": 154,
+   "classic_only": 16
+  },
+  "tippmix_matches": 1400,
+  "pinnacle_fixtures": 1472,
+  "paired": 785,
+  "by_sport": {
+   "Soccer": [
+    466,
+    342
+   ],
+   "Tennis": [
+    126,
+    19
+   ],
+   "Basketball": [
+    379,
+    281
+   ],
+   "Ice Hockey": [
+    162,
+    138
+   ],
+   "Handball": [
+    60,
+    0
+   ],
+   "Volleyball": [
+    36,
+    0
+   ],
+   "Table Tennis": [
+    17,
+    0
+   ],
+   "Cricket": [
+    43,
+    4
+   ],
+   "Badminton": [
+    0,
+    0
+   ],
+   "Darts": [
+    19,
+    0
+   ],
+   "Futsal": [
+    3,
+    0
+   ],
+   "Waterpolo": [
+    15,
+    0
+   ],
+   "ESport Counter-Strike": [
+    30,
+    0
+   ],
+   "ESport Dota": [
+    4,
+    0
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    31,
+    0
+   ],
+   "eBasketball": [
+    6,
+    0
+   ],
+   "American Football": [
+    0,
+    1
+   ],
+   "Boxing": [
+    3,
+    0
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    0
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    0,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    0,
+    0
+   ]
+  },
+  "live_ref": {
+   "kit": {
+    "pinnapi:Ice Hockey": 242,
+    "pinnodds:American Football": 55
+   },
+   "pinnfeed": {
+    "soccer": 822,
+    "tennis": 82,
+    "paired": 0
+   },
+   "live_fixtures": 781
+  },
+  "top_ev": [
+   "+1.1% Tappara – KalPa · Győztes (hosszabbítással): Tappara győz @1.35 (fair 1.335)",
+   "+1.0% Zürich Lions – Bern · 1X2 (rendes játékidő): Bern győz @3.6 (fair 3.563)",
+   "-1.0% Biel – Ambri · Győztes (hosszabbítással): Ambri győz @1.88 (fair 1.899)",
+   "-1.0% Bordeaux – Anglet · Hendikep (rendes játékidő): Anglet (+3) @1.53 (fair 1.546)",
+   "-1.8% Comarch Cracovia – GKS Katowice · 1X2 (rendes játékidő): Comarch Cracovia győz @4.9 (fair 4.991)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 1,
+  "fast": false,
+  "fixtures_checked": 200,
+  "fixtures_both": 97,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 64,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-0.4% Tappara – KalPa · Győztes (hosszabbítással): Tappara győz @1.33 (fair 1.335)",
+   "-1.0% Bordeaux – Anglet · Hendikep (rendes játékidő): Anglet (+2.5) @1.9 (fair 1.919)",
+   "-2.5% Blue Devils Weiden – Düsseldorf · Hendikep (rendes játékidő): Düsseldorf (-1.5) @1.71 (fair 1.753)",
+   "-3.2% Zürich Lions – Bern · 1X2 (rendes játékidő): Bern győz @3.45 (fair 3.563)",
+   "-3.5% Blue Devils Weiden – Düsseldorf · Hendikep (rendes játékidő): Düsseldorf (-2.5) @2.25 (fair 2.332)"
+  ],
+  "replayed": 0,
+  "replay_due": 0,
+  "replay_bets": 0,
+  "snapshots": 0,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 3,
   "free_calls": 0
  }
 ]
