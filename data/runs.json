@@ -1,304 +1,5 @@
 [
  {
-  "time": "2026-12-16T10:18:20.845004+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "boosts": 0,
-  "kit_prefetch": {},
-  "classic": {
-   "events": 461,
-   "paired": 167,
-   "classic_only": 9
-  },
-  "tippmix_matches": 1046,
-  "pinnacle_fixtures": 1035,
-  "paired": 398,
-  "by_sport": {
-   "Soccer": [
-    244,
-    191
-   ],
-   "Tennis": [
-    199,
-    24
-   ],
-   "Basketball": [
-    238,
-    183
-   ],
-   "Ice Hockey": [
-    102,
-    0
-   ],
-   "Handball": [
-    42,
-    0
-   ],
-   "Volleyball": [
-    48,
-    0
-   ],
-   "Table Tennis": [
-    21,
-    0
-   ],
-   "Cricket": [
-    15,
-    0
-   ],
-   "Badminton": [
-    0,
-    0
-   ],
-   "Darts": [
-    28,
-    0
-   ],
-   "Futsal": [
-    7,
-    0
-   ],
-   "Waterpolo": [
-    22,
-    0
-   ],
-   "ESport Counter-Strike": [
-    39,
-    0
-   ],
-   "ESport Dota": [
-    3,
-    0
-   ],
-   "ESport League of Legends": [
-    0,
-    0
-   ],
-   "eSoccer": [
-    33,
-    0
-   ],
-   "eBasketball": [
-    5,
-    0
-   ],
-   "American Football": [
-    0,
-    0
-   ],
-   "Boxing": [
-    0,
-    0
-   ],
-   "MMA": [
-    0,
-    0
-   ],
-   "Snooker": [
-    0,
-    0
-   ],
-   "Rugby": [
-    0,
-    0
-   ],
-   "Aussie Rules": [
-    0,
-    0
-   ],
-   "Squash": [
-    0,
-    0
-   ],
-   "Baseball": [
-    0,
-    0
-   ],
-   "Beach Volley": [
-    0,
-    0
-   ],
-   "Bandy": [
-    0,
-    0
-   ],
-   "Floorball": [
-    0,
-    0
-   ]
-  },
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 215
-  },
-  "top_ev": [
-   "+0.2% Borneo Samarinda – Ratchaburi · Gólszám 2: Több @1.42 (fair 1.417)",
-   "-0.1% Borneo Samarinda – Ratchaburi · 1X2: Döntetlen @3.1 (fair 3.105)",
-   "-0.2% Borneo Samarinda – Ratchaburi · Ázsiai hendikep: Borneo Samarinda (+0.5) @1.34 (fair 1.343)",
-   "-0.2% Leiria – Porto · Gólszám 4.5: Kevesebb @1.2 (fair 1.203)",
-   "-1.2% SC Vianense – Mafra · Gólszám 1.5: Több @1.32 (fair 1.336)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 21,
-  "fast": false,
-  "fixtures_checked": 172,
-  "fixtures_both": 104,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 24,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "+3.5% Majees – Al-Shabab · Gólszám 2.5: Kevesebb @2.14 (fair 2.068)",
-   "+2.7% Watford – West Ham · Gólszám 3.75: Kevesebb @1.78 (fair 1.734)",
-   "+1.4% Leiria – Porto · Gólszám 4.5: Kevesebb @1.22 (fair 1.203)",
-   "+1.1% Watford – West Ham · Gólszám 3.5: Kevesebb @1.96 (fair 1.939)",
-   "+0.3% Watford – West Ham · Gólszám 3.25: Kevesebb @2.22 (fair 2.213)"
-  ],
-  "replayed": 0,
-  "replay_due": 0,
-  "replay_bets": 0,
-  "snapshots": 0,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 3,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-16T10:23:20.845054+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 1,
-  "live_ref": {
-   "kit": {
-    "pinnodds:Basketball": 261
-   },
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 398
-  },
-  "top_ev": [
-   "+0.2% Borneo Samarinda – Ratchaburi · Gólszám 2: Több @1.42 (fair 1.417)",
-   "-0.1% Borneo Samarinda – Ratchaburi · 1X2: Döntetlen @3.1 (fair 3.105)",
-   "-0.2% Borneo Samarinda – Ratchaburi · Ázsiai hendikep: Borneo Samarinda (+0.5) @1.34 (fair 1.343)",
-   "-1.8% Borneo Samarinda – Ratchaburi · Ázsiai hendikep: Borneo Samarinda (+0) @1.6 (fair 1.629)",
-   "-1.9% Chennaiyin – Inter Kashi FC · 1X2: Chennaiyin győz @1.15 (fair 1.173)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 6,
-  "fast": true,
-  "fixtures_checked": 37,
-  "fixtures_both": 23,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 11,
-  "classic_candidates": 1,
-  "top_ev_classic": [
-   "+11.5% Guangzhou Loong Lions – Sichuan Blue Whales · Hendikep (hosszabbítással): Sichuan Blue Whales (+20.5) @1.9 (fair 1.704)",
-   "+0.6% Shanghai Sharks – Ningbo Rockets · Összpontszám (hosszabbítással) 180.5: Kevesebb @1.81 (fair 1.799)",
-   "-0.3% Shanghai Sharks – Ningbo Rockets · Összpontszám (hosszabbítással) 179.5: Kevesebb @1.88 (fair 1.886)",
-   "-1.2% Shaanxi Loongs Brave Tigers – Tianjin Pioneers · Hendikep (hosszabbítással): Tianjin Pioneers (+14.5) @1.65 (fair 1.67)",
-   "-1.2% Shaanxi Loongs Brave Tigers – Tianjin Pioneers · Hendikep (hosszabbítással): Tianjin Pioneers (+13.5) @1.75 (fair 1.772)"
-  ],
-  "snapshots": 37,
-  "placed": 1,
-  "not_executable": 0,
-  "api_calls": 3,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-16T10:28:20.845906+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 374
-  },
-  "top_ev": [
-   "+0.2% Borneo Samarinda – Ratchaburi · Gólszám 2: Több @1.42 (fair 1.417)",
-   "-0.1% Borneo Samarinda – Ratchaburi · 1X2: Döntetlen @3.1 (fair 3.105)",
-   "-0.2% Borneo Samarinda – Ratchaburi · Ázsiai hendikep: Borneo Samarinda (+0.5) @1.34 (fair 1.343)",
-   "-1.8% Borneo Samarinda – Ratchaburi · Ázsiai hendikep: Borneo Samarinda (+0) @1.6 (fair 1.629)",
-   "-1.9% Chennaiyin – Inter Kashi FC · 1X2: Chennaiyin győz @1.15 (fair 1.173)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 7,
-  "fast": true,
-  "fixtures_checked": 38,
-  "fixtures_both": 24,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 12,
-  "classic_candidates": 1,
-  "top_ev_classic": [
-   "+9.7% Guangzhou Loong Lions – Sichuan Blue Whales · Hendikep (hosszabbítással): Sichuan Blue Whales (+20.5) @1.87 (fair 1.704)",
-   "+0.6% Shanghai Sharks – Ningbo Rockets · Összpontszám (hosszabbítással) 180.5: Kevesebb @1.81 (fair 1.799)",
-   "-0.3% Shanghai Sharks – Ningbo Rockets · Összpontszám (hosszabbítással) 179.5: Kevesebb @1.88 (fair 1.886)",
-   "-1.2% Shaanxi Loongs Brave Tigers – Tianjin Pioneers · Hendikep (hosszabbítással): Tianjin Pioneers (+14.5) @1.65 (fair 1.67)",
-   "-1.2% Shaanxi Loongs Brave Tigers – Tianjin Pioneers · Hendikep (hosszabbítással): Tianjin Pioneers (+13.5) @1.75 (fair 1.772)"
-  ],
-  "snapshots": 38,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-16T10:33:20.845399+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {
-    "pinnapi:Soccer": 617
-   },
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 372
-  },
-  "top_ev": [
-   "+15.8% Life FC – Kirivong Sok Sen Chey · Gólszám 3.5: Több @2.58 (fair 2.228)",
-   "+2.0% Life FC – Kirivong Sok Sen Chey · Ázsiai hendikep: Life FC (-1) @1.83 (fair 1.794)",
-   "+1.6% Borneo Samarinda – Ratchaburi · Gólszám 2: Több @1.44 (fair 1.417)",
-   "+1.4% Life FC – Kirivong Sok Sen Chey · Ázsiai hendikep: Life FC (-1.5) @2.39 (fair 2.356)",
-   "-1.0% Borneo Samarinda – Ratchaburi · Ázsiai hendikep: Borneo Samarinda (+0.5) @1.33 (fair 1.343)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 8,
-  "fast": true,
-  "fixtures_checked": 41,
-  "fixtures_both": 27,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 13,
-  "classic_candidates": 1,
-  "top_ev_classic": [
-   "+9.7% Guangzhou Loong Lions – Sichuan Blue Whales · Hendikep (hosszabbítással): Sichuan Blue Whales (+20.5) @1.87 (fair 1.704)",
-   "+0.6% Shanghai Sharks – Ningbo Rockets · Összpontszám (hosszabbítással) 180.5: Kevesebb @1.81 (fair 1.799)",
-   "-0.3% Shanghai Sharks – Ningbo Rockets · Összpontszám (hosszabbítással) 179.5: Kevesebb @1.88 (fair 1.886)",
-   "-1.2% Shaanxi Loongs Brave Tigers – Tianjin Pioneers · Hendikep (hosszabbítással): Tianjin Pioneers (+14.5) @1.65 (fair 1.67)",
-   "-1.2% Shaanxi Loongs Brave Tigers – Tianjin Pioneers · Hendikep (hosszabbítással): Tianjin Pioneers (+13.5) @1.75 (fair 1.772)"
-  ],
-  "snapshots": 41,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-16T10:38:20.845408+00:00",
   "mode": "hu",
   "settled": 0,
@@ -22403,6 +22104,298 @@
    "+1.6% Guangdong Southern Tigers – Zhejiang Golden Bulls · Hendikep (hosszabbítással): Zhejiang Golden Bulls (+3.5) @1.73 (fair 1.702)",
    "+1.2% Guangdong Southern Tigers – Zhejiang Golden Bulls · Győztes (hosszabbítással): Zhejiang Golden Bulls győz @2.1 (fair 2.074)",
    "-0.5% Leiria – Porto · Gólszám 4.5: Kevesebb @1.25 (fair 1.257)"
+  ],
+  "replayed": 0,
+  "replay_due": 0,
+  "replay_bets": 0,
+  "snapshots": 0,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-17T11:11:42.132284+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 173
+  },
+  "top_ev": [
+   "-3.7% Nicolas Garcia Longo – Benjamin Perez Mora · Játékszám 20.5: Kevesebb @1.78 (fair 1.849)",
+   "-3.8% Alexander Weis – Maximilian Figl · Győztes: Alexander Weis győz @1.2 (fair 1.248)",
+   "-3.9% Lautaro Rocha – Giovanni Branchetti · Játékszám 21.5: Kevesebb @1.74 (fair 1.81)",
+   "-4.3% Joaquin Bianchi – Nathan Cox · Győztes: Nathan Cox győz @1.1 (fair 1.15)",
+   "-4.6% Luiza Fullana – Margaux Rouvroy · Győztes: Margaux Rouvroy győz @1.11 (fair 1.163)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 2,
+  "fast": true,
+  "fixtures_checked": 39,
+  "fixtures_both": 13,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 0,
+  "classic_candidates": 0,
+  "top_ev_classic": [],
+  "snapshots": 39,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-17T11:16:42.131676+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnapi:Soccer": 684,
+    "pinnodds:Basketball": 238
+   },
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 453
+  },
+  "top_ev": [
+   "-2.8% Kafr El Zayat – El Entag El Harby · Ázsiai hendikep: Kafr El Zayat (+0) @1.41 (fair 1.45)",
+   "-2.8% Pharco FC – Tanta · Ázsiai hendikep: Pharco FC (+0) @1.28 (fair 1.317)",
+   "-2.9% Kahraba Ismailia – Dayrout · 1X2: Kahraba Ismailia győz @1.19 (fair 1.225)",
+   "-3.0% Ntugasaze FC – Lugazi Municipal FC · Gólszám 2: Több @1.52 (fair 1.567)",
+   "-3.1% Preah Khan Reach Svay Rieng – Lion City Sailors · Ázsiai hendikep: Lion City Sailors (-0) @1.7 (fair 1.754)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 11,
+  "fast": true,
+  "fixtures_checked": 37,
+  "fixtures_both": 34,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 7,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-2.5% Dewa Utd. – Isenmulang Kalimantan Tengah · Gólszám 4.5: Kevesebb @1.28 (fair 1.313)",
+   "-3.7% Kahraba Ismailia – Dayrout · 1X2: Kahraba Ismailia győz @1.18 (fair 1.225)",
+   "-4.1% Dewa Utd. – Isenmulang Kalimantan Tengah · 1X2: Dewa Utd. győz @1.14 (fair 1.189)",
+   "-4.4% Cong An Ha Noi – Hai Phong · 1X2: Cong An Ha Noi győz @1.24 (fair 1.297)",
+   "-4.9% Dewa Utd. – Isenmulang Kalimantan Tengah · Gólszám 3.5: Kevesebb @1.68 (fair 1.766)"
+  ],
+  "snapshots": 39,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-17T11:21:42.132008+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 453
+  },
+  "top_ev": [
+   "-2.8% Kafr El Zayat – El Entag El Harby · Ázsiai hendikep: Kafr El Zayat (+0) @1.41 (fair 1.45)",
+   "-2.8% Pharco FC – Tanta · Ázsiai hendikep: Pharco FC (+0) @1.28 (fair 1.317)",
+   "-2.9% Kahraba Ismailia – Dayrout · 1X2: Kahraba Ismailia győz @1.19 (fair 1.225)",
+   "-3.0% Ntugasaze FC – Lugazi Municipal FC · Gólszám 2: Több @1.52 (fair 1.567)",
+   "-3.3% Dewa Utd. – Isenmulang Kalimantan Tengah · 1X2: Dewa Utd. győz @1.15 (fair 1.189)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 11,
+  "fast": true,
+  "fixtures_checked": 37,
+  "fixtures_both": 34,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 7,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-2.5% Dewa Utd. – Isenmulang Kalimantan Tengah · Gólszám 4.5: Kevesebb @1.28 (fair 1.313)",
+   "-3.7% Kahraba Ismailia – Dayrout · 1X2: Kahraba Ismailia győz @1.18 (fair 1.225)",
+   "-4.1% Dewa Utd. – Isenmulang Kalimantan Tengah · 1X2: Dewa Utd. győz @1.14 (fair 1.189)",
+   "-4.4% Cong An Ha Noi – Hai Phong · 1X2: Cong An Ha Noi győz @1.24 (fair 1.297)",
+   "-4.9% Dewa Utd. – Isenmulang Kalimantan Tengah · Gólszám 3.5: Kevesebb @1.68 (fair 1.766)"
+  ],
+  "snapshots": 39,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-17T11:26:42.132089+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "boosts": 0,
+  "kit_prefetch": {},
+  "classic": {
+   "events": 435,
+   "paired": 195,
+   "classic_only": 21
+  },
+  "tippmix_matches": 983,
+  "pinnacle_fixtures": 1331,
+  "paired": 455,
+  "by_sport": {
+   "Soccer": [
+    240,
+    167
+   ],
+   "Tennis": [
+    181,
+    55
+   ],
+   "Basketball": [
+    149,
+    114
+   ],
+   "Ice Hockey": [
+    135,
+    118
+   ],
+   "Handball": [
+    30,
+    0
+   ],
+   "Volleyball": [
+    24,
+    0
+   ],
+   "Table Tennis": [
+    45,
+    0
+   ],
+   "Cricket": [
+    33,
+    0
+   ],
+   "Badminton": [
+    0,
+    0
+   ],
+   "Darts": [
+    41,
+    0
+   ],
+   "Futsal": [
+    5,
+    0
+   ],
+   "Waterpolo": [
+    13,
+    0
+   ],
+   "ESport Counter-Strike": [
+    17,
+    0
+   ],
+   "ESport Dota": [
+    7,
+    0
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    57,
+    0
+   ],
+   "eBasketball": [
+    6,
+    0
+   ],
+   "American Football": [
+    0,
+    1
+   ],
+   "Boxing": [
+    0,
+    0
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    0
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    0,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    0,
+    0
+   ]
+  },
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 280
+  },
+  "top_ev": [
+   "+0.1% Ajax – Getafe · Gólszám 4.5: Kevesebb @1.25 (fair 1.249)",
+   "+0.1% Zalgiris Kaunas – Freiburg · Gólszám 4.5: Kevesebb @1.16 (fair 1.159)",
+   "-0.1% Real Avila – Real Madrid · 1X2: Real Madrid győz @1.03 (fair 1.031)",
+   "-0.2% Real Avila – Real Madrid · Gólszám 2.5: Több @1.12 (fair 1.122)",
+   "-0.2% Midtjylland – Hajduk Split · Gólszám 1.5: Több @1.21 (fair 1.213)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 17,
+  "fast": false,
+  "fixtures_checked": 200,
+  "fixtures_both": 105,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 67,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "+0.7% Real Avila – Real Madrid · Gólszám 6.5: Kevesebb @1.23 (fair 1.221)",
+   "-0.4% Flint Town United – Trefelin · Gólszám 3: Kevesebb @1.75 (fair 1.758)",
+   "-0.5% Flint Town United – Trefelin · Gólszám 3.25: Kevesebb @1.59 (fair 1.598)",
+   "-0.7% Ammanford – Barry Town · Gólszám 3.25: Kevesebb @1.64 (fair 1.652)",
+   "-0.8% Zalgiris Kaunas – Freiburg · Gólszám 4.5: Kevesebb @1.15 (fair 1.159)"
   ],
   "replayed": 0,
   "replay_due": 0,
