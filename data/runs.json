@@ -1,46 +1,5 @@
 [
  {
-  "time": "2026-12-16T21:50:04.222963+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "soccer": 596,
-    "tennis": 162,
-    "paired": 0
-   },
-   "live_fixtures": 220
-  },
-  "top_ev": [
-   "-6.5% Palmeiras SP – Ferroviaria · Ázsiai hendikep: Ferroviaria (+0.5) @1.87 (fair 2.0)",
-   "-14.0% Palmeiras SP – Ferroviaria · Ázsiai hendikep: Palmeiras SP (-0.5) @1.72 (fair 2.0)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 10,
-  "fixtures_both": 1,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 6,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-3.1% Bauru SP – UNIFACISA · Összpontszám (hosszabbítással) 159.5: Több @1.78 (fair 1.837)",
-   "-3.7% Temple Owls – Dartmouth Big Green · Győztes (hosszabbítással): Temple Owls győz @1.13 (fair 1.173)",
-   "-4.1% Penn State Nittany Lions – Tennessee Martin Skyhawks · Győztes (hosszabbítással): Penn State Nittany Lions győz @1.18 (fair 1.23)",
-   "-4.1% Cruzeiro – Mogi Das Cruzes · Hendikep (hosszabbítással): Mogi Das Cruzes (-6.5) @1.78 (fair 1.856)",
-   "-4.2% Buffalo Bulls – Akron Zips · Hendikep (hosszabbítással): Akron Zips (-3.5) @1.75 (fair 1.826)"
-  ],
-  "snapshots": 10,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-16T21:55:04.222101+00:00",
   "mode": "hu",
   "settled": 0,
@@ -22302,6 +22261,53 @@
   "placed": 0,
   "not_executable": 0,
   "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-17T22:33:22.083247+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnapi:Cricket": 4,
+    "pinnodds:Soccer": 667
+   },
+   "pinnfeed": {
+    "soccer": 820,
+    "tennis": 85,
+    "paired": 0
+   },
+   "live_fixtures": 343
+  },
+  "top_ev": [
+   "+2.6% North Bay Battalion – Guelph Storm · Hendikep (rendes játékidő): North Bay Battalion (+0) @2.31 (fair 2.251)",
+   "-2.3% Shawinigan Cataractes – Val-d'Or Foreurs · Hendikep (rendes játékidő): Val-d'Or Foreurs (-2.5) @1.74 (fair 1.78)",
+   "-2.9% Shawinigan Cataractes – Val-d'Or Foreurs · Hendikep (rendes játékidő): Val-d'Or Foreurs (-2) @1.53 (fair 1.576)",
+   "-3.5% Peterborough Petes – Niagara IceDogs · Hendikep (rendes játékidő): Peterborough Petes (-1.5) @1.62 (fair 1.679)",
+   "-4.8% North Bay Battalion – Guelph Storm · Hendikep (rendes játékidő): North Bay Battalion (+0.5) @1.71 (fair 1.796)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 1,
+  "fast": true,
+  "fixtures_checked": 28,
+  "fixtures_both": 9,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 13,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-0.7% Botafogo – Corinthians Paulista · Összpontszám (hosszabbítással) 160.5: Kevesebb @1.81 (fair 1.823)",
+   "-3.9% Murray State Racers – Illinois State Redbirds · Összpontszám (hosszabbítással) 153.5: Kevesebb @1.78 (fair 1.853)",
+   "-5.1% Columbus – Seattle · Hendikep (rendes játékidő): Columbus (+0.5) @1.29 (fair 1.36)",
+   "-5.2% Botafogo – Corinthians Paulista · Győztes (hosszabbítással): Corinthians Paulista győz @1.47 (fair 1.55)",
+   "-5.6% Philadelphia – Dallas · Győztes (hosszabbítással): Philadelphia győz @1.27 (fair 1.345)"
+  ],
+  "snapshots": 28,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
   "free_calls": 0
  }
 ]
