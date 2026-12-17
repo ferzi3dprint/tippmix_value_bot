@@ -1084,6 +1084,17 @@ def run(cfg):
         return {"time": now.isoformat(), "skipped": "nincs API-kulcs"}
     client = make_client(cfg)
     bets = ledger.load()
+    # Telegram-gombok: „💸 Megtettem élesben” → a fogadás valós pénzesként rögzítve
+    for cb_id, data in notify.poll_callbacks():
+        if data.startswith("real:"):
+            b = next((x for x in bets if x["id"] == data[5:]), None)
+            if b and not b.get("real"):
+                b.update(real=True, real_stake=b["stake"], real_at=now.isoformat())
+                ledger.save(bets)
+                notify.answer_callback(cb_id, f"Rögzítve: {b['home']} – {b['away']}, {int(b['stake'])} Ft valós tét")
+                notify.send(f"💸 Valós fogadás rögzítve: {b['home']} – {b['away']} · {b.get('label')} · tét {int(b['stake'])} Ft · odds {b['odds']}")
+            else:
+                notify.answer_callback(cb_id, "Már rögzítve volt." if b else "Nem találom ezt a fogadást.")
     hist = load_json(HIST, {})
     signals = load_json(SIGNALS, [])
     stats = {"time": now.isoformat(), "mode": cfg["api"].get("mode", "paid")}

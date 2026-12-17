@@ -56,6 +56,8 @@ def bet_card(b, cfg):
         buttons = [("🟢 Meccs megnyitása a Tippmixpro-n", b["tm_url"])]
     else:
         buttons = [("🟢 Tippmixpro megnyitása", TM_HOME)]
+    if not classic and b.get("id"):
+        buttons = buttons + [("💸 Megtettem élesben (rögzítés)", f"cb:real:{b['id']}")]
     return "\n".join(lines), buttons
 
 
@@ -145,6 +147,11 @@ def daily_message(bets, cfg, day, dashboard_url=None):
         L.append(f"Ma ajánlott új fogadás: {len(today_placed)} db, átlag odds {o2(sum(b['odds'] for b in today_placed) / len(today_placed))}, "
                  f"átlag EV {pct(sum(b['ev'] for b in today_placed) / len(today_placed))}")
     L.append(f"Nyitott fogadások: {s['open']} db ({huf(s['open_stake'])})")
+    real = [b for b in bets if b.get("real")]
+    if real:
+        rs = [b for b in real if b["status"] == "settled"]
+        L.append(f"💸 Valós pénzzel megtett: {len(real)} db, tét {huf(sum(b['real_stake'] for b in real))}"
+                 + (f", lezárt eredmény: {signed_huf(sum(round((b.get('payout') or 0) / b['stake'] * b['real_stake'] - b['real_stake'], 2) for b in rs))}" if rs else ""))
     L.append("")
     L.append("📈 Indulás óta")
     if s["settled"]:
