@@ -1,49 +1,5 @@
 [
  {
-  "time": "2026-12-16T17:53:59.528568+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "soccer": 621,
-    "tennis": 148,
-    "paired": 0
-   },
-   "live_fixtures": 287
-  },
-  "top_ev": [
-   "-1.0% Larne – Limavady Utd. · Gólszám 3.5: Kevesebb @1.71 (fair 1.727)",
-   "-1.5% Hoek – AZ Alkmaar · 1X2: AZ Alkmaar győz @1.14 (fair 1.157)",
-   "-1.5% Crystal Palace – Sunderland · Gólszám 1.5: Több @1.23 (fair 1.249)",
-   "-1.5% Jagiellonia Bialystok – Pogon Szczecin · 1X2: Jagiellonia Bialystok győz @1.99 (fair 2.021)",
-   "-1.7% Southampton – Brighton · Ázsiai hendikep: Brighton (-1) @1.35 (fair 1.374)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 5,
-  "fast": true,
-  "fixtures_checked": 87,
-  "fixtures_both": 29,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 43,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "+2.8% Girona – Szolnok · Hendikep (hosszabbítással): Girona (-22.5) @1.68 (fair 1.634)",
-   "+2.2% Girona – Szolnok · Hendikep (hosszabbítással): Girona (-23.5) @1.77 (fair 1.732)",
-   "+1.2% Crystal Palace – Wolverhampton · Ázsiai hendikep: Crystal Palace (-1.5) @1.57 (fair 1.552)",
-   "+0.9% Crystal Palace – Wolverhampton · Ázsiai hendikep: Crystal Palace (-1.75) @1.69 (fair 1.675)",
-   "+0.7% Larne – Limavady Utd. · Gólszám 3.5: Kevesebb @1.74 (fair 1.727)"
-  ],
-  "snapshots": 87,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-16T17:58:59.527436+00:00",
   "mode": "hu",
   "settled": 0,
@@ -22332,6 +22288,53 @@
   "snapshots": 0,
   "placed": 0,
   "not_executable": 0,
+  "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-17T18:33:22.078880+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 1,
+  "live_ref": {
+   "kit": {
+    "pinnapi:Basketball": 412,
+    "pinnodds:Soccer": 671
+   },
+   "pinnfeed": {
+    "soccer": 794,
+    "tennis": 82,
+    "paired": 0
+   },
+   "live_fixtures": 361
+  },
+  "top_ev": [
+   "+9.3% Leiria – Porto · Gólszám 3.75: Több @2.38 (fair 2.178)",
+   "+2.3% Leiria – Porto · Gólszám 3: Több @1.55 (fair 1.516)",
+   "+1.5% Leiria – Porto · Gólszám 3.25: Több @1.75 (fair 1.724)",
+   "+1.2% Unterland – Vipiteno/Sterzing · Hendikep (rendes játékidő): Vipiteno/Sterzing (+1) @1.67 (fair 1.649)",
+   "+1.1% Unterland – Vipiteno/Sterzing · Hendikep (rendes játékidő): Vipiteno/Sterzing (-0) @2.42 (fair 2.394)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 1,
+  "fast": true,
+  "fixtures_checked": 36,
+  "fixtures_both": 26,
+  "rejected_mismatch": 0,
+  "candidates": 2,
+  "steam_fixtures": 0,
+  "classic_checked": 29,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "+1.5% Real Avila – Real Madrid · Gólszám 6.5: Kevesebb @1.26 (fair 1.241)",
+   "+0.3% Atalanta – Mjällby · Gólszám 5.5: Kevesebb @1.22 (fair 1.217)",
+   "-0.7% CSZKA Szófia – Thun · Gólszám 5.5: Kevesebb @1.15 (fair 1.158)",
+   "-0.9% Atalanta – Mjällby · Gólszám 4.5: Kevesebb @1.5 (fair 1.514)",
+   "-1.1% Braga – Egnatia Rrogozhine · Gólszám 4.5: Kevesebb @1.32 (fair 1.335)"
+  ],
+  "snapshots": 36,
+  "placed": 1,
+  "not_executable": 1,
   "api_calls": 3,
   "free_calls": 0
  }
