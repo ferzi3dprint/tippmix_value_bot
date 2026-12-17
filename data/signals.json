@@ -16215,7 +16215,7 @@
   "closing_fair_prob": 0.76232,
   "closing_fair_odds": 1.312,
   "closing_sharp_odds": 1.269,
-  "closing_at": "2026-12-17T18:33:22.078880+00:00",
+  "closing_at": "2026-12-17T18:38:22.078709+00:00",
   "clv": 0.07488
  },
  {
@@ -16970,7 +16970,7 @@
   "closing_fair_prob": 0.64911,
   "closing_fair_odds": 1.541,
   "closing_sharp_odds": 1.502,
-  "closing_at": "2026-12-17T18:33:22.078880+00:00",
+  "closing_at": "2026-12-17T18:38:22.078709+00:00",
   "clv": -0.04581
  },
  {
@@ -16988,7 +16988,12 @@
   "ev": 0.02273,
   "band": "1.50–1.80",
   "trigger": "normál",
-  "bet": false
+  "bet": false,
+  "closing_fair_prob": 0.65983,
+  "closing_fair_odds": 1.516,
+  "closing_sharp_odds": 1.454,
+  "closing_at": "2026-12-17T18:38:22.078709+00:00",
+  "clv": 0.02273
  },
  {
   "fixture_id": "pin:1641985904",
@@ -17004,6 +17009,45 @@
   "fair_prob": 0.45921,
   "ev": 0.09293,
   "band": "2.10–2.50",
+  "trigger": "normál",
+  "bet": true,
+  "closing_fair_prob": 0.45921,
+  "closing_fair_odds": 2.178,
+  "closing_sharp_odds": 2.05,
+  "closing_at": "2026-12-17T18:38:22.078709+00:00",
+  "clv": 0.09293
+ },
+ {
+  "fixture_id": "pin:1642008712",
+  "market_id": 1582,
+  "outcome_id": 1583,
+  "first_at": "2026-12-17T18:38:22.078709+00:00",
+  "start": "2026-12-17T19:00:00Z",
+  "home": "Unterland",
+  "away": "Vipiteno/Sterzing",
+  "tournament": "Alpok Liga",
+  "label": "Hendikep (rendes játékidő): Vipiteno/Sterzing (+1)",
+  "odds": 1.76,
+  "fair_prob": 0.60625,
+  "ev": 0.06699,
+  "band": "1.50–1.80",
+  "trigger": "normál",
+  "bet": false
+ },
+ {
+  "fixture_id": "pin:1642008712",
+  "market_id": 1586,
+  "outcome_id": 1587,
+  "first_at": "2026-12-17T18:38:22.078709+00:00",
+  "start": "2026-12-17T19:00:00Z",
+  "home": "Unterland",
+  "away": "Vipiteno/Sterzing",
+  "tournament": "Alpok Liga",
+  "label": "Hendikep (rendes játékidő): Vipiteno/Sterzing (-0)",
+  "odds": 2.6,
+  "fair_prob": 0.41767,
+  "ev": 0.08595,
+  "band": "2.50–5.00",
   "trigger": "normál",
   "bet": true
  }
