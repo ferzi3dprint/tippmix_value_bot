@@ -16212,11 +16212,11 @@
   "band": "1.30–1.50",
   "trigger": "normál",
   "bet": true,
-  "closing_fair_prob": 0.73175,
-  "closing_fair_odds": 1.367,
-  "closing_sharp_odds": 1.315,
-  "closing_at": "2026-12-17T08:06:36.870530+00:00",
-  "clv": 0.03177
+  "closing_fair_prob": 0.73116,
+  "closing_fair_odds": 1.368,
+  "closing_sharp_odds": 1.3195,
+  "closing_at": "2026-12-17T09:46:36.873306+00:00",
+  "clv": 0.03094
  },
  {
   "fixture_id": "pin:1642041634",
@@ -16855,6 +16855,23 @@
   "fair_prob": 0.75903,
   "ev": 0.02469,
   "band": "1.30–1.50",
+  "trigger": "normál",
+  "bet": true
+ },
+ {
+  "fixture_id": "pin:1642177766",
+  "market_id": 1080,
+  "outcome_id": 1081,
+  "first_at": "2026-12-17T09:46:36.873306+00:00",
+  "start": "2026-12-17T12:45:00Z",
+  "home": "U19Baniyas SC",
+  "away": "U19Al-Wasl Dubai",
+  "tournament": "U19 Egyesült Arab Emir. bajnokság",
+  "label": "Ázsiai hendikep: U19Al-Wasl Dubai (-1)",
+  "odds": 2.04,
+  "fair_prob": 0.51326,
+  "ev": 0.04706,
+  "band": "1.80–2.10",
   "trigger": "normál",
   "bet": true
  }
