@@ -1,47 +1,5 @@
 [
  {
-  "time": "2026-12-17T07:56:36.871355+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 150
-  },
-  "top_ev": [
-   "-2.9% PSM Makassar – Garudayaksa · Gólszám 1.5: Több @1.22 (fair 1.256)",
-   "-4.4% PSM Makassar – Garudayaksa · Ázsiai hendikep: PSM Makassar (+0) @1.25 (fair 1.308)",
-   "-5.5% PSM Makassar – Garudayaksa · 1X2: PSM Makassar győz @1.65 (fair 1.745)",
-   "-6.7% PSM Makassar – Garudayaksa · Gólszám 4.5: Kevesebb @1.11 (fair 1.19)",
-   "-6.8% PSM Makassar – Garudayaksa · Gólszám 2.5: Több @1.69 (fair 1.813)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 1,
-  "fast": true,
-  "fixtures_checked": 23,
-  "fixtures_both": 3,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 1,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-5.3% PSM Makassar – Garudayaksa · Gólszám 1.5: Több @1.19 (fair 1.256)",
-   "-7.0% PSM Makassar – Garudayaksa · Gólszám 3.5: Kevesebb @1.38 (fair 1.484)",
-   "-7.8% PSM Makassar – Garudayaksa · 1X2: PSM Makassar győz @1.61 (fair 1.745)",
-   "-8.4% PSM Makassar – Garudayaksa · Gólszám 2.5: Több @1.66 (fair 1.813)",
-   "-11.7% PSM Makassar – Garudayaksa · Gólszám 2.5: Kevesebb @1.97 (fair 2.23)"
-  ],
-  "snapshots": 23,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-17T08:01:36.870454+00:00",
   "mode": "hu",
   "settled": 0,
@@ -18867,6 +18825,16 @@
  },
  {
   "time": "2026-12-18T08:35:20.624609+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "kit_prefetch": {},
+  "error": "InvalidStatus: server rejected WebSocket connection: HTTP 403",
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-18T08:40:20.624402+00:00",
   "mode": "hu",
   "settled": 0,
   "rechecked": 0,
