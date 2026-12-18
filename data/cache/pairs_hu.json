@@ -1,29 +1,4 @@
 {
- "pin:1642253322": {
-  "tm": {
-   "id": "322855596720201728",
-   "sport": "Labdarúgás",
-   "name": "Sporting FC - Dep. Alajuelense",
-   "home": "Sporting FC",
-   "away": "Dep. Alajuelense",
-   "home_pid": "111328424268812288",
-   "away_pid": "131083150470205440",
-   "tournament": "Costa Rica-i bajnokság, női",
-   "category": "Costa Rica",
-   "tm_sport_id": "1",
-   "start": "2026-12-18T01:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1642253322",
-   "startTime": "2026-12-18T01:00:00Z",
-   "participant1Name": "Sporting San Jose",
-   "participant2Name": "Alajuelense",
-   "tournamentName": "Costa Rica - Primera Division Women",
-   "tournamentId": 209654,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
  "pin:1642041609": {
   "tm": {
    "id": "322912451463028736",
@@ -480,6 +455,31 @@
    "participant2Name": "Hoang Anh Gia Lai",
    "tournamentName": "Vietnam - V League",
    "tournamentId": 9154,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "pin:1642215922": {
+  "tm": {
+   "id": "322820425408126976",
+   "sport": "Labdarúgás",
+   "name": "U21Al-Khlood - U21Al-Akhdood",
+   "home": "U21Al-Khlood",
+   "away": "U21Al-Akhdood",
+   "home_pid": "281509303230271488",
+   "away_pid": "281509419736502272",
+   "tournament": "U21 Szaúdi bajnokság",
+   "category": "Szaúd-Arábia",
+   "tm_sport_id": "1",
+   "start": "2026-12-18T12:20:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642215922",
+   "startTime": "2026-12-18T12:20:00Z",
+   "participant1Name": "Al-Kholood",
+   "participant2Name": "Al-Akhdoud",
+   "tournamentName": "Saudi Arabia - Elite League U21",
+   "tournamentId": 230502,
    "sportName": "Soccer"
   },
   "score": 1.0
@@ -8164,6 +8164,56 @@
   },
   "score": 1.0
  },
+ "pin:1642042373": {
+  "tm": {
+   "id": "322918126001922048",
+   "sport": "Labdarúgás",
+   "name": "Hayy Al-Amir Hassan - Ramtha",
+   "home": "Hayy Al-Amir Hassan",
+   "away": "Ramtha",
+   "home_pid": "313761873476087808",
+   "away_pid": "73662",
+   "tournament": "Jordán Kupa",
+   "category": "Jordánia",
+   "tm_sport_id": "1",
+   "start": "2026-12-18T13:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642042373",
+   "startTime": "2026-12-18T13:00:00Z",
+   "participant1Name": "Hayy Al-Amir Hassan",
+   "participant2Name": "Al Ramtha SC",
+   "tournamentName": "Jordan - Cup",
+   "tournamentId": 2167,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "pin:1642044279": {
+  "tm": {
+   "id": "322570707499294720",
+   "sport": "Labdarúgás",
+   "name": "Semen Padang - PSGC Ciamis",
+   "home": "Semen Padang",
+   "away": "PSGC Ciamis",
+   "home_pid": "180582957683101696",
+   "away_pid": "156396828485697536",
+   "tournament": "Indonéz 2.",
+   "category": "Indonézia",
+   "tm_sport_id": "1",
+   "start": "2026-12-18T12:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642044279",
+   "startTime": "2026-12-18T12:00:00Z",
+   "participant1Name": "Semen Padang",
+   "participant2Name": "PSGC Ciamis",
+   "tournamentName": "Indonesia - Championship",
+   "tournamentId": 201493,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
  "pin:1642095579": {
   "tm": {
    "id": "321766075137073152",
@@ -9238,61 +9288,6 @@
    "sportName": "Tennis"
   },
   "score": 0.825
- },
- "pin:1642033847": {
-  "tm": {
-   "id": "322875414218350592",
-   "sport": "Kosárlabda",
-   "name": "Howard Bison - North Carolina A&T Aggies",
-   "home": "Howard Bison",
-   "away": "North Carolina A&T Aggies",
-   "home_pid": "329877",
-   "away_pid": "187320792341598208",
-   "tournament": "NCAA",
-   "category": "USA",
-   "tm_sport_id": "8",
-   "start": "2026-12-18T01:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1642033847",
-   "startTime": "2026-12-18T01:00:00Z",
-   "participant1Name": "Howard",
-   "participant2Name": "North Carolina A&T",
-   "tournamentName": "NCAA",
-   "tournamentId": 493,
-   "sportName": "Basketball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5657728,
-   "name": "Howard Bison - North Carolina A&T Aggies",
-   "score": 1.0
-  }
- },
- "pin:1642029294": {
-  "tm": {
-   "id": "322866670464999424",
-   "sport": "Kosárlabda",
-   "name": "Duke Blue Devils - Grambling State Tigers",
-   "home": "Duke Blue Devils",
-   "away": "Grambling State Tigers",
-   "home_pid": "37656",
-   "away_pid": "187320729565450240",
-   "tournament": "NCAA",
-   "category": "USA",
-   "tm_sport_id": "8",
-   "start": "2026-12-18T01:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1642029294",
-   "startTime": "2026-12-18T01:00:00Z",
-   "participant1Name": "Duke",
-   "participant2Name": "Grambling",
-   "tournamentName": "NCAA",
-   "tournamentId": 493,
-   "sportName": "Basketball"
-  },
-  "score": 1.0
  },
  "pin:1642029301": {
   "tm": {
@@ -13429,31 +13424,6 @@
   },
   "score": 1.0
  },
- "pin:1642033863": {
-  "tm": {
-   "id": "321800584781963264",
-   "sport": "Kosárlabda",
-   "name": "Independiente BBC de Santiago del Estero - Atletico San Isidro",
-   "home": "Independiente BBC de Santiago del Estero",
-   "away": "Atletico San Isidro",
-   "home_pid": "287401310662463488",
-   "away_pid": "1390015",
-   "tournament": "Argentin 2.",
-   "category": "Argentína",
-   "tm_sport_id": "8",
-   "start": "2026-12-18T01:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1642033863",
-   "startTime": "2026-12-18T01:00:00Z",
-   "participant1Name": "Independiente Santiago del Estero",
-   "participant2Name": "CA San Isidro",
-   "tournamentName": "Argentina - La Liga",
-   "tournamentId": 212148,
-   "sportName": "Basketball"
-  },
-  "score": 1.0
- },
  "pin:1642100908": {
   "tm": {
    "id": "321891114322829312",
@@ -15568,36 +15538,6 @@
    "sportName": "Basketball"
   },
   "score": 0.787
- },
- "pin:1642033848": {
-  "tm": {
-   "id": "322865249004888064",
-   "sport": "Kosárlabda",
-   "name": "North Dakota Fighting Hawks - Wisconsin-Green Bay Phoenix",
-   "home": "North Dakota Fighting Hawks",
-   "away": "Wisconsin-Green Bay Phoenix",
-   "home_pid": "186960842096431104",
-   "away_pid": "38042",
-   "tournament": "NCAA",
-   "category": "USA",
-   "tm_sport_id": "8",
-   "start": "2026-12-18T01:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1642033848",
-   "startTime": "2026-12-18T01:00:00Z",
-   "participant1Name": "North Dakota",
-   "participant2Name": "Wisc Green Bay",
-   "tournamentName": "NCAA",
-   "tournamentId": 493,
-   "sportName": "Basketball"
-  },
-  "score": 0.778,
-  "cl": {
-   "id": 5657755,
-   "name": "North Dakota Fighting Hawks - Wisconsin Green Bay Phoenix",
-   "score": 0.962
-  }
  },
  "pin:1642252729": {
   "tm": {
@@ -19777,27 +19717,6 @@
    "home": "UC Davis Aggies",
    "away": "Idaho State Bengals",
    "tournament": "NCAA"
-  }
- },
- "pin:1642033846": {
-  "tm": null,
-  "fx": {
-   "fixtureId": "pin:1642033846",
-   "startTime": "2026-12-18T01:07:00Z",
-   "participant1Name": "Edmonton Oilers",
-   "participant2Name": "Dallas Stars",
-   "tournamentName": "NHL",
-   "tournamentId": 1456,
-   "sportName": "Ice Hockey"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5657816,
-   "name": "Edmonton - Dallas",
-   "score": 1.0,
-   "home": "Edmonton",
-   "away": "Dallas",
-   "tournament": "NHL"
   }
  },
  "pin:1642023145": {
