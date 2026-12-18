@@ -1,50 +1,5 @@
 [
  {
-  "time": "2026-12-17T06:31:11.175678+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {
-    "pinnapi:Basketball": 207,
-    "pinnodds:Tennis": 97
-   },
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 389
-  },
-  "top_ev": [
-   "-3.6% PSM Makassar – Garudayaksa · Gólszám 1.5: Több @1.22 (fair 1.265)",
-   "-3.9% PSM Makassar – Garudayaksa · 1X2: PSM Makassar győz @1.72 (fair 1.79)",
-   "-3.9% PSM Makassar – Garudayaksa · Ázsiai hendikep: PSM Makassar (+0) @1.28 (fair 1.333)",
-   "-6.0% PSM Makassar – Garudayaksa · Gólszám 4.5: Kevesebb @1.11 (fair 1.181)",
-   "-6.1% Yala FC – Udon Utd. · Ázsiai hendikep: Udon Utd. (-0.5) @1.82 (fair 1.939)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 9,
-  "fixtures_both": 4,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 1,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-3.8% Sydney Kings – Cairns · Győztes (hosszabbítással): Sydney Kings győz @1.2 (fair 1.248)",
-   "-7.2% Sydney Kings – Cairns · Összpontszám (hosszabbítással) 187.5: Több @1.73 (fair 1.863)",
-   "-7.9% Sydney Kings – Cairns · Hendikep (hosszabbítással): Sydney Kings (-8.5) @1.7 (fair 1.845)",
-   "-8.1% Sydney Kings – Cairns · Hendikep (hosszabbítással): Cairns (+10.5) @1.69 (fair 1.838)",
-   "-8.2% Sydney Kings – Cairns · Összpontszám (hosszabbítással) 188.5: Több @1.81 (fair 1.973)"
-  ],
-  "snapshots": 9,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-17T06:31:36.868387+00:00",
   "mode": "hu",
   "settled": 0,
@@ -19956,6 +19911,16 @@
  },
  {
   "time": "2026-12-18T07:05:20.621967+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "kit_prefetch": {},
+  "error": "InvalidStatus: server rejected WebSocket connection: HTTP 403",
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-18T07:10:20.622269+00:00",
   "mode": "hu",
   "settled": 0,
   "rechecked": 0,
