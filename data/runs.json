@@ -1,47 +1,5 @@
 [
  {
-  "time": "2026-12-17T03:36:11.172107+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 425
-  },
-  "top_ev": [
-   "-2.7% Thasaporn Naklo – Sera Nishimoto · Győztes: Thasaporn Naklo győz @1.04 (fair 1.069)",
-   "-4.1% Xiran Lan – Yuka Matsumoto · Játékszám 20.5: Kevesebb @1.85 (fair 1.928)",
-   "-5.2% Xiran Lan – Yuka Matsumoto · Győztes: Yuka Matsumoto győz @1.7 (fair 1.793)",
-   "-5.3% Merel Hoedt – Sara Yoshida · Győztes: Sara Yoshida győz @1.78 (fair 1.879)",
-   "-5.6% Shu Matsuoka – Sasi Kumar Mukund · Győztes: Shu Matsuoka győz @1.52 (fair 1.61)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 1,
-  "fast": true,
-  "fixtures_checked": 10,
-  "fixtures_both": 8,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 2,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-5.0% Hay. Matsuoka – M. Purcell · Győztes: M. Purcell győz @1.28 (fair 1.347)",
-   "-5.1% Hir. Moriya – S.D. Prajwal Dev · Győztes: Hir. Moriya győz @1.2 (fair 1.264)",
-   "-7.1% Hir. Moriya – S.D. Prajwal Dev · Játékszám 21.5: Kevesebb @1.66 (fair 1.787)",
-   "-7.3% Hay. Matsuoka – M. Purcell · Játékszám 20.5: Több @1.62 (fair 1.747)",
-   "-7.6% Hir. Moriya – S.D. Prajwal Dev · Játékszám 20.5: Kevesebb @1.83 (fair 1.981)"
-  ],
-  "snapshots": 10,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-17T03:41:11.171615+00:00",
   "mode": "hu",
   "settled": 0,
@@ -22036,6 +21994,16 @@
  },
  {
   "time": "2026-12-18T04:10:20.617553+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "kit_prefetch": {},
+  "error": "InvalidStatus: server rejected WebSocket connection: HTTP 403",
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-18T04:15:20.694205+00:00",
   "mode": "hu",
   "settled": 0,
   "rechecked": 0,
