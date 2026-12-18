@@ -1,314 +1,5 @@
 [
  {
-  "time": "2026-12-17T18:18:22.077716+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {
-    "pinnapi:Cricket": 4,
-    "pinnodds:Ice Hockey": 211
-   },
-   "pinnfeed": {
-    "soccer": 795,
-    "tennis": 85,
-    "paired": 0
-   },
-   "live_fixtures": 362
-  },
-  "top_ev": [
-   "+0.1% Granada – Ath. Bilbao · 1X2: Ath. Bilbao győz @1.5 (fair 1.499)",
-   "+0.0% Real Avila – Real Madrid · Gólszám 6.5: Kevesebb @1.24 (fair 1.239)",
-   "-0.2% Crvena zvezda – Trabzonspor · Ázsiai hendikep: Crvena zvezda (+0.5) @1.38 (fair 1.382)",
-   "-0.2% Crvena zvezda – Trabzonspor · Gólszám 1.5: Több @1.2 (fair 1.202)",
-   "-0.2% Midtjylland – Hajduk Split · Gólszám 1.5: Több @1.19 (fair 1.192)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 1,
-  "fast": true,
-  "fixtures_checked": 36,
-  "fixtures_both": 26,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 29,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "+1.7% Real Avila – Real Madrid · Gólszám 6.5: Kevesebb @1.26 (fair 1.239)",
-   "+0.1% Atalanta – Mjällby · Gólszám 5.5: Kevesebb @1.22 (fair 1.219)",
-   "-0.3% Twente – Kajrat Almati · Gólszám 5.5: Kevesebb @1.18 (fair 1.183)",
-   "-0.5% CSZKA Szófia – Thun · Gólszám 5.5: Kevesebb @1.15 (fair 1.156)",
-   "-0.6% Braga – Egnatia Rrogozhine · Gólszám 5.5: Kevesebb @1.13 (fair 1.137)"
-  ],
-  "snapshots": 36,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-17T18:23:22.077986+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "soccer": 795,
-    "tennis": 85,
-    "paired": 0
-   },
-   "live_fixtures": 362
-  },
-  "top_ev": [
-   "+1.0% Granada – Ath. Bilbao · Ázsiai hendikep: Granada (+2) @1.29 (fair 1.277)",
-   "+0.4% Granada – Ath. Bilbao · Ázsiai hendikep: Granada (+1) @1.99 (fair 1.981)",
-   "-0.2% Crvena zvezda – Trabzonspor · Ázsiai hendikep: Crvena zvezda (+0.5) @1.38 (fair 1.382)",
-   "-0.2% Crvena zvezda – Trabzonspor · Gólszám 1.5: Több @1.2 (fair 1.202)",
-   "-0.2% Ajax – Getafe · Gólszám 4.5: Kevesebb @1.27 (fair 1.273)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 1,
-  "fast": true,
-  "fixtures_checked": 36,
-  "fixtures_both": 26,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 29,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "+1.7% Real Avila – Real Madrid · Gólszám 6.5: Kevesebb @1.26 (fair 1.239)",
-   "+0.2% Armann – Hottur Egilsstadir · Összpontszám (hosszabbítással) 192.5: Kevesebb @1.8 (fair 1.796)",
-   "+0.1% Atalanta – Mjällby · Gólszám 5.5: Kevesebb @1.22 (fair 1.219)",
-   "-0.3% Twente – Kajrat Almati · Gólszám 5.5: Kevesebb @1.18 (fair 1.183)",
-   "-0.5% CSZKA Szófia – Thun · Gólszám 5.5: Kevesebb @1.15 (fair 1.156)"
-  ],
-  "snapshots": 36,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-17T18:28:22.092628+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "boosts": 0,
-  "kit_prefetch": {},
-  "classic": {
-   "events": 379,
-   "paired": 187,
-   "classic_only": 16
-  },
-  "tippmix_matches": 846,
-  "pinnacle_fixtures": 1387,
-  "paired": 366,
-  "by_sport": {
-   "Soccer": [
-    207,
-    118
-   ],
-   "Tennis": [
-    120,
-    19
-   ],
-   "Basketball": [
-    165,
-    132
-   ],
-   "Ice Hockey": [
-    101,
-    93
-   ],
-   "Handball": [
-    24,
-    0
-   ],
-   "Volleyball": [
-    39,
-    0
-   ],
-   "Table Tennis": [
-    26,
-    0
-   ],
-   "Cricket": [
-    33,
-    3
-   ],
-   "Badminton": [
-    0,
-    0
-   ],
-   "Darts": [
-    22,
-    0
-   ],
-   "Futsal": [
-    2,
-    0
-   ],
-   "Waterpolo": [
-    8,
-    0
-   ],
-   "ESport Counter-Strike": [
-    15,
-    0
-   ],
-   "ESport Dota": [
-    1,
-    0
-   ],
-   "ESport League of Legends": [
-    0,
-    0
-   ],
-   "eSoccer": [
-    73,
-    0
-   ],
-   "eBasketball": [
-    10,
-    0
-   ],
-   "American Football": [
-    0,
-    1
-   ],
-   "Boxing": [
-    0,
-    0
-   ],
-   "MMA": [
-    0,
-    0
-   ],
-   "Snooker": [
-    0,
-    0
-   ],
-   "Rugby": [
-    0,
-    0
-   ],
-   "Aussie Rules": [
-    0,
-    0
-   ],
-   "Squash": [
-    0,
-    0
-   ],
-   "Baseball": [
-    0,
-    0
-   ],
-   "Beach Volley": [
-    0,
-    0
-   ],
-   "Bandy": [
-    0,
-    0
-   ],
-   "Floorball": [
-    0,
-    0
-   ]
-  },
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "soccer": 795,
-    "tennis": 84,
-    "paired": 0
-   },
-   "live_fixtures": 232
-  },
-  "top_ev": [
-   "+11.1% Peterborough Petes – Niagara IceDogs · 1X2 (rendes játékidő): Niagara IceDogs győz @6.0 (fair 5.401)",
-   "+1.2% Unterland – Vipiteno/Sterzing · Hendikep (rendes játékidő): Vipiteno/Sterzing (+1) @1.67 (fair 1.649)",
-   "+1.1% Shawinigan Cataractes – Val-d'Or Foreurs · Hendikep (rendes játékidő): Shawinigan Cataractes (+1.5) @2.26 (fair 2.235)",
-   "+1.1% Unterland – Vipiteno/Sterzing · Hendikep (rendes játékidő): Vipiteno/Sterzing (-0) @2.42 (fair 2.394)",
-   "-0.5% Tappara – KalPa · Győztes (hosszabbítással): Tappara győz @1.35 (fair 1.357)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 3,
-  "fast": false,
-  "fixtures_checked": 113,
-  "fixtures_both": 68,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 54,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-0.5% Tappara – KalPa · Győztes (hosszabbítással): Tappara győz @1.35 (fair 1.357)",
-   "-1.8% Fehérvár – Vorarlberg · 1X2 (rendes játékidő): Vorarlberg győz @5.75 (fair 5.858)",
-   "-3.0% Real Avila – Real Madrid · 1X2: Real Madrid győz @1.01 (fair 1.042)",
-   "-3.8% Benfica – Tondela · 1X2: Benfica győz @1.06 (fair 1.102)",
-   "-4.0% Twente – Kajrat Almati · Gólszám 3.5: Kevesebb @1.98 (fair 2.063)"
-  ],
-  "replayed": 0,
-  "replay_due": 0,
-  "replay_bets": 0,
-  "snapshots": 0,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 3,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-17T18:33:22.078880+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 1,
-  "live_ref": {
-   "kit": {
-    "pinnapi:Basketball": 412,
-    "pinnodds:Soccer": 671
-   },
-   "pinnfeed": {
-    "soccer": 794,
-    "tennis": 82,
-    "paired": 0
-   },
-   "live_fixtures": 361
-  },
-  "top_ev": [
-   "+9.3% Leiria – Porto · Gólszám 3.75: Több @2.38 (fair 2.178)",
-   "+2.3% Leiria – Porto · Gólszám 3: Több @1.55 (fair 1.516)",
-   "+1.5% Leiria – Porto · Gólszám 3.25: Több @1.75 (fair 1.724)",
-   "+1.2% Unterland – Vipiteno/Sterzing · Hendikep (rendes játékidő): Vipiteno/Sterzing (+1) @1.67 (fair 1.649)",
-   "+1.1% Unterland – Vipiteno/Sterzing · Hendikep (rendes játékidő): Vipiteno/Sterzing (-0) @2.42 (fair 2.394)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 1,
-  "fast": true,
-  "fixtures_checked": 36,
-  "fixtures_both": 26,
-  "rejected_mismatch": 0,
-  "candidates": 2,
-  "steam_fixtures": 0,
-  "classic_checked": 29,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "+1.5% Real Avila – Real Madrid · Gólszám 6.5: Kevesebb @1.26 (fair 1.241)",
-   "+0.3% Atalanta – Mjällby · Gólszám 5.5: Kevesebb @1.22 (fair 1.217)",
-   "-0.7% CSZKA Szófia – Thun · Gólszám 5.5: Kevesebb @1.15 (fair 1.158)",
-   "-0.9% Atalanta – Mjällby · Gólszám 4.5: Kevesebb @1.5 (fair 1.514)",
-   "-1.1% Braga – Egnatia Rrogozhine · Gólszám 4.5: Kevesebb @1.32 (fair 1.335)"
-  ],
-  "snapshots": 36,
-  "placed": 1,
-  "not_executable": 1,
-  "api_calls": 3,
-  "free_calls": 0
- },
- {
   "time": "2026-12-17T18:38:22.078709+00:00",
   "mode": "hu",
   "settled": 0,
@@ -18470,6 +18161,315 @@
   "placed": 1,
   "not_executable": 1,
   "api_calls": 4,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-18T19:09:39.307776+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "soccer": 1140,
+    "tennis": 44,
+    "paired": 0
+   },
+   "live_fixtures": 745
+  },
+  "top_ev": [
+   "-0.0% Lecce – Internazionale · 1X2: Internazionale győz @1.28 (fair 1.28)",
+   "-0.7% West Bromwich – Sheffield Utd. · 1X2: West Bromwich győz @2.05 (fair 2.064)",
+   "-0.8% Lecce – Internazionale · Ázsiai hendikep: Internazionale (-1) @1.39 (fair 1.401)",
+   "-1.0% Hellas Verona – Cremonese · Ázsiai hendikep: Hellas Verona (+0.5) @1.23 (fair 1.242)",
+   "-1.1% Altamura – Salernitana · Gólszám 2: Több @1.46 (fair 1.476)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 2,
+  "fast": true,
+  "fixtures_checked": 70,
+  "fixtures_both": 52,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 49,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "+1.0% Penybont – Holywell · Gólszám 4: Kevesebb @1.64 (fair 1.624)",
+   "+0.7% Penybont – Holywell · Gólszám 4.25: Kevesebb @1.52 (fair 1.51)",
+   "+0.2% Ammanford – Barry Town · Gólszám 3.5: Kevesebb @1.49 (fair 1.487)",
+   "+0.2% Crvena zvezda – Besiktas · Hendikep (hosszabbítással): Besiktas (+11.5) @1.72 (fair 1.717)",
+   "+0.0% Crvena zvezda – Besiktas · Hendikep (hosszabbítással): Besiktas (+10.5) @1.83 (fair 1.83)"
+  ],
+  "snapshots": 70,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-18T19:14:39.307553+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnapi:Tennis": 22
+   },
+   "pinnfeed": {
+    "soccer": 1144,
+    "tennis": 44,
+    "paired": 0
+   },
+   "live_fixtures": 744
+  },
+  "top_ev": [
+   "-0.5% Lecce – Internazionale · 1X2: Internazionale győz @1.27 (fair 1.277)",
+   "-1.1% West Bromwich – Sheffield Utd. · 1X2: West Bromwich győz @2.04 (fair 2.064)",
+   "-1.2% Fylde – Southend · 1X2: Southend győz @2.05 (fair 2.075)",
+   "-1.5% West Bromwich – Sheffield Utd. · Ázsiai hendikep: West Bromwich (+0) @1.45 (fair 1.472)",
+   "-1.5% West Bromwich – Sheffield Utd. · Ázsiai hendikep: West Bromwich (+0.5) @1.27 (fair 1.289)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 1,
+  "fast": true,
+  "fixtures_checked": 38,
+  "fixtures_both": 32,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 25,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "+1.0% Penybont – Holywell · Gólszám 4: Kevesebb @1.64 (fair 1.624)",
+   "+0.7% Penybont – Holywell · Gólszám 4.25: Kevesebb @1.52 (fair 1.51)",
+   "+0.2% Ammanford – Barry Town · Gólszám 3.5: Kevesebb @1.49 (fair 1.487)",
+   "-0.4% Ammanford – Barry Town · Gólszám 3.25: Kevesebb @1.59 (fair 1.597)",
+   "-1.0% Penybont – Holywell · Gólszám 3.75: Kevesebb @1.82 (fair 1.838)"
+  ],
+  "snapshots": 70,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-18T19:19:39.307537+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnodds:Basketball": 528
+   },
+   "pinnfeed": {
+    "soccer": 1140,
+    "tennis": 44,
+    "paired": 0
+   },
+   "live_fixtures": 741
+  },
+  "top_ev": [
+   "+1.5% West Bromwich – Sheffield Utd. · Gólszám 2: Több @1.67 (fair 1.645)",
+   "+0.2% West Bromwich – Sheffield Utd. · Gólszám 1.5: Több @1.4 (fair 1.397)",
+   "+0.0% Lecce – Internazionale · 1X2: Internazionale győz @1.27 (fair 1.27)",
+   "-1.0% Flint Town United – Trefelin · 1X2: Flint Town United győz @1.27 (fair 1.283)",
+   "-1.5% West Bromwich – Sheffield Utd. · Gólszám 1.75: Több @1.47 (fair 1.493)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 1,
+  "fast": true,
+  "fixtures_checked": 38,
+  "fixtures_both": 32,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 22,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "+1.5% Clermont – Red Star FC · 1X2: Clermont győz @3.55 (fair 3.497)",
+   "+1.0% Penybont – Holywell · Gólszám 4: Kevesebb @1.64 (fair 1.624)",
+   "+0.7% Penybont – Holywell · Gólszám 4.25: Kevesebb @1.52 (fair 1.51)",
+   "+0.2% Ammanford – Barry Town · Gólszám 3.5: Kevesebb @1.49 (fair 1.487)",
+   "-0.4% Ammanford – Barry Town · Gólszám 3.25: Kevesebb @1.59 (fair 1.597)"
+  ],
+  "snapshots": 70,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-18T19:24:39.307612+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "boosts": 0,
+  "kit_prefetch": {},
+  "classic": {
+   "events": 659,
+   "paired": 361,
+   "classic_only": 31
+  },
+  "tippmix_matches": 1423,
+  "pinnacle_fixtures": 1530,
+  "paired": 738,
+  "by_sport": {
+   "Soccer": [
+    452,
+    343
+   ],
+   "Tennis": [
+    99,
+    1
+   ],
+   "Basketball": [
+    384,
+    308
+   ],
+   "Ice Hockey": [
+    87,
+    81
+   ],
+   "Handball": [
+    72,
+    0
+   ],
+   "Volleyball": [
+    97,
+    0
+   ],
+   "Table Tennis": [
+    26,
+    0
+   ],
+   "Cricket": [
+    35,
+    1
+   ],
+   "Badminton": [
+    0,
+    0
+   ],
+   "Darts": [
+    21,
+    0
+   ],
+   "Futsal": [
+    14,
+    0
+   ],
+   "Waterpolo": [
+    11,
+    0
+   ],
+   "ESport Counter-Strike": [
+    15,
+    0
+   ],
+   "ESport Dota": [
+    9,
+    0
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    84,
+    0
+   ],
+   "eBasketball": [
+    11,
+    0
+   ],
+   "American Football": [
+    0,
+    1
+   ],
+   "Boxing": [
+    4,
+    0
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    3
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    0,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    2,
+    0
+   ]
+  },
+  "live_ref": {
+   "kit": {
+    "pinnapi:Ice Hockey": 151
+   },
+   "pinnfeed": {
+    "soccer": 1141,
+    "tennis": 44,
+    "paired": 0
+   },
+   "live_fixtures": 731
+  },
+  "top_ev": [
+   "+2.8% West Bromwich – Sheffield Utd. · Gólszám 2: Több @1.69 (fair 1.645)",
+   "+0.9% West Bromwich – Sheffield Utd. · Gólszám 1.5: Több @1.41 (fair 1.397)",
+   "-0.0% Kayserispor – Boluspor · 1X2: Kayserispor győz @1.07 (fair 1.07)",
+   "-0.2% Woking – Eastleigh · Gólszám 1.5: Több @1.23 (fair 1.232)",
+   "-0.2% Brentford – Newcastle · Gólszám 2: Több @1.27 (fair 1.273)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 4,
+  "fast": false,
+  "fixtures_checked": 200,
+  "fixtures_both": 117,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 120,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "+1.5% Clermont – Red Star FC · 1X2: Clermont győz @3.55 (fair 3.497)",
+   "+1.0% Penybont – Holywell · Gólszám 4: Kevesebb @1.64 (fair 1.624)",
+   "+0.7% Penybont – Holywell · Gólszám 4.25: Kevesebb @1.52 (fair 1.51)",
+   "+0.2% Ammanford – Barry Town · Gólszám 3.5: Kevesebb @1.49 (fair 1.487)",
+   "-0.4% Hapoel TA – Hapoel Haifa · Gólszám 4.5: Kevesebb @1.2 (fair 1.205)"
+  ],
+  "replayed": 0,
+  "replay_due": 0,
+  "replay_bets": 0,
+  "snapshots": 0,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 3,
   "free_calls": 0
  }
 ]
