@@ -1,44 +1,5 @@
 [
  {
-  "time": "2026-12-17T04:01:11.172107+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {
-    "pinnapi:Tennis": 104,
-    "pinnodds:Basketball": 131
-   },
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 282
-  },
-  "top_ev": [
-   "-2.7% Thasaporn Naklo – Sera Nishimoto · Győztes: Thasaporn Naklo győz @1.04 (fair 1.069)",
-   "-4.1% Xiran Lan – Yuka Matsumoto · Játékszám 20.5: Kevesebb @1.85 (fair 1.928)",
-   "-5.0% Gyeong Seo Lee – Chanta Aunchisa · Győztes: Gyeong Seo Lee győz @1.33 (fair 1.399)",
-   "-5.2% Xiran Lan – Yuka Matsumoto · Győztes: Yuka Matsumoto győz @1.7 (fair 1.793)",
-   "-5.8% Merel Hoedt – Sara Yoshida · Győztes: Sara Yoshida győz @1.77 (fair 1.879)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 5,
-  "fixtures_both": 5,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "snapshots": 5,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-17T04:06:11.172604+00:00",
   "mode": "hu",
   "settled": 0,
@@ -21770,6 +21731,16 @@
  },
  {
   "time": "2026-12-18T04:35:20.618181+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "kit_prefetch": {},
+  "error": "InvalidStatus: server rejected WebSocket connection: HTTP 403",
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-18T04:40:20.618458+00:00",
   "mode": "hu",
   "settled": 0,
   "rechecked": 0,
