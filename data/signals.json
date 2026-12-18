@@ -17268,7 +17268,7 @@
   "closing_fair_prob": 0.85095,
   "closing_fair_odds": 1.175,
   "closing_sharp_odds": 1.153,
-  "closing_at": "2026-12-18T17:21:11.106905+00:00",
+  "closing_at": "2026-12-18T17:36:11.106804+00:00",
   "clv": -0.02141
  },
  {
@@ -17287,11 +17287,11 @@
   "band": "1.50–1.80",
   "trigger": "normál",
   "bet": true,
-  "closing_fair_prob": 0.48486,
+  "closing_fair_prob": 0.48496,
   "closing_fair_odds": 2.062,
-  "closing_sharp_odds": 1.9709,
-  "closing_at": "2026-12-18T17:21:11.106905+00:00",
-  "clv": -0.1321
+  "closing_sharp_odds": 1.97,
+  "closing_at": "2026-12-18T17:36:11.106804+00:00",
+  "clv": -0.13192
  },
  {
   "fixture_id": "pin:1642044311",
@@ -17334,7 +17334,7 @@
   "closing_fair_prob": 0.59552,
   "closing_fair_odds": 1.679,
   "closing_sharp_odds": 1.591,
-  "closing_at": "2026-12-18T17:21:11.106905+00:00",
+  "closing_at": "2026-12-18T17:36:11.106804+00:00",
   "clv": -0.07694
  },
  {
@@ -17356,7 +17356,7 @@
   "closing_fair_prob": 0.3947,
   "closing_fair_odds": 2.534,
   "closing_sharp_odds": 2.3,
-  "closing_at": "2026-12-18T17:21:11.106905+00:00",
+  "closing_at": "2026-12-18T17:36:11.106804+00:00",
   "clv": -0.10798
  },
  {
@@ -17380,5 +17380,56 @@
   "closing_sharp_odds": 1.787,
   "closing_at": "2026-12-18T16:36:11.105490+00:00",
   "clv": 0.03038
+ },
+ {
+  "fixture_id": "pin:1642065207",
+  "market_id": 151,
+  "outcome_id": 151,
+  "first_at": "2026-12-18T17:36:11.106804+00:00",
+  "start": "2026-12-18T18:00:00Z",
+  "home": "SDE HF",
+  "away": "Lulea",
+  "tournament": "Svéd bajnokság, női",
+  "label": "Győztes (hosszabbítással): SDE HF győz",
+  "odds": 1.8,
+  "fair_prob": 0.58687,
+  "ev": 0.05636,
+  "band": "1.50–1.80",
+  "trigger": "normál",
+  "bet": false
+ },
+ {
+  "fixture_id": "pin:1642065207",
+  "market_id": 1584,
+  "outcome_id": 1584,
+  "first_at": "2026-12-18T17:36:11.106804+00:00",
+  "start": "2026-12-18T18:00:00Z",
+  "home": "SDE HF",
+  "away": "Lulea",
+  "tournament": "Svéd bajnokság, női",
+  "label": "Hendikep (rendes játékidő): SDE HF (-0.5)",
+  "odds": 2.25,
+  "fair_prob": 0.46546,
+  "ev": 0.04728,
+  "band": "2.10–2.50",
+  "trigger": "normál",
+  "bet": false
+ },
+ {
+  "fixture_id": "pin:1642065207",
+  "market_id": 1586,
+  "outcome_id": 1586,
+  "first_at": "2026-12-18T17:36:11.106804+00:00",
+  "start": "2026-12-18T18:00:00Z",
+  "home": "SDE HF",
+  "away": "Lulea",
+  "tournament": "Svéd bajnokság, női",
+  "label": "Hendikep (rendes játékidő): SDE HF (+0)",
+  "odds": 1.81,
+  "fair_prob": 0.59803,
+  "ev": 0.08243,
+  "band": "1.80–2.10",
+  "trigger": "normál",
+  "bet": true
  }
 ]

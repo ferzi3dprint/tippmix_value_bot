@@ -1,267 +1,5 @@
 [
  {
-  "time": "2026-12-17T16:42:37.728507+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "soccer": 795,
-    "tennis": 104,
-    "paired": 0
-   },
-   "live_fixtures": 286
-  },
-  "top_ev": [
-   "-2.7% Cadiz – Sp. Gijon · Gólszám 1.5: Több @1.35 (fair 1.387)",
-   "-3.4% FC Andorra – Tenerife · Gólszám 1.5: Több @1.35 (fair 1.398)",
-   "-3.5% Cadiz – Sp. Gijon · Ázsiai hendikep: Cadiz (+1) @1.17 (fair 1.213)",
-   "-3.7% Cadiz – Sp. Gijon · Gólszám 2: Több @1.57 (fair 1.63)",
-   "-4.0% Cadiz – Sp. Gijon · Ázsiai hendikep: Cadiz (+0.75) @1.31 (fair 1.365)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 2,
-  "fast": true,
-  "fixtures_checked": 25,
-  "fixtures_both": 6,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 6,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-2.9% FC Andorra – Tenerife · Gólszám 3.5: Kevesebb @1.26 (fair 1.297)",
-   "-4.4% FC Andorra – Tenerife · Gólszám 2.75: Kevesebb @1.54 (fair 1.61)",
-   "-4.7% Cadiz – Sp. Gijon · Ázsiai hendikep: Cadiz (+0.75) @1.3 (fair 1.365)",
-   "-4.9% Cadiz – Sp. Gijon · Gólszám 1.5: Több @1.32 (fair 1.387)",
-   "-5.1% FC Andorra – Tenerife · Gólszám 2.5: Kevesebb @1.71 (fair 1.803)"
-  ],
-  "snapshots": 42,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-17T16:47:37.728574+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "boosts": 0,
-  "kit_prefetch": {},
-  "classic": {
-   "events": 441,
-   "paired": 206,
-   "classic_only": 18
-  },
-  "tippmix_matches": 825,
-  "pinnacle_fixtures": 1366,
-  "paired": 401,
-  "by_sport": {
-   "Soccer": [
-    197,
-    125
-   ],
-   "Tennis": [
-    109,
-    22
-   ],
-   "Basketball": [
-    165,
-    143
-   ],
-   "Ice Hockey": [
-    121,
-    110
-   ],
-   "Handball": [
-    26,
-    0
-   ],
-   "Volleyball": [
-    39,
-    0
-   ],
-   "Table Tennis": [
-    30,
-    0
-   ],
-   "Cricket": [
-    35,
-    0
-   ],
-   "Badminton": [
-    0,
-    0
-   ],
-   "Darts": [
-    24,
-    0
-   ],
-   "Futsal": [
-    2,
-    0
-   ],
-   "Waterpolo": [
-    12,
-    0
-   ],
-   "ESport Counter-Strike": [
-    16,
-    0
-   ],
-   "ESport Dota": [
-    1,
-    0
-   ],
-   "ESport League of Legends": [
-    0,
-    0
-   ],
-   "eSoccer": [
-    43,
-    0
-   ],
-   "eBasketball": [
-    5,
-    0
-   ],
-   "American Football": [
-    0,
-    1
-   ],
-   "Boxing": [
-    0,
-    0
-   ],
-   "MMA": [
-    0,
-    0
-   ],
-   "Snooker": [
-    0,
-    0
-   ],
-   "Rugby": [
-    0,
-    0
-   ],
-   "Aussie Rules": [
-    0,
-    0
-   ],
-   "Squash": [
-    0,
-    0
-   ],
-   "Baseball": [
-    0,
-    0
-   ],
-   "Beach Volley": [
-    0,
-    0
-   ],
-   "Bandy": [
-    0,
-    0
-   ],
-   "Floorball": [
-    0,
-    0
-   ]
-  },
-  "live_ref": {
-   "kit": {
-    "pinnapi:Ice Hockey": 220,
-    "pinnodds:Tennis": 51
-   },
-   "pinnfeed": {
-    "soccer": 795,
-    "tennis": 102,
-    "paired": 0
-   },
-   "live_fixtures": 400
-  },
-  "top_ev": [
-   "+1.5% Färjestad – Örebro · Győztes (hosszabbítással): Färjestad győz @1.32 (fair 1.301)",
-   "+0.6% Real Avila – Real Madrid · Gólszám 6.5: Kevesebb @1.23 (fair 1.222)",
-   "+0.4% Timra – Malmö · 1X2 (rendes játékidő): Döntetlen @3.9 (fair 3.884)",
-   "+0.2% HV 71 – Brynäs · 1X2 (rendes játékidő): Döntetlen @4.0 (fair 3.991)",
-   "+0.1% Twente – Kajrat Almati · Gólszám 4: Kevesebb @1.61 (fair 1.608)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 3,
-  "fast": false,
-  "fixtures_checked": 122,
-  "fixtures_both": 82,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 82,
-  "classic_candidates": 1,
-  "top_ev_classic": [
-   "+2.3% Real Avila – Real Madrid · Gólszám 6.5: Kevesebb @1.25 (fair 1.222)",
-   "+0.6% Real Avila – Real Madrid · Gólszám 5.5: Kevesebb @1.53 (fair 1.52)",
-   "-0.1% Färjestad – Örebro · Győztes (hosszabbítással): Färjestad győz @1.3 (fair 1.301)",
-   "-0.1% Braga – Egnatia Rrogozhine · Gólszám 5.5: Kevesebb @1.13 (fair 1.132)",
-   "-0.2% Braga – Egnatia Rrogozhine · Gólszám 4.5: Kevesebb @1.32 (fair 1.323)"
-  ],
-  "replayed": 0,
-  "replay_due": 0,
-  "replay_bets": 0,
-  "snapshots": 0,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 3,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-17T16:52:37.729320+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "soccer": 795,
-    "tennis": 105,
-    "paired": 0
-   },
-   "live_fixtures": 400
-  },
-  "top_ev": [
-   "+1.5% Färjestad – Örebro · Győztes (hosszabbítással): Färjestad győz @1.32 (fair 1.301)",
-   "+0.4% Timra – Malmö · 1X2 (rendes játékidő): Döntetlen @3.9 (fair 3.884)",
-   "+0.2% HV 71 – Brynäs · 1X2 (rendes játékidő): Döntetlen @4.0 (fair 3.991)",
-   "-0.2% Skelleftea – Växjö · Győztes (hosszabbítással): Skelleftea győz @1.41 (fair 1.413)",
-   "-0.6% Linköping – Djurgarden · 1X2 (rendes játékidő): Döntetlen @3.95 (fair 3.976)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 1,
-  "fast": true,
-  "fixtures_checked": 26,
-  "fixtures_both": 20,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 18,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-0.1% Färjestad – Örebro · Győztes (hosszabbítással): Färjestad győz @1.3 (fair 1.301)",
-   "-2.9% FC Andorra – Tenerife · Gólszám 3.5: Kevesebb @1.26 (fair 1.297)",
-   "-3.0% Skelleftea – Växjö · Győztes (hosszabbítással): Skelleftea győz @1.37 (fair 1.413)",
-   "-3.3% Färjestad – Örebro · 1X2 (rendes játékidő): Färjestad győz @1.5 (fair 1.551)",
-   "-3.3% Färjestad – Örebro · Hendikep (rendes játékidő): Färjestad (-0.5) @1.5 (fair 1.551)"
-  ],
-  "snapshots": 26,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-17T16:57:37.729027+00:00",
   "mode": "hu",
   "settled": 0,
@@ -18449,6 +18187,144 @@
   "snapshots": 0,
   "placed": 0,
   "not_executable": 0,
+  "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-18T17:26:11.107359+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnodds:Soccer": 766
+   },
+   "pinnfeed": {
+    "soccer": 1146,
+    "tennis": 49,
+    "paired": 0
+   },
+   "live_fixtures": 839
+  },
+  "top_ev": [
+   "+0.5% Zürich Lions – Bern · 1X2 (rendes játékidő): Bern győz @3.5 (fair 3.482)",
+   "-0.4% Dordrecht – Den Bosch · Gólszám 1.5: Több @1.17 (fair 1.175)",
+   "-0.8% Mannheim – Frankfurt Löwen · Győztes (hosszabbítással): Mannheim győz @1.2 (fair 1.21)",
+   "-0.9% Rapperswil – Etoile Carouge · Gólszám 1.5: Több @1.19 (fair 1.201)",
+   "-1.1% Fehérvár – Vorarlberg · Hendikep (rendes játékidő): Vorarlberg (+3) @1.39 (fair 1.405)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 1,
+  "fast": true,
+  "fixtures_checked": 120,
+  "fixtures_both": 69,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 82,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "+1.9% Fehérvár – Vorarlberg · 1X2 (rendes játékidő): Vorarlberg győz @6.0 (fair 5.888)",
+   "-0.9% Eisden Maasmechelen – Virton · Gólszám 4.5: Kevesebb @1.18 (fair 1.19)",
+   "-1.1% Dordrecht – Den Bosch · Gólszám 3.5: Kevesebb @1.57 (fair 1.588)",
+   "-1.4% Stade Nyonnais – Yverdon · Gólszám 4.5: Kevesebb @1.24 (fair 1.257)",
+   "-1.4% Bordeaux – Anglet · Hendikep (rendes játékidő): Anglet (+2.5) @1.9 (fair 1.927)"
+  ],
+  "snapshots": 120,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-18T17:31:11.106740+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnapi:Rugby": 10
+   },
+   "pinnfeed": {
+    "soccer": 1139,
+    "tennis": 47,
+    "paired": 0
+   },
+   "live_fixtures": 842
+  },
+  "top_ev": [
+   "+0.5% Zürich Lions – Bern · 1X2 (rendes játékidő): Bern győz @3.5 (fair 3.482)",
+   "-0.1% Fehérvár – Vorarlberg · Hendikep (rendes játékidő): Vorarlberg (+1) @2.6 (fair 2.603)",
+   "-0.4% Dordrecht – Den Bosch · Gólszám 1.5: Több @1.17 (fair 1.175)",
+   "-0.8% Mannheim – Frankfurt Löwen · Győztes (hosszabbítással): Mannheim győz @1.2 (fair 1.21)",
+   "-0.9% Rapperswil – Etoile Carouge · Gólszám 1.5: Több @1.19 (fair 1.201)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 2,
+  "fast": true,
+  "fixtures_checked": 152,
+  "fixtures_both": 89,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 106,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "+1.9% Fehérvár – Vorarlberg · 1X2 (rendes játékidő): Vorarlberg győz @6.0 (fair 5.888)",
+   "+0.1% Dordrecht – Den Bosch · Gólszám 2.75: Kevesebb @2.13 (fair 2.128)",
+   "-0.9% Eisden Maasmechelen – Virton · Gólszám 4.5: Kevesebb @1.18 (fair 1.19)",
+   "-1.1% Dordrecht – Den Bosch · Gólszám 3.5: Kevesebb @1.57 (fair 1.588)",
+   "-1.4% Stade Nyonnais – Yverdon · Gólszám 4.5: Kevesebb @1.24 (fair 1.257)"
+  ],
+  "snapshots": 152,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-18T17:36:11.106804+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 1,
+  "live_ref": {
+   "kit": {
+    "pinnodds:Ice Hockey": 188
+   },
+   "pinnfeed": {
+    "soccer": 1139,
+    "tennis": 47,
+    "paired": 0
+   },
+   "live_fixtures": 841
+  },
+  "top_ev": [
+   "+8.2% SDE HF – Lulea · Hendikep (rendes játékidő): SDE HF (+0) @1.81 (fair 1.672)",
+   "+5.6% SDE HF – Lulea · Győztes (hosszabbítással): SDE HF győz @1.8 (fair 1.704)",
+   "+4.7% SDE HF – Lulea · Hendikep (rendes játékidő): SDE HF (-0.5) @2.25 (fair 2.148)",
+   "+1.5% Spartiates de Marseille – Cergy-Pontoise · Hendikep (rendes játékidő): Spartiates de Marseille (-1) @1.99 (fair 1.961)",
+   "+1.0% Spartiates de Marseille – Cergy-Pontoise · Hendikep (rendes játékidő): Spartiates de Marseille (-0.5) @1.76 (fair 1.742)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 2,
+  "fast": true,
+  "fixtures_checked": 152,
+  "fixtures_both": 88,
+  "rejected_mismatch": 0,
+  "candidates": 3,
+  "steam_fixtures": 0,
+  "classic_checked": 106,
+  "classic_candidates": 2,
+  "top_ev_classic": [
+   "+7.5% SDE HF – Lulea · Hendikep (rendes játékidő): SDE HF (-0.5) @2.31 (fair 2.148)",
+   "+6.2% SDE HF – Lulea · Győztes (hosszabbítással): SDE HF győz @1.81 (fair 1.704)",
+   "+0.1% Dordrecht – Den Bosch · Gólszám 2.75: Kevesebb @2.13 (fair 2.128)",
+   "-0.9% Eisden Maasmechelen – Virton · Gólszám 4.5: Kevesebb @1.18 (fair 1.19)",
+   "-1.1% Dordrecht – Den Bosch · Gólszám 3.5: Kevesebb @1.57 (fair 1.588)"
+  ],
+  "snapshots": 152,
+  "placed": 2,
+  "not_executable": 1,
   "api_calls": 3,
   "free_calls": 0
  }
