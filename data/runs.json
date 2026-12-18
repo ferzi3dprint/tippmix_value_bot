@@ -1,303 +1,5 @@
 [
  {
-  "time": "2026-12-17T08:41:36.872043+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 177
-  },
-  "top_ev": [
-   "-3.2% Diogo Marques – Oleksandr Ovcharenko · Győztes: Oleksandr Ovcharenko győz @1.09 (fair 1.127)",
-   "-3.7% Ma Ruoxi – Andre Lukosiute · Győztes: Andre Lukosiute győz @1.1 (fair 1.142)",
-   "-4.0% Xavi Matas Ortega – Luca Potenza · Győztes: Luca Potenza győz @1.05 (fair 1.094)",
-   "-5.1% Gala Ivanovic – Yiru Chen · Győztes: Gala Ivanovic győz @1.18 (fair 1.244)",
-   "-5.4% Katarina Kujovic – Yasmine Mansouri · Győztes: Yasmine Mansouri győz @1.21 (fair 1.279)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 1,
-  "fast": true,
-  "fixtures_checked": 12,
-  "fixtures_both": 7,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 1,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-5.2% Ulsan Mobis Phoebus – Wonju Dongbu · Hendikep (hosszabbítással): Wonju Dongbu (-2.5) @1.7 (fair 1.794)",
-   "-6.0% Ulsan Mobis Phoebus – Wonju Dongbu · Összpontszám (hosszabbítással) 174.5: Kevesebb @1.72 (fair 1.831)",
-   "-6.4% Ulsan Mobis Phoebus – Wonju Dongbu · Győztes (hosszabbítással): Wonju Dongbu győz @1.55 (fair 1.655)",
-   "-6.7% Ulsan Mobis Phoebus – Wonju Dongbu · Összpontszám (hosszabbítással) 173.5: Kevesebb @1.8 (fair 1.928)",
-   "-6.8% Ulsan Mobis Phoebus – Wonju Dongbu · Hendikep (hosszabbítással): Wonju Dongbu (-3.5) @1.81 (fair 1.942)"
-  ],
-  "snapshots": 17,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-17T08:46:36.871486+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "boosts": 0,
-  "kit_prefetch": {},
-  "classic": {
-   "events": 292,
-   "paired": 137,
-   "classic_only": 24
-  },
-  "tippmix_matches": 909,
-  "pinnacle_fixtures": 1299,
-  "paired": 447,
-  "by_sport": {
-   "Soccer": [
-    218,
-    155
-   ],
-   "Tennis": [
-    179,
-    59
-   ],
-   "Basketball": [
-    147,
-    113
-   ],
-   "Ice Hockey": [
-    135,
-    119
-   ],
-   "Handball": [
-    24,
-    0
-   ],
-   "Volleyball": [
-    19,
-    0
-   ],
-   "Table Tennis": [
-    31,
-    0
-   ],
-   "Cricket": [
-    34,
-    0
-   ],
-   "Badminton": [
-    0,
-    0
-   ],
-   "Darts": [
-    41,
-    0
-   ],
-   "Futsal": [
-    5,
-    0
-   ],
-   "Waterpolo": [
-    8,
-    0
-   ],
-   "ESport Counter-Strike": [
-    21,
-    0
-   ],
-   "ESport Dota": [
-    10,
-    0
-   ],
-   "ESport League of Legends": [
-    0,
-    0
-   ],
-   "eSoccer": [
-    34,
-    0
-   ],
-   "eBasketball": [
-    3,
-    0
-   ],
-   "American Football": [
-    0,
-    1
-   ],
-   "Boxing": [
-    0,
-    0
-   ],
-   "MMA": [
-    0,
-    0
-   ],
-   "Snooker": [
-    0,
-    0
-   ],
-   "Rugby": [
-    0,
-    0
-   ],
-   "Aussie Rules": [
-    0,
-    0
-   ],
-   "Squash": [
-    0,
-    0
-   ],
-   "Baseball": [
-    0,
-    0
-   ],
-   "Beach Volley": [
-    0,
-    0
-   ],
-   "Bandy": [
-    0,
-    0
-   ],
-   "Floorball": [
-    0,
-    0
-   ]
-  },
-  "live_ref": {
-   "kit": {
-    "pinnapi:Soccer": 663,
-    "pinnodds:Ice Hockey": 240
-   },
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 445
-  },
-  "top_ev": [
-   "-1.6% Agustina Soto Neira – Giulia Gomes Ferreira · Játékszám 20.5: Kevesebb @1.78 (fair 1.809)",
-   "-1.9% Al-Riyadh – Al-Ittihad (KSA) · Gólszám 4.5: Kevesebb @1.23 (fair 1.253)",
-   "-2.5% Mardin 1969 – Sariyer · Gólszám 4.5: Kevesebb @1.09 (fair 1.118)",
-   "-2.6% Bautista de La Pena – Francisco Jose Gay · Játékszám 21.5: Kevesebb @1.71 (fair 1.756)",
-   "-2.6% Pharco FC – Tanta · Ázsiai hendikep: Pharco FC (+0) @1.28 (fair 1.315)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 18,
-  "fast": false,
-  "fixtures_checked": 102,
-  "fixtures_both": 79,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 22,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-0.9% Mardin 1969 – Sariyer · Gólszám 3.5: Kevesebb @1.32 (fair 1.332)",
-   "-1.1% Al-Riyadh – Al-Ittihad (KSA) · Gólszám 4.5: Kevesebb @1.24 (fair 1.253)",
-   "-1.1% Thanh Hoa – Hanoi FC · Gólszám 3.5: Kevesebb @1.44 (fair 1.456)",
-   "-1.8% Mardin 1969 – Sariyer · Gólszám 3: Kevesebb @1.46 (fair 1.486)",
-   "-2.0% Bengaluru – East Bengal · Gólszám 4.5: Kevesebb @1.18 (fair 1.204)"
-  ],
-  "replayed": 0,
-  "replay_due": 0,
-  "replay_bets": 0,
-  "snapshots": 0,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 3,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-17T08:51:36.872724+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 332
-  },
-  "top_ev": [
-   "-3.2% Diogo Marques – Oleksandr Ovcharenko · Győztes: Oleksandr Ovcharenko győz @1.09 (fair 1.127)",
-   "-3.7% Ma Ruoxi – Andre Lukosiute · Győztes: Andre Lukosiute győz @1.1 (fair 1.142)",
-   "-4.0% Xavi Matas Ortega – Luca Potenza · Győztes: Luca Potenza győz @1.05 (fair 1.094)",
-   "-4.5% Thanh Hoa – Hanoi FC · Gólszám 3.5: Kevesebb @1.39 (fair 1.456)",
-   "-5.1% Gala Ivanovic – Yiru Chen · Győztes: Gala Ivanovic győz @1.18 (fair 1.244)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 3,
-  "fast": true,
-  "fixtures_checked": 12,
-  "fixtures_both": 10,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 1,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-1.1% Thanh Hoa – Hanoi FC · Gólszám 3.5: Kevesebb @1.44 (fair 1.456)",
-   "-5.3% Thanh Hoa – Hanoi FC · Gólszám 2.5: Kevesebb @2.1 (fair 2.218)",
-   "-6.6% Thanh Hoa – Hanoi FC · 1X2: Hanoi FC győz @1.56 (fair 1.67)",
-   "-13.2% Thanh Hoa – Hanoi FC · Gólszám 2.5: Több @1.58 (fair 1.821)",
-   "-21.2% Thanh Hoa – Hanoi FC · 1X2: Döntetlen @3.65 (fair 4.632)"
-  ],
-  "snapshots": 12,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-17T08:56:36.872410+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 273
-  },
-  "top_ev": [
-   "-4.5% Thanh Hoa – Hanoi FC · Gólszám 3.5: Kevesebb @1.39 (fair 1.456)",
-   "-5.4% Thanh Hoa – Hanoi FC · 1X2: Hanoi FC győz @1.58 (fair 1.67)",
-   "-5.9% Thanh Hoa – Hanoi FC · Gólszám 3: Kevesebb @1.6 (fair 1.7)",
-   "-7.9% Thanh Hoa – Hanoi FC · Gólszám 2: Több @1.28 (fair 1.391)",
-   "-8.0% Thanh Hoa – Hanoi FC · Ázsiai hendikep: Hanoi FC (-0.5) @1.53 (fair 1.663)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 2,
-  "fast": true,
-  "fixtures_checked": 12,
-  "fixtures_both": 3,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 1,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-1.1% Thanh Hoa – Hanoi FC · Gólszám 3.5: Kevesebb @1.44 (fair 1.456)",
-   "-5.3% Thanh Hoa – Hanoi FC · Gólszám 2.5: Kevesebb @2.1 (fair 2.218)",
-   "-6.6% Thanh Hoa – Hanoi FC · 1X2: Hanoi FC győz @1.56 (fair 1.67)",
-   "-13.2% Thanh Hoa – Hanoi FC · Gólszám 2.5: Több @1.58 (fair 1.821)",
-   "-21.2% Thanh Hoa – Hanoi FC · 1X2: Döntetlen @3.65 (fair 4.632)"
-  ],
-  "snapshots": 12,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-17T09:01:36.871803+00:00",
   "mode": "hu",
   "settled": 0,
@@ -18475,6 +18177,295 @@
    "-1.1% Maccabi Bnei Raina – Kiryat Yam · Gólszám 3.5: Kevesebb @1.57 (fair 1.587)",
    "-1.1% Bursaspor – Ümraniyespor · Gólszám 4.5: Kevesebb @1.2 (fair 1.214)",
    "-1.3% Eisden Maasmechelen – Virton · Gólszám 4.5: Kevesebb @1.18 (fair 1.195)"
+  ],
+  "replayed": 0,
+  "replay_due": 0,
+  "replay_bets": 0,
+  "snapshots": 0,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-18T09:20:44.743492+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnapi:Boxing": 17
+   },
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 503
+  },
+  "top_ev": [
+   "-3.4% Quy Nhon Utd. – Xuan Thien Phu Tho · Gólszám 2.5: Több @1.91 (fair 1.978)",
+   "-7.4% Hapoel Ironi Karmiel – Maccabi Kiryat Ata Bialik · Gólszám 2.5: Több @1.63 (fair 1.76)",
+   "-8.4% Sderot FC – Maccabi Ashdod · Gólszám 2.5: Kevesebb @1.9 (fair 2.074)",
+   "-9.5% Sport Club Dimona – Shimshon Tel Aviv · Gólszám 2.5: Kevesebb @1.9 (fair 2.098)",
+   "-9.8% Quy Nhon Utd. – Xuan Thien Phu Tho · Ázsiai hendikep: Xuan Thien Phu Tho (+0.5) @1.82 (fair 2.018)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 1,
+  "fast": true,
+  "fixtures_checked": 14,
+  "fixtures_both": 9,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 0,
+  "classic_candidates": 0,
+  "top_ev_classic": [],
+  "snapshots": 14,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-18T09:25:44.743113+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 503
+  },
+  "top_ev": [
+   "-2.4% Quy Nhon Utd. – Xuan Thien Phu Tho · Gólszám 2.5: Több @1.93 (fair 1.978)",
+   "-7.4% Hapoel Ironi Karmiel – Maccabi Kiryat Ata Bialik · Gólszám 2.5: Több @1.63 (fair 1.76)",
+   "-8.4% Sderot FC – Maccabi Ashdod · Gólszám 2.5: Kevesebb @1.9 (fair 2.074)",
+   "-9.5% Sport Club Dimona – Shimshon Tel Aviv · Gólszám 2.5: Kevesebb @1.9 (fair 2.098)",
+   "-9.8% Quy Nhon Utd. – Xuan Thien Phu Tho · Ázsiai hendikep: Xuan Thien Phu Tho (+0.5) @1.82 (fair 2.018)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 1,
+  "fast": true,
+  "fixtures_checked": 14,
+  "fixtures_both": 9,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 0,
+  "classic_candidates": 0,
+  "top_ev_classic": [],
+  "snapshots": 14,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-18T09:30:44.743177+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnodds:Tennis": 46
+   },
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 525
+  },
+  "top_ev": [
+   "-2.4% Quy Nhon Utd. – Xuan Thien Phu Tho · Gólszám 2.5: Több @1.93 (fair 1.978)",
+   "-4.1% Marie Villet – Yasmine Mansouri · Győztes: Yasmine Mansouri győz @1.41 (fair 1.471)",
+   "-5.6% Matilde Paoletti – Lavinia Luciano · Győztes: Matilde Paoletti győz @1.07 (fair 1.133)",
+   "-7.4% Hapoel Ironi Karmiel – Maccabi Kiryat Ata Bialik · Gólszám 2.5: Több @1.63 (fair 1.76)",
+   "-7.5% Marie Villet – Yasmine Mansouri · Játékszám 19.5: Több @1.61 (fair 1.74)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 1,
+  "fast": true,
+  "fixtures_checked": 14,
+  "fixtures_both": 11,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 1,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-6.7% L. Pigato – G. Minnen · Játékszám 19.5: Kevesebb @2.08 (fair 2.23)",
+   "-8.0% L. Pigato – G. Minnen · Játékszám 20.5: Kevesebb @1.79 (fair 1.946)",
+   "-8.8% L. Pigato – G. Minnen · Játékszám 21.5: Kevesebb @1.63 (fair 1.787)",
+   "-9.6% L. Pigato – G. Minnen · Győztes: G. Minnen győz @1.34 (fair 1.483)",
+   "-9.8% L. Pigato – G. Minnen · Győztes: L. Pigato győz @2.77 (fair 3.072)"
+  ],
+  "snapshots": 14,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-18T09:35:44.743452+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "boosts": 0,
+  "kit_prefetch": {},
+  "classic": {
+   "events": 619,
+   "paired": 295,
+   "classic_only": 27
+  },
+  "tippmix_matches": 1483,
+  "pinnacle_fixtures": 1384,
+  "paired": 737,
+  "by_sport": {
+   "Soccer": [
+    503,
+    396
+   ],
+   "Tennis": [
+    113,
+    23
+   ],
+   "Basketball": [
+    395,
+    159
+   ],
+   "Ice Hockey": [
+    177,
+    155
+   ],
+   "Handball": [
+    80,
+    0
+   ],
+   "Volleyball": [
+    50,
+    0
+   ],
+   "Table Tennis": [
+    24,
+    0
+   ],
+   "Cricket": [
+    15,
+    2
+   ],
+   "Badminton": [
+    0,
+    0
+   ],
+   "Darts": [
+    31,
+    0
+   ],
+   "Futsal": [
+    7,
+    0
+   ],
+   "Waterpolo": [
+    15,
+    0
+   ],
+   "ESport Counter-Strike": [
+    25,
+    0
+   ],
+   "ESport Dota": [
+    4,
+    0
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    37,
+    0
+   ],
+   "eBasketball": [
+    4,
+    0
+   ],
+   "American Football": [
+    0,
+    1
+   ],
+   "Boxing": [
+    3,
+    0
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    1
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    0,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    0,
+    0
+   ]
+  },
+  "live_ref": {
+   "kit": {
+    "pinnapi:Basketball": 469
+   },
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 732
+  },
+  "top_ev": [
+   "+1.7% Rimouski Oceanic – Baie-Comeau Drakkar · 1X2 (rendes játékidő): Baie-Comeau Drakkar győz @4.05 (fair 3.983)",
+   "-0.2% Nsuopun Fidelity – Elmina Sharks · Gólszám 2: Több @1.82 (fair 1.825)",
+   "-0.9% Newry City – Queens University Belfast · Ázsiai hendikep: Newry City (-1) @2.51 (fair 2.532)",
+   "-0.9% Quy Nhon Utd. – Xuan Thien Phu Tho · Gólszám 2.5: Több @1.96 (fair 1.978)",
+   "-0.9% Melbourne City – Melbourne Victory · Gólszám 1.5: Több @1.31 (fair 1.322)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 13,
+  "fast": false,
+  "fixtures_checked": 200,
+  "fixtures_both": 155,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 76,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "+0.2% Tianjin Pioneers – Beijing Ducks · Győztes (hosszabbítással): Beijing Ducks győz @1.66 (fair 1.656)",
+   "-1.1% Maccabi Bnei Raina – Kiryat Yam · Gólszám 3.5: Kevesebb @1.57 (fair 1.587)",
+   "-1.1% Canberra Utd. – Newcastle Jets · Gólszám 4.5: Kevesebb @1.24 (fair 1.254)",
+   "-1.2% Konyaspor – Eyüpspor · Gólszám 4.5: Kevesebb @1.14 (fair 1.154)",
+   "-1.6% Bali Utd. – PSIM Yogyakarta · Gólszám 4.5: Kevesebb @1.29 (fair 1.311)"
   ],
   "replayed": 0,
   "replay_due": 0,
