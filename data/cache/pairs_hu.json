@@ -1,29 +1,4 @@
 {
- "pin:1642241904": {
-  "tm": {
-   "id": "322920296665391104",
-   "sport": "Labdarúgás",
-   "name": "AS Douanes - CFFEB",
-   "home": "AS Douanes",
-   "away": "CFFEB",
-   "home_pid": "87997283008774144",
-   "away_pid": "283543963965886464",
-   "tournament": "Burkina Faso-i bajnokság",
-   "category": "Burkina Faso",
-   "tm_sport_id": "1",
-   "start": "2026-12-18T15:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1642241904",
-   "startTime": "2026-12-18T15:30:00Z",
-   "participant1Name": "AS Douanes BF",
-   "participant2Name": "CFFEB FC",
-   "tournamentName": "Burkina Faso - Ligue 1",
-   "tournamentId": 211118,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
  "pin:1642179513": {
   "tm": {
    "id": "321602361138159616",
@@ -14164,6 +14139,36 @@
   },
   "score": 1.0
  },
+ "pin:1642110863": {
+  "tm": {
+   "id": "321891098775592960",
+   "sport": "Kosárlabda",
+   "name": "KCC Egis - Ulsan Mobis Phoebus",
+   "home": "KCC Egis",
+   "away": "Ulsan Mobis Phoebus",
+   "home_pid": "60654",
+   "away_pid": "183616051447123968",
+   "tournament": "Dél-koreai bajnokság",
+   "category": "Dél-Korea",
+   "tm_sport_id": "8",
+   "start": "2026-12-19T05:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642110863",
+   "startTime": "2026-12-19T05:00:00Z",
+   "participant1Name": "Busan KCC Egis",
+   "participant2Name": "Mobis Phoebus",
+   "tournamentName": "Korean - KBL",
+   "tournamentId": 482,
+   "sportName": "Basketball"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5658307,
+   "name": "KCC Egis - Ulsan Mobis Phoebus",
+   "score": 1.0
+  }
+ },
  "pin:1642241826": {
   "tm": {
    "id": "321891116189294592",
@@ -14493,6 +14498,36 @@
    "sportName": "Basketball"
   },
   "score": 1.0
+ },
+ "pin:1642113899": {
+  "tm": {
+   "id": "321891098608869376",
+   "sport": "Kosárlabda",
+   "name": "Suwon KT Sonicboom - Changwon LG Sakers",
+   "home": "Suwon KT Sonicboom",
+   "away": "Changwon LG Sakers",
+   "home_pid": "318832",
+   "away_pid": "60655",
+   "tournament": "Dél-koreai bajnokság",
+   "category": "Dél-Korea",
+   "tm_sport_id": "8",
+   "start": "2026-12-19T07:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642113899",
+   "startTime": "2026-12-19T07:30:00Z",
+   "participant1Name": "Suwon KT Sonicboom",
+   "participant2Name": "Changwon LG Sakers",
+   "tournamentName": "Korean - KBL",
+   "tournamentId": 482,
+   "sportName": "Basketball"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5658308,
+   "name": "Suwon KT Sonicboom - Changwon Sakers",
+   "score": 1.0
+  }
  },
  "pin:1642110819": {
   "tm": {
@@ -17589,31 +17624,6 @@
   },
   "score": 1.0
  },
- "pin:1642333411": {
-  "tm": {
-   "id": "322939371335524352",
-   "sport": "Kosárlabda",
-   "name": "FBA - Ferroviario Maputo",
-   "home": "FBA",
-   "away": "Ferroviario Maputo",
-   "home_pid": "256078742053838848",
-   "away_pid": "255878125642440704",
-   "tournament": "Afrikai FIBA Liga, női",
-   "category": "Afrika",
-   "tm_sport_id": "8",
-   "start": "2026-12-18T15:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1642333411",
-   "startTime": "2026-12-18T15:30:00Z",
-   "participant1Name": "FBA",
-   "participant2Name": "Ferroviario Maputo",
-   "tournamentName": "FIBA - Basketball Africa League Women",
-   "tournamentId": 240877,
-   "sportName": "Basketball"
-  },
-  "score": 1.0
- },
  "pin:1642333425": {
   "tm": {
    "id": "322934465836949504",
@@ -18068,6 +18078,36 @@
    "sportName": "Basketball"
   },
   "score": 1.0
+ },
+ "pin:1642110805": {
+  "tm": {
+   "id": "321891109516156928",
+   "sport": "Kosárlabda",
+   "name": "Incheon S-Birds - Cheongju Stars",
+   "home": "Incheon S-Birds",
+   "away": "Cheongju Stars",
+   "home_pid": "186117339251527680",
+   "away_pid": "186117347796373504",
+   "tournament": "Dél-koreai bajnokság, női",
+   "category": "Dél-Korea",
+   "tm_sport_id": "8",
+   "start": "2026-12-19T07:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642110805",
+   "startTime": "2026-12-19T07:00:00Z",
+   "participant1Name": "Incheon Shinhan Bank S-Birds",
+   "participant2Name": "Cheongju KB Stars",
+   "tournamentName": "Korea - WKBL",
+   "tournamentId": 481,
+   "sportName": "Basketball"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5658306,
+   "name": "Incheon S-Birds - Cheongju Stars",
+   "score": 1.0
+  }
  },
  "pin:1642322590": {
   "tm": {
@@ -18840,6 +18880,31 @@
    "participant2Name": "Club Bigua de Villa Biarritz",
    "tournamentName": "Uruguay - Liga",
    "tournamentId": 5251,
+   "sportName": "Basketball"
+  },
+  "score": 1.0
+ },
+ "pin:1642149126": {
+  "tm": {
+   "id": "321891099281006592",
+   "sport": "Kosárlabda",
+   "name": "Högsbo - AIK",
+   "home": "Högsbo",
+   "away": "AIK",
+   "home_pid": "1574852",
+   "away_pid": "165156009697001472",
+   "tournament": "Svéd bajnokság, női",
+   "category": "Svédország",
+   "tm_sport_id": "8",
+   "start": "2026-12-19T15:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642149126",
+   "startTime": "2026-12-19T15:30:00Z",
+   "participant1Name": "Hogsbo Basket",
+   "participant2Name": "AIK Basket",
+   "tournamentName": "Sweden - Basketligan Women",
+   "tournamentId": 210233,
    "sportName": "Basketball"
   },
   "score": 1.0
@@ -19733,6 +19798,36 @@
    "sportName": "Basketball"
   },
   "score": 0.767
+ },
+ "pin:1642110784": {
+  "tm": {
+   "id": "321891109619965952",
+   "sport": "Kosárlabda",
+   "name": "Asan Woori Wibee - Busan BNK Sum",
+   "home": "Asan Woori Wibee",
+   "away": "Busan BNK Sum",
+   "home_pid": "180680382456320000",
+   "away_pid": "186422173711257600",
+   "tournament": "Dél-koreai bajnokság, női",
+   "category": "Dél-Korea",
+   "tm_sport_id": "8",
+   "start": "2026-12-19T05:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642110784",
+   "startTime": "2026-12-19T05:00:00Z",
+   "participant1Name": "Woori Bank Woori Won",
+   "participant2Name": "Busan BNK Sum",
+   "tournamentName": "Korea - WKBL",
+   "tournamentId": 481,
+   "sportName": "Basketball"
+  },
+  "score": 0.767,
+  "cl": {
+   "id": 5658305,
+   "name": "Asan Woori Wibee - Busan BNK Sum",
+   "score": 1.0
+  }
  },
  "pin:1642122799": {
   "tm": {
@@ -24372,25 +24467,25 @@
    "tournament": "La Paz, férfi egyes"
   }
  },
- "pin:1642042409": {
+ "pin:1642100945": {
   "tm": null,
   "fx": {
-   "fixtureId": "pin:1642042409",
-   "startTime": "2026-12-18T15:30:00Z",
-   "participant1Name": "Basket Brno",
-   "participant2Name": "Lokomotiva Plzen",
-   "tournamentName": "Czech Republic - NBL",
-   "tournamentId": 313,
+   "fixtureId": "pin:1642100945",
+   "startTime": "2026-12-19T05:00:00Z",
+   "participant1Name": "Seoul SK Knights",
+   "participant2Name": "Wonju Dongbu Promy",
+   "tournamentName": "Korean - KBL",
+   "tournamentId": 482,
    "sportName": "Basketball"
   },
   "score": 1.0,
   "cl": {
-   "id": 5657770,
-   "name": "Basket Brno - Plzen",
+   "id": 5658304,
+   "name": "Seoul Knights - Wonju Dongbu",
    "score": 1.0,
-   "home": "Basket Brno",
-   "away": "Plzen",
-   "tournament": "Cseh bajnokság"
+   "home": "Seoul Knights",
+   "away": "Wonju Dongbu",
+   "tournament": "Dél-koreai bajnokság"
   }
  },
  "pin:1642220396": {
