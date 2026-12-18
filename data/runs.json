@@ -1,35 +1,5 @@
 [
  {
-  "time": "2026-12-17T05:51:11.180604+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 384
-  },
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 0,
-  "fixtures_both": 0,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "snapshots": 0,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-17T05:56:11.174908+00:00",
   "mode": "hu",
   "settled": 0,
@@ -20417,6 +20387,16 @@
  },
  {
   "time": "2026-12-18T06:25:20.620966+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "kit_prefetch": {},
+  "error": "InvalidStatus: server rejected WebSocket connection: HTTP 403",
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-18T06:30:20.620951+00:00",
   "mode": "hu",
   "settled": 0,
   "rechecked": 0,
