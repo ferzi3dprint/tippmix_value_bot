@@ -1,174 +1,5 @@
 [
  {
-  "time": "2026-12-17T07:06:36.869861+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "boosts": 0,
-  "kit_prefetch": {},
-  "classic": {
-   "events": 226,
-   "paired": 118,
-   "classic_only": 22
-  },
-  "tippmix_matches": 876,
-  "pinnacle_fixtures": 1142,
-  "paired": 444,
-  "by_sport": {
-   "Soccer": [
-    211,
-    146
-   ],
-   "Tennis": [
-    177,
-    66
-   ],
-   "Basketball": [
-    144,
-    113
-   ],
-   "Ice Hockey": [
-    133,
-    118
-   ],
-   "Handball": [
-    20,
-    0
-   ],
-   "Volleyball": [
-    19,
-    0
-   ],
-   "Table Tennis": [
-    30,
-    0
-   ],
-   "Cricket": [
-    42,
-    0
-   ],
-   "Badminton": [
-    0,
-    0
-   ],
-   "Darts": [
-    26,
-    0
-   ],
-   "Futsal": [
-    4,
-    0
-   ],
-   "Waterpolo": [
-    8,
-    0
-   ],
-   "ESport Counter-Strike": [
-    24,
-    0
-   ],
-   "ESport Dota": [
-    7,
-    0
-   ],
-   "ESport League of Legends": [
-    0,
-    0
-   ],
-   "eSoccer": [
-    28,
-    0
-   ],
-   "eBasketball": [
-    3,
-    0
-   ],
-   "American Football": [
-    0,
-    1
-   ],
-   "Boxing": [
-    0,
-    0
-   ],
-   "MMA": [
-    0,
-    0
-   ],
-   "Snooker": [
-    0,
-    0
-   ],
-   "Rugby": [
-    0,
-    0
-   ],
-   "Aussie Rules": [
-    0,
-    0
-   ],
-   "Squash": [
-    0,
-    0
-   ],
-   "Baseball": [
-    0,
-    0
-   ],
-   "Beach Volley": [
-    0,
-    0
-   ],
-   "Bandy": [
-    0,
-    0
-   ],
-   "Floorball": [
-    0,
-    0
-   ]
-  },
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 443
-  },
-  "top_ev": [
-   "-1.1% Bul FC – Maroons FC · Gólszám 2: Kevesebb @2.09 (fair 2.113)",
-   "-2.6% Pharco FC – Tanta · Ázsiai hendikep: Pharco FC (+0) @1.28 (fair 1.315)",
-   "-2.8% Ma Ruoxi – Andre Lukosiute · Győztes: Andre Lukosiute győz @1.11 (fair 1.142)",
-   "-2.8% U20Torino – U20Lazio · Ázsiai hendikep: U20Torino (+0.5) @1.42 (fair 1.461)",
-   "-2.9% Sofia Johnson – Carolina Bohrer Martins · Győztes: Sofia Johnson győz @1.06 (fair 1.092)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 10,
-  "fast": false,
-  "fixtures_checked": 90,
-  "fixtures_both": 69,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 11,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-2.1% Ulsan Mobis Phoebus – Wonju Dongbu · Összpontszám (hosszabbítással) 174.5: Kevesebb @1.72 (fair 1.756)",
-   "-2.5% Ulsan Mobis Phoebus – Wonju Dongbu · Összpontszám (hosszabbítással) 173.5: Kevesebb @1.8 (fair 1.847)",
-   "-3.6% Sydney Kings – Cairns · Győztes (hosszabbítással): Sydney Kings győz @1.2 (fair 1.245)",
-   "-3.7% J. Garland – E. Gorgodze · Győztes: J. Garland győz @1.08 (fair 1.122)",
-   "-3.8% Ulsan Mobis Phoebus – Wonju Dongbu · Összpontszám (hosszabbítással) 172.5: Kevesebb @1.88 (fair 1.953)"
-  ],
-  "replayed": 0,
-  "replay_due": 0,
-  "replay_bets": 0,
-  "snapshots": 0,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 3,
-  "free_calls": 0
- },
- {
   "time": "2026-12-17T07:11:36.869412+00:00",
   "mode": "hu",
   "settled": 0,
@@ -19581,6 +19412,18 @@
   "rechecked": 0,
   "kit_prefetch": {
    "pinnapi:Rugby": 1
+  },
+  "error": "InvalidStatus: server rejected WebSocket connection: HTTP 403",
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-18T07:50:20.623004+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "kit_prefetch": {
+   "pinnapi:Volleyball": 0
   },
   "error": "InvalidStatus: server rejected WebSocket connection: HTTP 403",
   "api_calls": 2,
