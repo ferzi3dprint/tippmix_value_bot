@@ -1,47 +1,5 @@
 [
  {
-  "time": "2026-12-17T07:21:36.869397+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 443
-  },
-  "top_ev": [
-   "-1.1% Amine Jamji – Lorenzo Carboni · Játékszám 18.5: Kevesebb @1.72 (fair 1.74)",
-   "-2.4% Ryan Peniston – Gabriele Bosio · Játékszám 18.5: Kevesebb @1.69 (fair 1.732)",
-   "-3.3% Amine Jamji – Lorenzo Carboni · Győztes: Lorenzo Carboni győz @1.05 (fair 1.086)",
-   "-3.6% Nicolas Tepmahc – Mohamed Nazim Makhlouf · Győztes: Nicolas Tepmahc győz @1.26 (fair 1.307)",
-   "-4.2% PSM Makassar – Garudayaksa · Gólszám 1.5: Több @1.22 (fair 1.273)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 3,
-  "fast": true,
-  "fixtures_checked": 25,
-  "fixtures_both": 17,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 5,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-3.7% J. Garland – E. Gorgodze · Győztes: J. Garland győz @1.08 (fair 1.122)",
-   "-4.0% Sydney Kings – Cairns · Hendikep (hosszabbítással): Cairns (+11.5) @1.66 (fair 1.728)",
-   "-4.0% Leonardo Rossi – D. Rincon · Játékszám 19.5: Több @1.62 (fair 1.688)",
-   "-4.4% Leonardo Rossi – D. Rincon · Győztes: D. Rincon győz @1.14 (fair 1.192)",
-   "-4.6% Sydney Kings – Cairns · Hendikep (hosszabbítással): Cairns (+10.5) @1.76 (fair 1.845)"
-  ],
-  "snapshots": 25,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-17T07:26:36.870384+00:00",
   "mode": "hu",
   "settled": 0,
@@ -19354,6 +19312,16 @@
  },
  {
   "time": "2026-12-18T08:00:20.623562+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "kit_prefetch": {},
+  "error": "InvalidStatus: server rejected WebSocket connection: HTTP 403",
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-18T08:05:20.623376+00:00",
   "mode": "hu",
   "settled": 0,
   "rechecked": 0,
