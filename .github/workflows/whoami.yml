@@ -1,0 +1,11 @@
+# Melyik Telegram-botot használja ez a repó (csak getMe, üzenetet nem küld, frissítést nem nyugtáz)
+name: whoami
+on: workflow_dispatch
+jobs:
+  me:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          python3 -c "import json,os,urllib.request;t=os.environ['T'].strip();r=json.load(urllib.request.urlopen(f'https://api.telegram.org/bot{t}/getMe',timeout=30))['result'];print('bot:',r.get('username'),'id:',r.get('id'))"
+        env:
+          T: ${{ secrets.TELEGRAM_BOT_TOKEN }}
