@@ -1,217 +1,5 @@
 [
  {
-  "time": "2026-12-17T20:43:22.081384+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "soccer": 814,
-    "tennis": 80,
-    "paired": 0
-   },
-   "live_fixtures": 123
-  },
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 4,
-  "fixtures_both": 0,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 1,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-3.0% P. Boscardin Dias – G. Schenekenberg · Győztes: P. Boscardin Dias győz @1.03 (fair 1.062)",
-   "-6.2% P. Boscardin Dias – G. Schenekenberg · Játékszám 17.5: Több @1.65 (fair 1.759)",
-   "-10.0% P. Boscardin Dias – G. Schenekenberg · Játékszám 18.5: Több @1.98 (fair 2.2)",
-   "-10.0% P. Boscardin Dias – G. Schenekenberg · Játékszám 18.5: Kevesebb @1.65 (fair 1.833)",
-   "-14.5% P. Boscardin Dias – G. Schenekenberg · Játékszám 17.5: Kevesebb @1.98 (fair 2.317)"
-  ],
-  "snapshots": 6,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-17T20:48:22.080883+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "boosts": 0,
-  "kit_prefetch": {},
-  "classic": {
-   "events": 320,
-   "paired": 158,
-   "classic_only": 16
-  },
-  "tippmix_matches": 786,
-  "pinnacle_fixtures": 1433,
-  "paired": 339,
-  "by_sport": {
-   "Soccer": [
-    184,
-    100
-   ],
-   "Tennis": [
-    118,
-    19
-   ],
-   "Basketball": [
-    163,
-    124
-   ],
-   "Ice Hockey": [
-    100,
-    91
-   ],
-   "Handball": [
-    21,
-    0
-   ],
-   "Volleyball": [
-    33,
-    0
-   ],
-   "Table Tennis": [
-    31,
-    0
-   ],
-   "Cricket": [
-    35,
-    4
-   ],
-   "Badminton": [
-    0,
-    0
-   ],
-   "Darts": [
-    20,
-    0
-   ],
-   "Futsal": [
-    3,
-    0
-   ],
-   "Waterpolo": [
-    4,
-    0
-   ],
-   "ESport Counter-Strike": [
-    11,
-    0
-   ],
-   "ESport Dota": [
-    1,
-    0
-   ],
-   "ESport League of Legends": [
-    0,
-    0
-   ],
-   "eSoccer": [
-    53,
-    0
-   ],
-   "eBasketball": [
-    9,
-    0
-   ],
-   "American Football": [
-    0,
-    1
-   ],
-   "Boxing": [
-    0,
-    0
-   ],
-   "MMA": [
-    0,
-    0
-   ],
-   "Snooker": [
-    0,
-    0
-   ],
-   "Rugby": [
-    0,
-    0
-   ],
-   "Aussie Rules": [
-    0,
-    0
-   ],
-   "Squash": [
-    0,
-    0
-   ],
-   "Baseball": [
-    0,
-    0
-   ],
-   "Beach Volley": [
-    0,
-    0
-   ],
-   "Bandy": [
-    0,
-    0
-   ],
-   "Floorball": [
-    0,
-    0
-   ]
-  },
-  "live_ref": {
-   "kit": {
-    "pinnapi:Basketball": 441,
-    "pinnodds:Soccer": 660
-   },
-   "pinnfeed": {
-    "soccer": 813,
-    "tennis": 80,
-    "paired": 0
-   },
-   "live_fixtures": 246
-  },
-  "top_ev": [
-   "-0.8% Sydney FC – Perth Glory · 1X2: Sydney FC győz @1.69 (fair 1.703)",
-   "-1.7% Hapoel Raanana – Maccabi Herzliya · Gólszám 2: Több @1.32 (fair 1.343)",
-   "-2.1% Chen Dong – Jacob Bradshaw · Játékszám 20.5: Kevesebb @1.8 (fair 1.838)",
-   "-2.3% Sydney FC – Perth Glory · Gólszám 1.5: Több @1.23 (fair 1.259)",
-   "-2.5% Al-Khaleej Saihat – Diriyah · Gólszám 1.5: Több @1.19 (fair 1.22)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": false,
-  "fixtures_checked": 103,
-  "fixtures_both": 29,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 26,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-1.8% Al-Taawoun – Al-Faisaly (KSA) · Gólszám 4.5: Kevesebb @1.13 (fair 1.15)",
-   "-2.7% Al-Khaleej Saihat – Diriyah · Gólszám 4.5: Kevesebb @1.19 (fair 1.223)",
-   "-2.8% Sydney FC – Perth Glory · Gólszám 4.5: Kevesebb @1.16 (fair 1.193)",
-   "-3.0% P. Boscardin Dias – G. Schenekenberg · Győztes: P. Boscardin Dias győz @1.03 (fair 1.062)",
-   "-3.1% Hapoel Jerusalem FC – Hapoel Petah Tikva · Gólszám 3.5: Kevesebb @1.29 (fair 1.331)"
-  ],
-  "replayed": 0,
-  "replay_due": 0,
-  "replay_bets": 0,
-  "snapshots": 0,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 3,
-  "free_calls": 0
- },
- {
   "time": "2026-12-17T20:53:22.081881+00:00",
   "mode": "hu",
   "settled": 0,
@@ -18471,6 +18259,94 @@
   "placed": 2,
   "not_executable": 0,
   "api_calls": 4,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-18T21:34:55.149489+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "soccer": 1074,
+    "tennis": 48,
+    "paired": 0
+   },
+   "live_fixtures": 700
+  },
+  "top_ev": [
+   "-4.4% Saint John Sea Dogs – Cape Breton Eagles · Győztes (hosszabbítással): Saint John Sea Dogs győz @1.42 (fair 1.486)",
+   "-6.5% Yuki Naito – Jia-Jing Lu · Győztes: Yuki Naito győz @1.55 (fair 1.657)",
+   "-6.8% Saint John Sea Dogs – Cape Breton Eagles · 1X2 (rendes játékidő): Saint John Sea Dogs győz @1.68 (fair 1.802)",
+   "-7.5% Moncton Wildcats – Charlottetown Islanders · Győztes (hosszabbítással): Charlottetown Islanders győz @1.85 (fair 2.0)",
+   "-8.1% Yuki Naito – Jia-Jing Lu · Játékszám 20.5: Több @1.77 (fair 1.925)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 1,
+  "fast": true,
+  "fixtures_checked": 14,
+  "fixtures_both": 5,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 7,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-2.9% Stony Brook Seawolves – New Haven Chargers · Győztes (hosszabbítással): Stony Brook Seawolves győz @1.04 (fair 1.072)",
+   "-3.2% Minas Tenis Clube – Mogi Das Cruzes · Győztes (hosszabbítással): Minas Tenis Clube győz @1.47 (fair 1.519)",
+   "-4.0% Florida Gators – Grand Canyon Antelopes · Győztes (hosszabbítással): Florida Gators győz @1.11 (fair 1.157)",
+   "-4.7% Minas Tenis Clube – Mogi Das Cruzes · Hendikep (hosszabbítással): Minas Tenis Clube (-4.5) @1.84 (fair 1.931)",
+   "-5.8% Franca SP – UNIFACISA · Összpontszám (hosszabbítással) 153.5: Több @1.83 (fair 1.944)"
+  ],
+  "snapshots": 14,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-18T21:39:55.147246+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 1,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "soccer": 1074,
+    "tennis": 48,
+    "paired": 0
+   },
+   "live_fixtures": 699
+  },
+  "top_ev": [
+   "+8.6% 1976 FC Phoenix – San Juan Jabloteh · Ázsiai hendikep: San Juan Jabloteh (-1.5) @2.28 (fair 2.098)",
+   "-4.4% Saint John Sea Dogs – Cape Breton Eagles · Győztes (hosszabbítással): Saint John Sea Dogs győz @1.42 (fair 1.486)",
+   "-5.0% 1976 FC Phoenix – San Juan Jabloteh · Gólszám 3.5: Több @1.9 (fair 2.0)",
+   "-6.8% Saint John Sea Dogs – Cape Breton Eagles · 1X2 (rendes játékidő): Saint John Sea Dogs győz @1.68 (fair 1.802)",
+   "-7.1% Yuki Naito – Jia-Jing Lu · Győztes: Yuki Naito győz @1.54 (fair 1.657)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 1,
+  "fast": true,
+  "fixtures_checked": 14,
+  "fixtures_both": 5,
+  "rejected_mismatch": 0,
+  "candidates": 1,
+  "steam_fixtures": 0,
+  "classic_checked": 7,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-2.9% Stony Brook Seawolves – New Haven Chargers · Győztes (hosszabbítással): Stony Brook Seawolves győz @1.04 (fair 1.072)",
+   "-3.2% Minas Tenis Clube – Mogi Das Cruzes · Győztes (hosszabbítással): Minas Tenis Clube győz @1.47 (fair 1.519)",
+   "-4.7% Minas Tenis Clube – Mogi Das Cruzes · Hendikep (hosszabbítással): Minas Tenis Clube (-4.5) @1.84 (fair 1.931)",
+   "-4.9% Florida Gators – Grand Canyon Antelopes · Győztes (hosszabbítással): Florida Gators győz @1.1 (fair 1.157)",
+   "-5.8% Franca SP – UNIFACISA · Összpontszám (hosszabbítással) 153.5: Több @1.83 (fair 1.944)"
+  ],
+  "snapshots": 14,
+  "placed": 1,
+  "not_executable": 0,
+  "api_calls": 3,
   "free_calls": 0
  }
 ]
