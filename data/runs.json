@@ -1,41 +1,5 @@
 [
  {
-  "time": "2026-12-17T06:56:36.869744+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 262
-  },
-  "top_ev": [
-   "-3.9% PSM Makassar – Garudayaksa · Gólszám 1.5: Több @1.22 (fair 1.269)",
-   "-4.7% PSM Makassar – Garudayaksa · Ázsiai hendikep: PSM Makassar (+0) @1.27 (fair 1.333)",
-   "-5.3% PSM Makassar – Garudayaksa · 1X2: PSM Makassar győz @1.7 (fair 1.795)",
-   "-5.8% PSM Makassar – Garudayaksa · Gólszám 4.5: Kevesebb @1.11 (fair 1.179)",
-   "-6.8% Yala FC – Udon Utd. · Gólszám 2.5: Kevesebb @1.8 (fair 1.931)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 1,
-  "fast": true,
-  "fixtures_checked": 21,
-  "fixtures_both": 5,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "snapshots": 21,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-17T07:01:36.868993+00:00",
   "mode": "hu",
   "settled": 0,
@@ -19637,6 +19601,16 @@
  },
  {
   "time": "2026-12-18T07:35:20.622649+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "kit_prefetch": {},
+  "error": "InvalidStatus: server rejected WebSocket connection: HTTP 403",
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-18T07:40:20.623092+00:00",
   "mode": "hu",
   "settled": 0,
   "rechecked": 0,
