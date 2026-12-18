@@ -1,40 +1,5 @@
 [
  {
-  "time": "2026-12-17T04:21:11.172634+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 383
-  },
-  "top_ev": [
-   "-9.1% Addis Ketema – Sululta Ketema · Gólszám 2: Kevesebb @1.81 (fair 1.991)",
-   "-10.0% Addis Ketema – Sululta Ketema · Ázsiai hendikep: Addis Ketema (+0) @1.76 (fair 1.956)",
-   "-10.6% Addis Ketema – Sululta Ketema · Ázsiai hendikep: Sululta Ketema (-0) @1.83 (fair 2.046)",
-   "-11.4% Addis Ketema – Sululta Ketema · Gólszám 2: Több @1.78 (fair 2.009)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 1,
-  "fixtures_both": 1,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "snapshots": 1,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-17T04:26:11.172943+00:00",
   "mode": "hu",
   "settled": 0,
@@ -21534,6 +21499,16 @@
  },
  {
   "time": "2026-12-18T04:55:20.618445+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "kit_prefetch": {},
+  "error": "InvalidStatus: server rejected WebSocket connection: HTTP 403",
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-18T05:00:20.618673+00:00",
   "mode": "hu",
   "settled": 0,
   "rechecked": 0,
