@@ -1,49 +1,5 @@
 [
  {
-  "time": "2026-12-17T17:53:22.077309+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "soccer": 795,
-    "tennis": 90,
-    "paired": 0
-   },
-   "live_fixtures": 378
-  },
-  "top_ev": [
-   "-0.9% Wisla Plock – Lech Poznan · 1X2: Lech Poznan győz @1.86 (fair 1.877)",
-   "-2.2% Leiria – Porto · Gólszám 4.5: Kevesebb @1.24 (fair 1.268)",
-   "-2.3% Wisla Plock – Lech Poznan · Gólszám 1.5: Több @1.18 (fair 1.207)",
-   "-3.0% Wisla Plock – Lech Poznan · Ázsiai hendikep: Lech Poznan (+0.5) @1.26 (fair 1.299)",
-   "-3.8% Wisla Plock – Lech Poznan · Ázsiai hendikep: Lech Poznan (-0) @1.39 (fair 1.446)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 0,
-  "fast": true,
-  "fixtures_checked": 16,
-  "fixtures_both": 6,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 9,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-0.7% Leiria – Porto · Gólszám 4.5: Kevesebb @1.26 (fair 1.268)",
-   "-2.6% Wisla Plock – Lech Poznan · Gólszám 4.5: Kevesebb @1.21 (fair 1.242)",
-   "-3.0% Leiria – Porto · Gólszám 3.5: Kevesebb @1.64 (fair 1.691)",
-   "-3.1% Wisla Plock – Lech Poznan · Ázsiai hendikep: Lech Poznan (-0.5) @1.83 (fair 1.889)",
-   "-3.2% UMFN Njardvik – IR Reykjavik · Győztes (hosszabbítással): UMFN Njardvik győz @1.51 (fair 1.559)"
-  ],
-  "snapshots": 16,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-17T17:58:22.077851+00:00",
   "mode": "hu",
   "settled": 0,
@@ -18334,6 +18290,179 @@
   ],
   "snapshots": 132,
   "placed": 1,
+  "not_executable": 0,
+  "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-18T18:43:49.351267+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "boosts": 0,
+  "kit_prefetch": {},
+  "classic": {
+   "events": 733,
+   "paired": 406,
+   "classic_only": 29
+  },
+  "tippmix_matches": 1535,
+  "pinnacle_fixtures": 1581,
+  "paired": 808,
+  "by_sport": {
+   "Soccer": [
+    477,
+    364
+   ],
+   "Tennis": [
+    109,
+    1
+   ],
+   "Basketball": [
+    418,
+    339
+   ],
+   "Ice Hockey": [
+    108,
+    99
+   ],
+   "Handball": [
+    74,
+    0
+   ],
+   "Volleyball": [
+    106,
+    0
+   ],
+   "Table Tennis": [
+    37,
+    0
+   ],
+   "Cricket": [
+    35,
+    1
+   ],
+   "Badminton": [
+    0,
+    0
+   ],
+   "Darts": [
+    22,
+    0
+   ],
+   "Futsal": [
+    16,
+    0
+   ],
+   "Waterpolo": [
+    11,
+    0
+   ],
+   "ESport Counter-Strike": [
+    18,
+    0
+   ],
+   "ESport Dota": [
+    10,
+    0
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    80,
+    0
+   ],
+   "eBasketball": [
+    8,
+    0
+   ],
+   "American Football": [
+    0,
+    1
+   ],
+   "Boxing": [
+    4,
+    0
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    3
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    0,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    2,
+    0
+   ]
+  },
+  "live_ref": {
+   "kit": {
+    "pinnapi:Ice Hockey": 152
+   },
+   "pinnfeed": {
+    "soccer": 1171,
+    "tennis": 48,
+    "paired": 0
+   },
+   "live_fixtures": 802
+  },
+  "top_ev": [
+   "+2.9% Bayern München – Bremen · Gólszám 4.5: Kevesebb @1.67 (fair 1.623)",
+   "+2.1% Bayern München – Bremen · Gólszám 4.25: Kevesebb @1.79 (fair 1.753)",
+   "+2.0% Blainville-Boisbriand Armada – Quebec Remparts · 1X2 (rendes játékidő): Blainville-Boisbriand Armada győz @4.75 (fair 4.656)",
+   "+1.9% Bayern München – Bremen · Gólszám 4.75: Kevesebb @1.52 (fair 1.491)",
+   "+1.8% Cambridge Utd. – Stevenage · Gólszám 1.5: Több @1.47 (fair 1.444)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 5,
+  "fast": false,
+  "fixtures_checked": 200,
+  "fixtures_both": 98,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 119,
+  "classic_candidates": 2,
+  "top_ev_classic": [
+   "+3.3% Bayern München – Bremen · Gólszám 4.75: Kevesebb @1.54 (fair 1.491)",
+   "+3.2% Bayern München – Bremen · Gólszám 4.25: Kevesebb @1.81 (fair 1.753)",
+   "+2.9% Bayern München – Bremen · Gólszám 4.5: Kevesebb @1.67 (fair 1.623)",
+   "+2.5% Baskonia Vitoria – Paris BC · Hendikep (hosszabbítással): Paris BC (-2.5) @1.93 (fair 1.882)",
+   "+1.8% Baskonia Vitoria – Paris BC · Hendikep (hosszabbítással): Paris BC (-1.5) @1.8 (fair 1.768)"
+  ],
+  "replayed": 0,
+  "replay_due": 0,
+  "replay_bets": 0,
+  "snapshots": 0,
+  "placed": 0,
   "not_executable": 0,
   "api_calls": 3,
   "free_calls": 0
