@@ -1,174 +1,5 @@
 [
  {
-  "time": "2026-12-17T04:06:11.172604+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "boosts": 0,
-  "kit_prefetch": {},
-  "classic": {
-   "events": 234,
-   "paired": 120,
-   "classic_only": 23
-  },
-  "tippmix_matches": 898,
-  "pinnacle_fixtures": 1109,
-  "paired": 443,
-  "by_sport": {
-   "Soccer": [
-    197,
-    135
-   ],
-   "Tennis": [
-    189,
-    82
-   ],
-   "Basketball": [
-    141,
-    108
-   ],
-   "Ice Hockey": [
-    123,
-    110
-   ],
-   "Handball": [
-    21,
-    0
-   ],
-   "Volleyball": [
-    18,
-    0
-   ],
-   "Table Tennis": [
-    7,
-    0
-   ],
-   "Cricket": [
-    51,
-    7
-   ],
-   "Badminton": [
-    0,
-    0
-   ],
-   "Darts": [
-    26,
-    0
-   ],
-   "Futsal": [
-    4,
-    0
-   ],
-   "Waterpolo": [
-    8,
-    0
-   ],
-   "ESport Counter-Strike": [
-    23,
-    0
-   ],
-   "ESport Dota": [
-    7,
-    0
-   ],
-   "ESport League of Legends": [
-    0,
-    0
-   ],
-   "eSoccer": [
-    79,
-    0
-   ],
-   "eBasketball": [
-    4,
-    0
-   ],
-   "American Football": [
-    0,
-    1
-   ],
-   "Boxing": [
-    0,
-    0
-   ],
-   "MMA": [
-    0,
-    0
-   ],
-   "Snooker": [
-    0,
-    0
-   ],
-   "Rugby": [
-    0,
-    0
-   ],
-   "Aussie Rules": [
-    0,
-    0
-   ],
-   "Squash": [
-    0,
-    0
-   ],
-   "Baseball": [
-    0,
-    0
-   ],
-   "Beach Volley": [
-    0,
-    0
-   ],
-   "Bandy": [
-    0,
-    0
-   ],
-   "Floorball": [
-    0,
-    0
-   ]
-  },
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 280
-  },
-  "top_ev": [
-   "+0.7% Al-Hilal (KSA) – Abha · 1X2: Al-Hilal (KSA) győz @1.06 (fair 1.053)",
-   "+0.4% Al-Hilal (KSA) – Abha · Gólszám 2.5: Több @1.28 (fair 1.275)",
-   "-0.9% U20Torino – U20Lazio · Ázsiai hendikep: U20Torino (+0.5) @1.4 (fair 1.413)",
-   "-1.5% Al-Riyadh – Al-Ittihad (KSA) · 1X2: Al-Ittihad (KSA) győz @1.48 (fair 1.503)",
-   "-1.7% Al-Hilal (KSA) – Abha · Gólszám 5.5: Kevesebb @1.19 (fair 1.21)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 6,
-  "fast": false,
-  "fixtures_checked": 139,
-  "fixtures_both": 78,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 20,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "+0.0% Al-Hilal (KSA) – Abha · Gólszám 5.5: Kevesebb @1.21 (fair 1.21)",
-   "-0.5% Mardin 1969 – Sariyer · Gólszám 3.5: Kevesebb @1.37 (fair 1.376)",
-   "-1.2% Al-Hilal (KSA) – Abha · Gólszám 4.5: Kevesebb @1.49 (fair 1.507)",
-   "-1.2% Mardin 1969 – Sariyer · Gólszám 3: Kevesebb @1.55 (fair 1.569)",
-   "-1.3% Al-Riyadh – Al-Ittihad (KSA) · Gólszám 4.5: Kevesebb @1.24 (fair 1.256)"
-  ],
-  "replayed": 0,
-  "replay_due": 0,
-  "replay_bets": 0,
-  "snapshots": 0,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 3,
-  "free_calls": 0
- },
- {
   "time": "2026-12-17T04:11:11.173129+00:00",
   "mode": "hu",
   "settled": 0,
@@ -21741,6 +21572,16 @@
  },
  {
   "time": "2026-12-18T04:40:20.618458+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "kit_prefetch": {},
+  "error": "InvalidStatus: server rejected WebSocket connection: HTTP 403",
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-18T04:45:20.618504+00:00",
   "mode": "hu",
   "settled": 0,
   "rechecked": 0,
