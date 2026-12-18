@@ -1,29 +1,4 @@
 {
- "pin:1642252784": {
-  "tm": {
-   "id": "323002974299299840",
-   "sport": "Labdarúgás",
-   "name": "1976 FC Phoenix - San Juan Jabloteh",
-   "home": "1976 FC Phoenix",
-   "away": "San Juan Jabloteh",
-   "home_pid": "209622515138580480",
-   "away_pid": "256385988541407232",
-   "tournament": "Trinidad és Tobagó-i bajnokság",
-   "category": "Trinidad és Tobago",
-   "tm_sport_id": "1",
-   "start": "2026-12-18T22:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1642252784",
-   "startTime": "2026-12-18T22:00:00Z",
-   "participant1Name": "1976 FC Phoenix",
-   "participant2Name": "San Juan Jabloteh",
-   "tournamentName": "Trinidad and Tobago - Premier League",
-   "tournamentId": 202243,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
  "pin:1642345147": {
   "tm": {
    "id": "323028526674550784",
@@ -7719,27 +7694,52 @@
   },
   "score": 1.0
  },
- "pin:1642401352": {
+ "pin:1642280234": {
   "tm": {
-   "id": "322904339550117888",
+   "id": "322945601881841664",
    "sport": "Labdarúgás",
-   "name": "Eagles Cunupia FC - Queen's Park",
-   "home": "Eagles Cunupia FC",
-   "away": "Queen's Park",
-   "home_pid": "221411974523801600",
-   "away_pid": "321496708753203200",
-   "tournament": "Trinidad és Tobagó-i bajnokság",
-   "category": "Trinidad és Tobago",
+   "name": "U19Pisa - U19Benevento",
+   "home": "U19Pisa",
+   "away": "U19Benevento",
+   "home_pid": "1280841",
+   "away_pid": "183960359883821056",
+   "tournament": "Olasz Primavera 2",
+   "category": "Olaszország",
    "tm_sport_id": "1",
-   "start": "2026-12-18T22:00:00+00:00"
+   "start": "2026-12-19T10:00:00+00:00"
   },
   "fx": {
-   "fixtureId": "pin:1642401352",
-   "startTime": "2026-12-18T22:00:00Z",
-   "participant1Name": "Eagles",
-   "participant2Name": "Queen's Park",
-   "tournamentName": "Trinidad and Tobago - Premier League",
-   "tournamentId": 202243,
+   "fixtureId": "pin:1642280234",
+   "startTime": "2026-12-19T10:00:00Z",
+   "participant1Name": "Pisa",
+   "participant2Name": "Benevento",
+   "tournamentName": "Italy - Primavera 2 U19",
+   "tournamentId": 207341,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "pin:1642275784": {
+  "tm": {
+   "id": "323048424088870912",
+   "sport": "Labdarúgás",
+   "name": "U19Lyon - U19Metz",
+   "home": "U19Lyon",
+   "away": "U19Metz",
+   "home_pid": "1340131",
+   "away_pid": "182450738896879616",
+   "tournament": "U19 Francia bajnokság",
+   "category": "Franciaország",
+   "tm_sport_id": "1",
+   "start": "2026-12-19T10:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642275784",
+   "startTime": "2026-12-19T10:00:00Z",
+   "participant1Name": "Lyon",
+   "participant2Name": "Metz",
+   "tournamentName": "France - U19 League",
+   "tournamentId": 197590,
    "sportName": "Soccer"
   },
   "score": 1.0
@@ -8518,61 +8518,6 @@
    "sportName": "Tennis"
   },
   "score": 1.0
- },
- "pin:1642100871": {
-  "tm": {
-   "id": "322962868263788544",
-   "sport": "Kosárlabda",
-   "name": "Vanderbilt Commodores - Southern Indiana Screaming Eagles",
-   "home": "Vanderbilt Commodores",
-   "away": "Southern Indiana Screaming Eagles",
-   "home_pid": "37236",
-   "away_pid": "186961867627876352",
-   "tournament": "NCAA",
-   "category": "USA",
-   "tm_sport_id": "8",
-   "start": "2026-12-18T22:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1642100871",
-   "startTime": "2026-12-18T22:00:00Z",
-   "participant1Name": "Vanderbilt",
-   "participant2Name": "Southern Indiana",
-   "tournamentName": "NCAA",
-   "tournamentId": 493,
-   "sportName": "Basketball"
-  },
-  "score": 1.0
- },
- "pin:1642100547": {
-  "tm": {
-   "id": "321800587990605824",
-   "sport": "Kosárlabda",
-   "name": "Minas Tenis Clube - Mogi Das Cruzes",
-   "home": "Minas Tenis Clube",
-   "away": "Mogi Das Cruzes",
-   "home_pid": "43389",
-   "away_pid": "804795",
-   "tournament": "Brazil bajnokság",
-   "category": "Brazília",
-   "tm_sport_id": "8",
-   "start": "2026-12-18T22:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1642100547",
-   "startTime": "2026-12-18T22:00:00Z",
-   "participant1Name": "Minas Tenis Clube MG",
-   "participant2Name": "Mogi das Cruzes",
-   "tournamentName": "Brazil - Novo Basquete Brasil",
-   "tournamentId": 293,
-   "sportName": "Basketball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5658137,
-   "name": "Minas - Mogi das Cruzes",
-   "score": 1.0
-  }
  },
  "pin:1642306906": {
   "tm": {
@@ -17934,6 +17879,156 @@
   },
   "score": 1.0
  },
+ "pin:1642161620": {
+  "tm": {
+   "id": "321891151475974144",
+   "sport": "Jégkorong",
+   "name": "Lausanne - Lugano",
+   "home": "Lausanne",
+   "away": "Lugano",
+   "home_pid": "37370",
+   "away_pid": "37358",
+   "tournament": "Svájci bajnokság",
+   "category": "Svájc",
+   "tm_sport_id": "6",
+   "start": "2026-12-19T18:45:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642161620",
+   "startTime": "2026-12-19T18:45:00Z",
+   "participant1Name": "HC Lausanne",
+   "participant2Name": "HC Lugano",
+   "tournamentName": "Switzerland - Nationalliga A",
+   "tournamentId": 1532,
+   "sportName": "Ice Hockey"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5659581,
+   "name": "Lausanne - Lugano",
+   "score": 1.0
+  }
+ },
+ "pin:1642166440": {
+  "tm": {
+   "id": "321891151632211968",
+   "sport": "Jégkorong",
+   "name": "Servette - Fribourg",
+   "home": "Servette",
+   "away": "Fribourg",
+   "home_pid": "37364",
+   "away_pid": "37369",
+   "tournament": "Svájci bajnokság",
+   "category": "Svájc",
+   "tm_sport_id": "6",
+   "start": "2026-12-19T18:45:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642166440",
+   "startTime": "2026-12-19T18:45:00Z",
+   "participant1Name": "Geneve-Servette HC",
+   "participant2Name": "HC Fribourg-Gotteron",
+   "tournamentName": "Switzerland - Nationalliga A",
+   "tournamentId": 1532,
+   "sportName": "Ice Hockey"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5659584,
+   "name": "Servette - Fribourg",
+   "score": 1.0
+  }
+ },
+ "pin:1642162231": {
+  "tm": {
+   "id": "321891151789498368",
+   "sport": "Jégkorong",
+   "name": "Bern - Ajoie",
+   "home": "Bern",
+   "away": "Ajoie",
+   "home_pid": "37365",
+   "away_pid": "37382",
+   "tournament": "Svájci bajnokság",
+   "category": "Svájc",
+   "tm_sport_id": "6",
+   "start": "2026-12-19T18:45:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642162231",
+   "startTime": "2026-12-19T18:45:00Z",
+   "participant1Name": "SC Bern",
+   "participant2Name": "HC Ajoie",
+   "tournamentName": "Switzerland - Nationalliga A",
+   "tournamentId": 1532,
+   "sportName": "Ice Hockey"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5659582,
+   "name": "Bern - Ajoie",
+   "score": 1.0
+  }
+ },
+ "pin:1642166438": {
+  "tm": {
+   "id": "321891151697223680",
+   "sport": "Jégkorong",
+   "name": "Kloten - Biel",
+   "home": "Kloten",
+   "away": "Biel",
+   "home_pid": "37366",
+   "away_pid": "37374",
+   "tournament": "Svájci bajnokság",
+   "category": "Svájc",
+   "tm_sport_id": "6",
+   "start": "2026-12-19T18:45:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642166438",
+   "startTime": "2026-12-19T18:45:00Z",
+   "participant1Name": "EHC Kloten",
+   "participant2Name": "EHC Biel",
+   "tournamentName": "Switzerland - Nationalliga A",
+   "tournamentId": 1532,
+   "sportName": "Ice Hockey"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5659578,
+   "name": "Kloten - Biel",
+   "score": 1.0
+  }
+ },
+ "pin:1642166437": {
+  "tm": {
+   "id": "321891151328124928",
+   "sport": "Jégkorong",
+   "name": "Davos - Rapperswil",
+   "home": "Davos",
+   "away": "Rapperswil",
+   "home_pid": "37359",
+   "away_pid": "37361",
+   "tournament": "Svájci bajnokság",
+   "category": "Svájc",
+   "tm_sport_id": "6",
+   "start": "2026-12-19T18:45:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642166437",
+   "startTime": "2026-12-19T18:45:00Z",
+   "participant1Name": "HC Davos",
+   "participant2Name": "Rapperswil-Jona Lakers",
+   "tournamentName": "Switzerland - Nationalliga A",
+   "tournamentId": 1532,
+   "sportName": "Ice Hockey"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5659580,
+   "name": "Davos - Rapperswil",
+   "score": 1.0
+  }
+ },
  "pin:1642131175": {
   "tm": {
    "id": "322968251369857024",
@@ -18279,6 +18374,36 @@
    "score": 1.0
   }
  },
+ "pin:1642161619": {
+  "tm": {
+   "id": "321891151409913856",
+   "sport": "Jégkorong",
+   "name": "Ambri - Zürich Lions",
+   "home": "Ambri",
+   "away": "Zürich Lions",
+   "home_pid": "37363",
+   "away_pid": "37360",
+   "tournament": "Svájci bajnokság",
+   "category": "Svájc",
+   "tm_sport_id": "6",
+   "start": "2026-12-19T18:45:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642161619",
+   "startTime": "2026-12-19T18:45:00Z",
+   "participant1Name": "HC Ambri-Piotta",
+   "participant2Name": "ZSC Lions",
+   "tournamentName": "Switzerland - Nationalliga A",
+   "tournamentId": 1532,
+   "sportName": "Ice Hockey"
+  },
+  "score": 0.833,
+  "cl": {
+   "id": 5659583,
+   "name": "Ambri - Zürich Lions",
+   "score": 1.0
+  }
+ },
  "pin:1642241819": {
   "tm": {
    "id": "321891166169669632",
@@ -18386,6 +18511,36 @@
   "cl": {
    "id": 5658787,
    "name": "Slavia Trebic - Chomutov",
+   "score": 1.0
+  }
+ },
+ "pin:1642166439": {
+  "tm": {
+   "id": "321891151567200256",
+   "sport": "Jégkorong",
+   "name": "Zug - Langnau Tigers",
+   "home": "Zug",
+   "away": "Langnau Tigers",
+   "home_pid": "37362",
+   "away_pid": "37368",
+   "tournament": "Svájci bajnokság",
+   "category": "Svájc",
+   "tm_sport_id": "6",
+   "start": "2026-12-19T18:45:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642166439",
+   "startTime": "2026-12-19T18:45:00Z",
+   "participant1Name": "EV Zug",
+   "participant2Name": "SCL Tigers",
+   "tournamentName": "Switzerland - Nationalliga A",
+   "tournamentId": 1532,
+   "sportName": "Ice Hockey"
+  },
+  "score": 0.767,
+  "cl": {
+   "id": 5659579,
+   "name": "Zug - Langnau Tigers",
    "score": 1.0
   }
  },
