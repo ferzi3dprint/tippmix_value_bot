@@ -1,174 +1,5 @@
 [
  {
-  "time": "2026-12-17T06:06:11.174875+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 2,
-  "boosts": 0,
-  "kit_prefetch": {},
-  "classic": {
-   "events": 228,
-   "paired": 117,
-   "classic_only": 17
-  },
-  "tippmix_matches": 895,
-  "pinnacle_fixtures": 1095,
-  "paired": 386,
-  "by_sport": {
-   "Soccer": [
-    209,
-    138
-   ],
-   "Tennis": [
-    192,
-    19
-   ],
-   "Basketball": [
-    144,
-    110
-   ],
-   "Ice Hockey": [
-    133,
-    118
-   ],
-   "Handball": [
-    21,
-    0
-   ],
-   "Volleyball": [
-    19,
-    0
-   ],
-   "Table Tennis": [
-    24,
-    0
-   ],
-   "Cricket": [
-    44,
-    0
-   ],
-   "Badminton": [
-    0,
-    0
-   ],
-   "Darts": [
-    26,
-    0
-   ],
-   "Futsal": [
-    4,
-    0
-   ],
-   "Waterpolo": [
-    8,
-    0
-   ],
-   "ESport Counter-Strike": [
-    22,
-    0
-   ],
-   "ESport Dota": [
-    7,
-    0
-   ],
-   "ESport League of Legends": [
-    0,
-    0
-   ],
-   "eSoccer": [
-    34,
-    0
-   ],
-   "eBasketball": [
-    8,
-    0
-   ],
-   "American Football": [
-    0,
-    1
-   ],
-   "Boxing": [
-    0,
-    0
-   ],
-   "MMA": [
-    0,
-    0
-   ],
-   "Snooker": [
-    0,
-    0
-   ],
-   "Rugby": [
-    0,
-    0
-   ],
-   "Aussie Rules": [
-    0,
-    0
-   ],
-   "Squash": [
-    0,
-    0
-   ],
-   "Baseball": [
-    0,
-    0
-   ],
-   "Beach Volley": [
-    0,
-    0
-   ],
-   "Bandy": [
-    0,
-    0
-   ],
-   "Floorball": [
-    0,
-    0
-   ]
-  },
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 384
-  },
-  "top_ev": [
-   "+11.5% Punks Vilnius – Energija Elektrenai · Hendikep (rendes játékidő): Energija Elektrenai (-0) @2.47 (fair 2.215)",
-   "+3.0% Punks Vilnius – Energija Elektrenai · Győztes (hosszabbítással): Energija Elektrenai győz @2.26 (fair 2.194)",
-   "+2.5% Färjestad – Örebro · Győztes (hosszabbítással): Färjestad győz @1.35 (fair 1.317)",
-   "+2.0% Punks Vilnius – Energija Elektrenai · Hendikep (rendes játékidő): Energija Elektrenai (+0.5) @1.81 (fair 1.774)",
-   "+1.8% Ilves – Kookoo · Győztes (hosszabbítással): Ilves győz @1.18 (fair 1.159)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 3,
-  "fast": false,
-  "fixtures_checked": 148,
-  "fixtures_both": 99,
-  "rejected_mismatch": 0,
-  "candidates": 2,
-  "steam_fixtures": 0,
-  "classic_checked": 57,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-0.1% Fleetwood – Everton · Gólszám 4.5: Kevesebb @1.19 (fair 1.191)",
-   "-0.6% Färjestad – Örebro · Győztes (hosszabbítással): Färjestad győz @1.31 (fair 1.317)",
-   "-0.8% Ilves – Kookoo · Győztes (hosszabbítással): Ilves győz @1.15 (fair 1.159)",
-   "-0.9% Bursaspor – Ümraniyespor · Gólszám 4.5: Kevesebb @1.2 (fair 1.211)",
-   "-1.6% Cadiz – Sp. Gijon · Gólszám 3.5: Kevesebb @1.32 (fair 1.342)"
-  ],
-  "replayed": 0,
-  "replay_due": 0,
-  "replay_bets": 0,
-  "snapshots": 0,
-  "placed": 2,
-  "not_executable": 0,
-  "api_calls": 4,
-  "free_calls": 0
- },
- {
   "time": "2026-12-17T06:11:11.175245+00:00",
   "mode": "hu",
   "settled": 0,
@@ -20349,6 +20180,16 @@
  },
  {
   "time": "2026-12-18T06:40:20.621388+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "kit_prefetch": {},
+  "error": "InvalidStatus: server rejected WebSocket connection: HTTP 403",
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-18T06:45:20.621986+00:00",
   "mode": "hu",
   "settled": 0,
   "rechecked": 0,
