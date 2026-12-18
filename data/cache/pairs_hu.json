@@ -1,29 +1,4 @@
 {
- "pin:1642041624": {
-  "tm": {
-   "id": "322919130792534016",
-   "sport": "Labdarúgás",
-   "name": "Sport Club Dimona - Shimshon Tel Aviv",
-   "home": "Sport Club Dimona",
-   "away": "Shimshon Tel Aviv",
-   "home_pid": "1185649",
-   "away_pid": "1358125",
-   "tournament": "Izraeli 3., Dél",
-   "category": "Izrael",
-   "tm_sport_id": "1",
-   "start": "2026-12-18T10:20:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1642041624",
-   "startTime": "2026-12-18T10:20:00Z",
-   "participant1Name": "Dimona Sport Club",
-   "participant2Name": "Shimshon Tel Aviv",
-   "tournamentName": "Israel - Liga Alef",
-   "tournamentId": 10604,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
  "pin:1642042404": {
   "tm": {
    "id": "322919252063494144",
@@ -1075,6 +1050,56 @@
    "participant2Name": "Legentus",
    "tournamentName": "UAE - Division 2",
    "tournamentId": 2626,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "pin:1642252735": {
+  "tm": {
+   "id": "322893714141814784",
+   "sport": "Labdarúgás",
+   "name": "FC Binga - Afrique Football Elite",
+   "home": "FC Binga",
+   "away": "Afrique Football Elite",
+   "home_pid": "148693836766433280",
+   "away_pid": "151361019595247616",
+   "tournament": "Mali bajnokság",
+   "category": "Mali",
+   "tm_sport_id": "1",
+   "start": "2026-12-18T16:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642252735",
+   "startTime": "2026-12-18T16:00:00Z",
+   "participant1Name": "Binga",
+   "participant2Name": "Afrique Football Elite",
+   "tournamentName": "Mali - Premiere Division",
+   "tournamentId": 218137,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "pin:1642324240": {
+  "tm": {
+   "id": "322921951240724480",
+   "sport": "Labdarúgás",
+   "name": "AS Korofina - Stade Malien de Bamako",
+   "home": "AS Korofina",
+   "away": "Stade Malien de Bamako",
+   "home_pid": "188141980572766208",
+   "away_pid": "637545",
+   "tournament": "Mali bajnokság",
+   "category": "Mali",
+   "tm_sport_id": "1",
+   "start": "2026-12-18T16:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642324240",
+   "startTime": "2026-12-18T16:00:00Z",
+   "participant1Name": "Korofina",
+   "participant2Name": "Stade Malien",
+   "tournamentName": "Mali - Premiere Division",
+   "tournamentId": 218137,
    "sportName": "Soccer"
   },
   "score": 1.0
@@ -9714,6 +9739,31 @@
   },
   "score": 1.0
  },
+ "pin:1642313386": {
+  "tm": {
+   "id": "322920664205959168",
+   "sport": "Labdarúgás",
+   "name": "Freeport - FC Fassell",
+   "home": "Freeport",
+   "away": "FC Fassell",
+   "home_pid": "95542779780792320",
+   "away_pid": "251172803422752768",
+   "tournament": "Libériai bajnokság",
+   "category": "Libéria",
+   "tm_sport_id": "1",
+   "start": "2026-12-18T16:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642313386",
+   "startTime": "2026-12-18T16:00:00Z",
+   "participant1Name": "Freeport",
+   "participant2Name": "Fassell",
+   "tournamentName": "Liberia - First Divison",
+   "tournamentId": 296129,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
  "pin:1642324218": {
   "tm": {
    "id": "322920551338287104",
@@ -10874,6 +10924,31 @@
    "score": 0.838
   }
  },
+ "pin:1642275780": {
+  "tm": {
+   "id": "322830460540493824",
+   "sport": "Labdarúgás",
+   "name": "AS Kayes - Centre Sportif de Bamako",
+   "home": "AS Kayes",
+   "away": "Centre Sportif de Bamako",
+   "home_pid": "318413685663014912",
+   "away_pid": "318413690964615168",
+   "tournament": "Mali bajnokság",
+   "category": "Mali",
+   "tm_sport_id": "1",
+   "start": "2026-12-18T16:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642275780",
+   "startTime": "2026-12-18T16:00:00Z",
+   "participant1Name": "Kayes",
+   "participant2Name": "CS Bamako",
+   "tournamentName": "Mali - Premiere Division",
+   "tournamentId": 218137,
+   "sportName": "Soccer"
+  },
+  "score": 0.72
+ },
  "pin:1642345114": {
   "tm": {
    "id": "322967340932210688",
@@ -11273,86 +11348,6 @@
    "sportName": "Tennis"
   },
   "score": 1.0
- },
- "pin:1642042342": {
-  "tm": {
-   "id": "321800584441176064",
-   "sport": "Kosárlabda",
-   "name": "Elitzur Shomron - Hapoel Hevel Modiin",
-   "home": "Elitzur Shomron",
-   "away": "Hapoel Hevel Modiin",
-   "home_pid": "184757990369316864",
-   "away_pid": "314716798957809664",
-   "tournament": "Izraeli 2.",
-   "category": "Izrael",
-   "tm_sport_id": "8",
-   "start": "2026-12-18T10:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1642042342",
-   "startTime": "2026-12-18T10:30:00Z",
-   "participant1Name": "Elitzur Shomron Hlp",
-   "participant2Name": "Hapoel Hevel Modiin",
-   "tournamentName": "Israel - National League",
-   "tournamentId": 212805,
-   "sportName": "Basketball"
-  },
-  "score": 1.0
- },
- "pin:1642044247": {
-  "tm": {
-   "id": "321800584229363712",
-   "sport": "Kosárlabda",
-   "name": "Hapoel Migdal Haemek - Maccabi Raanana",
-   "home": "Hapoel Migdal Haemek",
-   "away": "Maccabi Raanana",
-   "home_pid": "252579249029943296",
-   "away_pid": "1185610",
-   "tournament": "Izraeli 2.",
-   "category": "Izrael",
-   "tm_sport_id": "8",
-   "start": "2026-12-18T10:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1642044247",
-   "startTime": "2026-12-18T10:30:00Z",
-   "participant1Name": "Migdal Haemek",
-   "participant2Name": "Maccabi Raanana",
-   "tournamentName": "Israel - National League",
-   "tournamentId": 212805,
-   "sportName": "Basketball"
-  },
-  "score": 1.0
- },
- "pin:1642044254": {
-  "tm": {
-   "id": "321800583548837888",
-   "sport": "Kosárlabda",
-   "name": "Mikawa Seahorses - Shimane",
-   "home": "Mikawa Seahorses",
-   "away": "Shimane",
-   "home_pid": "420839",
-   "away_pid": "439516",
-   "tournament": "Japán bajnokság",
-   "category": "Japán",
-   "tm_sport_id": "8",
-   "start": "2026-12-18T10:35:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1642044254",
-   "startTime": "2026-12-18T10:35:00Z",
-   "participant1Name": "Seahorses Mikawa",
-   "participant2Name": "Shimane Susanoo Magic",
-   "tournamentName": "Japan - B.League Premier",
-   "tournamentId": 197721,
-   "sportName": "Basketball"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5657765,
-   "name": "Mikawa Seahorses - Shimane",
-   "score": 1.0
-  }
  },
  "pin:1642044262": {
   "tm": {
@@ -23130,27 +23125,6 @@
    "home": "El Biar",
    "away": "Biskra",
    "tournament": "Algériai bajnokság"
-  }
- },
- "pin:1642318214": {
-  "tm": null,
-  "fx": {
-   "fixtureId": "pin:1642318214",
-   "startTime": "2026-12-18T10:30:00Z",
-   "participant1Name": "Lisa Pigato",
-   "participant2Name": "Greet Minnen",
-   "tournamentName": "WTA 125k Limoges - QF",
-   "tournamentId": 217743,
-   "sportName": "Tennis"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5731388,
-   "name": "L. Pigato - G. Minnen",
-   "score": 1.0,
-   "home": "L. Pigato",
-   "away": "G. Minnen",
-   "tournament": "Limoges, női egyes"
   }
  },
  "pin:1642327014": {
