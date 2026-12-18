@@ -1,47 +1,5 @@
 [
  {
-  "time": "2026-12-17T06:51:36.870259+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 441
-  },
-  "top_ev": [
-   "-3.3% Amine Jamji – Lorenzo Carboni · Győztes: Lorenzo Carboni győz @1.05 (fair 1.086)",
-   "-3.5% Ryan Peniston – Gabriele Bosio · Játékszám 18.5: Kevesebb @1.67 (fair 1.731)",
-   "-3.5% Nicolas Tepmahc – Mohamed Nazim Makhlouf · Győztes: Nicolas Tepmahc győz @1.26 (fair 1.306)",
-   "-3.9% PSM Makassar – Garudayaksa · Gólszám 1.5: Több @1.22 (fair 1.269)",
-   "-4.4% Nicolas Tepmahc – Mohamed Nazim Makhlouf · Játékszám 20.5: Kevesebb @1.75 (fair 1.83)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 3,
-  "fast": true,
-  "fixtures_checked": 21,
-  "fixtures_both": 16,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 1,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-3.8% Sydney Kings – Cairns · Győztes (hosszabbítással): Sydney Kings győz @1.2 (fair 1.248)",
-   "-7.2% Sydney Kings – Cairns · Összpontszám (hosszabbítással) 187.5: Több @1.73 (fair 1.863)",
-   "-7.9% Sydney Kings – Cairns · Hendikep (hosszabbítással): Sydney Kings (-8.5) @1.7 (fair 1.845)",
-   "-8.1% Sydney Kings – Cairns · Hendikep (hosszabbítással): Cairns (+10.5) @1.69 (fair 1.838)",
-   "-8.2% Sydney Kings – Cairns · Összpontszám (hosszabbítással) 188.5: Több @1.81 (fair 1.973)"
-  ],
-  "snapshots": 21,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-17T06:56:36.869744+00:00",
   "mode": "hu",
   "settled": 0,
@@ -19669,6 +19627,16 @@
  },
  {
   "time": "2026-12-18T07:30:20.622562+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "kit_prefetch": {},
+  "error": "InvalidStatus: server rejected WebSocket connection: HTTP 403",
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-18T07:35:20.622649+00:00",
   "mode": "hu",
   "settled": 0,
   "rechecked": 0,
