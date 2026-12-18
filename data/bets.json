@@ -15861,11 +15861,11 @@
   "expected_profit": 50.44,
   "exec_checked_at": "2026-12-18T10:20:46.561181+00:00",
   "exec_odds": 1.38,
-  "closing_fair_prob": 0.70642,
-  "closing_fair_odds": 1.416,
-  "closing_sharp_odds": 1.377,
-  "closing_at": "2026-12-18T19:24:39.307612+00:00",
-  "clv": -0.02513
+  "closing_fair_prob": 0.72904,
+  "closing_fair_odds": 1.372,
+  "closing_sharp_odds": 1.336,
+  "closing_at": "2026-12-18T21:06:33.961801+00:00",
+  "clv": 0.00608
  },
  {
   "id": "e2b8a3824e",
@@ -16196,7 +16196,7 @@
  {
   "id": "fe3e67aa3e",
   "placed_at": "2026-12-18T17:36:11.106804+00:00",
-  "status": "open",
+  "status": "settled",
   "exec_status": "moved",
   "fixture_id": "pin:1642065207",
   "sport": "Ice Hockey",
@@ -16233,7 +16233,12 @@
   "min_odds": 1.69,
   "expected_profit": 71.53,
   "exec_checked_at": "2026-12-18T17:40:54.423331+00:00",
-  "exec_odds": 1.72
+  "exec_odds": 1.72,
+  "result": "PUSH",
+  "payout": 2500,
+  "profit": 0,
+  "settled_at": "2026-12-18T21:06:33.961801+00:00",
+  "settled_by": "tippmix"
  },
  {
   "id": "6d565c7c51",
