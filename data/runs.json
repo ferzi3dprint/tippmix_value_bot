@@ -1,45 +1,5 @@
 [
  {
-  "time": "2026-12-18T08:45:20.624712+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "kit_prefetch": {},
-  "error": "InvalidStatus: server rejected WebSocket connection: HTTP 403",
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-18T08:50:20.624559+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "kit_prefetch": {},
-  "error": "InvalidStatus: server rejected WebSocket connection: HTTP 403",
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-18T08:55:20.624939+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "kit_prefetch": {},
-  "error": "InvalidStatus: server rejected WebSocket connection: HTTP 403",
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-18T09:00:20.624800+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "kit_prefetch": {},
-  "error": "InvalidStatus: server rejected WebSocket connection: HTTP 403",
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-18T09:05:20.624914+00:00",
   "mode": "hu",
   "settled": 0,
@@ -22188,6 +22148,305 @@
   "placed": 1,
   "not_executable": 1,
   "api_calls": 4,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-19T09:42:07.982692+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 1045
+  },
+  "top_ev": [
+   "-1.2% Konyaspor – Eyüpspor · Gólszám 4.5: Kevesebb @1.13 (fair 1.144)",
+   "-2.0% Konyaspor – Eyüpspor · 1X2: Konyaspor győz @1.27 (fair 1.296)",
+   "-2.2% Batman Petrolspor – Antalyaspor · Gólszám 1.5: Több @1.2 (fair 1.226)",
+   "-2.3% Kibera Soccer – MOFA · Ázsiai hendikep: MOFA (-0) @1.53 (fair 1.566)",
+   "-2.3% UCAM Murcia – Deportiva Minera · 1X2: UCAM Murcia győz @1.77 (fair 1.812)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 2,
+  "fast": true,
+  "fixtures_checked": 43,
+  "fixtures_both": 29,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 13,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "+1.5% Rudes – HNK Gorica · 1X2: Döntetlen @3.35 (fair 3.301)",
+   "+1.1% Zhejiang Guangsha Lions – Sichuan Blue Whales · Hendikep (hosszabbítással): Zhejiang Guangsha Lions (-19.5) @1.8 (fair 1.781)",
+   "+0.5% Zhejiang Guangsha Lions – Sichuan Blue Whales · Hendikep (hosszabbítással): Zhejiang Guangsha Lions (-18.5) @1.69 (fair 1.682)",
+   "+0.1% Zhejiang Guangsha Lions – Sichuan Blue Whales · Hendikep (hosszabbítással): Zhejiang Guangsha Lions (-20.5) @1.92 (fair 1.919)",
+   "-0.7% Fujian Sturgeons – Zhejiang Golden Bulls · Hendikep (hosszabbítással): Zhejiang Golden Bulls (-5.5) @1.8 (fair 1.814)"
+  ],
+  "snapshots": 43,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-19T09:47:07.982922+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 1045
+  },
+  "top_ev": [
+   "-1.2% Konyaspor – Eyüpspor · Gólszám 4.5: Kevesebb @1.13 (fair 1.144)",
+   "-2.0% Konyaspor – Eyüpspor · 1X2: Konyaspor győz @1.27 (fair 1.296)",
+   "-2.2% Batman Petrolspor – Antalyaspor · Gólszám 1.5: Több @1.2 (fair 1.226)",
+   "-2.3% Kibera Soccer – MOFA · Ázsiai hendikep: MOFA (-0) @1.53 (fair 1.566)",
+   "-2.3% UCAM Murcia – Deportiva Minera · 1X2: UCAM Murcia győz @1.77 (fair 1.812)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 2,
+  "fast": true,
+  "fixtures_checked": 43,
+  "fixtures_both": 29,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 13,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "+1.5% Rudes – HNK Gorica · 1X2: Döntetlen @3.35 (fair 3.301)",
+   "+1.1% Zhejiang Guangsha Lions – Sichuan Blue Whales · Hendikep (hosszabbítással): Zhejiang Guangsha Lions (-19.5) @1.8 (fair 1.781)",
+   "+0.5% Zhejiang Guangsha Lions – Sichuan Blue Whales · Hendikep (hosszabbítással): Zhejiang Guangsha Lions (-18.5) @1.69 (fair 1.682)",
+   "+0.1% Zhejiang Guangsha Lions – Sichuan Blue Whales · Hendikep (hosszabbítással): Zhejiang Guangsha Lions (-20.5) @1.92 (fair 1.919)",
+   "-1.2% Konyaspor – Eyüpspor · Gólszám 4.5: Kevesebb @1.13 (fair 1.144)"
+  ],
+  "snapshots": 43,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-19T09:52:07.982944+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnodds:Soccer": 960
+   },
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 1045
+  },
+  "top_ev": [
+   "-1.0% Konyaspor – Eyüpspor · Gólszám 4.5: Kevesebb @1.13 (fair 1.142)",
+   "-2.1% 1. FC Köln – VfB Stuttgart · 1X2: 1. FC Köln győz @1.62 (fair 1.654)",
+   "-2.3% 1. FC Köln – VfB Stuttgart · Gólszám 2: Több @1.28 (fair 1.31)",
+   "-2.3% Kibera Soccer – MOFA · Ázsiai hendikep: MOFA (-0) @1.53 (fair 1.566)",
+   "-2.3% UCAM Murcia – Deportiva Minera · 1X2: UCAM Murcia győz @1.77 (fair 1.812)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 2,
+  "fast": true,
+  "fixtures_checked": 43,
+  "fixtures_both": 29,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 13,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "+1.5% Rudes – HNK Gorica · 1X2: Döntetlen @3.35 (fair 3.301)",
+   "+1.1% Zhejiang Guangsha Lions – Sichuan Blue Whales · Hendikep (hosszabbítással): Zhejiang Guangsha Lions (-19.5) @1.8 (fair 1.781)",
+   "+0.5% Zhejiang Guangsha Lions – Sichuan Blue Whales · Hendikep (hosszabbítással): Zhejiang Guangsha Lions (-18.5) @1.69 (fair 1.682)",
+   "+0.1% Zhejiang Guangsha Lions – Sichuan Blue Whales · Hendikep (hosszabbítással): Zhejiang Guangsha Lions (-20.5) @1.92 (fair 1.919)",
+   "-2.4% Batman Petrolspor – Antalyaspor · Gólszám 4.5: Kevesebb @1.18 (fair 1.209)"
+  ],
+  "snapshots": 43,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-19T09:57:07.983699+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "boosts": 0,
+  "kit_prefetch": {},
+  "classic": {
+   "events": 1008,
+   "paired": 547,
+   "classic_only": 58
+  },
+  "tippmix_matches": 2047,
+  "pinnacle_fixtures": 1765,
+  "paired": 1223,
+  "by_sport": {
+   "Soccer": [
+    903,
+    688
+   ],
+   "Tennis": [
+    87,
+    6
+   ],
+   "Basketball": [
+    505,
+    360
+   ],
+   "Ice Hockey": [
+    163,
+    140
+   ],
+   "Handball": [
+    107,
+    0
+   ],
+   "Volleyball": [
+    131,
+    0
+   ],
+   "Table Tennis": [
+    12,
+    0
+   ],
+   "Cricket": [
+    16,
+    5
+   ],
+   "Badminton": [
+    0,
+    0
+   ],
+   "Darts": [
+    16,
+    0
+   ],
+   "Futsal": [
+    10,
+    0
+   ],
+   "Waterpolo": [
+    14,
+    0
+   ],
+   "ESport Counter-Strike": [
+    14,
+    0
+   ],
+   "ESport Dota": [
+    7,
+    0
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    44,
+    0
+   ],
+   "eBasketball": [
+    2,
+    0
+   ],
+   "American Football": [
+    0,
+    13
+   ],
+   "Boxing": [
+    13,
+    0
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    11
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    0,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    3,
+    0
+   ]
+  },
+  "live_ref": {
+   "kit": {
+    "pinnapi:Ice Hockey": 197
+   },
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 1188
+  },
+  "top_ev": [
+   "+0.4% Hornchurch – Harrogate Town · Gólszám 2: Több @1.41 (fair 1.404)",
+   "-0.0% Sekhukhune Utd. – Lamontville Golden Arrows · 1X2: Döntetlen @2.75 (fair 2.751)",
+   "-0.2% Sekhukhune Utd. – Lamontville Golden Arrows · Ázsiai hendikep: Sekhukhune Utd. (+0.5) @1.25 (fair 1.252)",
+   "-0.3% Hornchurch – Harrogate Town · Gólszám 1.5: Több @1.26 (fair 1.264)",
+   "-0.5% Kayserispor – Boluspor · 1X2: Kayserispor győz @1.07 (fair 1.075)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 33,
+  "fast": false,
+  "fixtures_checked": 200,
+  "fixtures_both": 164,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 76,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "+1.5% Rudes – HNK Gorica · 1X2: Döntetlen @3.35 (fair 3.301)",
+   "+1.1% Zhejiang Guangsha Lions – Sichuan Blue Whales · Hendikep (hosszabbítással): Zhejiang Guangsha Lions (-19.5) @1.8 (fair 1.781)",
+   "+0.5% Zhejiang Guangsha Lions – Sichuan Blue Whales · Hendikep (hosszabbítással): Zhejiang Guangsha Lions (-18.5) @1.69 (fair 1.682)",
+   "+0.1% Zhejiang Guangsha Lions – Sichuan Blue Whales · Hendikep (hosszabbítással): Zhejiang Guangsha Lions (-20.5) @1.92 (fair 1.919)",
+   "-0.4% Aston Villa – London City Lionesses · Gólszám 4: Kevesebb @1.39 (fair 1.396)"
+  ],
+  "replayed": 0,
+  "replay_due": 0,
+  "replay_bets": 0,
+  "snapshots": 0,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 3,
   "free_calls": 0
  }
 ]
