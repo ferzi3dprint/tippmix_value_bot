@@ -1,218 +1,5 @@
 [
  {
-  "time": "2026-12-18T13:16:02.005401+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "boosts": 0,
-  "kit_prefetch": {},
-  "classic": {
-   "events": 758,
-   "paired": 447,
-   "classic_only": 35
-  },
-  "tippmix_matches": 1553,
-  "pinnacle_fixtures": 1563,
-  "paired": 868,
-  "by_sport": {
-   "Soccer": [
-    483,
-    377
-   ],
-   "Tennis": [
-    116,
-    22
-   ],
-   "Basketball": [
-    377,
-    308
-   ],
-   "Ice Hockey": [
-    178,
-    157
-   ],
-   "Handball": [
-    85,
-    0
-   ],
-   "Volleyball": [
-    84,
-    0
-   ],
-   "Table Tennis": [
-    31,
-    0
-   ],
-   "Cricket": [
-    16,
-    2
-   ],
-   "Badminton": [
-    0,
-    0
-   ],
-   "Darts": [
-    39,
-    0
-   ],
-   "Futsal": [
-    15,
-    0
-   ],
-   "Waterpolo": [
-    15,
-    0
-   ],
-   "ESport Counter-Strike": [
-    19,
-    0
-   ],
-   "ESport Dota": [
-    3,
-    0
-   ],
-   "ESport League of Legends": [
-    0,
-    0
-   ],
-   "eSoccer": [
-    75,
-    0
-   ],
-   "eBasketball": [
-    12,
-    0
-   ],
-   "American Football": [
-    0,
-    1
-   ],
-   "Boxing": [
-    3,
-    0
-   ],
-   "MMA": [
-    0,
-    0
-   ],
-   "Snooker": [
-    0,
-    0
-   ],
-   "Rugby": [
-    0,
-    1
-   ],
-   "Aussie Rules": [
-    0,
-    0
-   ],
-   "Squash": [
-    0,
-    0
-   ],
-   "Baseball": [
-    0,
-    0
-   ],
-   "Beach Volley": [
-    0,
-    0
-   ],
-   "Bandy": [
-    0,
-    0
-   ],
-   "Floorball": [
-    2,
-    0
-   ]
-  },
-  "live_ref": {
-   "kit": {
-    "pinnapi:Soccer": 731
-   },
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 845
-  },
-  "top_ev": [
-   "+1.0% Zürich Lions – Bern · 1X2 (rendes játékidő): Bern győz @3.6 (fair 3.563)",
-   "+1.0% Tappara – KalPa · Győztes (hosszabbítással): Tappara győz @1.36 (fair 1.346)",
-   "+0.8% Energie Cottbus – Holstein Kiel · 1X2: Holstein Kiel győz @1.8 (fair 1.785)",
-   "+0.4% Zilina – Trencin · Hendikep (rendes játékidő): Zilina (-1.5) @1.96 (fair 1.952)",
-   "+0.3% Dordrecht – Den Bosch · Gólszám 1.5: Több @1.13 (fair 1.127)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 9,
-  "fast": false,
-  "fixtures_checked": 200,
-  "fixtures_both": 138,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 123,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "+3.2% Fehérvár – Vorarlberg · 1X2 (rendes játékidő): Vorarlberg győz @5.75 (fair 5.572)",
-   "-0.4% Timisoara – CS Valcea 1924 · Győztes (hosszabbítással): CS Valcea 1924 győz @1.49 (fair 1.496)",
-   "-1.1% Bursaspor – Ümraniyespor · Gólszám 4.5: Kevesebb @1.2 (fair 1.214)",
-   "-1.2% Tappara – KalPa · Győztes (hosszabbítással): Tappara győz @1.33 (fair 1.346)",
-   "-2.0% Olten – Bellinzona · Hendikep (rendes játékidő): Bellinzona (+2.5) @1.88 (fair 1.919)"
-  ],
-  "replayed": 0,
-  "replay_due": 0,
-  "replay_bets": 0,
-  "snapshots": 0,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 3,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-18T13:21:02.005246+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 535
-  },
-  "top_ev": [
-   "-1.3% Nsuopun Fidelity – Elmina Sharks · Gólszám 2: Több @1.72 (fair 1.743)",
-   "-2.8% Al-Taawoun – Al-Faisaly (KSA) · Gólszám 1.5: Több @1.27 (fair 1.306)",
-   "-3.2% Farul Constanta – Arges Pitesti · Gólszám 1.5: Több @1.31 (fair 1.353)",
-   "-3.4% Al-Qadsia – AL Sahel · Ázsiai hendikep: AL Sahel (+2) @1.56 (fair 1.615)",
-   "-3.5% Farul Constanta – Arges Pitesti · Gólszám 4.5: Kevesebb @1.08 (fair 1.119)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 2,
-  "fast": true,
-  "fixtures_checked": 42,
-  "fixtures_both": 19,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 6,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-2.2% Al-Qadsia – AL Sahel · Gólszám 3.5: Kevesebb @1.45 (fair 1.482)",
-   "-2.2% Olympique Akbou – ES Setif · Ázsiai hendikep: Olympique Akbou (+0.25) @1.28 (fair 1.309)",
-   "-3.3% Al-Taawoun – Al-Faisaly (KSA) · Gólszám 3.5: Kevesebb @1.35 (fair 1.397)",
-   "-3.6% Olympique Akbou – ES Setif · Gólszám 2.5: Kevesebb @1.31 (fair 1.36)",
-   "-4.0% Sitra – Bahrain SC · Gólszám 2.5: Kevesebb @2.07 (fair 2.156)"
-  ],
-  "snapshots": 42,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-18T13:26:02.005248+00:00",
   "mode": "hu",
   "settled": 0,
@@ -22624,6 +22411,223 @@
   ],
   "snapshots": 216,
   "placed": 1,
+  "not_executable": 0,
+  "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-19T14:18:31.361517+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnapi:Soccer": 805
+   },
+   "pinnfeed": {
+    "soccer": 1100,
+    "tennis": 35,
+    "paired": 0
+   },
+   "live_fixtures": 894
+  },
+  "top_ev": [
+   "+0.4% Blackpool – Burton · 1X2: Blackpool győz @1.99 (fair 1.982)",
+   "-0.0% Elgin – Spartans Edinburgh · Gólszám 2: Több @1.31 (fair 1.31)",
+   "-0.4% East Fife – Cove Rangers · Gólszám 2: Több @1.37 (fair 1.375)",
+   "-0.4% Wimbledon – Oxford Utd. · Gólszám 1.5: Több @1.21 (fair 1.215)",
+   "-0.5% Middlesbrough – Portsmouth · Gólszám 4.5: Kevesebb @1.15 (fair 1.156)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 1,
+  "fast": true,
+  "fixtures_checked": 200,
+  "fixtures_both": 158,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 68,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "+2.5% DVSC – Paks · Ázsiai hendikep: Paks (+1) @1.67 (fair 1.63)",
+   "+1.6% DVSC – Paks · 1X2: Paks győz @3.9 (fair 3.837)",
+   "+1.2% DVSC – Paks · Ázsiai hendikep: Paks (+1.25) @1.53 (fair 1.512)",
+   "+1.2% DVSC – Paks · Ázsiai hendikep: Paks (+0.75) @1.87 (fair 1.848)",
+   "-0.6% DVSC – Paks · Ázsiai hendikep: Paks (+0.5) @2.06 (fair 2.073)"
+  ],
+  "snapshots": 216,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-19T14:23:31.360717+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "boosts": 0,
+  "kit_prefetch": {},
+  "classic": {
+   "events": 938,
+   "paired": 491,
+   "classic_only": 70
+  },
+  "tippmix_matches": 1899,
+  "pinnacle_fixtures": 1609,
+  "paired": 1074,
+  "by_sport": {
+   "Soccer": [
+    698,
+    522
+   ],
+   "Tennis": [
+    83,
+    10
+   ],
+   "Basketball": [
+    487,
+    385
+   ],
+   "Ice Hockey": [
+    146,
+    128
+   ],
+   "Handball": [
+    113,
+    0
+   ],
+   "Volleyball": [
+    186,
+    0
+   ],
+   "Table Tennis": [
+    50,
+    0
+   ],
+   "Cricket": [
+    19,
+    4
+   ],
+   "Badminton": [
+    0,
+    0
+   ],
+   "Darts": [
+    20,
+    0
+   ],
+   "Futsal": [
+    10,
+    0
+   ],
+   "Waterpolo": [
+    5,
+    0
+   ],
+   "ESport Counter-Strike": [
+    13,
+    0
+   ],
+   "ESport Dota": [
+    7,
+    0
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    45,
+    0
+   ],
+   "eBasketball": [
+    4,
+    0
+   ],
+   "American Football": [
+    0,
+    13
+   ],
+   "Boxing": [
+    13,
+    0
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    12
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    0,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    0,
+    0
+   ]
+  },
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "soccer": 1100,
+    "tennis": 35,
+    "paired": 0
+   },
+   "live_fixtures": 928
+  },
+  "top_ev": [
+   "-0.0% Waasland Beveren – Mechelen · 1X2: Waasland Beveren győz @1.78 (fair 1.78)",
+   "-0.0% Elgin – Spartans Edinburgh · Gólszám 2: Több @1.31 (fair 1.31)",
+   "-0.4% East Fife – Cove Rangers · Gólszám 2: Több @1.37 (fair 1.375)",
+   "-0.5% Middlesbrough – Portsmouth · Gólszám 4.5: Kevesebb @1.15 (fair 1.156)",
+   "-0.5% Waasland Beveren – Mechelen · Gólszám 1.5: Több @1.18 (fair 1.186)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 1,
+  "fast": false,
+  "fixtures_checked": 200,
+  "fixtures_both": 158,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 68,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "+2.5% DVSC – Paks · Ázsiai hendikep: Paks (+1) @1.67 (fair 1.63)",
+   "+1.6% DVSC – Paks · 1X2: Paks győz @3.9 (fair 3.837)",
+   "+1.2% DVSC – Paks · Ázsiai hendikep: Paks (+1.25) @1.53 (fair 1.512)",
+   "+1.2% DVSC – Paks · Ázsiai hendikep: Paks (+0.75) @1.87 (fair 1.848)",
+   "-0.6% DVSC – Paks · Ázsiai hendikep: Paks (+0.5) @2.06 (fair 2.073)"
+  ],
+  "replayed": 0,
+  "replay_due": 0,
+  "replay_bets": 0,
+  "snapshots": 0,
+  "placed": 0,
   "not_executable": 0,
   "api_calls": 3,
   "free_calls": 0
