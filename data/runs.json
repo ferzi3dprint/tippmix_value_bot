@@ -1,47 +1,5 @@
 [
  {
-  "time": "2026-12-18T10:20:52.640421+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 875
-  },
-  "top_ev": [
-   "-2.0% Quy Nhon Utd. – Xuan Thien Phu Tho · Gólszám 2.5: Több @1.9 (fair 1.94)",
-   "-3.3% Hapoel Jerusalem FC – Hapoel Petah Tikva · Ázsiai hendikep: Hapoel Jerusalem FC (+0.5) @1.26 (fair 1.303)",
-   "-3.9% Bali Utd. – PSIM Yogyakarta · Gólszám 4.5: Kevesebb @1.26 (fair 1.311)",
-   "-3.9% Hapoel Jerusalem FC – Hapoel Petah Tikva · Gólszám 1.5: Több @1.35 (fair 1.405)",
-   "-4.1% Persita Tangerang – Persebaya Surabaya · Gólszám 2: Több @1.4 (fair 1.46)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 2,
-  "fast": true,
-  "fixtures_checked": 29,
-  "fixtures_both": 11,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 13,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-1.0% Tianjin Pioneers – Beijing Ducks · Győztes (hosszabbítással): Beijing Ducks győz @1.64 (fair 1.656)",
-   "-1.4% Hapoel Jerusalem FC – Hapoel Petah Tikva · Gólszám 3.5: Kevesebb @1.27 (fair 1.288)",
-   "-1.6% Bali Utd. – PSIM Yogyakarta · Gólszám 4.5: Kevesebb @1.29 (fair 1.311)",
-   "-2.2% Hapoel Jerusalem FC – Hapoel Petah Tikva · Gólszám 2.75: Kevesebb @1.55 (fair 1.584)",
-   "-2.6% Hapoel Jerusalem FC – Hapoel Petah Tikva · Gólszám 2.5: Kevesebb @1.72 (fair 1.766)"
-  ],
-  "snapshots": 29,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-18T10:25:52.640651+00:00",
   "mode": "hu",
   "settled": 0,
@@ -22568,6 +22526,48 @@
   "placed": 2,
   "not_executable": 0,
   "api_calls": 4,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-19T11:24:59.279689+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 2,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 824
+  },
+  "top_ev": [
+   "+11.7% Somaspor – Kastamonuspor · Gólszám 4: Több @1.9 (fair 1.701)",
+   "+9.9% Derincespor – Corluspor 1947 · Gólszám 4: Több @2.7 (fair 2.457)",
+   "+8.7% Derincespor – Corluspor 1947 · Gólszám 3: Több @1.61 (fair 1.481)",
+   "+7.8% Derincespor – Corluspor 1947 · Gólszám 3.5: Több @2.02 (fair 1.874)",
+   "+4.8% Somaspor – Kastamonuspor · Gólszám 4.5: Több @2.3 (fair 2.194)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 30,
+  "fast": true,
+  "fixtures_checked": 138,
+  "fixtures_both": 112,
+  "rejected_mismatch": 0,
+  "candidates": 7,
+  "steam_fixtures": 0,
+  "classic_checked": 49,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-0.7% Olympiakosz 2 – PAOK 2 · Gólszám 2.5: Kevesebb @1.87 (fair 1.883)",
+   "-0.8% Hapoel TA – Hapoel Haifa · Gólszám 4.5: Kevesebb @1.18 (fair 1.189)",
+   "-1.0% St. Pauli – Hertha BSC · Gólszám 3.5: Kevesebb @1.61 (fair 1.626)",
+   "-1.1% Sutton – Kidderminster · Gólszám 3.5: Kevesebb @1.26 (fair 1.274)",
+   "-1.2% El Biar – Biskra · Gólszám 2.5: Kevesebb @1.43 (fair 1.447)"
+  ],
+  "snapshots": 138,
+  "placed": 2,
+  "not_executable": 1,
+  "api_calls": 3,
   "free_calls": 0
  }
 ]
