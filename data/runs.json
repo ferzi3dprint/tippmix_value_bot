@@ -1,51 +1,5 @@
 [
  {
-  "time": "2026-12-18T17:51:21.184424+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {
-    "pinnapi:Tennis": 24
-   },
-   "pinnfeed": {
-    "soccer": 1146,
-    "tennis": 47,
-    "paired": 0
-   },
-   "live_fixtures": 834
-  },
-  "top_ev": [
-   "+0.5% Zürich Lions – Bern · 1X2 (rendes játékidő): Bern győz @3.5 (fair 3.482)",
-   "+0.3% Angers – Grenoble · Hendikep (rendes játékidő): Angers (+0) @2.48 (fair 2.472)",
-   "+0.0% Dordrecht – Den Bosch · Gólszám 1.5: Több @1.18 (fair 1.179)",
-   "-0.1% Angers – Grenoble · Hendikep (rendes játékidő): Angers (+1) @1.65 (fair 1.652)",
-   "-0.7% Rödovre – Odense · Gólszám 6: Több @1.96 (fair 1.974)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 3,
-  "fast": true,
-  "fixtures_checked": 157,
-  "fixtures_both": 102,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 110,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "+0.2% Olympiakosz – Partizan Belgrád · Hendikep (hosszabbítással): Partizan Belgrád (+9.5) @1.86 (fair 1.855)",
-   "-0.1% Dordrecht – Den Bosch · Gólszám 3.5: Kevesebb @1.57 (fair 1.572)",
-   "-0.1% Flint Town United – Trefelin · Ázsiai hendikep: Flint Town United (-0.75) @1.43 (fair 1.432)",
-   "-0.3% Dordrecht – Den Bosch · Gólszám 3.25: Kevesebb @1.7 (fair 1.705)",
-   "-0.9% Eisden Maasmechelen – Virton · Gólszám 4.5: Kevesebb @1.18 (fair 1.19)"
-  ],
-  "snapshots": 158,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-18T17:56:21.185166+00:00",
   "mode": "hu",
   "settled": 0,
@@ -22649,6 +22603,50 @@
   "placed": 1,
   "not_executable": 0,
   "api_calls": 4,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-19T18:51:44.358403+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "soccer": 680,
+    "tennis": 17,
+    "paired": 0
+   },
+   "live_fixtures": 575
+  },
+  "top_ev": [
+   "+9.9% Gherdeina/Gröden – Kitzbühel · Hendikep (rendes játékidő): Gherdeina/Gröden (+0) @2.16 (fair 1.965)",
+   "+7.4% Gherdeina/Gröden – Kitzbühel · Győztes (hosszabbítással): Gherdeina/Gröden győz @2.12 (fair 1.973)",
+   "+3.7% Gherdeina/Gröden – Kitzbühel · Hendikep (rendes játékidő): Gherdeina/Gröden (+0.5) @1.7 (fair 1.639)",
+   "-0.1% Barcelona – Real Sociedad · 1X2: Barcelona győz @1.15 (fair 1.151)",
+   "-1.4% Almería – Valladolid · 1X2: Almería győz @1.76 (fair 1.785)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 1,
+  "fast": true,
+  "fixtures_checked": 50,
+  "fixtures_both": 18,
+  "rejected_mismatch": 0,
+  "candidates": 3,
+  "steam_fixtures": 0,
+  "classic_checked": 32,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-3.4% Penn State Nittany Lions – Lafayette Leopards · Győztes (hosszabbítással): Penn State Nittany Lions győz @1.05 (fair 1.087)",
+   "-3.7% Butler Bulldogs – Georgia Tech Yellow Jackets · Győztes (hosszabbítással): Butler Bulldogs győz @1.25 (fair 1.298)",
+   "-4.1% Longwood Lancers – Morgan State Bears · Összpontszám (hosszabbítással) 162.5: Kevesebb @1.83 (fair 1.908)",
+   "-4.1% Northern Illinois Huskies – Eastern Illinois Panthers · Győztes (hosszabbítással): Northern Illinois Huskies győz @1.05 (fair 1.095)",
+   "-4.1% Longwood Lancers – Morgan State Bears · Győztes (hosszabbítással): Longwood Lancers győz @1.07 (fair 1.116)"
+  ],
+  "snapshots": 50,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
   "free_calls": 0
  }
 ]
