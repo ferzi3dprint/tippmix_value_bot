@@ -1,81 +1,5 @@
 [
  {
-  "time": "2026-12-18T00:19:31.121794+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "soccer": 825,
-    "tennis": 90,
-    "paired": 0
-   },
-   "live_fixtures": 363
-  },
-  "top_ev": [
-   "-5.0% Vignesh Gogineni – Karl Lee · Játékszám 19.5: Kevesebb @1.82 (fair 1.916)",
-   "-6.6% Cheuk Ying Shek – Ya-Yi Yang · Győztes: Cheuk Ying Shek győz @1.44 (fair 1.542)",
-   "-7.3% Cheuk Ying Shek – Ya-Yi Yang · Játékszám 20.5: Több @1.82 (fair 1.964)",
-   "-8.1% Sporting FC – Dep. Alajuelense · Gólszám 3: Több @1.91 (fair 2.079)",
-   "-8.7% Mayuka Aikawa – Yushan Shao · Játékszám 20.5: Több @1.81 (fair 1.982)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 4,
-  "fast": true,
-  "fixtures_checked": 19,
-  "fixtures_both": 6,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "snapshots": 20,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-18T00:24:31.121814+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "soccer": 825,
-    "tennis": 88,
-    "paired": 0
-   },
-   "live_fixtures": 363
-  },
-  "top_ev": [
-   "-5.0% Vignesh Gogineni – Karl Lee · Játékszám 19.5: Kevesebb @1.82 (fair 1.916)",
-   "-6.6% Cheuk Ying Shek – Ya-Yi Yang · Győztes: Cheuk Ying Shek győz @1.44 (fair 1.542)",
-   "-7.3% Cheuk Ying Shek – Ya-Yi Yang · Játékszám 20.5: Több @1.82 (fair 1.964)",
-   "-8.6% Sporting FC – Dep. Alajuelense · Gólszám 3: Több @1.9 (fair 2.079)",
-   "-8.7% Mayuka Aikawa – Yushan Shao · Játékszám 20.5: Több @1.81 (fair 1.982)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 4,
-  "fast": true,
-  "fixtures_checked": 19,
-  "fixtures_both": 6,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 0,
-  "classic_candidates": 0,
-  "top_ev_classic": [],
-  "snapshots": 20,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-18T00:29:31.121911+00:00",
   "mode": "hu",
   "settled": 0,
@@ -18564,6 +18488,97 @@
   "placed": 0,
   "not_executable": 0,
   "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-19T01:18:23.272755+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnapi:Soccer": 758,
+    "pinnodds:Ice Hockey": 177
+   },
+   "pinnfeed": {
+    "soccer": 1128,
+    "tennis": 67,
+    "paired": 0
+   },
+   "live_fixtures": 930
+  },
+  "top_ev": [
+   "-2.1% Vancouver Whitecaps – New England · Gólszám 4.5: Kevesebb @1.19 (fair 1.216)",
+   "-2.7% Vancouver Whitecaps – New England · 1X2: Vancouver Whitecaps győz @1.51 (fair 1.552)",
+   "-3.7% Vancouver Whitecaps – New England · Gólszám 1.5: Több @1.19 (fair 1.235)",
+   "-3.7% Vancouver Whitecaps – New England · Ázsiai hendikep: Vancouver Whitecaps (+0) @1.17 (fair 1.215)",
+   "-4.2% Vancouver Whitecaps – New England · Gólszám 3.5: Kevesebb @1.49 (fair 1.555)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 18,
+  "fixtures_both": 10,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 6,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-3.0% Vancouver Whitecaps – New England · Gólszám 4.5: Kevesebb @1.18 (fair 1.216)",
+   "-4.8% Vancouver Whitecaps – New England · Gólszám 3.5: Kevesebb @1.48 (fair 1.555)",
+   "-4.9% Stanford Cardinal – San Jose State Spartans · Győztes (hosszabbítással): Stanford Cardinal győz @1.1 (fair 1.156)",
+   "-5.8% Vancouver Whitecaps – New England · Gólszám 3.25: Kevesebb @1.58 (fair 1.678)",
+   "-6.2% Vancouver Whitecaps – New England · Ázsiai hendikep: Vancouver Whitecaps (-0.75) @1.57 (fair 1.673)"
+  ],
+  "snapshots": 18,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-19T01:23:23.274297+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "soccer": 1128,
+    "tennis": 67,
+    "paired": 0
+   },
+   "live_fixtures": 930
+  },
+  "top_ev": [
+   "-2.1% Vancouver Whitecaps – New England · Gólszám 4.5: Kevesebb @1.19 (fair 1.216)",
+   "-2.2% Vancouver Whitecaps – New England · 1X2: Vancouver Whitecaps győz @1.51 (fair 1.543)",
+   "-3.5% Vancouver Whitecaps – New England · Ázsiai hendikep: New England (+2) @1.27 (fair 1.316)",
+   "-3.5% Vancouver Whitecaps – New England · Gólszám 3.5: Kevesebb @1.5 (fair 1.555)",
+   "-3.7% Vancouver Whitecaps – New England · Ázsiai hendikep: Vancouver Whitecaps (+0) @1.17 (fair 1.215)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 18,
+  "fixtures_both": 10,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 6,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-3.0% Vancouver Whitecaps – New England · Gólszám 4.5: Kevesebb @1.18 (fair 1.216)",
+   "-4.8% Vancouver Whitecaps – New England · Gólszám 3.5: Kevesebb @1.48 (fair 1.555)",
+   "-4.9% Stanford Cardinal – San Jose State Spartans · Győztes (hosszabbítással): Stanford Cardinal győz @1.1 (fair 1.156)",
+   "-5.8% Vancouver Whitecaps – New England · Gólszám 3.25: Kevesebb @1.58 (fair 1.678)",
+   "-6.5% Vancouver Whitecaps – New England · Ázsiai hendikep: New England (+1.5) @1.54 (fair 1.647)"
+  ],
+  "snapshots": 18,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
   "free_calls": 0
  }
 ]
