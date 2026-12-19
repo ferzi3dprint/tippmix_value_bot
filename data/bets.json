@@ -15861,11 +15861,11 @@
   "expected_profit": 50.44,
   "exec_checked_at": "2026-12-18T10:20:46.561181+00:00",
   "exec_odds": 1.38,
-  "closing_fair_prob": 0.70914,
+  "closing_fair_prob": 0.70931,
   "closing_fair_odds": 1.41,
-  "closing_sharp_odds": 1.375,
-  "closing_at": "2026-12-19T07:54:34.845298+00:00",
-  "clv": -0.02138
+  "closing_sharp_odds": 1.3745,
+  "closing_at": "2026-12-19T08:14:34.845146+00:00",
+  "clv": -0.02115
  },
  {
   "id": "e2b8a3824e",
@@ -16765,7 +16765,7 @@
  {
   "id": "19b07607d8",
   "placed_at": "2026-12-19T04:04:04.193711+00:00",
-  "status": "open",
+  "status": "settled",
   "exec_status": "ok",
   "fixture_id": "pin:1642100945",
   "sport": "Basketball",
@@ -16808,12 +16808,17 @@
   "closing_fair_odds": 2.199,
   "closing_sharp_odds": 2.08,
   "closing_at": "2026-12-19T04:39:04.193998+00:00",
-  "clv": -0.17676
+  "clv": -0.17676,
+  "result": "WIN",
+  "payout": 2262.5,
+  "profit": 1012.5,
+  "settled_at": "2026-12-19T08:14:34.845146+00:00",
+  "settled_by": "tippmix"
  },
  {
   "id": "8f6a911496",
   "placed_at": "2026-12-19T04:44:04.194342+00:00",
-  "status": "open",
+  "status": "settled",
   "exec_status": "ok",
   "fixture_id": "pin:1642110788",
   "sport": "Basketball",
@@ -16851,7 +16856,12 @@
   "expected_profit": 66.83,
   "channel": "classic",
   "exec_checked_at": "2026-12-19T04:47:23.898602+00:00",
-  "exec_odds": 1.92
+  "exec_odds": 1.92,
+  "result": "WIN",
+  "payout": 2880.0,
+  "profit": 1380.0,
+  "settled_at": "2026-12-19T08:14:34.845146+00:00",
+  "settled_by": "tippmix"
  },
  {
   "id": "2c41db91f2",
@@ -16894,10 +16904,10 @@
   "expected_profit": 30.95,
   "exec_checked_at": "2026-12-19T07:52:47.888599+00:00",
   "exec_odds": 2.0,
-  "closing_fair_prob": 0.51346,
-  "closing_fair_odds": 1.948,
-  "closing_sharp_odds": 1.826,
-  "closing_at": "2026-12-19T07:54:34.845298+00:00",
-  "clv": 0.02691
+  "closing_fair_prob": 0.44674,
+  "closing_fair_odds": 2.238,
+  "closing_sharp_odds": 2.05,
+  "closing_at": "2026-12-19T08:09:34.844604+00:00",
+  "clv": -0.10652
  }
 ]
