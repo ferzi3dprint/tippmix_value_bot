@@ -17181,7 +17181,7 @@
  {
   "id": "8cf1b3b533",
   "placed_at": "2026-12-19T11:17:07.984520+00:00",
-  "status": "open",
+  "status": "settled",
   "exec_status": "ok",
   "fixture_id": "pin:1641857864",
   "sport": "Soccer",
@@ -17223,7 +17223,12 @@
   "closing_fair_odds": 1.524,
   "closing_sharp_odds": 1.49,
   "closing_at": "2026-12-19T11:39:59.279901+00:00",
-  "clv": -0.02204
+  "clv": -0.02204,
+  "result": "PUSH",
+  "payout": 1000,
+  "profit": 0,
+  "settled_at": "2026-12-19T15:03:31.361820+00:00",
+  "settled_by": "tippmix"
  },
  {
   "id": "209429b77b",
@@ -17317,7 +17322,7 @@
  {
   "id": "5ce5aab244",
   "placed_at": "2026-12-19T11:34:59.280458+00:00",
-  "status": "open",
+  "status": "settled",
   "exec_status": "moved",
   "fixture_id": "pin:1642110950",
   "sport": "Soccer",
@@ -17359,7 +17364,12 @@
   "closing_fair_odds": 2.252,
   "closing_sharp_odds": 2.09,
   "closing_at": "2026-12-19T11:39:59.279901+00:00",
-  "clv": -0.10753
+  "clv": -0.10753,
+  "result": "WIN",
+  "payout": 2110.5,
+  "profit": 1060.5,
+  "settled_at": "2026-12-19T15:03:31.361820+00:00",
+  "settled_by": "tippmix"
  },
  {
   "id": "7fad01e98d",
@@ -17816,5 +17826,47 @@
   "closing_sharp_odds": 1.5405,
   "closing_at": "2026-12-19T14:38:31.361283+00:00",
   "clv": -0.0334
+ },
+ {
+  "id": "8fd110b2cd",
+  "placed_at": "2026-12-19T15:03:31.361820+00:00",
+  "status": "open",
+  "exec_status": "ok",
+  "fixture_id": "pin:1642429294",
+  "sport": "Soccer",
+  "tournament": "Francia Kupa",
+  "home": "FC Saint-Paul-En-Jarez",
+  "away": "Troyes",
+  "start": "2026-12-19T17:00:00Z",
+  "label": "Gólszám 6: Kevesebb",
+  "band": "1.80–2.10",
+  "stake": 800,
+  "signal_odds": 2.08,
+  "signal_ev": 0.03541,
+  "link": "https://www.tippmixpro.hu/hu/fogadas/i/esemenyek/1/labdarugas/franciaorszag/francia-kupa/fc-saint-paul-en-jarez-troyes/321583840991715328/nepszeru",
+  "tm_id": "321583840991715328",
+  "tm_url": "https://www.tippmixpro.hu/hu/fogadas/i/esemenyek/1/labdarugas/franciaorszag/francia-kupa/fc-saint-paul-en-jarez-troyes/321583840991715328/nepszeru",
+  "cl_id": null,
+  "market_id": 10192,
+  "market": "Over Under Full Time 6",
+  "outcome_id": 10193,
+  "outcome": "Under",
+  "odds": 2.08,
+  "sharp_odds": 1.8621,
+  "fair_prob": 0.49779,
+  "fair_odds": 2.009,
+  "ev": 0.03541,
+  "sharp_overround": 1.0783,
+  "line": 6.0,
+  "mtype": "totals",
+  "ref": "Pinnacle",
+  "steam": null,
+  "trigger": "normál",
+  "tm_tip": "Gólszám 6 - Rendes játékidő → Kevesebb, mint 6",
+  "tm_ids": "321591590653719296,322710609269789696",
+  "min_odds": 2.03,
+  "expected_profit": 28.33,
+  "exec_checked_at": "2026-12-19T15:08:51.625271+00:00",
+  "exec_odds": 2.08
  }
 ]
