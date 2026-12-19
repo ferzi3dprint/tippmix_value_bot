@@ -1,316 +1,5 @@
 [
  {
-  "time": "2026-12-18T17:31:11.106740+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {
-    "pinnapi:Rugby": 10
-   },
-   "pinnfeed": {
-    "soccer": 1139,
-    "tennis": 47,
-    "paired": 0
-   },
-   "live_fixtures": 842
-  },
-  "top_ev": [
-   "+0.5% Zürich Lions – Bern · 1X2 (rendes játékidő): Bern győz @3.5 (fair 3.482)",
-   "-0.1% Fehérvár – Vorarlberg · Hendikep (rendes játékidő): Vorarlberg (+1) @2.6 (fair 2.603)",
-   "-0.4% Dordrecht – Den Bosch · Gólszám 1.5: Több @1.17 (fair 1.175)",
-   "-0.8% Mannheim – Frankfurt Löwen · Győztes (hosszabbítással): Mannheim győz @1.2 (fair 1.21)",
-   "-0.9% Rapperswil – Etoile Carouge · Gólszám 1.5: Több @1.19 (fair 1.201)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 2,
-  "fast": true,
-  "fixtures_checked": 152,
-  "fixtures_both": 89,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 106,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "+1.9% Fehérvár – Vorarlberg · 1X2 (rendes játékidő): Vorarlberg győz @6.0 (fair 5.888)",
-   "+0.1% Dordrecht – Den Bosch · Gólszám 2.75: Kevesebb @2.13 (fair 2.128)",
-   "-0.9% Eisden Maasmechelen – Virton · Gólszám 4.5: Kevesebb @1.18 (fair 1.19)",
-   "-1.1% Dordrecht – Den Bosch · Gólszám 3.5: Kevesebb @1.57 (fair 1.588)",
-   "-1.4% Stade Nyonnais – Yverdon · Gólszám 4.5: Kevesebb @1.24 (fair 1.257)"
-  ],
-  "snapshots": 152,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-18T17:36:11.106804+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 1,
-  "live_ref": {
-   "kit": {
-    "pinnodds:Ice Hockey": 188
-   },
-   "pinnfeed": {
-    "soccer": 1139,
-    "tennis": 47,
-    "paired": 0
-   },
-   "live_fixtures": 841
-  },
-  "top_ev": [
-   "+8.2% SDE HF – Lulea · Hendikep (rendes játékidő): SDE HF (+0) @1.81 (fair 1.672)",
-   "+5.6% SDE HF – Lulea · Győztes (hosszabbítással): SDE HF győz @1.8 (fair 1.704)",
-   "+4.7% SDE HF – Lulea · Hendikep (rendes játékidő): SDE HF (-0.5) @2.25 (fair 2.148)",
-   "+1.5% Spartiates de Marseille – Cergy-Pontoise · Hendikep (rendes játékidő): Spartiates de Marseille (-1) @1.99 (fair 1.961)",
-   "+1.0% Spartiates de Marseille – Cergy-Pontoise · Hendikep (rendes játékidő): Spartiates de Marseille (-0.5) @1.76 (fair 1.742)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 2,
-  "fast": true,
-  "fixtures_checked": 152,
-  "fixtures_both": 88,
-  "rejected_mismatch": 0,
-  "candidates": 3,
-  "steam_fixtures": 0,
-  "classic_checked": 106,
-  "classic_candidates": 2,
-  "top_ev_classic": [
-   "+7.5% SDE HF – Lulea · Hendikep (rendes játékidő): SDE HF (-0.5) @2.31 (fair 2.148)",
-   "+6.2% SDE HF – Lulea · Győztes (hosszabbítással): SDE HF győz @1.81 (fair 1.704)",
-   "+0.1% Dordrecht – Den Bosch · Gólszám 2.75: Kevesebb @2.13 (fair 2.128)",
-   "-0.9% Eisden Maasmechelen – Virton · Gólszám 4.5: Kevesebb @1.18 (fair 1.19)",
-   "-1.1% Dordrecht – Den Bosch · Gólszám 3.5: Kevesebb @1.57 (fair 1.588)"
-  ],
-  "snapshots": 152,
-  "placed": 2,
-  "not_executable": 1,
-  "api_calls": 3,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-18T17:41:21.184100+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "boosts": 0,
-  "kit_prefetch": {},
-  "classic": {
-   "events": 738,
-   "paired": 434,
-   "classic_only": 33
-  },
-  "tippmix_matches": 1445,
-  "pinnacle_fixtures": 1618,
-  "paired": 837,
-  "by_sport": {
-   "Soccer": [
-    464,
-    368
-   ],
-   "Tennis": [
-    102,
-    3
-   ],
-   "Basketball": [
-    397,
-    342
-   ],
-   "Ice Hockey": [
-    130,
-    119
-   ],
-   "Handball": [
-    77,
-    0
-   ],
-   "Volleyball": [
-    94,
-    0
-   ],
-   "Table Tennis": [
-    23,
-    0
-   ],
-   "Cricket": [
-    32,
-    1
-   ],
-   "Badminton": [
-    0,
-    0
-   ],
-   "Darts": [
-    22,
-    0
-   ],
-   "Futsal": [
-    18,
-    0
-   ],
-   "Waterpolo": [
-    11,
-    0
-   ],
-   "ESport Counter-Strike": [
-    22,
-    0
-   ],
-   "ESport Dota": [
-    1,
-    0
-   ],
-   "ESport League of Legends": [
-    0,
-    0
-   ],
-   "eSoccer": [
-    40,
-    0
-   ],
-   "eBasketball": [
-    6,
-    0
-   ],
-   "American Football": [
-    0,
-    1
-   ],
-   "Boxing": [
-    4,
-    0
-   ],
-   "MMA": [
-    0,
-    0
-   ],
-   "Snooker": [
-    0,
-    0
-   ],
-   "Rugby": [
-    0,
-    3
-   ],
-   "Aussie Rules": [
-    0,
-    0
-   ],
-   "Squash": [
-    0,
-    0
-   ],
-   "Baseball": [
-    0,
-    0
-   ],
-   "Beach Volley": [
-    0,
-    0
-   ],
-   "Bandy": [
-    0,
-    0
-   ],
-   "Floorball": [
-    2,
-    0
-   ]
-  },
-  "live_ref": {
-   "kit": {
-    "pinnapi:Basketball": 563
-   },
-   "pinnfeed": {
-    "soccer": 1139,
-    "tennis": 47,
-    "paired": 0
-   },
-   "live_fixtures": 834
-  },
-  "top_ev": [
-   "+0.5% Zürich Lions – Bern · 1X2 (rendes játékidő): Bern győz @3.5 (fair 3.482)",
-   "+0.4% Dordrecht – Den Bosch · Gólszám 1.5: Több @1.18 (fair 1.175)",
-   "-0.2% Lecce – Internazionale · 1X2: Internazionale győz @1.29 (fair 1.293)",
-   "-0.8% Mannheim – Frankfurt Löwen · Győztes (hosszabbítással): Mannheim győz @1.2 (fair 1.21)",
-   "-0.8% Lecce – Internazionale · Ázsiai hendikep: Internazionale (-0.5) @1.28 (fair 1.291)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 6,
-  "fast": false,
-  "fixtures_checked": 200,
-  "fixtures_both": 121,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 133,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "+0.2% Olympiakosz – Partizan Belgrád · Hendikep (hosszabbítással): Partizan Belgrád (+9.5) @1.86 (fair 1.855)",
-   "-0.1% Flint Town United – Trefelin · Ázsiai hendikep: Flint Town United (-0.75) @1.43 (fair 1.432)",
-   "-0.9% Eisden Maasmechelen – Virton · Gólszám 4.5: Kevesebb @1.18 (fair 1.19)",
-   "-1.0% Olympiakosz – Partizan Belgrád · Hendikep (hosszabbítással): Partizan Belgrád (+8.5) @1.99 (fair 2.009)",
-   "-1.1% Dordrecht – Den Bosch · Gólszám 3: Kevesebb @1.89 (fair 1.911)"
-  ],
-  "replayed": 0,
-  "replay_due": 0,
-  "replay_bets": 0,
-  "snapshots": 0,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 3,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-18T17:46:21.184168+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {
-    "pinnodds:Soccer": 768
-   },
-   "pinnfeed": {
-    "soccer": 1146,
-    "tennis": 47,
-    "paired": 0
-   },
-   "live_fixtures": 833
-  },
-  "top_ev": [
-   "+0.5% Zürich Lions – Bern · 1X2 (rendes játékidő): Bern győz @3.5 (fair 3.482)",
-   "+0.0% Dordrecht – Den Bosch · Gólszám 1.5: Több @1.18 (fair 1.179)",
-   "-0.0% Spartiates de Marseille – Cergy-Pontoise · Hendikep (rendes játékidő): Cergy-Pontoise (+1) @2.04 (fair 2.041)",
-   "-0.2% Rapperswil – Etoile Carouge · Gólszám 1.5: Több @1.19 (fair 1.193)",
-   "-0.4% FC Volendam – Emmen · 1X2: FC Volendam győz @1.71 (fair 1.716)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 3,
-  "fast": true,
-  "fixtures_checked": 158,
-  "fixtures_both": 102,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 111,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "+0.2% Olympiakosz – Partizan Belgrád · Hendikep (hosszabbítással): Partizan Belgrád (+9.5) @1.86 (fair 1.855)",
-   "-0.1% Dordrecht – Den Bosch · Gólszám 3.5: Kevesebb @1.57 (fair 1.572)",
-   "-0.1% Flint Town United – Trefelin · Ázsiai hendikep: Flint Town United (-0.75) @1.43 (fair 1.432)",
-   "-0.3% Dordrecht – Den Bosch · Gólszám 3.25: Kevesebb @1.7 (fair 1.705)",
-   "-0.9% Eisden Maasmechelen – Virton · Gólszám 4.5: Kevesebb @1.18 (fair 1.19)"
-  ],
-  "snapshots": 158,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-18T17:51:21.184424+00:00",
   "mode": "hu",
   "settled": 0,
@@ -22651,6 +22340,315 @@
   "placed": 0,
   "not_executable": 0,
   "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-19T18:30:23.819117+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnodds:American Football": 51
+   },
+   "pinnfeed": {
+    "soccer": 677,
+    "tennis": 17,
+    "paired": 0
+   },
+   "live_fixtures": 511
+  },
+  "top_ev": [
+   "+1.5% Roma – Juventus · Ázsiai hendikep: Roma (+0.5) @1.35 (fair 1.33)",
+   "+1.2% Roma – Juventus · Gólszám 2: Több @1.33 (fair 1.314)",
+   "+1.2% Roma – Juventus · Gólszám 3: Több @2.17 (fair 2.145)",
+   "+0.8% Roma – Juventus · Ázsiai hendikep: Roma (+0) @1.55 (fair 1.537)",
+   "+0.2% Roma – Juventus · Gólszám 3.5: Több @2.75 (fair 2.746)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 2,
+  "fast": true,
+  "fixtures_checked": 83,
+  "fixtures_both": 22,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 47,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-2.2% Lommel – RAAL La Louviere · Gólszám 4.5: Kevesebb @1.14 (fair 1.166)",
+   "-2.7% Arouca – Casa Pia · Gólszám 3.5: Kevesebb @1.28 (fair 1.316)",
+   "-2.8% Charleroi – Genk · Gólszám 4.5: Kevesebb @1.17 (fair 1.203)",
+   "-2.8% Gran Canaria – Estela · Győztes (hosszabbítással): Gran Canaria győz @1.05 (fair 1.08)",
+   "-2.9% Charleroi – Genk · Gólszám 3.5: Kevesebb @1.46 (fair 1.503)"
+  ],
+  "snapshots": 83,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-19T18:35:23.820054+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnapi:Ice Hockey": 148
+   },
+   "pinnfeed": {
+    "soccer": 678,
+    "tennis": 17,
+    "paired": 0
+   },
+   "live_fixtures": 600
+  },
+  "top_ev": [
+   "+1.5% Roma – Juventus · Ázsiai hendikep: Roma (+0.5) @1.35 (fair 1.33)",
+   "+1.2% Roma – Juventus · Gólszám 2: Több @1.33 (fair 1.314)",
+   "+1.2% Roma – Juventus · Gólszám 3: Több @2.17 (fair 2.145)",
+   "+0.8% Roma – Juventus · Ázsiai hendikep: Roma (+0) @1.55 (fair 1.537)",
+   "+0.2% Roma – Juventus · Gólszám 3.5: Több @2.75 (fair 2.746)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 2,
+  "fast": true,
+  "fixtures_checked": 83,
+  "fixtures_both": 29,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 51,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-2.2% Lommel – RAAL La Louviere · Gólszám 4.5: Kevesebb @1.14 (fair 1.166)",
+   "-2.2% Kangoeroes Basket Mechelen – Charleroi Spirou · Hendikep (hosszabbítással): Kangoeroes Basket Mechelen (-1.5) @1.88 (fair 1.923)",
+   "-2.7% Arouca – Casa Pia · Gólszám 3.5: Kevesebb @1.28 (fair 1.316)",
+   "-2.8% Charleroi – Genk · Gólszám 4.5: Kevesebb @1.17 (fair 1.203)",
+   "-2.8% Gran Canaria – Estela · Győztes (hosszabbítással): Gran Canaria győz @1.05 (fair 1.08)"
+  ],
+  "snapshots": 83,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-19T18:40:23.820047+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "soccer": 678,
+    "tennis": 17,
+    "paired": 0
+   },
+   "live_fixtures": 339
+  },
+  "top_ev": [
+   "+1.5% Roma – Juventus · Ázsiai hendikep: Roma (+0.5) @1.35 (fair 1.33)",
+   "+1.2% Roma – Juventus · Gólszám 2: Több @1.33 (fair 1.314)",
+   "+1.2% Roma – Juventus · Gólszám 3: Több @2.17 (fair 2.145)",
+   "+0.8% Roma – Juventus · Ázsiai hendikep: Roma (+0) @1.55 (fair 1.537)",
+   "+0.2% Roma – Juventus · Gólszám 3.5: Több @2.75 (fair 2.746)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 1,
+  "fast": true,
+  "fixtures_checked": 51,
+  "fixtures_both": 19,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 14,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-2.2% Lommel – RAAL La Louviere · Gólszám 4.5: Kevesebb @1.14 (fair 1.166)",
+   "-2.7% Arouca – Casa Pia · Gólszám 3.5: Kevesebb @1.28 (fair 1.316)",
+   "-2.8% Charleroi – Genk · Gólszám 4.5: Kevesebb @1.17 (fair 1.203)",
+   "-2.9% Charleroi – Genk · Gólszám 3.5: Kevesebb @1.46 (fair 1.503)",
+   "-3.0% Bochum – Magdeburg · Gólszám 4.5: Kevesebb @1.17 (fair 1.207)"
+  ],
+  "snapshots": 84,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-19T18:45:23.820138+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 1,
+  "boosts": 0,
+  "kit_prefetch": {},
+  "classic": {
+   "events": 606,
+   "paired": 301,
+   "classic_only": 46
+  },
+  "tippmix_matches": 1171,
+  "pinnacle_fixtures": 1103,
+  "paired": 581,
+  "by_sport": {
+   "Soccer": [
+    382,
+    228
+   ],
+   "Tennis": [
+    61,
+    6
+   ],
+   "Basketball": [
+    324,
+    247
+   ],
+   "Ice Hockey": [
+    94,
+    82
+   ],
+   "Handball": [
+    31,
+    0
+   ],
+   "Volleyball": [
+    100,
+    0
+   ],
+   "Table Tennis": [
+    23,
+    0
+   ],
+   "Cricket": [
+    19,
+    4
+   ],
+   "Badminton": [
+    0,
+    0
+   ],
+   "Darts": [
+    18,
+    0
+   ],
+   "Futsal": [
+    5,
+    0
+   ],
+   "Waterpolo": [
+    1,
+    0
+   ],
+   "ESport Counter-Strike": [
+    11,
+    0
+   ],
+   "ESport Dota": [
+    3,
+    0
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    81,
+    0
+   ],
+   "eBasketball": [
+    6,
+    0
+   ],
+   "American Football": [
+    0,
+    13
+   ],
+   "Boxing": [
+    12,
+    0
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    1
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    0,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    0,
+    0
+   ]
+  },
+  "live_ref": {
+   "kit": {
+    "pinnodds:Basketball": 370
+   },
+   "pinnfeed": {
+    "soccer": 680,
+    "tennis": 17,
+    "paired": 0
+   },
+   "live_fixtures": 574
+  },
+  "top_ev": [
+   "+19.6% Gherdeina/Gröden – Kitzbühel · Hendikep (rendes játékidő): Gherdeina/Gröden (+0) @2.35 (fair 1.965)",
+   "+10.0% Gherdeina/Gröden – Kitzbühel · Győztes (hosszabbítással): Gherdeina/Gröden győz @2.17 (fair 1.973)",
+   "+8.6% Gherdeina/Gröden – Kitzbühel · Hendikep (rendes játékidő): Gherdeina/Gröden (+0.5) @1.78 (fair 1.639)",
+   "-0.2% Barcelona – Real Sociedad · 1X2: Barcelona győz @1.16 (fair 1.162)",
+   "-0.9% Charlton – Arsenal · 1X2: Arsenal győz @1.08 (fair 1.089)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 4,
+  "fast": false,
+  "fixtures_checked": 200,
+  "fixtures_both": 100,
+  "rejected_mismatch": 0,
+  "candidates": 2,
+  "steam_fixtures": 0,
+  "classic_checked": 126,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-0.2% Dziki Varsó – Dabrowa Gornicza · Győztes (hosszabbítással): Dziki Varsó győz @1.36 (fair 1.362)",
+   "-0.7% New York – Ottawa · Gólszám 4.5: Több @2.19 (fair 2.205)",
+   "-2.1% Qingdao Eagles – Ningbo Rockets · Győztes (hosszabbítással): Qingdao Eagles győz @1.03 (fair 1.053)",
+   "-2.5% Kispest-Honvéd – Győr · Ázsiai hendikep: Kispest-Honvéd (+0.25) @1.85 (fair 1.898)",
+   "-2.6% Shanghai Sharks – Jiangsu Dragons · Győztes (hosszabbítással): Shanghai Sharks győz @1.06 (fair 1.088)"
+  ],
+  "replayed": 0,
+  "replay_due": 0,
+  "replay_bets": 0,
+  "snapshots": 0,
+  "placed": 1,
+  "not_executable": 0,
+  "api_calls": 4,
   "free_calls": 0
  }
 ]
