@@ -17158,7 +17158,7 @@
   "closing_fair_prob": 0.73287,
   "closing_fair_odds": 1.364,
   "closing_sharp_odds": 1.333,
-  "closing_at": "2026-12-19T11:07:07.984917+00:00",
+  "closing_at": "2026-12-19T11:17:07.984520+00:00",
   "clv": 0.01136
  },
  {
@@ -17666,7 +17666,7 @@
   "closing_fair_prob": 0.49325,
   "closing_fair_odds": 2.027,
   "closing_sharp_odds": 1.9,
-  "closing_at": "2026-12-19T10:57:08.025044+00:00",
+  "closing_at": "2026-12-19T11:17:07.984520+00:00",
   "clv": 0.05063
  },
  {
@@ -17688,7 +17688,7 @@
   "closing_fair_prob": 0.72463,
   "closing_fair_odds": 1.38,
   "closing_sharp_odds": 1.319,
-  "closing_at": "2026-12-19T11:07:07.984917+00:00",
+  "closing_at": "2026-12-19T11:17:07.984520+00:00",
   "clv": 0.23911
  },
  {
@@ -17706,7 +17706,12 @@
   "ev": 0.0421,
   "band": "2.10–2.50",
   "trigger": "normál",
-  "bet": false
+  "bet": false,
+  "closing_fair_prob": 0.45113,
+  "closing_fair_odds": 2.217,
+  "closing_sharp_odds": 2.06,
+  "closing_at": "2026-12-19T11:17:07.984520+00:00",
+  "clv": 0.0421
  },
  {
   "fixture_id": "pin:1642110950",
@@ -17722,6 +17727,45 @@
   "fair_prob": 0.59397,
   "ev": 0.06914,
   "band": "1.50–1.80",
+  "trigger": "normál",
+  "bet": true,
+  "closing_fair_prob": 0.59397,
+  "closing_fair_odds": 1.684,
+  "closing_sharp_odds": 1.602,
+  "closing_at": "2026-12-19T11:17:07.984520+00:00",
+  "clv": 0.06914
+ },
+ {
+  "fixture_id": "pin:1641857864",
+  "market_id": 1072,
+  "outcome_id": 1072,
+  "first_at": "2026-12-19T11:17:07.984520+00:00",
+  "start": "2026-12-19T12:00:00Z",
+  "home": "Wolfsburg",
+  "away": "Bielefeld",
+  "tournament": "Bundesliga 2.",
+  "label": "Ázsiai hendikep: Wolfsburg (+0)",
+  "odds": 1.49,
+  "fair_prob": 0.68468,
+  "ev": 0.02017,
+  "band": "1.30–1.50",
+  "trigger": "normál",
+  "bet": true
+ },
+ {
+  "fixture_id": "pin:1642122746",
+  "market_id": 1012,
+  "outcome_id": 1013,
+  "first_at": "2026-12-19T11:17:07.984520+00:00",
+  "start": "2026-12-19T12:30:00Z",
+  "home": "Somaspor",
+  "away": "Kastamonuspor",
+  "tournament": "Török 3., Fehér csoport",
+  "label": "Gólszám 3.5: Kevesebb",
+  "odds": 2.02,
+  "fair_prob": 0.52602,
+  "ev": 0.06256,
+  "band": "1.80–2.10",
   "trigger": "normál",
   "bet": true
  }
