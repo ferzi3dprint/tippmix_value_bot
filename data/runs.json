@@ -1,187 +1,5 @@
 [
  {
-  "time": "2026-12-18T09:15:20.625452+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "kit_prefetch": {},
-  "error": "InvalidStatus: server rejected WebSocket connection: HTTP 403",
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-18T09:15:44.742469+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "boosts": 0,
-  "kit_prefetch": {},
-  "classic": {
-   "events": 628,
-   "paired": 293,
-   "classic_only": 25
-  },
-  "tippmix_matches": 1502,
-  "pinnacle_fixtures": 1313,
-  "paired": 688,
-  "by_sport": {
-   "Soccer": [
-    505,
-    360
-   ],
-   "Tennis": [
-    117,
-    22
-   ],
-   "Basketball": [
-    395,
-    159
-   ],
-   "Ice Hockey": [
-    177,
-    143
-   ],
-   "Handball": [
-    80,
-    0
-   ],
-   "Volleyball": [
-    52,
-    0
-   ],
-   "Table Tennis": [
-    30,
-    0
-   ],
-   "Cricket": [
-    15,
-    2
-   ],
-   "Badminton": [
-    0,
-    0
-   ],
-   "Darts": [
-    31,
-    0
-   ],
-   "Futsal": [
-    8,
-    0
-   ],
-   "Waterpolo": [
-    15,
-    0
-   ],
-   "ESport Counter-Strike": [
-    25,
-    0
-   ],
-   "ESport Dota": [
-    4,
-    0
-   ],
-   "ESport League of Legends": [
-    0,
-    0
-   ],
-   "eSoccer": [
-    41,
-    0
-   ],
-   "eBasketball": [
-    4,
-    0
-   ],
-   "American Football": [
-    0,
-    1
-   ],
-   "Boxing": [
-    3,
-    0
-   ],
-   "MMA": [
-    0,
-    0
-   ],
-   "Snooker": [
-    0,
-    0
-   ],
-   "Rugby": [
-    0,
-    1
-   ],
-   "Aussie Rules": [
-    0,
-    0
-   ],
-   "Squash": [
-    0,
-    0
-   ],
-   "Baseball": [
-    0,
-    0
-   ],
-   "Beach Volley": [
-    0,
-    0
-   ],
-   "Bandy": [
-    0,
-    0
-   ],
-   "Floorball": [
-    0,
-    0
-   ]
-  },
-  "live_ref": {
-   "kit": {
-    "pinnapi:Soccer": 734,
-    "pinnodds:Ice Hockey": 243
-   },
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 503
-  },
-  "top_ev": [
-   "+1.3% Tappara – KalPa · Győztes (hosszabbítással): Tappara győz @1.36 (fair 1.342)",
-   "+1.0% Zürich Lions – Bern · 1X2 (rendes játékidő): Bern győz @3.6 (fair 3.563)",
-   "+0.4% Zilina – Trencin · Hendikep (rendes játékidő): Zilina (-1.5) @1.96 (fair 1.952)",
-   "+0.0% Jukurit – Jokerit · Győztes (hosszabbítással): Jukurit győz @1.66 (fair 1.66)",
-   "+0.0% Lecce – Internazionale · 1X2: Internazionale győz @1.32 (fair 1.32)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 2,
-  "fast": false,
-  "fixtures_checked": 200,
-  "fixtures_both": 196,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 146,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-0.8% Flint Town United – Trefelin · Ázsiai hendikep: Flint Town United (-0.75) @1.42 (fair 1.432)",
-   "-0.9% Tappara – KalPa · Győztes (hosszabbítással): Tappara győz @1.33 (fair 1.342)",
-   "-1.1% Maccabi Bnei Raina – Kiryat Yam · Gólszám 3.5: Kevesebb @1.57 (fair 1.587)",
-   "-1.1% Bursaspor – Ümraniyespor · Gólszám 4.5: Kevesebb @1.2 (fair 1.214)",
-   "-1.3% Eisden Maasmechelen – Virton · Gólszám 4.5: Kevesebb @1.18 (fair 1.195)"
-  ],
-  "replayed": 0,
-  "replay_due": 0,
-  "replay_bets": 0,
-  "snapshots": 0,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 3,
-  "free_calls": 0
- },
- {
   "time": "2026-12-18T09:20:44.743492+00:00",
   "mode": "hu",
   "settled": 0,
@@ -22511,6 +22329,219 @@
   ],
   "snapshots": 72,
   "placed": 1,
+  "not_executable": 0,
+  "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-19T10:12:07.983876+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 828
+  },
+  "top_ev": [
+   "+2.6% Fortune Sacco – Equity · Gólszám 2: Több @1.61 (fair 1.57)",
+   "+0.5% Drenica Skenderaj – Gjilani · Ázsiai hendikep: Gjilani (-1) @2.63 (fair 2.616)",
+   "-1.0% Drenica Skenderaj – Gjilani · Ázsiai hendikep: Gjilani (-0.5) @1.83 (fair 1.849)",
+   "-1.2% Wolfsburg – Bielefeld · 1X2: Wolfsburg győz @1.86 (fair 1.883)",
+   "-1.4% St. Pauli – Hertha BSC · Gólszám 1.5: Több @1.15 (fair 1.167)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 8,
+  "fast": true,
+  "fixtures_checked": 66,
+  "fixtures_both": 50,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 11,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "+1.5% Rudes – HNK Gorica · 1X2: Döntetlen @3.35 (fair 3.301)",
+   "-1.0% Rayong – Bangkok Utd. · Gólszám 3.5: Kevesebb @1.46 (fair 1.474)",
+   "-2.4% Sisaket FC – Sukhothai · Gólszám 3.5: Kevesebb @1.48 (fair 1.517)",
+   "-2.5% Rudes – HNK Gorica · Gólszám 3.5: Kevesebb @1.27 (fair 1.302)",
+   "-2.5% Chiangrai Utd. – Rasi Salai Utd. · 1X2: Chiangrai Utd. győz @1.21 (fair 1.241)"
+  ],
+  "snapshots": 72,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-19T10:17:07.984293+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "boosts": 0,
+  "kit_prefetch": {},
+  "classic": {
+   "events": 1002,
+   "paired": 541,
+   "classic_only": 62
+  },
+  "tippmix_matches": 2039,
+  "pinnacle_fixtures": 1756,
+  "paired": 1215,
+  "by_sport": {
+   "Soccer": [
+    889,
+    680
+   ],
+   "Tennis": [
+    83,
+    6
+   ],
+   "Basketball": [
+    502,
+    359
+   ],
+   "Ice Hockey": [
+    162,
+    141
+   ],
+   "Handball": [
+    110,
+    0
+   ],
+   "Volleyball": [
+    130,
+    0
+   ],
+   "Table Tennis": [
+    21,
+    0
+   ],
+   "Cricket": [
+    16,
+    5
+   ],
+   "Badminton": [
+    0,
+    0
+   ],
+   "Darts": [
+    16,
+    0
+   ],
+   "Futsal": [
+    10,
+    0
+   ],
+   "Waterpolo": [
+    14,
+    0
+   ],
+   "ESport Counter-Strike": [
+    15,
+    0
+   ],
+   "ESport Dota": [
+    6,
+    0
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    45,
+    0
+   ],
+   "eBasketball": [
+    4,
+    0
+   ],
+   "American Football": [
+    0,
+    13
+   ],
+   "Boxing": [
+    13,
+    0
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    11
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    0,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    3,
+    0
+   ]
+  },
+  "live_ref": {
+   "kit": {
+    "pinnapi:Basketball": 507
+   },
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 1180
+  },
+  "top_ev": [
+   "+1.5% Al Duhail – Al-Markhiya · Ázsiai hendikep: Al Duhail (+0) @1.71 (fair 1.684)",
+   "+0.6% Fortune Sacco – Equity · Gólszám 2: Több @1.58 (fair 1.57)",
+   "+0.5% Drenica Skenderaj – Gjilani · Ázsiai hendikep: Gjilani (-1) @2.63 (fair 2.616)",
+   "+0.5% Kitchee – TSL FC · Ázsiai hendikep: Kitchee (+1) @2.0 (fair 1.991)",
+   "+0.4% Hornchurch – Harrogate Town · Gólszám 2: Több @1.41 (fair 1.404)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 33,
+  "fast": false,
+  "fixtures_checked": 200,
+  "fixtures_both": 163,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 73,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "+1.5% Rudes – HNK Gorica · 1X2: Döntetlen @3.35 (fair 3.301)",
+   "-0.4% Aston Villa – London City Lionesses · Gólszám 4: Kevesebb @1.39 (fair 1.396)",
+   "-0.4% Sekhukhune Utd. – Lamontville Golden Arrows · 1X2: Döntetlen @2.74 (fair 2.751)",
+   "-0.8% Hapoel TA – Hapoel Haifa · Gólszám 4.5: Kevesebb @1.18 (fair 1.189)",
+   "-0.8% Kayserispor – Boluspor · Gólszám 4.5: Kevesebb @1.46 (fair 1.472)"
+  ],
+  "replayed": 0,
+  "replay_due": 0,
+  "replay_bets": 0,
+  "snapshots": 0,
+  "placed": 0,
   "not_executable": 0,
   "api_calls": 3,
   "free_calls": 0
