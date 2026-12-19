@@ -12824,31 +12824,6 @@
   },
   "score": 1.0
  },
- "pin:1642232006": {
-  "tm": {
-   "id": "323027782425714688",
-   "sport": "Labdarúgás",
-   "name": "El Harrach - ES Mostaganem",
-   "home": "El Harrach",
-   "away": "ES Mostaganem",
-   "home_pid": "68323",
-   "away_pid": "182846327369027584",
-   "tournament": "Algériai 2.",
-   "category": "Algéria",
-   "tm_sport_id": "1",
-   "start": "2026-12-19T13:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1642232006",
-   "startTime": "2026-12-19T13:00:00Z",
-   "participant1Name": "USM EL Harrach",
-   "participant2Name": "ES Mostaganem",
-   "tournamentName": "Algeria - Ligue 2",
-   "tournamentId": 200835,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
  "pin:1642240268": {
   "tm": {
    "id": "323027782305128448",
@@ -12868,6 +12843,31 @@
    "startTime": "2026-12-19T13:00:00Z",
    "participant1Name": "Taghit",
    "participant2Name": "Irb Sidi M Hamed Benali",
+   "tournamentName": "Algeria - Ligue 2",
+   "tournamentId": 200835,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "pin:1642232006": {
+  "tm": {
+   "id": "323027782425714688",
+   "sport": "Labdarúgás",
+   "name": "El Harrach - ES Mostaganem",
+   "home": "El Harrach",
+   "away": "ES Mostaganem",
+   "home_pid": "68323",
+   "away_pid": "182846327369027584",
+   "tournament": "Algériai 2.",
+   "category": "Algéria",
+   "tm_sport_id": "1",
+   "start": "2026-12-19T13:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642232006",
+   "startTime": "2026-12-19T13:00:00Z",
+   "participant1Name": "USM EL Harrach",
+   "participant2Name": "ES Mostaganem",
    "tournamentName": "Algeria - Ligue 2",
    "tournamentId": 200835,
    "sportName": "Soccer"
@@ -13024,25 +13024,100 @@
   },
   "score": 1.0
  },
- "pin:1642133880": {
+ "pin:1642146482": {
   "tm": {
-   "id": "321861022795243520",
+   "id": "321861020796657664",
    "sport": "Labdarúgás",
-   "name": "Bamber Bridge - Ilkeston",
-   "home": "Bamber Bridge",
-   "away": "Ilkeston",
-   "home_pid": "3511",
-   "away_pid": "757402",
+   "name": "Cleethorpes Town - Leek Town",
+   "home": "Cleethorpes Town",
+   "away": "Leek Town",
+   "home_pid": "1307488",
+   "away_pid": "3513",
    "tournament": "Angol NPL",
    "category": "Anglia",
    "tm_sport_id": "1",
    "start": "2026-12-19T15:00:00+00:00"
   },
   "fx": {
-   "fixtureId": "pin:1642133880",
+   "fixtureId": "pin:1642146482",
    "startTime": "2026-12-19T15:00:00Z",
-   "participant1Name": "Bamber Bridge",
-   "participant2Name": "Ilkeston Town",
+   "participant1Name": "Cleethorpes Town",
+   "participant2Name": "Leek Town",
+   "tournamentName": "England - Northern Premier League",
+   "tournamentId": 11693,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "pin:1642133879": {
+  "tm": {
+   "id": "321861020106694656",
+   "sport": "Labdarúgás",
+   "name": "Redcar Athletic - Gainsborough Trinity",
+   "home": "Redcar Athletic",
+   "away": "Gainsborough Trinity",
+   "home_pid": "275804237368266752",
+   "away_pid": "3509",
+   "tournament": "Angol NPL",
+   "category": "Anglia",
+   "tm_sport_id": "1",
+   "start": "2026-12-19T15:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642133879",
+   "startTime": "2026-12-19T15:00:00Z",
+   "participant1Name": "Redcar Athletic",
+   "participant2Name": "Gainsborough Trinity",
+   "tournamentName": "England - Northern Premier League",
+   "tournamentId": 11693,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "pin:1642146480": {
+  "tm": {
+   "id": "321861021986791424",
+   "sport": "Labdarúgás",
+   "name": "Warrington Town - Stockton Town",
+   "home": "Warrington Town",
+   "away": "Stockton Town",
+   "home_pid": "16968",
+   "away_pid": "4886242224111616",
+   "tournament": "Angol NPL",
+   "category": "Anglia",
+   "tm_sport_id": "1",
+   "start": "2026-12-19T15:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642146480",
+   "startTime": "2026-12-19T15:00:00Z",
+   "participant1Name": "Warrington Town",
+   "participant2Name": "Stockton Town",
+   "tournamentName": "England - Northern Premier League",
+   "tournamentId": 11693,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "pin:1642131191": {
+  "tm": {
+   "id": "321861022870740992",
+   "sport": "Labdarúgás",
+   "name": "Guiseley AFC - Hyde FC",
+   "home": "Guiseley AFC",
+   "away": "Hyde FC",
+   "home_pid": "9071",
+   "away_pid": "3504",
+   "tournament": "Angol NPL",
+   "category": "Anglia",
+   "tm_sport_id": "1",
+   "start": "2026-12-19T15:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642131191",
+   "startTime": "2026-12-19T15:00:00Z",
+   "participant1Name": "Guiseley",
+   "participant2Name": "Hyde United",
    "tournamentName": "England - Northern Premier League",
    "tournamentId": 11693,
    "sportName": "Soccer"
@@ -13149,56 +13224,6 @@
   },
   "score": 1.0
  },
- "pin:1642133879": {
-  "tm": {
-   "id": "321861020106694656",
-   "sport": "Labdarúgás",
-   "name": "Redcar Athletic - Gainsborough Trinity",
-   "home": "Redcar Athletic",
-   "away": "Gainsborough Trinity",
-   "home_pid": "275804237368266752",
-   "away_pid": "3509",
-   "tournament": "Angol NPL",
-   "category": "Anglia",
-   "tm_sport_id": "1",
-   "start": "2026-12-19T15:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1642133879",
-   "startTime": "2026-12-19T15:00:00Z",
-   "participant1Name": "Redcar Athletic",
-   "participant2Name": "Gainsborough Trinity",
-   "tournamentName": "England - Northern Premier League",
-   "tournamentId": 11693,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
- "pin:1642146480": {
-  "tm": {
-   "id": "321861021986791424",
-   "sport": "Labdarúgás",
-   "name": "Warrington Town - Stockton Town",
-   "home": "Warrington Town",
-   "away": "Stockton Town",
-   "home_pid": "16968",
-   "away_pid": "4886242224111616",
-   "tournament": "Angol NPL",
-   "category": "Anglia",
-   "tm_sport_id": "1",
-   "start": "2026-12-19T15:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1642146480",
-   "startTime": "2026-12-19T15:00:00Z",
-   "participant1Name": "Warrington Town",
-   "participant2Name": "Stockton Town",
-   "tournamentName": "England - Northern Premier League",
-   "tournamentId": 11693,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
  "pin:1642146479": {
   "tm": {
    "id": "321861020709625856",
@@ -13224,52 +13249,52 @@
   },
   "score": 1.0
  },
- "pin:1642131191": {
+ "pin:1642133880": {
   "tm": {
-   "id": "321861022870740992",
+   "id": "321861022795243520",
    "sport": "Labdarúgás",
-   "name": "Guiseley AFC - Hyde FC",
-   "home": "Guiseley AFC",
-   "away": "Hyde FC",
-   "home_pid": "9071",
-   "away_pid": "3504",
+   "name": "Bamber Bridge - Ilkeston",
+   "home": "Bamber Bridge",
+   "away": "Ilkeston",
+   "home_pid": "3511",
+   "away_pid": "757402",
    "tournament": "Angol NPL",
    "category": "Anglia",
    "tm_sport_id": "1",
    "start": "2026-12-19T15:00:00+00:00"
   },
   "fx": {
-   "fixtureId": "pin:1642131191",
+   "fixtureId": "pin:1642133880",
    "startTime": "2026-12-19T15:00:00Z",
-   "participant1Name": "Guiseley",
-   "participant2Name": "Hyde United",
+   "participant1Name": "Bamber Bridge",
+   "participant2Name": "Ilkeston Town",
    "tournamentName": "England - Northern Premier League",
    "tournamentId": 11693,
    "sportName": "Soccer"
   },
   "score": 1.0
  },
- "pin:1642146482": {
+ "pin:1642133882": {
   "tm": {
-   "id": "321861020796657664",
+   "id": "321861024175169536",
    "sport": "Labdarúgás",
-   "name": "Cleethorpes Town - Leek Town",
-   "home": "Cleethorpes Town",
-   "away": "Leek Town",
-   "home_pid": "1307488",
-   "away_pid": "3513",
-   "tournament": "Angol NPL",
+   "name": "Hanwell Town - Bracknell Town",
+   "home": "Hanwell Town",
+   "away": "Bracknell Town",
+   "home_pid": "979797",
+   "away_pid": "6101571698704384",
+   "tournament": "Angol Southern League, Premier Dél",
    "category": "Anglia",
    "tm_sport_id": "1",
    "start": "2026-12-19T15:00:00+00:00"
   },
   "fx": {
-   "fixtureId": "pin:1642146482",
+   "fixtureId": "pin:1642133882",
    "startTime": "2026-12-19T15:00:00Z",
-   "participant1Name": "Cleethorpes Town",
-   "participant2Name": "Leek Town",
-   "tournamentName": "England - Northern Premier League",
-   "tournamentId": 11693,
+   "participant1Name": "Hanwell Town",
+   "participant2Name": "Bracknell Town",
+   "tournamentName": "England - Southern Premier League South",
+   "tournamentId": 283292,
    "sportName": "Soccer"
   },
   "score": 1.0
@@ -13318,31 +13343,6 @@
    "startTime": "2026-12-19T15:00:00Z",
    "participant1Name": "Taunton Town",
    "participant2Name": "Chippenham Town",
-   "tournamentName": "England - Southern Premier League South",
-   "tournamentId": 283292,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
- "pin:1642133882": {
-  "tm": {
-   "id": "321861024175169536",
-   "sport": "Labdarúgás",
-   "name": "Hanwell Town - Bracknell Town",
-   "home": "Hanwell Town",
-   "away": "Bracknell Town",
-   "home_pid": "979797",
-   "away_pid": "6101571698704384",
-   "tournament": "Angol Southern League, Premier Dél",
-   "category": "Anglia",
-   "tm_sport_id": "1",
-   "start": "2026-12-19T15:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1642133882",
-   "startTime": "2026-12-19T15:00:00Z",
-   "participant1Name": "Hanwell Town",
-   "participant2Name": "Bracknell Town",
    "tournamentName": "England - Southern Premier League South",
    "tournamentId": 283292,
    "sportName": "Soccer"
@@ -13449,25 +13449,50 @@
   },
   "score": 1.0
  },
- "pin:1642131198": {
+ "pin:1642133894": {
   "tm": {
-   "id": "321861019817287680",
+   "id": "321861019997642752",
    "sport": "Labdarúgás",
-   "name": "Peterborough Sports - Leighton Town",
-   "home": "Peterborough Sports",
-   "away": "Leighton Town",
-   "home_pid": "1339156",
-   "away_pid": "10265311966924800",
+   "name": "Halesowen Town - Leiston",
+   "home": "Halesowen Town",
+   "away": "Leiston",
+   "home_pid": "9072",
+   "away_pid": "125710",
    "tournament": "Angol Southern League, Premier Közép",
    "category": "Anglia",
    "tm_sport_id": "1",
    "start": "2026-12-19T15:00:00+00:00"
   },
   "fx": {
-   "fixtureId": "pin:1642131198",
+   "fixtureId": "pin:1642133894",
    "startTime": "2026-12-19T15:00:00Z",
-   "participant1Name": "Peterborough Sports",
-   "participant2Name": "Leighton Town",
+   "participant1Name": "Halesowen Town",
+   "participant2Name": "Leiston",
+   "tournamentName": "England - Southern Premier League Central",
+   "tournamentId": 283341,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "pin:1642133891": {
+  "tm": {
+   "id": "321861019715575808",
+   "sport": "Labdarúgás",
+   "name": "Needham Market FC - Rushall Olympic",
+   "home": "Needham Market FC",
+   "away": "Rushall Olympic",
+   "home_pid": "599455",
+   "away_pid": "23306",
+   "tournament": "Angol Southern League, Premier Közép",
+   "category": "Anglia",
+   "tm_sport_id": "1",
+   "start": "2026-12-19T15:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642133891",
+   "startTime": "2026-12-19T15:00:00Z",
+   "participant1Name": "Needham Market",
+   "participant2Name": "Rushall Olympic",
    "tournamentName": "England - Southern Premier League Central",
    "tournamentId": 283341,
    "sportName": "Soccer"
@@ -13499,25 +13524,25 @@
   },
   "score": 1.0
  },
- "pin:1642146493": {
+ "pin:1642146494": {
   "tm": {
-   "id": "321861018931240960",
+   "id": "321861018860986368",
    "sport": "Labdarúgás",
-   "name": "Real Bedford - Anstey Nomads",
-   "home": "Real Bedford",
-   "away": "Anstey Nomads",
-   "home_pid": "211758278394400768",
-   "away_pid": "182541880651730944",
+   "name": "Hitchin Town - Leamington",
+   "home": "Hitchin Town",
+   "away": "Leamington",
+   "home_pid": "3482",
+   "away_pid": "16935",
    "tournament": "Angol Southern League, Premier Közép",
    "category": "Anglia",
    "tm_sport_id": "1",
    "start": "2026-12-19T15:00:00+00:00"
   },
   "fx": {
-   "fixtureId": "pin:1642146493",
+   "fixtureId": "pin:1642146494",
    "startTime": "2026-12-19T15:00:00Z",
-   "participant1Name": "Real Bedford",
-   "participant2Name": "Anstey Nomads",
+   "participant1Name": "Hitchin Town",
+   "participant2Name": "Leamington",
    "tournamentName": "England - Southern Premier League Central",
    "tournamentId": 283341,
    "sportName": "Soccer"
@@ -13574,6 +13599,56 @@
   },
   "score": 1.0
  },
+ "pin:1642131198": {
+  "tm": {
+   "id": "321861019817287680",
+   "sport": "Labdarúgás",
+   "name": "Peterborough Sports - Leighton Town",
+   "home": "Peterborough Sports",
+   "away": "Leighton Town",
+   "home_pid": "1339156",
+   "away_pid": "10265311966924800",
+   "tournament": "Angol Southern League, Premier Közép",
+   "category": "Anglia",
+   "tm_sport_id": "1",
+   "start": "2026-12-19T15:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642131198",
+   "startTime": "2026-12-19T15:00:00Z",
+   "participant1Name": "Peterborough Sports",
+   "participant2Name": "Leighton Town",
+   "tournamentName": "England - Southern Premier League Central",
+   "tournamentId": 283341,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "pin:1642146493": {
+  "tm": {
+   "id": "321861018931240960",
+   "sport": "Labdarúgás",
+   "name": "Real Bedford - Anstey Nomads",
+   "home": "Real Bedford",
+   "away": "Anstey Nomads",
+   "home_pid": "211758278394400768",
+   "away_pid": "182541880651730944",
+   "tournament": "Angol Southern League, Premier Közép",
+   "category": "Anglia",
+   "tm_sport_id": "1",
+   "start": "2026-12-19T15:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642146493",
+   "startTime": "2026-12-19T15:00:00Z",
+   "participant1Name": "Real Bedford",
+   "participant2Name": "Anstey Nomads",
+   "tournamentName": "England - Southern Premier League Central",
+   "tournamentId": 283341,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
  "pin:1642146492": {
   "tm": {
    "id": "321861019182899200",
@@ -13599,56 +13674,6 @@
   },
   "score": 1.0
  },
- "pin:1642133894": {
-  "tm": {
-   "id": "321861019997642752",
-   "sport": "Labdarúgás",
-   "name": "Halesowen Town - Leiston",
-   "home": "Halesowen Town",
-   "away": "Leiston",
-   "home_pid": "9072",
-   "away_pid": "125710",
-   "tournament": "Angol Southern League, Premier Közép",
-   "category": "Anglia",
-   "tm_sport_id": "1",
-   "start": "2026-12-19T15:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1642133894",
-   "startTime": "2026-12-19T15:00:00Z",
-   "participant1Name": "Halesowen Town",
-   "participant2Name": "Leiston",
-   "tournamentName": "England - Southern Premier League Central",
-   "tournamentId": 283341,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
- "pin:1642133891": {
-  "tm": {
-   "id": "321861019715575808",
-   "sport": "Labdarúgás",
-   "name": "Needham Market FC - Rushall Olympic",
-   "home": "Needham Market FC",
-   "away": "Rushall Olympic",
-   "home_pid": "599455",
-   "away_pid": "23306",
-   "tournament": "Angol Southern League, Premier Közép",
-   "category": "Anglia",
-   "tm_sport_id": "1",
-   "start": "2026-12-19T15:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1642133891",
-   "startTime": "2026-12-19T15:00:00Z",
-   "participant1Name": "Needham Market",
-   "participant2Name": "Rushall Olympic",
-   "tournamentName": "England - Southern Premier League Central",
-   "tournamentId": 283341,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
  "pin:1642133893": {
   "tm": {
    "id": "321861019021418496",
@@ -13668,31 +13693,6 @@
    "startTime": "2026-12-19T15:00:00Z",
    "participant1Name": "Alvechurch",
    "participant2Name": "Stratford Town",
-   "tournamentName": "England - Southern Premier League Central",
-   "tournamentId": 283341,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
- "pin:1642146494": {
-  "tm": {
-   "id": "321861018860986368",
-   "sport": "Labdarúgás",
-   "name": "Hitchin Town - Leamington",
-   "home": "Hitchin Town",
-   "away": "Leamington",
-   "home_pid": "3482",
-   "away_pid": "16935",
-   "tournament": "Angol Southern League, Premier Közép",
-   "category": "Anglia",
-   "tm_sport_id": "1",
-   "start": "2026-12-19T15:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1642146494",
-   "startTime": "2026-12-19T15:00:00Z",
-   "participant1Name": "Hitchin Town",
-   "participant2Name": "Leamington",
    "tournamentName": "England - Southern Premier League Central",
    "tournamentId": 283341,
    "sportName": "Soccer"
@@ -13924,31 +13924,6 @@
   },
   "score": 1.0
  },
- "pin:1642191033": {
-  "tm": {
-   "id": "323033108775510016",
-   "sport": "Labdarúgás",
-   "name": "Cultural Leonesa 2 - Arandina",
-   "home": "Cultural Leonesa 2",
-   "away": "Arandina",
-   "home_pid": "5636348730671104",
-   "away_pid": "77320",
-   "tournament": "Spanyol 5., 8. csoport",
-   "category": "Spanyolország",
-   "tm_sport_id": "1",
-   "start": "2026-12-19T15:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1642191033",
-   "startTime": "2026-12-19T15:00:00Z",
-   "participant1Name": "Cultural Deportiva Leonesa B",
-   "participant2Name": "Arandina",
-   "tournamentName": "Spain - Tercera Division",
-   "tournamentId": 199926,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
  "pin:1642192777": {
   "tm": {
    "id": "323027474830139392",
@@ -13968,6 +13943,31 @@
    "startTime": "2026-12-19T15:00:00Z",
    "participant1Name": "Turegano",
    "participant2Name": "Palencia Cristo Atletico",
+   "tournamentName": "Spain - Tercera Division",
+   "tournamentId": 199926,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "pin:1642191033": {
+  "tm": {
+   "id": "323033108775510016",
+   "sport": "Labdarúgás",
+   "name": "Cultural Leonesa 2 - Arandina",
+   "home": "Cultural Leonesa 2",
+   "away": "Arandina",
+   "home_pid": "5636348730671104",
+   "away_pid": "77320",
+   "tournament": "Spanyol 5., 8. csoport",
+   "category": "Spanyolország",
+   "tm_sport_id": "1",
+   "start": "2026-12-19T15:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642191033",
+   "startTime": "2026-12-19T15:00:00Z",
+   "participant1Name": "Cultural Deportiva Leonesa B",
+   "participant2Name": "Arandina",
    "tournamentName": "Spain - Tercera Division",
    "tournamentId": 199926,
    "sportName": "Soccer"
@@ -14174,31 +14174,6 @@
   },
   "score": 1.0
  },
- "pin:1642232026": {
-  "tm": {
-   "id": "321861032936022016",
-   "sport": "Labdarúgás",
-   "name": "Loughgall - Rathfriland Rangers",
-   "home": "Loughgall",
-   "away": "Rathfriland Rangers",
-   "home_pid": "22981",
-   "away_pid": "213659180810260480",
-   "tournament": "Észak-Ír 2.",
-   "category": "Észak-Írország",
-   "tm_sport_id": "1",
-   "start": "2026-12-19T15:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1642232026",
-   "startTime": "2026-12-19T15:00:00Z",
-   "participant1Name": "Loughgall",
-   "participant2Name": "Rathfriland Rangers",
-   "tournamentName": "Northern Ireland - Championship",
-   "tournamentId": 204919,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
  "pin:1642240300": {
   "tm": {
    "id": "321861032845844480",
@@ -14218,6 +14193,31 @@
    "startTime": "2026-12-19T15:00:00Z",
    "participant1Name": "Ards",
    "participant2Name": "Annagh United",
+   "tournamentName": "Northern Ireland - Championship",
+   "tournamentId": 204919,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "pin:1642232026": {
+  "tm": {
+   "id": "321861032936022016",
+   "sport": "Labdarúgás",
+   "name": "Loughgall - Rathfriland Rangers",
+   "home": "Loughgall",
+   "away": "Rathfriland Rangers",
+   "home_pid": "22981",
+   "away_pid": "213659180810260480",
+   "tournament": "Észak-Ír 2.",
+   "category": "Észak-Írország",
+   "tm_sport_id": "1",
+   "start": "2026-12-19T15:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642232026",
+   "startTime": "2026-12-19T15:00:00Z",
+   "participant1Name": "Loughgall",
+   "participant2Name": "Rathfriland Rangers",
    "tournamentName": "Northern Ireland - Championship",
    "tournamentId": 204919,
    "sportName": "Soccer"
@@ -14568,6 +14568,81 @@
    "startTime": "2026-12-19T16:00:00Z",
    "participant1Name": "CD Roda",
    "participant2Name": "Atletico Saguntino",
+   "tournamentName": "Spain - Tercera Division",
+   "tournamentId": 199926,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "pin:1642161528": {
+  "tm": {
+   "id": "322754045290815488",
+   "sport": "Labdarúgás",
+   "name": "Yeclano - Lorca Deportiva",
+   "home": "Yeclano",
+   "away": "Lorca Deportiva",
+   "home_pid": "119450896156381184",
+   "away_pid": "1951440797200384",
+   "tournament": "Spanyol 4., 3. csoport",
+   "category": "Spanyolország",
+   "tm_sport_id": "1",
+   "start": "2026-12-19T16:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642161528",
+   "startTime": "2026-12-19T16:30:00Z",
+   "participant1Name": "Yeclano Deportivo",
+   "participant2Name": "Lorca Deportiva",
+   "tournamentName": "Spain - Segunda Federacion",
+   "tournamentId": 215547,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "pin:1642199486": {
+  "tm": {
+   "id": "322838556187893760",
+   "sport": "Labdarúgás",
+   "name": "Llosetense - Platges de Calvia",
+   "home": "Llosetense",
+   "away": "Platges de Calvia",
+   "home_pid": "331837",
+   "away_pid": "592771",
+   "tournament": "Spanyol 5., 11. csoport",
+   "category": "Spanyolország",
+   "tm_sport_id": "1",
+   "start": "2026-12-19T16:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642199486",
+   "startTime": "2026-12-19T16:30:00Z",
+   "participant1Name": "CD Llosetense",
+   "participant2Name": "Platges de Calvia",
+   "tournamentName": "Spain - Tercera Division",
+   "tournamentId": 199926,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "pin:1642192774": {
+  "tm": {
+   "id": "322851516772851712",
+   "sport": "Labdarúgás",
+   "name": "CE Europa II - CF Badalona",
+   "home": "CE Europa II",
+   "away": "CF Badalona",
+   "home_pid": "247537139190460416",
+   "away_pid": "36525",
+   "tournament": "Spanyol 5., 5. csoport",
+   "category": "Spanyolország",
+   "tm_sport_id": "1",
+   "start": "2026-12-19T16:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642192774",
+   "startTime": "2026-12-19T16:30:00Z",
+   "participant1Name": "CE Europa II",
+   "participant2Name": "Badalona",
    "tournamentName": "Spain - Tercera Division",
    "tournamentId": 199926,
    "sportName": "Soccer"
@@ -16076,31 +16151,6 @@
    "tournamentName": "ITF Women Lima - SF",
    "tournamentId": 216170,
    "sportName": "Tennis"
-  },
-  "score": 1.0
- },
- "pin:1642231996": {
-  "tm": {
-   "id": "321891116093874176",
-   "sport": "Kosárlabda",
-   "name": "Denso Iris - Fujitsu Red Wave",
-   "home": "Denso Iris",
-   "away": "Fujitsu Red Wave",
-   "home_pid": "1052614",
-   "away_pid": "180963221864239104",
-   "tournament": "Japán bajnokság, női",
-   "category": "Japán",
-   "tm_sport_id": "8",
-   "start": "2026-12-19T04:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1642231996",
-   "startTime": "2026-12-19T04:30:00Z",
-   "participant1Name": "Denso Iris",
-   "participant2Name": "Fujitsu Red Wave",
-   "tournamentName": "Japan - WJB League Women",
-   "tournamentId": 478,
-   "sportName": "Basketball"
   },
   "score": 1.0
  },
@@ -20779,6 +20829,56 @@
   },
   "score": 1.0
  },
+ "pin:1642170219": {
+  "tm": {
+   "id": "321981823347400704",
+   "sport": "Kosárlabda",
+   "name": "Atlanta - Orlando",
+   "home": "Atlanta",
+   "away": "Orlando",
+   "home_pid": "2190",
+   "away_pid": "2180",
+   "tournament": "NBA",
+   "category": "USA",
+   "tm_sport_id": "8",
+   "start": "2026-12-20T00:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642170219",
+   "startTime": "2026-12-20T00:10:00Z",
+   "participant1Name": "Atlanta Hawks",
+   "participant2Name": "Orlando Magic",
+   "tournamentName": "NBA",
+   "tournamentId": 487,
+   "sportName": "Basketball"
+  },
+  "score": 1.0
+ },
+ "pin:1642177259": {
+  "tm": {
+   "id": "321981823787802624",
+   "sport": "Kosárlabda",
+   "name": "Dallas - Chicago",
+   "home": "Dallas",
+   "away": "Chicago",
+   "home_pid": "2555507963883520",
+   "away_pid": "2192",
+   "tournament": "NBA",
+   "category": "USA",
+   "tm_sport_id": "8",
+   "start": "2026-12-20T01:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642177259",
+   "startTime": "2026-12-20T01:10:00Z",
+   "participant1Name": "Dallas Mavericks",
+   "participant2Name": "Chicago Bulls",
+   "tournamentName": "NBA",
+   "tournamentId": 487,
+   "sportName": "Basketball"
+  },
+  "score": 1.0
+ },
  "pin:1642159160": {
   "tm": {
    "id": "323055089830928384",
@@ -23900,6 +24000,31 @@
    "participant2Name": "Club Bigua de Villa Biarritz",
    "tournamentName": "Uruguay - Liga",
    "tournamentId": 5251,
+   "sportName": "Basketball"
+  },
+  "score": 1.0
+ },
+ "pin:1642166481": {
+  "tm": {
+   "id": "321891093314609152",
+   "sport": "Kosárlabda",
+   "name": "Charlotte - Portland",
+   "home": "Charlotte",
+   "away": "Portland",
+   "home_pid": "1138623",
+   "away_pid": "2202",
+   "tournament": "NBA",
+   "category": "USA",
+   "tm_sport_id": "8",
+   "start": "2026-12-19T23:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642166481",
+   "startTime": "2026-12-19T23:10:00Z",
+   "participant1Name": "Charlotte Hornets",
+   "participant2Name": "Portland Trail Blazers",
+   "tournamentName": "NBA",
+   "tournamentId": 487,
    "sportName": "Basketball"
   },
   "score": 1.0
