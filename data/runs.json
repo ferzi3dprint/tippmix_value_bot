@@ -1,45 +1,5 @@
 [
  {
-  "time": "2026-12-18T04:40:20.618458+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "kit_prefetch": {},
-  "error": "InvalidStatus: server rejected WebSocket connection: HTTP 403",
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-18T04:45:20.618504+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "kit_prefetch": {},
-  "error": "InvalidStatus: server rejected WebSocket connection: HTTP 403",
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-18T04:50:20.618722+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "kit_prefetch": {},
-  "error": "InvalidStatus: server rejected WebSocket connection: HTTP 403",
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-18T04:55:20.618445+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "kit_prefetch": {},
-  "error": "InvalidStatus: server rejected WebSocket connection: HTTP 403",
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-18T05:00:20.618673+00:00",
   "mode": "hu",
   "settled": 0,
@@ -19047,6 +19007,304 @@
    "+0.0% Canberra Utd. – Newcastle Jets · Gólszám 3.25: Kevesebb @1.72 (fair 1.72)",
    "-0.6% Rudes – HNK Gorica · 1X2: Döntetlen @3.35 (fair 3.369)",
    "-0.6% Canberra Utd. – Newcastle Jets · Gólszám 3: Kevesebb @1.93 (fair 1.942)"
+  ],
+  "replayed": 0,
+  "replay_due": 0,
+  "replay_bets": 0,
+  "snapshots": 0,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-19T05:39:04.195753+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 1014
+  },
+  "top_ev": [
+   "-1.7% Kawasaki Frontale – Kashiwa Reysol · Gólszám 1.5: Több @1.2 (fair 1.221)",
+   "-2.3% Brisbane Roar – Western Sydney Wanderers · Gólszám 1.5: Több @1.18 (fair 1.208)",
+   "-2.4% Canberra Utd. – Newcastle Jets · Gólszám 4.5: Kevesebb @1.2 (fair 1.23)",
+   "-2.5% Vissel Kobe – Yokohama FM · Gólszám 1.5: Több @1.21 (fair 1.241)",
+   "-2.5% Brisbane Roar – Western Sydney Wanderers · 1X2: Western Sydney Wanderers győz @2.43 (fair 2.493)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 26,
+  "fixtures_both": 10,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 13,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "+0.8% Canberra Utd. – Newcastle Jets · Gólszám 4.5: Kevesebb @1.24 (fair 1.23)",
+   "+0.6% Canberra Utd. – Newcastle Jets · Gólszám 3.5: Kevesebb @1.59 (fair 1.581)",
+   "+0.0% Canberra Utd. – Newcastle Jets · Gólszám 3.25: Kevesebb @1.72 (fair 1.72)",
+   "-0.6% Canberra Utd. – Newcastle Jets · Gólszám 3: Kevesebb @1.93 (fair 1.942)",
+   "-2.0% Brisbane Roar – Western Sydney Wanderers · Gólszám 4.5: Kevesebb @1.22 (fair 1.245)"
+  ],
+  "snapshots": 26,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-19T05:44:04.196610+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 639
+  },
+  "top_ev": [
+   "-2.5% Kawasaki Frontale – Kashiwa Reysol · Gólszám 1.5: Több @1.19 (fair 1.221)",
+   "-3.0% Gamba Osaka – Machida Zelvia · Gólszám 1.5: Több @1.35 (fair 1.392)",
+   "-4.9% Gamba Osaka – Machida Zelvia · Gólszám 2: Több @1.56 (fair 1.64)",
+   "-5.1% Kawasaki Frontale – Kashiwa Reysol · Gólszám 2.25: Több @1.44 (fair 1.518)",
+   "-5.4% Gamba Osaka – Machida Zelvia · Ázsiai hendikep: Machida Zelvia (+0.5) @1.28 (fair 1.353)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 20,
+  "fixtures_both": 5,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 2,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-2.2% Kawasaki Frontale – Kashiwa Reysol · Gólszám 4.5: Kevesebb @1.2 (fair 1.227)",
+   "-3.1% Kawasaki Frontale – Kashiwa Reysol · Gólszám 3.5: Kevesebb @1.51 (fair 1.558)",
+   "-3.4% Kawasaki Frontale – Kashiwa Reysol · Gólszám 3.25: Kevesebb @1.62 (fair 1.677)",
+   "-3.5% Kawasaki Frontale – Kashiwa Reysol · Gólszám 3: Kevesebb @1.79 (fair 1.855)",
+   "-3.7% Gamba Osaka – Machida Zelvia · 1X2: Döntetlen @3.3 (fair 3.426)"
+  ],
+  "snapshots": 26,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-19T05:49:04.196589+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnapi:Ice Hockey": 188,
+    "pinnodds:Basketball": 517
+   },
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 1147
+  },
+  "top_ev": [
+   "-2.5% Kawasaki Frontale – Kashiwa Reysol · Gólszám 1.5: Több @1.19 (fair 1.221)",
+   "-3.0% Gamba Osaka – Machida Zelvia · Gólszám 1.5: Több @1.35 (fair 1.392)",
+   "-4.9% Gamba Osaka – Machida Zelvia · Gólszám 2: Több @1.56 (fair 1.64)",
+   "-5.4% Gamba Osaka – Machida Zelvia · Ázsiai hendikep: Machida Zelvia (+0.5) @1.28 (fair 1.353)",
+   "-5.5% Kawasaki Frontale – Kashiwa Reysol · Gólszám 4.5: Kevesebb @1.16 (fair 1.227)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 11,
+  "fixtures_both": 5,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 6,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-2.2% Kawasaki Frontale – Kashiwa Reysol · Gólszám 4.5: Kevesebb @1.2 (fair 1.227)",
+   "-3.1% Kawasaki Frontale – Kashiwa Reysol · Gólszám 3.5: Kevesebb @1.51 (fair 1.558)",
+   "-3.4% Kawasaki Frontale – Kashiwa Reysol · Gólszám 3.25: Kevesebb @1.62 (fair 1.677)",
+   "-3.5% Kawasaki Frontale – Kashiwa Reysol · Gólszám 3: Kevesebb @1.79 (fair 1.855)",
+   "-3.7% Gamba Osaka – Machida Zelvia · 1X2: Döntetlen @3.3 (fair 3.426)"
+  ],
+  "snapshots": 26,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-19T05:54:04.196642+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "boosts": 0,
+  "kit_prefetch": {},
+  "classic": {
+   "events": 588,
+   "paired": 358,
+   "classic_only": 38
+  },
+  "tippmix_matches": 2040,
+  "pinnacle_fixtures": 1714,
+  "paired": 1174,
+  "by_sport": {
+   "Soccer": [
+    879,
+    642
+   ],
+   "Tennis": [
+    107,
+    3
+   ],
+   "Basketball": [
+    523,
+    376
+   ],
+   "Ice Hockey": [
+    141,
+    133
+   ],
+   "Handball": [
+    83,
+    0
+   ],
+   "Volleyball": [
+    128,
+    0
+   ],
+   "Table Tennis": [
+    21,
+    0
+   ],
+   "Cricket": [
+    20,
+    7
+   ],
+   "Badminton": [
+    0,
+    0
+   ],
+   "Darts": [
+    16,
+    0
+   ],
+   "Futsal": [
+    6,
+    0
+   ],
+   "Waterpolo": [
+    11,
+    0
+   ],
+   "ESport Counter-Strike": [
+    16,
+    0
+   ],
+   "ESport Dota": [
+    11,
+    0
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    53,
+    0
+   ],
+   "eBasketball": [
+    9,
+    0
+   ],
+   "American Football": [
+    0,
+    13
+   ],
+   "Boxing": [
+    13,
+    0
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    0
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    0,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    3,
+    0
+   ]
+  },
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 1158
+  },
+  "top_ev": [
+   "+0.2% HV 71 – Frölunda · 1X2 (rendes játékidő): Döntetlen @3.9 (fair 3.893)",
+   "+0.1% Leverkusen – E. Frankfurt · 1X2: Leverkusen győz @1.46 (fair 1.458)",
+   "+0.0% Carrarese – Avellino · Gólszám 1.5: Több @1.34 (fair 1.339)",
+   "-0.1% Konyaspor – Eyüpspor · Gólszám 4.5: Kevesebb @1.14 (fair 1.141)",
+   "-0.3% Manchester City – Hull City · Gólszám 4: Kevesebb @1.46 (fair 1.465)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 11,
+  "fast": false,
+  "fixtures_checked": 200,
+  "fixtures_both": 155,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 76,
+  "classic_candidates": 2,
+  "top_ev_classic": [
+   "+4.7% FC Limonest Dardilly Saint-Didier – Annecy · Gólszám 2.5: Kevesebb @2.04 (fair 1.948)",
+   "+4.4% Saint-Pryve Saint-Hilaire FC – Orleans · Gólszám 2.25: Kevesebb @2.2 (fair 2.108)",
+   "-0.1% ES Thaon – Quevilly Rouen · Gólszám 3.5: Kevesebb @1.47 (fair 1.471)",
+   "-0.5% ES Thaon – Quevilly Rouen · Gólszám 3.25: Kevesebb @1.57 (fair 1.578)",
+   "-0.6% Rudes – HNK Gorica · 1X2: Döntetlen @3.35 (fair 3.369)"
   ],
   "replayed": 0,
   "replay_due": 0,
