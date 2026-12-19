@@ -1,35 +1,5 @@
 [
  {
-  "time": "2026-12-18T05:50:20.620133+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "kit_prefetch": {},
-  "error": "InvalidStatus: server rejected WebSocket connection: HTTP 403",
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-18T05:55:20.620258+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "kit_prefetch": {},
-  "error": "InvalidStatus: server rejected WebSocket connection: HTTP 403",
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-18T06:00:20.620165+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "kit_prefetch": {},
-  "error": "InvalidStatus: server rejected WebSocket connection: HTTP 403",
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-18T06:05:20.620656+00:00",
   "mode": "hu",
   "settled": 0,
@@ -19896,6 +19866,262 @@
   "placed": 0,
   "not_executable": 0,
   "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-19T06:44:34.842839+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 785
+  },
+  "top_ev": [
+   "-1.5% Melbourne City – Melbourne Victory · Gólszám 1.5: Több @1.3 (fair 1.32)",
+   "-2.7% Melbourne City – Melbourne Victory · Gólszám 2: Több @1.46 (fair 1.501)",
+   "-2.8% Melbourne City – Melbourne Victory · Ázsiai hendikep: Melbourne City (+0.5) @1.38 (fair 1.419)",
+   "-2.8% Melbourne City – Melbourne Victory · 1X2: Melbourne City győz @2.33 (fair 2.396)",
+   "-3.3% Melbourne City – Melbourne Victory · Ázsiai hendikep: Melbourne City (+0.75) @1.25 (fair 1.292)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 1,
+  "fast": true,
+  "fixtures_checked": 12,
+  "fixtures_both": 5,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 2,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-3.9% Melbourne City – Melbourne Victory · Gólszám 3.5: Kevesebb @1.32 (fair 1.374)",
+   "-4.1% Melbourne City – Melbourne Victory · Ázsiai hendikep: Melbourne City (+0.25) @1.47 (fair 1.534)",
+   "-4.9% Melbourne City – Melbourne Victory · Gólszám 3: Kevesebb @1.46 (fair 1.535)",
+   "-5.4% Melbourne City – Melbourne Victory · Gólszám 2.75: Kevesebb @1.65 (fair 1.745)",
+   "-6.3% Melbourne City – Melbourne Victory · Gólszám 2.5: Kevesebb @1.83 (fair 1.953)"
+  ],
+  "snapshots": 18,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-19T06:49:34.843888+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnapi:Soccer": 916,
+    "pinnodds:Basketball": 501
+   },
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 1149
+  },
+  "top_ev": [
+   "-1.5% Melbourne City – Melbourne Victory · Gólszám 1.5: Több @1.3 (fair 1.32)",
+   "-2.7% Melbourne City – Melbourne Victory · Gólszám 2: Több @1.46 (fair 1.501)",
+   "-2.8% Melbourne City – Melbourne Victory · Ázsiai hendikep: Melbourne City (+0.5) @1.38 (fair 1.419)",
+   "-2.8% Melbourne City – Melbourne Victory · 1X2: Melbourne City győz @2.33 (fair 2.396)",
+   "-3.3% Melbourne City – Melbourne Victory · Ázsiai hendikep: Melbourne City (+0.75) @1.25 (fair 1.292)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 1,
+  "fast": true,
+  "fixtures_checked": 12,
+  "fixtures_both": 5,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 5,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-3.0% Tokyo Alvark – Sendai · Győztes (hosszabbítással): Tokyo Alvark győz @1.69 (fair 1.742)",
+   "-3.9% Tokyo Alvark – Sendai · Összpontszám (hosszabbítással) 169.5: Több @1.7 (fair 1.769)",
+   "-3.9% Melbourne City – Melbourne Victory · Gólszám 3.5: Kevesebb @1.32 (fair 1.374)",
+   "-4.1% Melbourne City – Melbourne Victory · Ázsiai hendikep: Melbourne City (+0.25) @1.47 (fair 1.534)",
+   "-4.6% Tokyo Alvark – Sendai · Összpontszám (hosszabbítással) 170.5: Több @1.77 (fair 1.856)"
+  ],
+  "snapshots": 18,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-19T06:54:34.843753+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "boosts": 0,
+  "kit_prefetch": {},
+  "classic": {
+   "events": 916,
+   "paired": 508,
+   "classic_only": 43
+  },
+  "tippmix_matches": 2025,
+  "pinnacle_fixtures": 1704,
+  "paired": 1172,
+  "by_sport": {
+   "Soccer": [
+    890,
+    649
+   ],
+   "Tennis": [
+    102,
+    3
+   ],
+   "Basketball": [
+    509,
+    364
+   ],
+   "Ice Hockey": [
+    141,
+    136
+   ],
+   "Handball": [
+    88,
+    0
+   ],
+   "Volleyball": [
+    127,
+    0
+   ],
+   "Table Tennis": [
+    25,
+    0
+   ],
+   "Cricket": [
+    19,
+    7
+   ],
+   "Badminton": [
+    0,
+    0
+   ],
+   "Darts": [
+    16,
+    0
+   ],
+   "Futsal": [
+    7,
+    0
+   ],
+   "Waterpolo": [
+    11,
+    0
+   ],
+   "ESport Counter-Strike": [
+    16,
+    0
+   ],
+   "ESport Dota": [
+    11,
+    0
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    42,
+    0
+   ],
+   "eBasketball": [
+    5,
+    0
+   ],
+   "American Football": [
+    0,
+    13
+   ],
+   "Boxing": [
+    13,
+    0
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    0
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    0,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    3,
+    0
+   ]
+  },
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 1149
+  },
+  "top_ev": [
+   "+0.5% Gent – FC Bruges · Ázsiai hendikep: Gent (+2.5) @1.9 (fair 1.89)",
+   "-0.0% Woking – Eastleigh · 1X2: Döntetlen @3.55 (fair 3.551)",
+   "-0.1% Vaasan Sport – Kärpät · 1X2 (rendes játékidő): Döntetlen @3.9 (fair 3.902)",
+   "-0.2% Hornchurch – Harrogate Town · Gólszám 1.5: Több @1.28 (fair 1.282)",
+   "-0.3% Ebro – Barbastro · Ázsiai hendikep: Ebro (+0) @1.21 (fair 1.214)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 14,
+  "fast": false,
+  "fixtures_checked": 200,
+  "fixtures_both": 153,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 69,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "+3.5% Storhamar – Narvik · Hendikep (rendes játékidő): Narvik (+2.5) @2.75 (fair 2.657)",
+   "-0.6% Rudes – HNK Gorica · 1X2: Döntetlen @3.35 (fair 3.369)",
+   "-1.0% St. Pauli – Hertha BSC · Gólszám 3.5: Kevesebb @1.6 (fair 1.616)",
+   "-1.2% Aston Villa – London City Lionesses · Gólszám 4: Kevesebb @1.39 (fair 1.406)",
+   "-1.3% St. Pauli – Hertha BSC · Gólszám 3.25: Kevesebb @1.73 (fair 1.753)"
+  ],
+  "replayed": 0,
+  "replay_due": 0,
+  "replay_bets": 0,
+  "snapshots": 0,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 3,
   "free_calls": 0
  }
 ]
