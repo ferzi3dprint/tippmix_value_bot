@@ -14300,8 +14300,8 @@
  {
   "id": "ab6b185c37",
   "placed_at": "2026-12-16T15:26:32.725063+00:00",
-  "status": "open",
-  "exec_status": "ok",
+  "status": "skipped",
+  "exec_status": "unsettled",
   "fixture_id": "pin:1641970343",
   "sport": "Ice Hockey",
   "tournament": "U20 Finn bajnokság",
@@ -17666,7 +17666,7 @@
  {
   "id": "41e21a7b96",
   "placed_at": "2026-12-19T13:08:28.819964+00:00",
-  "status": "open",
+  "status": "settled",
   "exec_status": "ok",
   "fixture_id": "pin:1641331814",
   "sport": "Soccer",
@@ -17708,7 +17708,12 @@
   "closing_fair_odds": 1.431,
   "closing_sharp_odds": 1.4016,
   "closing_at": "2026-12-19T13:38:31.359546+00:00",
-  "clv": -0.02849
+  "clv": -0.02849,
+  "result": "LOSE",
+  "payout": 0.0,
+  "profit": -2000.0,
+  "settled_at": "2026-12-19T17:04:00.025297+00:00",
+  "settled_by": "tippmix"
  },
  {
   "id": "ef9abb84e8",
@@ -18074,10 +18079,10 @@
   "expected_profit": 26.11,
   "exec_checked_at": "2026-12-19T16:33:30.764262+00:00",
   "exec_odds": 1.47,
-  "closing_fair_prob": 0.70466,
-  "closing_fair_odds": 1.419,
-  "closing_sharp_odds": 1.39,
-  "closing_at": "2026-12-19T16:34:00.024389+00:00",
-  "clv": 0.02176
+  "closing_fair_prob": 0.6598,
+  "closing_fair_odds": 1.516,
+  "closing_sharp_odds": 1.4854,
+  "closing_at": "2026-12-19T17:04:00.025297+00:00",
+  "clv": -0.04328
  }
 ]
