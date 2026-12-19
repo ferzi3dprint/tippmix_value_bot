@@ -17158,7 +17158,7 @@
   "closing_fair_prob": 0.70931,
   "closing_fair_odds": 1.41,
   "closing_sharp_odds": 1.3745,
-  "closing_at": "2026-12-19T08:14:34.845146+00:00",
+  "closing_at": "2026-12-19T08:34:34.844976+00:00",
   "clv": -0.02115
  },
  {
@@ -17602,5 +17602,39 @@
   "closing_sharp_odds": 2.05,
   "closing_at": "2026-12-19T08:09:34.844604+00:00",
   "clv": -0.08865
+ },
+ {
+  "fixture_id": "pin:1642113944",
+  "market_id": 1578,
+  "outcome_id": 1578,
+  "first_at": "2026-12-19T08:34:34.844976+00:00",
+  "start": "2026-12-19T11:00:00Z",
+  "home": "U20Jokerit",
+  "away": "U20Kookoo",
+  "tournament": "U20 Finn bajnokság",
+  "label": "Hendikep (rendes játékidő): U20Jokerit (-2)",
+  "odds": 2.1,
+  "fair_prob": 0.53454,
+  "ev": 0.12254,
+  "band": "1.80–2.10",
+  "trigger": "normál",
+  "bet": true
+ },
+ {
+  "fixture_id": "pin:1642113944",
+  "market_id": 1580,
+  "outcome_id": 1580,
+  "first_at": "2026-12-19T08:34:34.844976+00:00",
+  "start": "2026-12-19T11:00:00Z",
+  "home": "U20Jokerit",
+  "away": "U20Kookoo",
+  "tournament": "U20 Finn bajnokság",
+  "label": "Hendikep (rendes játékidő): U20Jokerit (-1.5)",
+  "odds": 1.76,
+  "fair_prob": 0.60782,
+  "ev": 0.06977,
+  "band": "1.50–1.80",
+  "trigger": "normál",
+  "bet": false
  }
 ]

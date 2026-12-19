@@ -1,45 +1,5 @@
 [
  {
-  "time": "2026-12-18T07:25:20.622729+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "kit_prefetch": {},
-  "error": "InvalidStatus: server rejected WebSocket connection: HTTP 403",
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-18T07:30:20.622562+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "kit_prefetch": {},
-  "error": "InvalidStatus: server rejected WebSocket connection: HTTP 403",
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-18T07:35:20.622649+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "kit_prefetch": {},
-  "error": "InvalidStatus: server rejected WebSocket connection: HTTP 403",
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-18T07:40:20.623092+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "kit_prefetch": {},
-  "error": "InvalidStatus: server rejected WebSocket connection: HTTP 403",
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-18T07:45:20.623130+00:00",
   "mode": "hu",
   "settled": 0,
@@ -21150,6 +21110,307 @@
   "placed": 0,
   "not_executable": 0,
   "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-19T08:19:34.844637+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnodds:Cricket": 6
+   },
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 1028
+  },
+  "top_ev": [
+   "-1.1% Melbourne City – Melbourne Victory · Gólszám 1.5: Több @1.29 (fair 1.305)",
+   "-2.7% Melbourne City – Melbourne Victory · Gólszám 2: Több @1.43 (fair 1.47)",
+   "-2.8% Melbourne City – Melbourne Victory · 1X2: Melbourne City győz @2.33 (fair 2.397)",
+   "-3.1% Araz Naxcivan – Shamakhi · Ázsiai hendikep: Shamakhi (+0.5) @1.46 (fair 1.506)",
+   "-3.2% Melbourne City – Melbourne Victory · Ázsiai hendikep: Melbourne City (+0.5) @1.38 (fair 1.426)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 6,
+  "fast": true,
+  "fixtures_checked": 19,
+  "fixtures_both": 14,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 6,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-2.3% Fubon Braves – Taoyuan Pilots · Győztes (hosszabbítással): Fubon Braves győz @1.16 (fair 1.187)",
+   "-2.4% Melbourne City – Melbourne Victory · Gólszám 4.5: Kevesebb @1.13 (fair 1.158)",
+   "-2.6% Melbourne City – Melbourne Victory · Gólszám 3.5: Kevesebb @1.36 (fair 1.396)",
+   "-3.4% Melbourne City – Melbourne Victory · Gólszám 3: Kevesebb @1.52 (fair 1.573)",
+   "-3.8% Ryukyu Okinawa – Kobe Storks · Összpontszám (hosszabbítással) 163.5: Több @1.71 (fair 1.778)"
+  ],
+  "snapshots": 19,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-19T08:24:34.844925+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 1028
+  },
+  "top_ev": [
+   "-2.5% Araz Naxcivan – Shamakhi · Gólszám 2: Több @1.4 (fair 1.436)",
+   "-3.6% Aksaray Bld. – Menemen Bld. · Gólszám 2: Több @1.27 (fair 1.317)",
+   "-3.7% Araz Naxcivan – Shamakhi · Ázsiai hendikep: Shamakhi (+0.5) @1.45 (fair 1.506)",
+   "-4.1% U19Pisa – U19Benevento · Gólszám 2: Több @1.27 (fair 1.324)",
+   "-4.4% Aksaray Bld. – Menemen Bld. · Ázsiai hendikep: Aksaray Bld. (+0) @1.3 (fair 1.359)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 6,
+  "fast": true,
+  "fixtures_checked": 18,
+  "fixtures_both": 13,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 5,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-2.3% Fubon Braves – Taoyuan Pilots · Győztes (hosszabbítással): Fubon Braves győz @1.16 (fair 1.187)",
+   "-3.8% Ryukyu Okinawa – Kobe Storks · Összpontszám (hosszabbítással) 163.5: Több @1.71 (fair 1.778)",
+   "-4.5% Ryukyu Okinawa – Kobe Storks · Összpontszám (hosszabbítással) 164.5: Több @1.78 (fair 1.863)",
+   "-4.9% Ryukyu Okinawa – Kobe Storks · Győztes (hosszabbítással): Ryukyu Okinawa győz @1.12 (fair 1.177)",
+   "-5.0% Fubon Braves – Taoyuan Pilots · Hendikep (hosszabbítással): Fubon Braves (-9.5) @1.8 (fair 1.895)"
+  ],
+  "snapshots": 19,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-19T08:29:34.845061+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnapi:Soccer": 915
+   },
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 670
+  },
+  "top_ev": [
+   "-2.8% Araz Naxcivan – Shamakhi · Gólszám 2: Több @1.4 (fair 1.44)",
+   "-3.4% Araz Naxcivan – Shamakhi · Ázsiai hendikep: Araz Naxcivan (+0.5) @1.42 (fair 1.469)",
+   "-3.6% Aksaray Bld. – Menemen Bld. · Gólszám 2: Több @1.27 (fair 1.317)",
+   "-4.1% U19Pisa – U19Benevento · Gólszám 2: Több @1.27 (fair 1.324)",
+   "-4.4% Aksaray Bld. – Menemen Bld. · Ázsiai hendikep: Aksaray Bld. (+0) @1.3 (fair 1.359)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 6,
+  "fast": true,
+  "fixtures_checked": 18,
+  "fixtures_both": 13,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 1,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-6.7% Araz Naxcivan – Shamakhi · Gólszám 2.5: Kevesebb @1.91 (fair 2.048)",
+   "-9.1% Araz Naxcivan – Shamakhi · 1X2: Döntetlen @3.05 (fair 3.356)",
+   "-11.6% Araz Naxcivan – Shamakhi · 1X2: Araz Naxcivan győz @2.35 (fair 2.658)",
+   "-13.0% Araz Naxcivan – Shamakhi · Gólszám 2.5: Több @1.7 (fair 1.955)",
+   "-17.6% Araz Naxcivan – Shamakhi · 1X2: Shamakhi győz @2.53 (fair 3.069)"
+  ],
+  "snapshots": 19,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-19T08:34:34.844976+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 2,
+  "boosts": 0,
+  "kit_prefetch": {},
+  "classic": {
+   "events": 887,
+   "paired": 506,
+   "classic_only": 51
+  },
+  "tippmix_matches": 2109,
+  "pinnacle_fixtures": 1692,
+  "paired": 1189,
+  "by_sport": {
+   "Soccer": [
+    908,
+    660
+   ],
+   "Tennis": [
+    105,
+    3
+   ],
+   "Basketball": [
+    509,
+    362
+   ],
+   "Ice Hockey": [
+    166,
+    137
+   ],
+   "Handball": [
+    106,
+    0
+   ],
+   "Volleyball": [
+    134,
+    0
+   ],
+   "Table Tennis": [
+    41,
+    0
+   ],
+   "Cricket": [
+    17,
+    5
+   ],
+   "Badminton": [
+    0,
+    0
+   ],
+   "Darts": [
+    16,
+    0
+   ],
+   "Futsal": [
+    10,
+    0
+   ],
+   "Waterpolo": [
+    14,
+    0
+   ],
+   "ESport Counter-Strike": [
+    16,
+    0
+   ],
+   "ESport Dota": [
+    7,
+    0
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    41,
+    0
+   ],
+   "eBasketball": [
+    3,
+    0
+   ],
+   "American Football": [
+    0,
+    13
+   ],
+   "Boxing": [
+    13,
+    0
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    9
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    0,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    3,
+    0
+   ]
+  },
+  "live_ref": {
+   "kit": {
+    "pinnodds:Ice Hockey": 189
+   },
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 802
+  },
+  "top_ev": [
+   "+12.3% U20Jokerit – U20Kookoo · Hendikep (rendes játékidő): U20Jokerit (-2) @2.1 (fair 1.871)",
+   "+7.0% U20Jokerit – U20Kookoo · Hendikep (rendes játékidő): U20Jokerit (-1.5) @1.76 (fair 1.645)",
+   "+1.4% HV 71 – Frölunda · 1X2 (rendes játékidő): Döntetlen @4.0 (fair 3.944)",
+   "+0.3% Hornchurch – Harrogate Town · Gólszám 2: Több @1.41 (fair 1.406)",
+   "+0.2% Lulea – Växjö · 1X2 (rendes játékidő): Döntetlen @3.8 (fair 3.791)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 16,
+  "fast": false,
+  "fixtures_checked": 200,
+  "fixtures_both": 194,
+  "rejected_mismatch": 0,
+  "candidates": 2,
+  "steam_fixtures": 0,
+  "classic_checked": 85,
+  "classic_candidates": 1,
+  "top_ev_classic": [
+   "+6.2% Brighton – Chelsea · 1X2: Brighton győz @7.0 (fair 6.588)",
+   "+2.4% Brighton – Chelsea · Ázsiai hendikep: Brighton (+1.75) @1.59 (fair 1.553)",
+   "+1.5% Rudes – HNK Gorica · 1X2: Döntetlen @3.35 (fair 3.301)",
+   "+1.5% Brighton – Chelsea · Ázsiai hendikep: Brighton (+1.25) @1.97 (fair 1.942)",
+   "+1.0% Brighton – Chelsea · Ázsiai hendikep: Brighton (+1.5) @1.76 (fair 1.743)"
+  ],
+  "replayed": 0,
+  "replay_due": 0,
+  "replay_bets": 0,
+  "snapshots": 0,
+  "placed": 2,
+  "not_executable": 1,
+  "api_calls": 4,
   "free_calls": 0
  }
 ]
