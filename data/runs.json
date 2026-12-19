@@ -1,305 +1,5 @@
 [
  {
-  "time": "2026-12-18T14:27:13.748662+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 536
-  },
-  "top_ev": [
-   "-3.2% Farul Constanta – Arges Pitesti · Gólszám 1.5: Több @1.31 (fair 1.354)",
-   "-3.5% Farul Constanta – Arges Pitesti · Gólszám 4.5: Kevesebb @1.08 (fair 1.119)",
-   "-3.9% Farul Constanta – Arges Pitesti · Gólszám 2: Több @1.5 (fair 1.56)",
-   "-4.1% Al-Ain (UAE) – Al-Sadd · 1X2: Al-Ain (UAE) győz @1.63 (fair 1.7)",
-   "-4.2% CS Constantine – MC Oran · Gólszám 2.5: Kevesebb @1.39 (fair 1.451)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 6,
-  "fast": true,
-  "fixtures_checked": 40,
-  "fixtures_both": 24,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 6,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-2.1% CS Constantine – MC Oran · Gólszám 2.5: Kevesebb @1.42 (fair 1.451)",
-   "-2.9% CS Constantine – MC Oran · Gólszám 2.25: Kevesebb @1.53 (fair 1.575)",
-   "-3.9% CS Constantine – MC Oran · Ázsiai hendikep: CS Constantine (+0.25) @1.31 (fair 1.363)",
-   "-4.0% Sitra – Bahrain SC · Gólszám 2.5: Kevesebb @2.07 (fair 2.156)",
-   "-4.1% CS Constantine – MC Oran · Gólszám 2: Kevesebb @1.72 (fair 1.794)"
-  ],
-  "snapshots": 41,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-18T14:32:13.748700+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {
-    "pinnapi:Basketball": 520,
-    "pinnodds:Ice Hockey": 239
-   },
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 844
-  },
-  "top_ev": [
-   "+0.7% U20Trinec – U20Pardubice · Gólszám 5.5: Több @1.88 (fair 1.866)",
-   "+0.7% Shaita – LPRC Oilers · Ázsiai hendikep: Shaita (+0.5) @2.05 (fair 2.036)",
-   "+0.4% Zilina – Trencin · Hendikep (rendes játékidő): Zilina (-1.5) @1.96 (fair 1.952)",
-   "-1.4% Jukurit – Jokerit · Győztes (hosszabbítással): Jukurit győz @1.65 (fair 1.673)",
-   "-2.3% Shaita – LPRC Oilers · Gólszám 3: Több @1.72 (fair 1.76)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 6,
-  "fast": true,
-  "fixtures_checked": 53,
-  "fixtures_both": 38,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 21,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "+0.0% Gyergyói HK – DEAC · Győztes (hosszabbítással): Gyergyói HK győz @1.71 (fair 1.709)",
-   "-0.4% Timisoara – CS Valcea 1924 · Győztes (hosszabbítással): CS Valcea 1924 győz @1.49 (fair 1.496)",
-   "-1.4% Brno – Plzen · Hendikep (hosszabbítással): Brno (-16.5) @1.76 (fair 1.785)",
-   "-2.1% CS Constantine – MC Oran · Gólszám 2.5: Kevesebb @1.42 (fair 1.451)",
-   "-2.7% Zilina – Trencin · Hendikep (rendes játékidő): Zilina (-1.5) @1.9 (fair 1.952)"
-  ],
-  "snapshots": 55,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-18T14:37:13.748762+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "boosts": 0,
-  "kit_prefetch": {},
-  "classic": {
-   "events": 736,
-   "paired": 447,
-   "classic_only": 35
-  },
-  "tippmix_matches": 1477,
-  "pinnacle_fixtures": 1601,
-  "paired": 868,
-  "by_sport": {
-   "Soccer": [
-    474,
-    382
-   ],
-   "Tennis": [
-    92,
-    7
-   ],
-   "Basketball": [
-    375,
-    317
-   ],
-   "Ice Hockey": [
-    176,
-    157
-   ],
-   "Handball": [
-    82,
-    0
-   ],
-   "Volleyball": [
-    83,
-    0
-   ],
-   "Table Tennis": [
-    32,
-    0
-   ],
-   "Cricket": [
-    19,
-    1
-   ],
-   "Badminton": [
-    0,
-    0
-   ],
-   "Darts": [
-    34,
-    0
-   ],
-   "Futsal": [
-    19,
-    0
-   ],
-   "Waterpolo": [
-    14,
-    0
-   ],
-   "ESport Counter-Strike": [
-    25,
-    0
-   ],
-   "ESport Dota": [
-    2,
-    0
-   ],
-   "ESport League of Legends": [
-    0,
-    0
-   ],
-   "eSoccer": [
-    38,
-    0
-   ],
-   "eBasketball": [
-    6,
-    0
-   ],
-   "American Football": [
-    0,
-    1
-   ],
-   "Boxing": [
-    4,
-    0
-   ],
-   "MMA": [
-    0,
-    0
-   ],
-   "Snooker": [
-    0,
-    0
-   ],
-   "Rugby": [
-    0,
-    3
-   ],
-   "Aussie Rules": [
-    0,
-    0
-   ],
-   "Squash": [
-    0,
-    0
-   ],
-   "Baseball": [
-    0,
-    0
-   ],
-   "Beach Volley": [
-    0,
-    0
-   ],
-   "Bandy": [
-    0,
-    0
-   ],
-   "Floorball": [
-    2,
-    0
-   ]
-  },
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 856
-  },
-  "top_ev": [
-   "+2.2% Shaita – LPRC Oilers · Ázsiai hendikep: Shaita (+0.5) @2.08 (fair 2.036)",
-   "+1.0% Tappara – KalPa · Győztes (hosszabbítással): Tappara győz @1.36 (fair 1.346)",
-   "+0.4% Zilina – Trencin · Hendikep (rendes játékidő): Zilina (-1.5) @1.96 (fair 1.952)",
-   "-0.1% Dordrecht – Den Bosch · Gólszám 3.25: Kevesebb @1.64 (fair 1.642)",
-   "-0.4% Zürich Lions – Bern · 1X2 (rendes játékidő): Bern győz @3.55 (fair 3.563)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 10,
-  "fast": false,
-  "fixtures_checked": 200,
-  "fixtures_both": 136,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 127,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "+1.8% Dordrecht – Den Bosch · Gólszám 3: Kevesebb @1.85 (fair 1.816)",
-   "+1.8% Fehérvár – Vorarlberg · 1X2 (rendes játékidő): Vorarlberg győz @5.75 (fair 5.649)",
-   "+1.7% Dordrecht – Den Bosch · Gólszám 3.25: Kevesebb @1.67 (fair 1.642)",
-   "+1.6% Dordrecht – Den Bosch · Gólszám 3.5: Kevesebb @1.55 (fair 1.525)",
-   "+0.1% Dordrecht – Den Bosch · Gólszám 2.75: Kevesebb @2.09 (fair 2.088)"
-  ],
-  "replayed": 0,
-  "replay_due": 0,
-  "replay_bets": 0,
-  "snapshots": 0,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 3,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-18T14:40:03.135220+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "soccer": 1108,
-    "tennis": 71,
-    "paired": 0
-   },
-   "live_fixtures": 863
-  },
-  "top_ev": [
-   "+2.2% Shaita – LPRC Oilers · Ázsiai hendikep: Shaita (+0.5) @2.08 (fair 2.036)",
-   "+0.4% Zilina – Trencin · Hendikep (rendes játékidő): Zilina (-1.5) @1.96 (fair 1.952)",
-   "-1.4% Jukurit – Jokerit · Győztes (hosszabbítással): Jukurit győz @1.65 (fair 1.673)",
-   "-1.7% Shaita – LPRC Oilers · Gólszám 3: Több @1.73 (fair 1.76)",
-   "-2.6% JYP – Ässät · Győztes (hosszabbítással): JYP győz @1.53 (fair 1.571)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 5,
-  "fast": true,
-  "fixtures_checked": 40,
-  "fixtures_both": 32,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 21,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "+0.0% Gyergyói HK – DEAC · Győztes (hosszabbítással): Gyergyói HK győz @1.71 (fair 1.709)",
-   "-0.4% Timisoara – CS Valcea 1924 · Győztes (hosszabbítással): CS Valcea 1924 győz @1.49 (fair 1.496)",
-   "-1.4% Brno – Plzen · Hendikep (hosszabbítással): Brno (-16.5) @1.76 (fair 1.785)",
-   "-2.1% CS Constantine – MC Oran · Gólszám 2.5: Kevesebb @1.42 (fair 1.451)",
-   "-2.7% Zilina – Trencin · Hendikep (rendes játékidő): Zilina (-1.5) @1.9 (fair 1.952)"
-  ],
-  "snapshots": 40,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-18T14:45:03.135797+00:00",
   "mode": "hu",
   "settled": 0,
@@ -22649,6 +22349,315 @@
    "-0.8% Galatasaray – Alanyaspor · Gólszám 4.5: Kevesebb @1.33 (fair 1.34)",
    "-1.4% DEAC – Körmend · Hendikep (hosszabbítással): DEAC (-7.5) @1.83 (fair 1.856)",
    "-1.5% Panszerraikosz – Panathlitikosz Szykeon · Győztes (hosszabbítással): Panszerraikosz győz @1.44 (fair 1.462)"
+  ],
+  "replayed": 0,
+  "replay_due": 0,
+  "replay_bets": 0,
+  "snapshots": 0,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-19T15:29:00.024326+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnodds:Ice Hockey": 151
+   },
+   "pinnfeed": {
+    "soccer": 813,
+    "tennis": 29,
+    "paired": 0
+   },
+   "live_fixtures": 823
+  },
+  "top_ev": [
+   "+0.7% Timra – Björklöven · Győztes (hosszabbítással): Timra győz @1.35 (fair 1.341)",
+   "+0.2% Milan – Como · Gólszám 2: Több @1.37 (fair 1.367)",
+   "-0.2% AmaZulu – Kruger United · Gólszám 2: Több @1.6 (fair 1.603)",
+   "-0.3% Linköping – Örebro · 1X2 (rendes játékidő): Döntetlen @3.9 (fair 3.913)",
+   "-0.4% Rijeka – Slaven Belupo · Gólszám 4.5: Kevesebb @1.18 (fair 1.185)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 8,
+  "fast": true,
+  "fixtures_checked": 170,
+  "fixtures_both": 85,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 84,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-0.1% Timra – Björklöven · Győztes (hosszabbítással): Timra győz @1.34 (fair 1.341)",
+   "-0.4% Rijeka – Slaven Belupo · Gólszám 4.5: Kevesebb @1.18 (fair 1.185)",
+   "-1.4% DEAC – Körmend · Hendikep (hosszabbítással): DEAC (-7.5) @1.83 (fair 1.856)",
+   "-1.5% Panszerraikosz – Panathlitikosz Szykeon · Győztes (hosszabbítással): Panszerraikosz győz @1.44 (fair 1.462)",
+   "-1.5% Győr – Csata TKK · Győztes (hosszabbítással): Csata TKK győz @1.45 (fair 1.473)"
+  ],
+  "snapshots": 170,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-19T15:34:00.023333+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {
+    "pinnapi:Basketball": 498
+   },
+   "pinnfeed": {
+    "soccer": 782,
+    "tennis": 28,
+    "paired": 0
+   },
+   "live_fixtures": 823
+  },
+  "top_ev": [
+   "+0.7% Timra – Björklöven · Győztes (hosszabbítással): Timra győz @1.35 (fair 1.341)",
+   "+0.5% Rijeka – Slaven Belupo · Ázsiai hendikep: Slaven Belupo (+2) @1.37 (fair 1.364)",
+   "+0.2% Milan – Como · Gólszám 2: Több @1.37 (fair 1.367)",
+   "-0.2% AmaZulu – Kruger United · Gólszám 2: Több @1.6 (fair 1.603)",
+   "-0.2% Osasuna – Villarreal · Gólszám 2: Több @1.32 (fair 1.323)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 9,
+  "fast": true,
+  "fixtures_checked": 200,
+  "fixtures_both": 102,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 102,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "+1.8% Opava – USK Praha · Hendikep (hosszabbítással): Opava (-3.5) @1.81 (fair 1.778)",
+   "+1.0% Ostrava – Sokol Pisek · Összpontszám (hosszabbítással) 178.5: Több @1.77 (fair 1.753)",
+   "+0.6% Girona – Leganes · Hendikep (hosszabbítással): Girona (-18.5) @1.77 (fair 1.76)",
+   "-0.1% Timra – Björklöven · Győztes (hosszabbítással): Timra győz @1.34 (fair 1.341)",
+   "-0.2% Opava – USK Praha · Győztes (hosszabbítással): Opava győz @1.53 (fair 1.533)"
+  ],
+  "snapshots": 200,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-19T15:39:00.023378+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "soccer": 781,
+    "tennis": 26,
+    "paired": 0
+   },
+   "live_fixtures": 813
+  },
+  "top_ev": [
+   "+0.7% Timra – Björklöven · Győztes (hosszabbítással): Timra győz @1.35 (fair 1.341)",
+   "+0.5% Rijeka – Slaven Belupo · Ázsiai hendikep: Slaven Belupo (+2) @1.37 (fair 1.364)",
+   "+0.2% Milan – Como · Gólszám 2: Több @1.37 (fair 1.367)",
+   "-0.2% AmaZulu – Kruger United · Gólszám 2: Több @1.6 (fair 1.603)",
+   "-0.2% Osasuna – Villarreal · Gólszám 2: Több @1.32 (fair 1.323)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 9,
+  "fast": true,
+  "fixtures_checked": 200,
+  "fixtures_both": 102,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 102,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "+1.2% Opava – USK Praha · Hendikep (hosszabbítással): Opava (-3.5) @1.8 (fair 1.778)",
+   "+1.0% Ostrava – Sokol Pisek · Összpontszám (hosszabbítással) 178.5: Több @1.77 (fair 1.753)",
+   "-0.1% Timra – Björklöven · Győztes (hosszabbítással): Timra győz @1.34 (fair 1.341)",
+   "-0.2% Opava – USK Praha · Győztes (hosszabbítással): Opava győz @1.53 (fair 1.533)",
+   "-0.4% Rijeka – Slaven Belupo · Gólszám 4.5: Kevesebb @1.18 (fair 1.185)"
+  ],
+  "snapshots": 200,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-19T15:44:00.024142+00:00",
+  "mode": "hu",
+  "settled": 1,
+  "rechecked": 0,
+  "boosts": 0,
+  "kit_prefetch": {},
+  "classic": {
+   "events": 854,
+   "paired": 415,
+   "classic_only": 54
+  },
+  "tippmix_matches": 1538,
+  "pinnacle_fixtures": 1325,
+  "paired": 810,
+  "by_sport": {
+   "Soccer": [
+    485,
+    327
+   ],
+   "Tennis": [
+    71,
+    6
+   ],
+   "Basketball": [
+    445,
+    349
+   ],
+   "Ice Hockey": [
+    119,
+    106
+   ],
+   "Handball": [
+    96,
+    0
+   ],
+   "Volleyball": [
+    164,
+    0
+   ],
+   "Table Tennis": [
+    32,
+    0
+   ],
+   "Cricket": [
+    18,
+    4
+   ],
+   "Badminton": [
+    0,
+    0
+   ],
+   "Darts": [
+    18,
+    0
+   ],
+   "Futsal": [
+    10,
+    0
+   ],
+   "Waterpolo": [
+    4,
+    0
+   ],
+   "ESport Counter-Strike": [
+    17,
+    0
+   ],
+   "ESport Dota": [
+    6,
+    0
+   ],
+   "ESport League of Legends": [
+    0,
+    0
+   ],
+   "eSoccer": [
+    38,
+    0
+   ],
+   "eBasketball": [
+    2,
+    0
+   ],
+   "American Football": [
+    0,
+    13
+   ],
+   "Boxing": [
+    13,
+    0
+   ],
+   "MMA": [
+    0,
+    0
+   ],
+   "Snooker": [
+    0,
+    0
+   ],
+   "Rugby": [
+    0,
+    5
+   ],
+   "Aussie Rules": [
+    0,
+    0
+   ],
+   "Squash": [
+    0,
+    0
+   ],
+   "Baseball": [
+    0,
+    0
+   ],
+   "Beach Volley": [
+    0,
+    0
+   ],
+   "Bandy": [
+    0,
+    0
+   ],
+   "Floorball": [
+    0,
+    0
+   ]
+  },
+  "live_ref": {
+   "kit": {
+    "pinnodds:Rugby": 7
+   },
+   "pinnfeed": {
+    "soccer": 810,
+    "tennis": 23,
+    "paired": 0
+   },
+   "live_fixtures": 791
+  },
+  "top_ev": [
+   "+0.7% Timra – Björklöven · Győztes (hosszabbítással): Timra győz @1.35 (fair 1.341)",
+   "-0.3% Linköping – Örebro · 1X2 (rendes játékidő): Döntetlen @3.9 (fair 3.913)",
+   "-0.5% Malmö – Skelleftea · Hendikep (rendes játékidő): Malmö (+1) @1.48 (fair 1.487)",
+   "-1.2% Linköping – Örebro · Hendikep (rendes játékidő): Örebro (+1) @1.35 (fair 1.367)",
+   "-1.3% Timra – Björklöven · 1X2 (rendes játékidő): Timra győz @1.59 (fair 1.611)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 10,
+  "fast": false,
+  "fixtures_checked": 200,
+  "fixtures_both": 89,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 106,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "+1.2% Opava – USK Praha · Hendikep (hosszabbítással): Opava (-3.5) @1.8 (fair 1.778)",
+   "+1.0% Ostrava – Sokol Pisek · Összpontszám (hosszabbítással) 178.5: Több @1.77 (fair 1.753)",
+   "-0.1% Timra – Björklöven · Győztes (hosszabbítással): Timra győz @1.34 (fair 1.341)",
+   "-0.2% Opava – USK Praha · Győztes (hosszabbítással): Opava győz @1.53 (fair 1.533)",
+   "-0.7% Alverca – Gil Vicente · 1X2: Döntetlen @3.25 (fair 3.273)"
   ],
   "replayed": 0,
   "replay_due": 0,
