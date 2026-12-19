@@ -1,217 +1,5 @@
 [
  {
-  "time": "2026-12-18T03:04:31.126125+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {
-    "pinnapi:Basketball": 459,
-    "pinnodds:Cricket": 4
-   },
-   "pinnfeed": {
-    "soccer": 838,
-    "tennis": 125,
-    "paired": 0
-   },
-   "live_fixtures": 683
-  },
-  "top_ev": [],
-  "rejected_examples": [],
-  "no_main_market": 1,
-  "fast": true,
-  "fixtures_checked": 4,
-  "fixtures_both": 1,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 2,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-4.9% R. Strombachs – J.K. Trotter · Játékszám 21.5: Több @1.53 (fair 1.608)",
-   "-6.1% Hay. Matsuoka – Hir. Moriya · Győztes: Hay. Matsuoka győz @1.33 (fair 1.416)",
-   "-7.3% R. Strombachs – J.K. Trotter · Játékszám 23.5: Kevesebb @1.65 (fair 1.78)",
-   "-9.3% R. Strombachs – J.K. Trotter · Játékszám 22.5: Több @1.76 (fair 1.94)",
-   "-9.4% Hay. Matsuoka – Hir. Moriya · Játékszám 20.5: Több @1.64 (fair 1.809)"
-  ],
-  "snapshots": 4,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
-  "time": "2026-12-18T03:09:31.125974+00:00",
-  "mode": "hu",
-  "settled": 1,
-  "rechecked": 0,
-  "boosts": 0,
-  "kit_prefetch": {},
-  "classic": {
-   "events": 412,
-   "paired": 278,
-   "classic_only": 24
-  },
-  "tippmix_matches": 1393,
-  "pinnacle_fixtures": 1500,
-  "paired": 819,
-  "by_sport": {
-   "Soccer": [
-    474,
-    357
-   ],
-   "Tennis": [
-    118,
-    32
-   ],
-   "Basketball": [
-    364,
-    293
-   ],
-   "Ice Hockey": [
-    151,
-    132
-   ],
-   "Handball": [
-    63,
-    0
-   ],
-   "Volleyball": [
-    34,
-    0
-   ],
-   "Table Tennis": [
-    7,
-    0
-   ],
-   "Cricket": [
-    41,
-    4
-   ],
-   "Badminton": [
-    0,
-    0
-   ],
-   "Darts": [
-    16,
-    0
-   ],
-   "Futsal": [
-    3,
-    0
-   ],
-   "Waterpolo": [
-    15,
-    0
-   ],
-   "ESport Counter-Strike": [
-    28,
-    0
-   ],
-   "ESport Dota": [
-    6,
-    0
-   ],
-   "ESport League of Legends": [
-    0,
-    0
-   ],
-   "eSoccer": [
-    65,
-    0
-   ],
-   "eBasketball": [
-    5,
-    0
-   ],
-   "American Football": [
-    0,
-    1
-   ],
-   "Boxing": [
-    3,
-    0
-   ],
-   "MMA": [
-    0,
-    0
-   ],
-   "Snooker": [
-    0,
-    0
-   ],
-   "Rugby": [
-    0,
-    0
-   ],
-   "Aussie Rules": [
-    0,
-    0
-   ],
-   "Squash": [
-    0,
-    0
-   ],
-   "Baseball": [
-    0,
-    0
-   ],
-   "Beach Volley": [
-    0,
-    0
-   ],
-   "Bandy": [
-    0,
-    0
-   ],
-   "Floorball": [
-    0,
-    0
-   ]
-  },
-  "live_ref": {
-   "kit": {},
-   "pinnfeed": {
-    "soccer": 845,
-    "tennis": 122,
-    "paired": 0
-   },
-   "live_fixtures": 686
-  },
-  "top_ev": [
-   "-1.2% Bouchelaghem Cesar – Robin Bertrand · Játékszám 21.5: Kevesebb @1.81 (fair 1.832)",
-   "-1.4% Sydney FC – Perth Glory · 1X2: Sydney FC győz @1.67 (fair 1.694)",
-   "-1.5% Gala Ivanovic – Sapfo Sakellaridi  · Játékszám 20.5: Kevesebb @1.75 (fair 1.776)",
-   "-1.9% Daria Egorova – Luiza Fullana · Győztes: Daria Egorova győz @1.02 (fair 1.04)",
-   "-2.8% Persik Kediri – Java Utd. · Gólszám 1.5: Több @1.13 (fair 1.162)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 5,
-  "fast": false,
-  "fixtures_checked": 200,
-  "fixtures_both": 30,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 18,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-2.4% Chiba Jets – Yokohama B-Corsairs · Győztes (hosszabbítással): Chiba Jets győz @1.12 (fair 1.148)",
-   "-2.8% Sydney FC – Perth Glory · Gólszám 4.5: Kevesebb @1.16 (fair 1.193)",
-   "-4.6% G. Tabacco – D. Rincon · Győztes: D. Rincon győz @1.21 (fair 1.268)",
-   "-4.9% R. Strombachs – J.K. Trotter · Játékszám 21.5: Több @1.53 (fair 1.608)",
-   "-4.9% Sydney FC – Perth Glory · Gólszám 3.5: Kevesebb @1.42 (fair 1.494)"
-  ],
-  "replayed": 0,
-  "replay_due": 0,
-  "replay_bets": 0,
-  "snapshots": 0,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 3,
-  "free_calls": 0
- },
- {
   "time": "2026-12-18T03:14:31.126046+00:00",
   "mode": "hu",
   "settled": 0,
@@ -18544,6 +18332,87 @@
   "replay_bets": 0,
   "snapshots": 0,
   "placed": 0,
+  "not_executable": 0,
+  "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-19T03:59:04.194190+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 384
+  },
+  "top_ev": [],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 17,
+  "fixtures_both": 0,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 6,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-3.2% Hiroshima – Shinshu · Győztes (hosszabbítással): Hiroshima győz @1.08 (fair 1.115)",
+   "-3.5% Seoul Knights – Wonju Dongbu · Hendikep (hosszabbítással): Wonju Dongbu (+4.5) @1.69 (fair 1.751)",
+   "-3.6% KCC Egis – Ulsan Mobis Phoebus · Hendikep (hosszabbítással): Ulsan Mobis Phoebus (+3.5) @1.68 (fair 1.743)",
+   "-4.2% Altiri Chiba – Shiga · Győztes (hosszabbítással): Shiga győz @1.18 (fair 1.232)",
+   "-4.4% Saga Ballooners – Kyoto · Győztes (hosszabbítással): Kyoto győz @1.2 (fair 1.256)"
+  ],
+  "snapshots": 17,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-19T04:04:04.193711+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 1,
+  "live_ref": {
+   "kit": {
+    "pinnapi:Ice Hockey": 182,
+    "pinnodds:Soccer": 836
+   },
+   "pinnfeed": {
+    "disabled": "csak 10:00 UTC után induló futásban"
+   },
+   "live_fixtures": 1074
+  },
+  "top_ev": [
+   "-2.2% Mito – FC Tokyo · Gólszám 4.5: Kevesebb @1.11 (fair 1.135)",
+   "-2.4% Brisbane Roar – Western Sydney Wanderers · Gólszám 1.5: Több @1.17 (fair 1.199)",
+   "-2.6% Vissel Kobe – Yokohama FM · Gólszám 1.5: Több @1.21 (fair 1.242)",
+   "-2.7% Nagasaki – Urawa RD · Gólszám 1.5: Több @1.2 (fair 1.234)",
+   "-3.0% Kashima Antlers – Tokyo Verdy · 1X2: Kashima Antlers győz @1.67 (fair 1.722)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 0,
+  "fast": true,
+  "fixtures_checked": 23,
+  "fixtures_both": 11,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 15,
+  "classic_candidates": 1,
+  "top_ev_classic": [
+   "+3.4% Seoul Knights – Wonju Dongbu · Hendikep (hosszabbítással): Wonju Dongbu (+4.5) @1.81 (fair 1.751)",
+   "+2.4% Seoul Knights – Wonju Dongbu · Hendikep (hosszabbítással): Wonju Dongbu (+3.5) @1.94 (fair 1.895)",
+   "+1.6% Seoul Knights – Wonju Dongbu · Győztes (hosszabbítással): Wonju Dongbu győz @2.4 (fair 2.363)",
+   "-0.8% Seoul Knights – Wonju Dongbu · Összpontszám (hosszabbítással) 166.5: Kevesebb @1.84 (fair 1.856)",
+   "-0.9% Canberra Utd. – Newcastle Jets · Gólszám 4.5: Kevesebb @1.24 (fair 1.252)"
+  ],
+  "snapshots": 23,
+  "placed": 1,
   "not_executable": 0,
   "api_calls": 3,
   "free_calls": 0
