@@ -1,51 +1,5 @@
 [
  {
-  "time": "2026-12-18T15:05:03.135280+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {
-    "pinnodds:Ice Hockey": 233
-   },
-   "pinnfeed": {
-    "soccer": 1102,
-    "tennis": 63,
-    "paired": 0
-   },
-   "live_fixtures": 853
-  },
-  "top_ev": [
-   "+0.4% Zilina – Trencin · Hendikep (rendes játékidő): Zilina (-1.5) @1.96 (fair 1.952)",
-   "-1.4% Jukurit – Jokerit · Győztes (hosszabbítással): Jukurit győz @1.65 (fair 1.673)",
-   "-1.5% Amedspor – Göztepe Izmír · Gólszám 1.5: Több @1.26 (fair 1.28)",
-   "-1.8% Comarch Cracovia – GKS Katowice · 1X2 (rendes játékidő): Comarch Cracovia győz @4.8 (fair 4.887)",
-   "-1.8% Istra – Osijek · Gólszám 1.5: Több @1.22 (fair 1.243)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 6,
-  "fast": true,
-  "fixtures_checked": 74,
-  "fixtures_both": 58,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 42,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "+3.0% Gyergyói HK – DEAC · Győztes (hosszabbítással): Gyergyói HK győz @1.71 (fair 1.661)",
-   "+0.9% Brno – Plzen · Összpontszám (hosszabbítással) 165.5: Kevesebb @1.8 (fair 1.783)",
-   "-0.6% Nice – Toulouse · 1X2: Toulouse győz @2.98 (fair 2.997)",
-   "-0.8% CS Constantine – MC Oran · Ázsiai hendikep: CS Constantine (+0.25) @1.31 (fair 1.321)",
-   "-1.1% Istra – Osijek · Gólszám 4.5: Kevesebb @1.17 (fair 1.183)"
-  ],
-  "snapshots": 74,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-18T15:10:03.135412+00:00",
   "mode": "hu",
   "settled": 0,
@@ -22663,6 +22617,50 @@
   "replay_bets": 0,
   "snapshots": 0,
   "placed": 0,
+  "not_executable": 0,
+  "api_calls": 3,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-19T16:09:00.025112+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 1,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "soccer": 771,
+    "tennis": 25,
+    "paired": 0
+   },
+   "live_fixtures": 644
+  },
+  "top_ev": [
+   "+0.6% Rijeka – Slaven Belupo · Ázsiai hendikep: Slaven Belupo (+2) @1.39 (fair 1.382)",
+   "+0.2% Rijeka – Slaven Belupo · Gólszám 4.5: Kevesebb @1.19 (fair 1.188)",
+   "+0.1% Alverca – Gil Vicente · Gólszám 2: Több @1.59 (fair 1.588)",
+   "-0.2% Osasuna – Villarreal · Gólszám 2: Több @1.32 (fair 1.323)",
+   "-0.2% Alverca – Gil Vicente · Gólszám 1.5: Több @1.36 (fair 1.363)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 10,
+  "fast": true,
+  "fixtures_checked": 183,
+  "fixtures_both": 73,
+  "rejected_mismatch": 0,
+  "candidates": 0,
+  "steam_fixtures": 0,
+  "classic_checked": 91,
+  "classic_candidates": 1,
+  "top_ev_classic": [
+   "+2.6% DEAC – Körmend · Hendikep (hosszabbítással): DEAC (-8.5) @1.94 (fair 1.891)",
+   "+2.4% DEAC – Körmend · Hendikep (hosszabbítással): DEAC (-7.5) @1.79 (fair 1.748)",
+   "+2.3% Panszerraikosz – Panathlitikosz Szykeon · Győztes (hosszabbítással): Panszerraikosz győz @1.49 (fair 1.457)",
+   "+1.2% Opava – USK Praha · Hendikep (hosszabbítással): Opava (-3.5) @1.8 (fair 1.778)",
+   "-0.2% Opava – USK Praha · Győztes (hosszabbítással): Opava győz @1.53 (fair 1.533)"
+  ],
+  "snapshots": 183,
+  "placed": 1,
   "not_executable": 0,
   "api_calls": 3,
   "free_calls": 0
