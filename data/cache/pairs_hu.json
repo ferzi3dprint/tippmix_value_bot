@@ -1,29 +1,4 @@
 {
- "pin:1642244334": {
-  "tm": {
-   "id": "322879490074157056",
-   "sport": "Labdarúgás",
-   "name": "Real Sociedad 2 - Alhama",
-   "home": "Real Sociedad 2",
-   "away": "Alhama",
-   "home_pid": "188141412538175488",
-   "away_pid": "1380221",
-   "tournament": "Spanyol 2., női",
-   "category": "Spanyolország",
-   "tm_sport_id": "1",
-   "start": "2026-12-19T09:30:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1642244334",
-   "startTime": "2026-12-19T09:30:00Z",
-   "participant1Name": "Real Sociedad II",
-   "participant2Name": "Alhama",
-   "tournamentName": "Spain - Primera Federacion Women",
-   "tournamentId": 222018,
-   "sportName": "Soccer"
-  },
-  "score": 1.0
- },
  "pin:1642280234": {
   "tm": {
    "id": "322945601881841664",
@@ -2884,6 +2859,81 @@
    "score": 1.0
   }
  },
+ "pin:1642113988": {
+  "tm": {
+   "id": "323039586406178816",
+   "sport": "Labdarúgás",
+   "name": "Swieqi United FC - FC Balzan",
+   "home": "Swieqi United FC",
+   "away": "FC Balzan",
+   "home_pid": "1363425",
+   "away_pid": "1406970",
+   "tournament": "Máltai Kupa",
+   "category": "Málta",
+   "tm_sport_id": "1",
+   "start": "2026-12-19T13:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642113988",
+   "startTime": "2026-12-19T13:00:00Z",
+   "participant1Name": "Swieqi United",
+   "participant2Name": "Balzan",
+   "tournamentName": "Malta - FA Trophy",
+   "tournamentId": 2236,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "pin:1642133811": {
+  "tm": {
+   "id": "323039781920514048",
+   "sport": "Labdarúgás",
+   "name": "Valletta FC - Birkirkara",
+   "home": "Valletta FC",
+   "away": "Birkirkara",
+   "home_pid": "60755",
+   "away_pid": "460",
+   "tournament": "Máltai Kupa",
+   "category": "Málta",
+   "tm_sport_id": "1",
+   "start": "2026-12-19T13:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642133811",
+   "startTime": "2026-12-19T13:00:00Z",
+   "participant1Name": "Valletta",
+   "participant2Name": "Birkirkara",
+   "tournamentName": "Malta - FA Trophy",
+   "tournamentId": 2236,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "pin:1642148929": {
+  "tm": {
+   "id": "323041007703760896",
+   "sport": "Labdarúgás",
+   "name": "Mgarr United FC - Attard FC",
+   "home": "Mgarr United FC",
+   "away": "Attard FC",
+   "home_pid": "149919423017308160",
+   "away_pid": "314159758948593664",
+   "tournament": "Máltai Kupa",
+   "category": "Málta",
+   "tm_sport_id": "1",
+   "start": "2026-12-19T13:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642148929",
+   "startTime": "2026-12-19T13:00:00Z",
+   "participant1Name": "Mgarr United",
+   "participant2Name": "Attard",
+   "tournamentName": "Malta - FA Trophy",
+   "tournamentId": 2236,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
  "pin:1642131128": {
   "tm": {
    "id": "323032298946633728",
@@ -4608,6 +4658,31 @@
    "startTime": "2026-12-19T14:30:00Z",
    "participant1Name": "Olympique Khouribga",
    "participant2Name": "Yacoub El Mansour",
+   "tournamentName": "Morocco - Botola 2",
+   "tournamentId": 207422,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "pin:1642166413": {
+  "tm": {
+   "id": "322947143655563264",
+   "sport": "Labdarúgás",
+   "name": "Chabab Mohammedia - Union Sportive Boujaad",
+   "home": "Chabab Mohammedia",
+   "away": "Union Sportive Boujaad",
+   "home_pid": "10229202992369664",
+   "away_pid": "272027545885609984",
+   "tournament": "Marokkói 2.",
+   "category": "Marokkó",
+   "tm_sport_id": "1",
+   "start": "2026-12-19T14:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642166413",
+   "startTime": "2026-12-19T14:30:00Z",
+   "participant1Name": "Chabab Mohammedia",
+   "participant2Name": "US Boujaad",
    "tournamentName": "Morocco - Botola 2",
    "tournamentId": 207422,
    "sportName": "Soccer"
@@ -8027,7 +8102,12 @@
    "tournamentId": 1800,
    "sportName": "Soccer"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5682279,
+   "name": "Al-Hidd - Malkiya Club",
+   "score": 1.0
+  }
  },
  "pin:1642148908": {
   "tm": {
@@ -8052,7 +8132,12 @@
    "tournamentId": 1800,
    "sportName": "Soccer"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5682278,
+   "name": "Al-Shabbab (BHR) - Al-Hala Muharraq",
+   "score": 1.0
+  }
  },
  "pin:1642095584": {
   "tm": {
@@ -10254,6 +10339,31 @@
   },
   "score": 1.0
  },
+ "pin:1642192882": {
+  "tm": {
+   "id": "322836922521165824",
+   "sport": "Labdarúgás",
+   "name": "Pulpileno - UD Los Garres",
+   "home": "Pulpileno",
+   "away": "UD Los Garres",
+   "home_pid": "1329095",
+   "away_pid": "1481814",
+   "tournament": "Spanyol 5., 13. csoport",
+   "category": "Spanyolország",
+   "tm_sport_id": "1",
+   "start": "2026-12-19T17:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642192882",
+   "startTime": "2026-12-19T17:00:00Z",
+   "participant1Name": "Atletico Pulpileno",
+   "participant2Name": "Los Garres",
+   "tournamentName": "Spain - Tercera Division",
+   "tournamentId": 199926,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
  "pin:1642170276": {
   "tm": {
    "id": "323092204825419776",
@@ -11554,6 +11664,31 @@
    "score": 1.0
   }
  },
+ "pin:1642240282": {
+  "tm": {
+   "id": "321946749363101696",
+   "sport": "Labdarúgás",
+   "name": "ASD UniPomezia 1938 - Sarnese 1926",
+   "home": "ASD UniPomezia 1938",
+   "away": "Sarnese 1926",
+   "home_pid": "280549319517540352",
+   "away_pid": "245454972987764736",
+   "tournament": "Olasz D, G csoport",
+   "category": "Olaszország",
+   "tm_sport_id": "1",
+   "start": "2026-12-19T19:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642240282",
+   "startTime": "2026-12-19T19:00:00Z",
+   "participant1Name": "UniPomezia",
+   "participant2Name": "Sarnese",
+   "tournamentName": "Italy - Serie D",
+   "tournamentId": 200813,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
  "pin:1642166446": {
   "tm": {
    "id": "321876157379190784",
@@ -11577,7 +11712,12 @@
    "tournamentId": 1929,
    "sportName": "Soccer"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5659461,
+   "name": "Almere City - Vitesse",
+   "score": 1.0
+  }
  },
  "pin:1642210376": {
   "tm": {
@@ -11602,7 +11742,12 @@
    "tournamentId": 1715,
    "sportName": "Soccer"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5659068,
+   "name": "RSB Berkane - Simba SC",
+   "score": 0.967
+  }
  },
  "pin:1642205424": {
   "tm": {
@@ -11627,7 +11772,12 @@
    "tournamentId": 1715,
    "sportName": "Soccer"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5657865,
+   "name": "Maghreb Fes - Horoya Conakry",
+   "score": 1.0
+  }
  },
  "pin:1642170200": {
   "tm": {
@@ -11950,6 +12100,31 @@
    "participant2Name": "Fleury",
    "tournamentName": "France - Feminine Division 1",
    "tournamentId": 2033,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "pin:1642170315": {
+  "tm": {
+   "id": "323030228328849408",
+   "sport": "Labdarúgás",
+   "name": "Braga - Guimaraes",
+   "home": "Braga",
+   "away": "Guimaraes",
+   "home_pid": "1512521",
+   "away_pid": "262237565226070016",
+   "tournament": "Portugál bajnokság, női",
+   "category": "Portugália",
+   "tm_sport_id": "1",
+   "start": "2026-12-19T20:00:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642170315",
+   "startTime": "2026-12-19T20:00:00Z",
+   "participant1Name": "Braga",
+   "participant2Name": "Vitoria Guimaraes",
+   "tournamentName": "Portugal - Nacional Championship Women",
+   "tournamentId": 196968,
    "sportName": "Soccer"
   },
   "score": 1.0
@@ -15527,7 +15702,12 @@
    "tournamentId": 220076,
    "sportName": "Soccer"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5660443,
+   "name": "Villarreal 2 - Sant Andreu",
+   "score": 1.0
+  }
  },
  "pin:1641834776": {
   "tm": {
@@ -18977,7 +19157,12 @@
    "tournamentId": 437,
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5658740,
+   "name": "Arisz - Promitheasz Patra",
+   "score": 1.0
+  }
  },
  "pin:1642113985": {
   "tm": {
@@ -19652,7 +19837,12 @@
    "tournamentId": 438,
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5659313,
+   "name": "Kronosz Agiosz Dimitriosz - Panathinaikosz",
+   "score": 0.896
+  }
  },
  "pin:1642149094": {
   "tm": {
@@ -19677,7 +19867,12 @@
    "tournamentId": 438,
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5659314,
+   "name": "Athinaikosz - Proteasz Voula",
+   "score": 1.0
+  }
  },
  "pin:1642159152": {
   "tm": {
@@ -20042,7 +20237,12 @@
    "tournamentId": 203909,
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5659319,
+   "name": "Szombathely - Szolnok",
+   "score": 1.0
+  }
  },
  "pin:1642146569": {
   "tm": {
@@ -20172,7 +20372,12 @@
    "tournamentId": 210215,
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5660477,
+   "name": "Slovanka - Chomutov",
+   "score": 1.0
+  }
  },
  "pin:1642159121": {
   "tm": {
@@ -20362,7 +20567,12 @@
    "tournamentId": 203909,
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5659321,
+   "name": "DEAC - Körmend",
+   "score": 1.0
+  }
  },
  "pin:1642159150": {
   "tm": {
@@ -20387,7 +20597,12 @@
    "tournamentId": 210301,
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5659320,
+   "name": "Cegléd - TFSE",
+   "score": 1.0
+  }
  },
  "pin:1642159144": {
   "tm": {
@@ -21947,7 +22162,12 @@
    "tournamentId": 430,
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5659559,
+   "name": "Artland - Crailsheim",
+   "score": 1.0
+  }
  },
  "pin:1642345140": {
   "tm": {
@@ -21972,7 +22192,12 @@
    "tournamentId": 430,
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5659560,
+   "name": "Koblenz - ETB Miners Essen",
+   "score": 1.0
+  }
  },
  "pin:1642166435": {
   "tm": {
@@ -22072,7 +22297,12 @@
    "tournamentId": 493,
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5659516,
+   "name": "Akron Zips - Bowling Green Falcons",
+   "score": 1.0
+  }
  },
  "pin:1642170195": {
   "tm": {
@@ -22097,7 +22327,12 @@
    "tournamentId": 493,
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5659528,
+   "name": "Tennessee Chattanooga Mocs - Mercer Bears",
+   "score": 1.0
+  }
  },
  "pin:1642170197": {
   "tm": {
@@ -22122,7 +22357,12 @@
    "tournamentId": 556,
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5659552,
+   "name": "Gran Canaria - Estela",
+   "score": 1.0
+  }
  },
  "pin:1642352316": {
   "tm": {
@@ -22197,7 +22437,12 @@
    "tournamentId": 470,
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5659466,
+   "name": "Brixia - Venezia",
+   "score": 1.0
+  }
  },
  "pin:1642166456": {
   "tm": {
@@ -22247,7 +22492,12 @@
    "tournamentId": 218837,
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5659783,
+   "name": "Mechelen - Charleroi Spirou",
+   "score": 1.0
+  }
  },
  "pin:1642170207": {
   "tm": {
@@ -22302,7 +22552,12 @@
    "tournamentId": 474,
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5659637,
+   "name": "Mestre - Pistoia",
+   "score": 1.0
+  }
  },
  "pin:1642322551": {
   "tm": {
@@ -22327,7 +22582,12 @@
    "tournamentId": 474,
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5659639,
+   "name": "Urania Milano - Vigevano",
+   "score": 1.0
+  }
  },
  "pin:1642170203": {
   "tm": {
@@ -22432,7 +22692,12 @@
    "tournamentId": 493,
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5659667,
+   "name": "Arkansas State Red Wolves - Georgia Southern Eagles",
+   "score": 1.0
+  }
  },
  "pin:1642170312": {
   "tm": {
@@ -22572,7 +22837,12 @@
    "tournamentId": 493,
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5659653,
+   "name": "Louisiana Tech Bulldogs - Appalachian State Mountaineers",
+   "score": 0.936
+  }
  },
  "pin:1642170218": {
   "tm": {
@@ -22597,7 +22867,12 @@
    "tournamentId": 493,
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5659672,
+   "name": "Furman Paladins - Western Carolina Catamounts",
+   "score": 1.0
+  }
  },
  "pin:1642282787": {
   "tm": {
@@ -23872,7 +24147,12 @@
    "tournamentId": 493,
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5659536,
+   "name": "Temple Owls - Wright State Raiders",
+   "score": 1.0
+  }
  },
  "pin:1642170193": {
   "tm": {
@@ -23897,7 +24177,12 @@
    "tournamentId": 493,
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5659539,
+   "name": "Ohio Bobcats - Buffalo Bulls",
+   "score": 1.0
+  }
  },
  "pin:1642170316": {
   "tm": {
@@ -23922,7 +24207,12 @@
    "tournamentId": 493,
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5659748,
+   "name": "Denver Pioneers - Rice Owls",
+   "score": 1.0
+  }
  },
  "pin:1642166470": {
   "tm": {
@@ -23947,7 +24237,12 @@
    "tournamentId": 493,
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5659670,
+   "name": "Butler Bulldogs - Georgia Tech Yellow Jackets",
+   "score": 0.973
+  }
  },
  "pin:1642166471": {
   "tm": {
@@ -23972,7 +24267,12 @@
    "tournamentId": 493,
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5659746,
+   "name": "Northern Illinois Huskies - Eastern Illinois Panthers",
+   "score": 1.0
+  }
  },
  "pin:1642170215": {
   "tm": {
@@ -23997,7 +24297,12 @@
    "tournamentId": 493,
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5659686,
+   "name": "Auburn Tigers - Wisconsin Badgers",
+   "score": 1.0
+  }
  },
  "pin:1642170333": {
   "tm": {
@@ -24172,7 +24477,12 @@
    "tournamentId": 203909,
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5659119,
+   "name": "Fehérvár - NKA Pécs",
+   "score": 1.0
+  }
  },
  "pin:1642149163": {
   "tm": {
@@ -24197,7 +24507,12 @@
    "tournamentId": 210301,
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5659121,
+   "name": "Győr - Csata TKK",
+   "score": 1.0
+  }
  },
  "pin:1642371433": {
   "tm": {
@@ -25632,7 +25947,12 @@
    "tournamentId": 462,
    "sportName": "Basketball"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5660482,
+   "name": "Hapoel Jerusalem - Maccabi Ironi Ramat Gan",
+   "score": 1.0
+  }
  },
  "pin:1642197671": {
   "tm": {
@@ -26872,7 +27192,12 @@
    "tournamentId": 548,
    "sportName": "Basketball"
   },
-  "score": 0.833
+  "score": 0.833,
+  "cl": {
+   "id": 5659467,
+   "name": "Polzela - Sencur Kranj",
+   "score": 1.0
+  }
  },
  "pin:1642133846": {
   "tm": {
@@ -26922,7 +27247,12 @@
    "tournamentId": 210094,
    "sportName": "Basketball"
   },
-  "score": 0.825
+  "score": 0.825,
+  "cl": {
+   "id": 5659341,
+   "name": "Fundacion CB Mallorca - Gernika Bizkaia",
+   "score": 1.0
+  }
  },
  "pin:1642170310": {
   "tm": {
@@ -27087,7 +27417,12 @@
    "tournamentId": 493,
    "sportName": "Basketball"
   },
-  "score": 0.813
+  "score": 0.813,
+  "cl": {
+   "id": 5659475,
+   "name": "South Florida Bulls - Kennesaw State Owls",
+   "score": 1.0
+  }
  },
  "pin:1642149075": {
   "tm": {
@@ -28027,7 +28362,12 @@
    "tournamentId": 210094,
    "sportName": "Basketball"
   },
-  "score": 0.72
+  "score": 0.72,
+  "cl": {
+   "id": 5659337,
+   "name": "Jairis - Araski AES",
+   "score": 1.0
+  }
  },
  "pin:1642352270": {
   "tm": {
@@ -28102,7 +28442,12 @@
    "tournamentId": 234180,
    "sportName": "Ice Hockey"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5659982,
+   "name": "New York - Ottawa",
+   "score": 1.0
+  }
  },
  "pin:1642197562": {
   "tm": {
@@ -28152,7 +28497,12 @@
    "tournamentId": 211710,
    "sportName": "Ice Hockey"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5660498,
+   "name": "Csíkszereda - DEAC",
+   "score": 1.0
+  }
  },
  "pin:1642148941": {
   "tm": {
@@ -31342,7 +31692,12 @@
    "tournamentId": 200346,
    "sportName": "Cricket"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5659830,
+   "name": "Perth Scorchers - Hobart Hurricanes",
+   "score": 1.0
+  }
  },
  "pin:1642362397": {
   "tm": {
@@ -31367,7 +31722,12 @@
    "tournamentId": 224268,
    "sportName": "Cricket"
   },
-  "score": 1.0
+  "score": 1.0,
+  "cl": {
+   "id": 5747825,
+   "name": "Abu Dhabi Knight Riders - Gulf Giants",
+   "score": 1.0
+  }
  },
  "pin:1642354452": {
   "tm": {
@@ -31503,6 +31863,27 @@
    "tournament": "Afrikai Konföd. Kupa, A csop."
   }
  },
+ "pin:1642205459": {
+  "tm": null,
+  "fx": {
+   "fixtureId": "pin:1642205459",
+   "startTime": "2026-12-20T19:00:00Z",
+   "participant1Name": "USM Alger",
+   "participant2Name": "CS Sfaxien",
+   "tournamentName": "CAF - Confederation Cup",
+   "tournamentId": 187709,
+   "sportName": "Soccer"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5657860,
+   "name": "USM Alger - CS Sfaxien",
+   "score": 1.0,
+   "home": "USM Alger",
+   "away": "CS Sfaxien",
+   "tournament": "Afrikai Konföd. Kupa, D csop."
+  }
+ },
  "pin:1642161588": {
   "tm": null,
   "fx": {
@@ -31524,6 +31905,27 @@
    "tournament": "Spanyol 3., 1. csoport"
   }
  },
+ "pin:1642429245": {
+  "tm": null,
+  "fx": {
+   "fixtureId": "pin:1642429245",
+   "startTime": "2026-12-20T04:00:00Z",
+   "participant1Name": "Hiroki Moriya",
+   "participant2Name": "Marat Sharipov",
+   "tournamentName": "ATP Challenger Nonthaburi - Final",
+   "tournamentId": 221640,
+   "sportName": "Tennis"
+  },
+  "score": 0.909,
+  "cl": {
+   "id": 5731556,
+   "name": "Hir. Moriya - M. Sharipov",
+   "score": 0.909,
+   "home": "Hir. Moriya",
+   "away": "M. Sharipov",
+   "tournament": "Nonthaburi, férfi egyes"
+  }
+ },
  "pin:1642192741": {
   "tm": null,
   "fx": {
@@ -31543,6 +31945,48 @@
    "home": "ASVEL Lyon",
    "away": "Charnay Bourgogne Sud",
    "tournament": "Francia bajnokság, női"
+  }
+ },
+ "pin:1642166463": {
+  "tm": null,
+  "fx": {
+   "fixtureId": "pin:1642166463",
+   "startTime": "2026-12-19T19:30:00Z",
+   "participant1Name": "Leuven Bears",
+   "participant2Name": "Liege Basket",
+   "tournamentName": "Europe - BNXT League",
+   "tournamentId": 218837,
+   "sportName": "Basketball"
+  },
+  "score": 0.79,
+  "cl": {
+   "id": 5659784,
+   "name": "Leuven - CB Liege",
+   "score": 0.79,
+   "home": "Leuven",
+   "away": "CB Liege",
+   "tournament": "BNXT Liga"
+  }
+ },
+ "pin:1642170211": {
+  "tm": null,
+  "fx": {
+   "fixtureId": "pin:1642170211",
+   "startTime": "2026-12-19T20:00:00Z",
+   "participant1Name": "Southern Miss",
+   "participant2Name": "James Madison",
+   "tournamentName": "NCAA",
+   "tournamentId": 493,
+   "sportName": "Basketball"
+  },
+  "score": 0.779,
+  "cl": {
+   "id": 5659771,
+   "name": "Southern Mississippi Golden Eagles - James Madison Dukes",
+   "score": 0.779,
+   "home": "Southern Mississippi Gold",
+   "away": "James Madison Dukes",
+   "tournament": "NCAA"
   }
  },
  "pin:1642159142": {
@@ -32343,6 +32787,27 @@
    "tournament": "United Rugby Championship"
   }
  },
+ "pin:1642196757": {
+  "tm": null,
+  "fx": {
+   "fixtureId": "pin:1642196757",
+   "startTime": "2026-12-19T13:30:00Z",
+   "participant1Name": "Lyon",
+   "participant2Name": "Toulon",
+   "tournamentName": "France Top 14",
+   "tournamentId": 1663,
+   "sportName": "Rugby"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5659217,
+   "name": "Lyon - Toulon",
+   "score": 1.0,
+   "home": "Lyon",
+   "away": "Toulon",
+   "tournament": "Francia bajnokság"
+  }
+ },
  "pin:1642199490": {
   "tm": null,
   "fx": {
@@ -32425,6 +32890,27 @@
    "home": "Leicester",
    "away": "Sale",
    "tournament": "Angol Premier Liga"
+  }
+ },
+ "pin:1642192903": {
+  "tm": null,
+  "fx": {
+   "fixtureId": "pin:1642192903",
+   "startTime": "2026-12-19T15:35:00Z",
+   "participant1Name": "Clermont",
+   "participant2Name": "Montpellier",
+   "tournamentName": "France Top 14",
+   "tournamentId": 1663,
+   "sportName": "Rugby"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5659220,
+   "name": "Clermont - Montpellier",
+   "score": 1.0,
+   "home": "Clermont",
+   "away": "Montpellier",
+   "tournament": "Francia bajnokság"
   }
  },
  "pin:1642210362": {
