@@ -1,49 +1,5 @@
 [
  {
-  "time": "2026-12-18T14:07:13.748287+00:00",
-  "mode": "hu",
-  "settled": 0,
-  "rechecked": 0,
-  "live_ref": {
-   "kit": {
-    "pinnodds:Ice Hockey": 239
-   },
-   "pinnfeed": {
-    "disabled": "csak 10:00 UTC után induló futásban"
-   },
-   "live_fixtures": 852
-  },
-  "top_ev": [
-   "-3.1% Farul Constanta – Arges Pitesti · Gólszám 1.5: Több @1.31 (fair 1.352)",
-   "-3.4% Al-Taawoun – Al-Faisaly (KSA) · Gólszám 1.5: Több @1.26 (fair 1.304)",
-   "-3.4% CS Constantine – MC Oran · Gólszám 2.5: Kevesebb @1.4 (fair 1.449)",
-   "-3.5% Farul Constanta – Arges Pitesti · Gólszám 4.5: Kevesebb @1.08 (fair 1.119)",
-   "-3.9% Farul Constanta – Arges Pitesti · Gólszám 2: Több @1.5 (fair 1.56)"
-  ],
-  "rejected_examples": [],
-  "no_main_market": 7,
-  "fast": true,
-  "fixtures_checked": 46,
-  "fixtures_both": 25,
-  "rejected_mismatch": 0,
-  "candidates": 0,
-  "steam_fixtures": 0,
-  "classic_checked": 11,
-  "classic_candidates": 0,
-  "top_ev_classic": [
-   "-0.4% Timisoara – CS Valcea 1924 · Győztes (hosszabbítással): CS Valcea 1924 győz @1.49 (fair 1.496)",
-   "-2.0% CS Constantine – MC Oran · Gólszám 2.5: Kevesebb @1.42 (fair 1.449)",
-   "-2.8% CS Constantine – MC Oran · Gólszám 2.25: Kevesebb @1.53 (fair 1.574)",
-   "-3.4% Al-Taawoun – Al-Faisaly (KSA) · Gólszám 3.5: Kevesebb @1.35 (fair 1.398)",
-   "-3.8% CS Constantine – MC Oran · Ázsiai hendikep: CS Constantine (+0.25) @1.31 (fair 1.361)"
-  ],
-  "snapshots": 47,
-  "placed": 0,
-  "not_executable": 0,
-  "api_calls": 2,
-  "free_calls": 0
- },
- {
   "time": "2026-12-18T14:12:13.748301+00:00",
   "mode": "hu",
   "settled": 0,
@@ -22651,6 +22607,50 @@
   "placed": 1,
   "not_executable": 0,
   "api_calls": 4,
+  "free_calls": 0
+ },
+ {
+  "time": "2026-12-19T15:09:00.024340+00:00",
+  "mode": "hu",
+  "settled": 0,
+  "rechecked": 0,
+  "live_ref": {
+   "kit": {},
+   "pinnfeed": {
+    "soccer": 791,
+    "tennis": 37,
+    "paired": 0
+   },
+   "live_fixtures": 716
+  },
+  "top_ev": [
+   "+3.5% FC Saint-Paul-En-Jarez – Troyes · Gólszám 6: Kevesebb @2.08 (fair 2.009)",
+   "-0.1% AmaZulu – Kruger United · Gólszám 2: Több @1.6 (fair 1.602)",
+   "-0.4% Rijeka – Slaven Belupo · Gólszám 4.5: Kevesebb @1.18 (fair 1.185)",
+   "-0.4% Milan – Como · Gólszám 2: Több @1.36 (fair 1.366)",
+   "-0.5% Sestao River – Portugalete · Gólszám 1.5: Több @1.37 (fair 1.377)"
+  ],
+  "rejected_examples": [],
+  "no_main_market": 12,
+  "fast": true,
+  "fixtures_checked": 200,
+  "fixtures_both": 99,
+  "rejected_mismatch": 0,
+  "candidates": 1,
+  "steam_fixtures": 0,
+  "classic_checked": 78,
+  "classic_candidates": 0,
+  "top_ev_classic": [
+   "-0.4% Rijeka – Slaven Belupo · Gólszám 4.5: Kevesebb @1.18 (fair 1.185)",
+   "-1.4% DEAC – Körmend · Hendikep (hosszabbítással): DEAC (-7.5) @1.83 (fair 1.856)",
+   "-1.5% Panszerraikosz – Panathlitikosz Szykeon · Győztes (hosszabbítással): Panszerraikosz győz @1.44 (fair 1.463)",
+   "-1.6% Győr – Csata TKK · Győztes (hosszabbítással): Csata TKK győz @1.45 (fair 1.473)",
+   "-1.6% Grasshoppers – Luzern · Gólszám 5.5: Kevesebb @1.2 (fair 1.22)"
+  ],
+  "snapshots": 200,
+  "placed": 0,
+  "not_executable": 0,
+  "api_calls": 2,
   "free_calls": 0
  }
 ]
