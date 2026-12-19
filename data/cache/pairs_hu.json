@@ -1,34 +1,4 @@
 {
- "pin:1641404107": {
-  "tm": {
-   "id": "321326606054400000",
-   "sport": "Labdarúgás",
-   "name": "Melbourne City - Melbourne Victory",
-   "home": "Melbourne City",
-   "away": "Melbourne Victory",
-   "home_pid": "1157544",
-   "away_pid": "50992",
-   "tournament": "Ausztrál bajnokság",
-   "category": "Ausztrália",
-   "tm_sport_id": "1",
-   "start": "2026-12-19T08:40:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1641404107",
-   "startTime": "2026-12-19T08:40:00Z",
-   "participant1Name": "Melbourne City",
-   "participant2Name": "Melbourne Victory",
-   "tournamentName": "Australia - A League",
-   "tournamentId": 1766,
-   "sportName": "Soccer"
-  },
-  "score": 1.0,
-  "cl": {
-   "id": 5658277,
-   "name": "Melbourne City - Melbourne Victory",
-   "score": 1.0
-  }
- },
  "pin:1642110842": {
   "tm": {
    "id": "323020440332214272",
@@ -1625,6 +1595,31 @@
    "participant2Name": "Kastamonuspor",
    "tournamentName": "Turkey - 2nd League",
    "tournamentId": 208269,
+   "sportName": "Soccer"
+  },
+  "score": 1.0
+ },
+ "pin:1642215921": {
+  "tm": {
+   "id": "322906534565715968",
+   "sport": "Labdarúgás",
+   "name": "Ethiopian Medhin - Wolaita Dicha FC",
+   "home": "Ethiopian Medhin",
+   "away": "Wolaita Dicha FC",
+   "home_pid": "183446985406205952",
+   "away_pid": "162580330765795328",
+   "tournament": "Etiópiai bajnokság",
+   "category": "Etiópia",
+   "tm_sport_id": "1",
+   "start": "2026-12-19T12:30:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642215921",
+   "startTime": "2026-12-19T12:30:00Z",
+   "participant1Name": "Ethiopian Medhin",
+   "participant2Name": "Wolaita Dicha",
+   "tournamentName": "Ethiopia - Premier League",
+   "tournamentId": 211244,
    "sportName": "Soccer"
   },
   "score": 1.0
@@ -18059,31 +18054,6 @@
   },
   "score": 1.0
  },
- "pin:1642244343": {
-  "tm": {
-   "id": "321891117711826944",
-   "sport": "Kosárlabda",
-   "name": "Yokohama Excellence - Niigata Albirex BB",
-   "home": "Yokohama Excellence",
-   "away": "Niigata Albirex BB",
-   "home_pid": "181670923072492288",
-   "away_pid": "85121",
-   "tournament": "Japán 2.",
-   "category": "Japán",
-   "tm_sport_id": "8",
-   "start": "2026-12-19T08:35:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1642244343",
-   "startTime": "2026-12-19T08:35:00Z",
-   "participant1Name": "Yokohama Excellence",
-   "participant2Name": "Niigata Albirex BB",
-   "tournamentName": "Japan - B.League One",
-   "tournamentId": 206701,
-   "sportName": "Basketball"
-  },
-  "score": 1.0
- },
  "pin:1642113921": {
   "tm": {
    "id": "321891111414079488",
@@ -27089,36 +27059,6 @@
   },
   "score": 0.767
  },
- "pin:1642196824": {
-  "tm": {
-   "id": "321981868085944320",
-   "sport": "Kosárlabda",
-   "name": "Broni - Sesto San Giovanni",
-   "home": "Broni",
-   "away": "Sesto San Giovanni",
-   "home_pid": "185507743895965696",
-   "away_pid": "10744045744820224",
-   "tournament": "Olasz bajnokság, női",
-   "category": "Olaszország",
-   "tm_sport_id": "8",
-   "start": "2026-12-20T17:00:00+00:00"
-  },
-  "fx": {
-   "fixtureId": "pin:1642196824",
-   "startTime": "2026-12-20T17:00:00Z",
-   "participant1Name": "Broni",
-   "participant2Name": "Polisportiva A Galli San Giovanni Valdarno",
-   "tournamentName": "Italy - Lega A1 Women",
-   "tournamentId": 470,
-   "sportName": "Basketball"
-  },
-  "score": 0.767,
-  "cl": {
-   "id": 5660607,
-   "name": "Broni - Sesto San Giovanni",
-   "score": 1.0
-  }
- },
  "pin:1642192813": {
   "tm": {
    "id": "321981855822848000",
@@ -29318,6 +29258,56 @@
    "startTime": "2026-12-20T00:00:00Z",
    "participant1Name": "Moose Jaw Warriors",
    "participant2Name": "Regina Pats",
+   "tournamentName": "Canada - Western Hockey League",
+   "tournamentId": 206704,
+   "sportName": "Ice Hockey"
+  },
+  "score": 1.0
+ },
+ "pin:1642271851": {
+  "tm": {
+   "id": "321981943477510144",
+   "sport": "Jégkorong",
+   "name": "Kelowna Rockets - Wenatchee Wild",
+   "home": "Kelowna Rockets",
+   "away": "Wenatchee Wild",
+   "home_pid": "151849031074791424",
+   "away_pid": "214954346421571584",
+   "tournament": "WHL",
+   "category": "Kanada",
+   "tm_sport_id": "6",
+   "start": "2026-12-20T01:05:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642271851",
+   "startTime": "2026-12-20T01:05:00Z",
+   "participant1Name": "Kelowna Rockets",
+   "participant2Name": "Wenatchee Wild",
+   "tournamentName": "Canada - Western Hockey League",
+   "tournamentId": 206704,
+   "sportName": "Ice Hockey"
+  },
+  "score": 1.0
+ },
+ "pin:1642271862": {
+  "tm": {
+   "id": "321981943563493376",
+   "sport": "Jégkorong",
+   "name": "Spokane Chiefs - Tri-City Americans",
+   "home": "Spokane Chiefs",
+   "away": "Tri-City Americans",
+   "home_pid": "184072139439132672",
+   "away_pid": "154388446750916608",
+   "tournament": "WHL",
+   "category": "Kanada",
+   "tm_sport_id": "6",
+   "start": "2026-12-20T02:05:00+00:00"
+  },
+  "fx": {
+   "fixtureId": "pin:1642271862",
+   "startTime": "2026-12-20T02:05:00Z",
+   "participant1Name": "Spokane Chiefs",
+   "participant2Name": "Tri-City Americans",
    "tournamentName": "Canada - Western Hockey League",
    "tournamentId": 206704,
    "sportName": "Ice Hockey"
@@ -31565,6 +31555,27 @@
    "home": "Vancouver",
    "away": "San Jose",
    "tournament": "NHL"
+  }
+ },
+ "pin:1642280197": {
+  "tm": null,
+  "fx": {
+   "fixtureId": "pin:1642280197",
+   "startTime": "2026-12-20T03:10:00Z",
+   "participant1Name": "Bakersfield Condors",
+   "participant2Name": "San Jose Barracuda",
+   "tournamentName": "USA - American Hockey League",
+   "tournamentId": 1264,
+   "sportName": "Ice Hockey"
+  },
+  "score": 1.0,
+  "cl": {
+   "id": 5660001,
+   "name": "Bakersfield - San Jose Barracuda",
+   "score": 1.0,
+   "home": "Bakersfield",
+   "away": "San Jose Barracuda",
+   "tournament": "AHL"
   }
  },
  "pin:1642313422": {
